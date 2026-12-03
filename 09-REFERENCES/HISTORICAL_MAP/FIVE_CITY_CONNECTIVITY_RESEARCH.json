@@ -1,0 +1,121 @@
+{
+  "datasetId": "HAN_WEI_FIVE_CITIES_LANDSCAPE_CONNECTIVITY_001",
+  "sourceDataset": "HAN_WEI_KEY_FIVE_CITY_SITE_RESEARCH_001",
+  "seasonStartYear": null,
+  "seasonEndYear": null,
+  "purpose": "史地关系研究卡，不是可渲染的路线图",
+  "records": [
+    {
+      "id": "COR_LUOYANG_CHANGAN_XIAOHAN",
+      "recordType": "HISTORICAL_TRANSPORT_CORRIDOR",
+      "placeIds": [
+        "PLACE_LUOYANG_HANWEI",
+        "PLACE_CHANGAN_HAN"
+      ],
+      "name": "崤函东西交通走廊",
+      "evidence": "文献与考古研究支持两京间有崤函交通网络；包括古道及相关水路，不能以单一折线代替",
+      "sourceIds": [
+        "RESEARCH_XIAOHAN_CORRIDOR_2025",
+        "ARCHAEOLOGY_HAN_HANGU_PASS"
+      ],
+      "routeGeometry": null,
+      "routeWaypoints": null,
+      "distanceKm": null,
+      "travelTimeDays": null,
+      "seasonTimeValidity": "UNVERIFIED",
+      "corridorConfidence": "REGIONAL_EXISTENCE_SUPPORTED",
+      "mapStatus": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING"
+    },
+    {
+      "id": "REL_YECHENG_ZHANGHE",
+      "recordType": "SITE_RIVER_RELATION",
+      "placeIds": [
+        "PLACE_YE_HANWEI"
+      ],
+      "name": "邺城遗址—漳河",
+      "evidence": "考古机构记录漳河横贯邺城遗址区域；不用于确定某期城墙与河道交点",
+      "sourceIds": [
+        "HEBEI_YECHENG_ZHANG_RIVER"
+      ],
+      "riverRef": "ZHANG_RIVER_RESEARCH_ONLY",
+      "riverGeometry": null,
+      "seasonTimeValidity": "UNVERIFIED",
+      "mapStatus": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING"
+    },
+    {
+      "id": "REL_YANGDI_YINGSHUI",
+      "recordType": "SITE_RIVER_RELATION",
+      "placeIds": [
+        "PLACE_YANGDI_HAN"
+      ],
+      "name": "阳翟故城—颍水",
+      "evidence": "《水经注》记颍水经阳翟故城北；该记载不直接证明东汉末精确河岸线",
+      "sourceIds": [
+        "SHUIJINGZHU_YINGSHUI_YANGDI"
+      ],
+      "riverRef": "YING_RIVER_RESEARCH_ONLY",
+      "riverGeometry": null,
+      "seasonTimeValidity": "UNVERIFIED",
+      "mapStatus": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING"
+    },
+    {
+      "id": "REL_LUOYANG_MANG_LUO",
+      "recordType": "SITE_TERRAIN_RELATION",
+      "placeIds": [
+        "PLACE_LUOYANG_HANWEI"
+      ],
+      "name": "汉魏洛阳故城—邙山、洛水",
+      "evidence": "遗址地理环境位于邙山以南、古洛河以北；古水系位置随时期需考证",
+      "sourceIds": [
+        "ARCHAEOLOGY_LUOYANG_NATURAL_CONTEXT"
+      ],
+      "terrainRefs": [
+        "MANG_MOUNTAINS_RESEARCH_ONLY",
+        "LUO_RIVER_RESEARCH_ONLY"
+      ],
+      "terrainGeometry": null,
+      "seasonTimeValidity": "UNVERIFIED",
+      "mapStatus": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING"
+    }
+  ],
+  "unverifiedRouteQuestions": [
+    {
+      "placeIds": [
+        "PLACE_XU_HAN",
+        "PLACE_YANGDI_HAN"
+      ],
+      "description": "许县—阳翟之间可通行道路的具体古道路线与关津",
+      "status": "NO_VERIFIED_ROUTE_GEOMETRY",
+      "reason": "近距离和同属颍川郡不能证明路线形状、途经节点、行程"
+    },
+    {
+      "placeIds": [
+        "PLACE_LUOYANG_HANWEI",
+        "PLACE_YE_HANWEI"
+      ],
+      "description": "洛阳—邺之间汉末/曹魏交通路线",
+      "status": "NO_VERIFIED_ROUTE_GEOMETRY",
+      "reason": "需分期交通考证与沿途遗址；不可套现代国道"
+    },
+    {
+      "placeIds": [
+        "PLACE_XU_HAN",
+        "PLACE_LUOYANG_HANWEI"
+      ],
+      "description": "许县—洛阳间交通线路",
+      "status": "NO_VERIFIED_ROUTE_GEOMETRY",
+      "reason": "需验证确切通道与水陆分工"
+    }
+  ],
+  "forbiddenAutomaticInferences": [
+    "城市位于同一郡不能推导直线道路",
+    "古迹所在地现代经纬度不能替代古道走向",
+    "河流相邻不能直接证明可通航",
+    "现代地貌、道路、桥梁不得直接回填汉魏",
+    "单条交通走廊存在不等于其每个年份所有支路可通行"
+  ]
+}

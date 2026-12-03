@@ -1,0 +1,213 @@
+{
+  "contractId": "ENTRY_STATE_ACCEPTANCE_MATRIX",
+  "scope": "TEST_SPEC_ONLY",
+  "rows": [
+    {
+      "id": "T01",
+      "screen": "RUN_ENTRY_CHOICE",
+      "condition": "eligibilityPolicyApproved=false",
+      "expectedState": "invalid",
+      "enabledActions": [],
+      "requiredError": "ELIGIBILITY_POLICY_PENDING",
+      "runCreated": false
+    },
+    {
+      "id": "T02",
+      "screen": "RUN_ENTRY_CHOICE",
+      "condition": "eligibleCandidateExists=false",
+      "expectedState": "empty",
+      "enabledActions": [],
+      "requiredError": "NO_ELIGIBLE_PERSON",
+      "runCreated": false,
+      "note": "Other paths can only be enabled if their own guards independently pass"
+    },
+    {
+      "id": "T03",
+      "screen": "RUN_ENTRY_CHOICE",
+      "condition": "entitlementVerified=false",
+      "expectedState": "invalid",
+      "enabledActions": [],
+      "requiredError": "ENTITLEMENT_UNVERIFIED",
+      "runCreated": false,
+      "note": "Disables TARGET_CARD only; RANDOM governed independently"
+    },
+    {
+      "id": "T04",
+      "screen": "TARGET_PERSON_SELECTION",
+      "condition": "selectedPerson.eligible=false",
+      "expectedState": "invalid",
+      "enabledActions": [],
+      "requiredError": "PERSON_NOT_ELIGIBLE",
+      "runCreated": false
+    },
+    {
+      "id": "T05",
+      "screen": "TARGET_PERSON_SELECTION",
+      "condition": "selectedCount=2",
+      "expectedState": "invalid",
+      "enabledActions": [],
+      "requiredError": null,
+      "runCreated": false
+    },
+    {
+      "id": "T06",
+      "screen": "TARGET_PERSON_PREVIEW",
+      "condition": "personId != snapshot.personId",
+      "expectedState": "invalid",
+      "enabledActions": [],
+      "requiredError": "SNAPSHOT_IDENTITY_MISMATCH",
+      "runCreated": false
+    },
+    {
+      "id": "T07",
+      "screen": "RANDOM_PERSON_PREVIEW",
+      "condition": "snapshot not loaded",
+      "expectedState": "loading",
+      "enabledActions": [],
+      "requiredError": "SNAPSHOT_UNAVAILABLE",
+      "runCreated": false
+    },
+    {
+      "id": "T08",
+      "screen": "ENTRY_CONFIRM",
+      "condition": "familyRevision stale",
+      "expectedState": "invalid",
+      "enabledActions": [],
+      "requiredError": "FAMILY_REVISION_STALE",
+      "runCreated": false
+    },
+    {
+      "id": "T09",
+      "screen": "ENTRY_CONFIRM",
+      "condition": "entry cost policy pending",
+      "expectedState": "invalid",
+      "enabledActions": [],
+      "requiredError": "ENTRY_POLICY_PENDING",
+      "runCreated": false
+    },
+    {
+      "id": "T10",
+      "screen": "ENTRY_CONFIRM",
+      "condition": "same idempotency key + same request repeated",
+      "expectedState": "success",
+      "enabledActions": [],
+      "requiredError": null,
+      "runCreated": "same runId, exactly once"
+    },
+    {
+      "id": "T11",
+      "screen": "ENTRY_CONFIRM",
+      "condition": "same idempotency key + different fingerprint",
+      "expectedState": "invalid",
+      "enabledActions": [],
+      "requiredError": "ENTRY_CONFIRM_REJECTED",
+      "runCreated": false
+    },
+    {
+      "id": "T12",
+      "screen": "SITUATION_2D",
+      "condition": "locationId has no SCENE_ENTERABLE approval",
+      "expectedState": "invalid",
+      "enabledActions": [],
+      "requiredError": null,
+      "runCreated": "not inferred from visual fallback"
+    },
+    {
+      "id": "T13",
+      "screen": "TARGET_PERSON_SELECTION",
+      "condition": "100 TEST_ONLY members; list scroll",
+      "expectedState": "success",
+      "enabledActions": [
+        "single eligible selection"
+      ],
+      "requiredError": null,
+      "runCreated": false
+    },
+    {
+      "id": "T14",
+      "screen": "RANDOM_PERSON_PREVIEW",
+      "condition": "switch A to B within bound candidate list; B snapshot identity and revision verified",
+      "expectedState": "success",
+      "enabledActions": [
+        "CONTINUE"
+      ],
+      "requiredError": null,
+      "runCreated": false,
+      "note": "Only B portrait and visible fields; keep candidate list unchanged; next ENTRY_CONFIRM; no Run."
+    },
+    {
+      "id": "T15",
+      "screen": "RANDOM_PERSON_PREVIEW",
+      "condition": "switch A to B; B snapshot pending; old A snapshot arrives",
+      "expectedState": "loading",
+      "enabledActions": [],
+      "requiredError": "SNAPSHOT_IDENTITY_MISMATCH",
+      "runCreated": false,
+      "note": "Discard stale A response; wait for B; no mixed A/B fields or portrait; if B has already become valid, discard A without changing B."
+    },
+    {
+      "id": "T16",
+      "screen": "RANDOM_PERSON_PREVIEW",
+      "condition": "selected person outside bound candidate list",
+      "expectedState": "invalid",
+      "enabledActions": [],
+      "requiredError": null,
+      "runCreated": false,
+      "note": "Reject attempted selection; do not redraw or append candidate."
+    },
+    {
+      "id": "T17",
+      "screen": "RANDOM_PERSON_PREVIEW",
+      "condition": "worldAnchor unavailable or invalid before continue",
+      "expectedState": "invalid",
+      "enabledActions": [],
+      "requiredError": "WORLD_ANCHOR_UNAVAILABLE",
+      "runCreated": false,
+      "note": "No successful continue; revalidate authoritative time."
+    },
+    {
+      "id": "T18",
+      "screen": "RANDOM_PERSON_PREVIEW",
+      "condition": "bound eligible list empty",
+      "expectedState": "empty",
+      "enabledActions": [],
+      "requiredError": "NO_ELIGIBLE_PERSON",
+      "runCreated": false,
+      "note": "No synthetic candidate, no fixed test person and no redraw."
+    },
+    {
+      "id": "T19",
+      "screen": "TARGET_PERSON_PREVIEW",
+      "condition": "valid snapshot with optional visible fields absent",
+      "expectedState": "success",
+      "enabledActions": [
+        "CONTINUE"
+      ],
+      "requiredError": null,
+      "runCreated": false,
+      "note": "Omit unknown optional fields; do not fabricate data; mandatory identity/guards still valid."
+    },
+    {
+      "id": "T20",
+      "screen": "RANDOM_PERSON_PREVIEW",
+      "condition": "network failure while retrieving snapshot for newly selected B",
+      "expectedState": "failure",
+      "enabledActions": [],
+      "requiredError": "NETWORK_FAILURE",
+      "runCreated": false,
+      "note": "Do not present A portrait as B; retry only bound B or return via legal route."
+    },
+    {
+      "id": "T21",
+      "screen": "TARGET_PERSON_PREVIEW",
+      "condition": "same valid identity snapshot as RANDOM_PERSON_PREVIEW comparison",
+      "expectedState": "success",
+      "enabledActions": [
+        "CONTINUE"
+      ],
+      "requiredError": null,
+      "runCreated": false,
+      "note": "Both use HUD_PERSON_SNAPSHOT and same component source/size/state and visible field values; mode-specific controls remain distinct; no Run."
+    }
+  ]
+}

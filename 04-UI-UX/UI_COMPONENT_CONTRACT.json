@@ -1,0 +1,936 @@
+{
+  "status": "TEST_ONLY_NOT_VISUAL_APPROVED",
+  "designViewportDp": [
+    375,
+    812
+  ],
+  "safeArea": {
+    "designInsetsDp": {
+      "top": 60,
+      "bottom": 34,
+      "left": 16,
+      "right": 16
+    },
+    "minimumTouchDp": 44,
+    "designOnlyInsets": true,
+    "runtimeDynamic": true,
+    "runtimePolicy": "公共布局统一读取设备安全区、窗口坐标及微信胶囊实际边界；坐标统一转换为逻辑视口；交互与重要信息避让系统区域，背景可全屏延伸；短屏滚动或压缩场景而非缩小触控目标。 顶栏尽量贴近真实安全区下缘，左侧返回与品牌同排；微信胶囊仅按实际矩形避让，禁止额外大面积顶部装饰留白；若同排空间不足才局部换行。",
+    "drawSystemChrome": false,
+    "appliesToScreenIds": [
+      "SPLASH",
+      "ERA_INTRO",
+      "MODERN_CLUES",
+      "CLAN_CANDIDATES",
+      "CLAN_LIBRARY",
+      "FAMILY_PREVIEW",
+      "FAMILY_NAMING",
+      "FAMILY_HOME",
+      "GENEALOGY",
+      "BRANCHES",
+      "RESIDENCES",
+      "CHRONICLE",
+      "WORLD_MAP",
+      "RUN_ENTRY_CHOICE",
+      "RANDOM_PERSON_PREVIEW",
+      "TARGET_PERSON_SELECTION",
+      "TARGET_PERSON_PREVIEW",
+      "PERSON_PROFILE",
+      "LOCATION_OVERVIEW_2D",
+      "SITUATION_2D",
+      "DIALOGUE_2D",
+      "ACTION_RESULT",
+      "RUN_JOURNAL",
+      "RUN_END"
+    ],
+    "testViewportsDp": [
+      [
+        375,
+        667
+      ],
+      [
+        375,
+        812
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        393,
+        852
+      ],
+      [
+        402,
+        874
+      ],
+      [
+        440,
+        956
+      ],
+      [
+        360,
+        800
+      ]
+    ],
+    "deviceTests": [
+      "灵动岛",
+      "刘海",
+      "安卓开孔",
+      "微信胶囊",
+      "底部手势",
+      "短屏长内容",
+      "滑牌边缘手势"
+    ],
+    "designContentRectDp": [
+      16,
+      60,
+      359,
+      778
+    ],
+    "compactHeader": {
+      "designTopReferenceRangeDp": [
+        50,
+        60
+      ],
+      "backTouchTopDp": 60,
+      "backVisualSizeRangeDp": [
+        32,
+        36
+      ],
+      "backTouchSizeDp": [
+        44,
+        44
+      ],
+      "headerHeightRangeDp": [
+        48,
+        52
+      ],
+      "alignBrandAndSealWithBack": true,
+      "reserveActualCapsuleRect": true,
+      "extraDecorativeTopSpacerAllowed": false
+    }
+  },
+  "tokens": {
+    "pageMarginDp": 16,
+    "gapDp": [
+      4,
+      8,
+      12,
+      16,
+      24
+    ],
+    "minimumTouchDp": 44,
+    "titleFontDp": 24,
+    "bodyFontDp": 16,
+    "captionFontDp": 12,
+    "bodyLineHeightDp": 24
+  },
+  "components": {
+    "HUD_BACK": {
+      "designSizeDp": [
+        44,
+        44
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error",
+        "pressed",
+        "selected"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "HUD_TITLE": {
+      "designSizeDp": [
+        null,
+        36
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "HUD_WORLD_CLOCK": {
+      "designSizeDp": [
+        null,
+        32
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "HUD_BRAND_SEAL": {
+      "designSizeDp": [
+        64,
+        64
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "HUD_FLOW_STEP": {
+      "designSizeDp": [
+        null,
+        24
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "HUD_CTA_PRIMARY": {
+      "designSizeDp": [
+        null,
+        48
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error",
+        "pressed",
+        "selected"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "HUD_CTA_SECONDARY": {
+      "designSizeDp": [
+        null,
+        48
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error",
+        "pressed",
+        "selected"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "HUD_MODAL": {
+      "designSizeDp": [
+        null,
+        null
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "HUD_PERSON_SNAPSHOT": {
+      "designSizeDp": [
+        null,
+        null
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "HUD_SOURCE_EVIDENCE": {
+      "designSizeDp": [
+        null,
+        44
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "UI_PERSON_ROW": {
+      "designSizeDp": [
+        null,
+        72
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error",
+        "pressed",
+        "selected"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "UI_LIST_ROW": {
+      "designSizeDp": [
+        null,
+        56
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error",
+        "pressed",
+        "selected"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "UI_INPUT": {
+      "designSizeDp": [
+        null,
+        48
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "UI_STATUS": {
+      "designSizeDp": [
+        null,
+        null
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "UI_NAV_ITEM": {
+      "designSizeDp": [
+        null,
+        44
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error",
+        "pressed",
+        "selected"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "UI_MAP_MARKER": {
+      "designSizeDp": [
+        44,
+        44
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error",
+        "pressed",
+        "selected"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "UI_NPC_MARKER": {
+      "designSizeDp": [
+        44,
+        44
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error",
+        "pressed",
+        "selected"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "UI_DIALOGUE_PANEL": {
+      "designSizeDp": [
+        null,
+        null
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "UI_DECISION_CARD": {
+      "designSizeDp": [
+        null,
+        null
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error",
+        "pressed",
+        "selected"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "UI_FACT_ROW": {
+      "designSizeDp": [
+        null,
+        null
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "UI_FAMILY_SUMMARY": {
+      "designSizeDp": [
+        null,
+        null
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error"
+      ],
+      "approval": "TEST_ONLY"
+    },
+    "UI_RESULT_PANEL": {
+      "designSizeDp": [
+        null,
+        null
+      ],
+      "assetId": null,
+      "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
+      "states": [
+        "default",
+        "loading",
+        "disabled",
+        "error"
+      ],
+      "approval": "TEST_ONLY"
+    }
+  },
+  "sharedOverlayComponents": [
+    "HUD_MODAL"
+  ],
+  "screens": {
+    "SPLASH": {
+      "components": [
+        "HUD_BRAND_SEAL",
+        "HUD_CTA_PRIMARY",
+        "UI_STATUS"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "ERA_INTRO": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_BRAND_SEAL",
+        "HUD_CTA_PRIMARY"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "MODERN_CLUES": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_FLOW_STEP",
+        "HUD_BRAND_SEAL",
+        "HUD_CTA_PRIMARY",
+        "HUD_CTA_SECONDARY",
+        "UI_INPUT"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "CLAN_CANDIDATES": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_FLOW_STEP",
+        "HUD_BRAND_SEAL",
+        "HUD_CTA_PRIMARY",
+        "HUD_CTA_SECONDARY",
+        "UI_LIST_ROW",
+        "HUD_SOURCE_EVIDENCE"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "CLAN_LIBRARY": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_FLOW_STEP",
+        "HUD_BRAND_SEAL",
+        "HUD_CTA_PRIMARY",
+        "HUD_CTA_SECONDARY",
+        "UI_LIST_ROW",
+        "UI_INPUT",
+        "HUD_SOURCE_EVIDENCE"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "FAMILY_PREVIEW": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_FLOW_STEP",
+        "HUD_BRAND_SEAL",
+        "HUD_CTA_PRIMARY",
+        "HUD_CTA_SECONDARY",
+        "UI_PERSON_ROW",
+        "HUD_PERSON_SNAPSHOT"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "FAMILY_NAMING": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_FLOW_STEP",
+        "HUD_BRAND_SEAL",
+        "HUD_CTA_PRIMARY",
+        "HUD_CTA_SECONDARY",
+        "UI_INPUT"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "FAMILY_HOME": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_WORLD_CLOCK",
+        "HUD_CTA_PRIMARY",
+        "UI_NAV_ITEM",
+        "UI_NPC_MARKER",
+        "UI_FACT_ROW",
+        "UI_FAMILY_SUMMARY"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "GENEALOGY": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_WORLD_CLOCK",
+        "UI_PERSON_ROW"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "BRANCHES": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_WORLD_CLOCK",
+        "UI_LIST_ROW"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "RESIDENCES": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_WORLD_CLOCK",
+        "UI_LIST_ROW",
+        "UI_MAP_MARKER"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "CHRONICLE": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_WORLD_CLOCK",
+        "UI_FACT_ROW"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "WORLD_MAP": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_WORLD_CLOCK",
+        "UI_MAP_MARKER",
+        "HUD_SOURCE_EVIDENCE"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "RUN_ENTRY_CHOICE": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_CTA_PRIMARY",
+        "HUD_CTA_SECONDARY"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "RANDOM_PERSON_PREVIEW": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_CTA_PRIMARY",
+        "HUD_CTA_SECONDARY",
+        "HUD_PERSON_SNAPSHOT"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "TARGET_PERSON_SELECTION": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_CTA_PRIMARY",
+        "HUD_CTA_SECONDARY",
+        "UI_PERSON_ROW"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "TARGET_PERSON_PREVIEW": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_CTA_PRIMARY",
+        "HUD_CTA_SECONDARY",
+        "HUD_PERSON_SNAPSHOT"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "PERSON_PROFILE": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "HUD_PERSON_SNAPSHOT",
+        "UI_FACT_ROW"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "LOCATION_OVERVIEW_2D": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "UI_NPC_MARKER",
+        "UI_MAP_MARKER"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "SITUATION_2D": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "UI_NPC_MARKER",
+        "UI_DECISION_CARD",
+        "HUD_CTA_PRIMARY"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "DIALOGUE_2D": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "UI_DIALOGUE_PANEL",
+        "UI_DECISION_CARD",
+        "HUD_CTA_PRIMARY"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "ACTION_RESULT": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "UI_RESULT_PANEL",
+        "HUD_CTA_PRIMARY"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "RUN_JOURNAL": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "UI_FACT_ROW"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    },
+    "RUN_END": {
+      "components": [
+        "HUD_BACK",
+        "HUD_TITLE",
+        "UI_STATUS",
+        "UI_RESULT_PANEL",
+        "UI_FACT_ROW",
+        "HUD_CTA_PRIMARY"
+      ],
+      "status": "TEST_ONLY",
+      "doesNotAuthorizeActions": true
+    }
+  },
+  "notes": [
+    "尺寸及状态为设计/测试契约，不代表获批资产；全部组件等待从获批完整母版提取。",
+    "同一公共组件仅有一个权威资产源；动态数据独立绑定；不在代码中重绘替代美术。",
+    "字体许可、真机安全区、字宽/换行及适配必须另行验证。"
+  ],
+  "visualMasterLock": {
+    "status": "REPRESENTATIVE_PAGES_PENDING",
+    "referenceSources": [
+      {
+        "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_01.png",
+        "sha256": "9875a87061a61a4f9cac3095577de1c0b07407ab1a6f7afc8766259dd7b4bdb5",
+        "scope": "AUXILIARY_STYLE_ONLY"
+      },
+      {
+        "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_02.png",
+        "sha256": "7dad3d20495e71bb3401c54b2b22f122c87104dec861d6d3d8ab8a87db4bb26f",
+        "scope": "AUXILIARY_STYLE_ONLY"
+      },
+      {
+        "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_USER_COLOR.png",
+        "sha256": "e3ba2980e1848424a3f71967acba1430b72179a55ff447397560c6dabc063532",
+        "scope": "STYLE_COLOR_ONLY"
+      },
+      {
+        "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/CAMERA_USER_REFERENCE.png",
+        "sha256": "bbd2eb4120023573bb83f2560d5559442322f204ffb3108c07946fc6b8a483b8",
+        "scope": "CAMERA_ONLY"
+      },
+      {
+        "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/FAMILY_HOME_USER_VISUAL_TARGET.png",
+        "sha256": "8e2685480c6648b81f83236a6dfd9f7c8e1dc825e7b65685f529b73742ef8abf",
+        "scope": "FAMILY_HOME_VISUAL_TARGET_ONLY"
+      }
+    ],
+    "paletteTestOnly": {
+      "inkBlueGray": "#303943",
+      "charcoal": "#1E2328",
+      "mutedCopper": "#BD965C",
+      "ivory": "#EBD8B5",
+      "paper": "#DBC5A1",
+      "ochreRed": "#80352B"
+    },
+    "typography": "品牌固定独立标识；标题克制书卷气；正文与数字优先清晰可读；具体字库及许可待审批。",
+    "secondaryButton": "随获批完整代表页提取，未批准前仅保留语义与测试尺寸。",
+    "rules": [
+      "GPT 依据对应页面契约与统一美术规范生成一张完整 375×812 等比游戏 UI，包含动态字段的视觉位置。",
+      "用户确认整页后才拆透明图层与公共组件；仅提取确有必要的组件，已批准同源组件跨页复用。",
+      "旧零件拼装、手写替代美术、被拒绝稿不得充当母版。",
+      "动态文字、时间、身份与数值运行时绑定；不继承参考图的旧规则或功能。",
+      "局部生活空间先完成完整场景母版，预绘制立体表现优先，镜头及渲染技术须经确认。",
+      "正式工程与发布审批保持独立，不凭候选源绑定或静态检查自动准入。"
+    ],
+    "sourceBindings": [],
+    "nextProductionScreen": "FAMILY_HOME",
+    "representativePages": [
+      {
+        "screenId": "FAMILY_HOME",
+        "status": "PENDING_USER_APPROVAL"
+      },
+      {
+        "screenId": "DIALOGUE_2D",
+        "status": "PENDING_USER_APPROVAL",
+        "variant": "关键抉择；使用现行滑牌规则"
+      }
+    ],
+    "productionOrder": [
+      "PAGE_CONTRACT",
+      "ONE_FULL_PAGE",
+      "USER_APPROVE_FULL_PAGE",
+      "EXTRACT_REQUIRED_LAYERS",
+      "REGISTER_AND_VALIDATE",
+      "ENGINE_IMPLEMENTATION",
+      "NEXT_PAGE"
+    ],
+    "familyHomeVisualTarget": {
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/FAMILY_HOME_USER_VISUAL_TARGET.png",
+      "status": "USER_SELECTED_VISUAL_TARGET_NOT_PAGE_APPROVAL",
+      "sourceContentNotAuthoritative": true,
+      "layoutAndCameraAcceptancePending": true,
+      "requireNewCompleteMaster": true
+    },
+    "nextProductionScreenScope": "首张完整宗族首页母版；确认后拆图。并行设计契约不受阻塞；不等于签发或审批。"
+  },
+  "typographyAcceptance": {
+    "status": "TEST_ONLY_NOT_VISUAL_APPROVED",
+    "runtimeAllowed": false,
+    "fontSelectionStatus": "PENDING_LICENSE_GLYPH_COVERAGE_DEVICE_TEST_AND_USER_APPROVAL",
+    "roles": {
+      "title": {
+        "fontSizeToken": "titleFontDp"
+      },
+      "body": {
+        "fontSizeToken": "bodyFontDp",
+        "lineHeightToken": "bodyLineHeightDp"
+      },
+      "caption": {
+        "fontSizeToken": "captionFontDp"
+      }
+    },
+    "roleBindings": {
+      "HUD_TITLE": {
+        "title": "title"
+      },
+      "HUD_CTA_PRIMARY": {
+        "label": "body"
+      },
+      "HUD_CTA_SECONDARY": {
+        "label": "body"
+      },
+      "HUD_WORLD_CLOCK": {
+        "value": "body",
+        "label": "caption"
+      },
+      "UI_STATUS": {
+        "message": "body",
+        "supplement": "caption"
+      },
+      "UI_PERSON_ROW": {
+        "name": "body",
+        "relationshipAndResidence": "caption",
+        "eligibility": "body"
+      },
+      "HUD_PERSON_SNAPSHOT": {
+        "name": "title",
+        "facts": "body",
+        "supplement": "caption"
+      },
+      "UI_DIALOGUE_PANEL": {
+        "speaker": "body",
+        "dialogue": "body"
+      },
+      "UI_DECISION_CARD": {
+        "intent": "body",
+        "condition": "body",
+        "supplement": "caption"
+      },
+      "UI_FAMILY_SUMMARY": {
+        "name": "title",
+        "facts": "body"
+      },
+      "UI_NAV_ITEM": {
+        "label": "body"
+      }
+    },
+    "layoutRules": [
+      "同一语义角色跨页共享字体族、字重、字号、行高与字色令牌；不允许页面私设字体替代共同组件。具体字体族、字重、标题/辅助行高与色彩分配仍待批准。",
+      "先使用真实设备可用宽度测量动态文本，再决定换行、容器高度及滚动；不得通过压缩字形或降低字号掩盖溢出。",
+      "宗族名称、人物姓名、日期、资格、行动代价及抉择条件不得因截断而改变含义。空间不足时用合法可查看的完整值、独立详情或可滚动内容；不可新增未经授权的路由或行为。",
+      "按钮标签须完整可读；若固定高度容纳不下，调整合法短文案或组件布局，不以省略号替代操作含义。",
+      "长对话及抉择正文使用既有滚动/横向滑牌机制，确认键与关键约束不得被遮挡；预览不提交。",
+      "缺字回退须统一配置并实测真实文本的覆盖；不得用问号、空白或伪造字替代未知数据；字体选择和资源策略未经批准不得进入运行白名单。",
+      "短屏保持44dp触控目标及现有安全区；调整滚动区域或场景视口，不挤压字体。"
+    ],
+    "acceptanceCases": [
+      "长宗族名称与可信世界年月同屏；未知时间显示同步中且阻断入局。",
+      "族人长姓名、居地及不可选说明同时出现；完整合法可见信息可读取，资格不丢失。",
+      "长对话及滑牌条件在360dp与375dp宽度下可阅读，确认操作不被遮挡。",
+      "同一主次按钮不同页面使用同一文字角色和相同状态渲染参数。",
+      "真实中文字符覆盖、缺字回退、授权、包体及低端机显示证据齐备才可提交审批。"
+    ]
+  }
+}

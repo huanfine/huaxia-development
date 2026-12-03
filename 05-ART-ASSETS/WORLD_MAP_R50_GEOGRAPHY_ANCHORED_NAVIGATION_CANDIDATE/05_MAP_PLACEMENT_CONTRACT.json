@@ -1,0 +1,126 @@
+{
+  "round": 50,
+  "status": "MAP_GAME_NAVIGATION_LAYOUT_CANDIDATE_ONLY",
+  "base": "ROUND45 modern geography-locked, geocoded bbox 82-132E 19-48N",
+  "size": [
+    2600,
+    1510
+  ],
+  "geo_bbox": [
+    82.0,
+    19.0,
+    132.0,
+    48.0
+  ],
+  "original_ocean_pixel_mask_unchanged": 786032,
+  "regional_nodes": [
+    {
+      "id": "REGION_01",
+      "name": "河西",
+      "longitude": 100.5,
+      "latitude": 39.7,
+      "pixel_x": 962,
+      "pixel_y": 432,
+      "status": "GEOGRAPHIC_NAVIGATION_CANDIDATE_NOT_HISTORICAL_BOUNDARY"
+    },
+    {
+      "id": "REGION_02",
+      "name": "关中",
+      "longitude": 105.4,
+      "latitude": 36.7,
+      "pixel_x": 1216,
+      "pixel_y": 588,
+      "status": "GEOGRAPHIC_NAVIGATION_CANDIDATE_NOT_HISTORICAL_BOUNDARY"
+    },
+    {
+      "id": "REGION_03",
+      "name": "中原",
+      "longitude": 116.0,
+      "latitude": 33.0,
+      "pixel_x": 1768,
+      "pixel_y": 781,
+      "status": "GEOGRAPHIC_NAVIGATION_CANDIDATE_NOT_HISTORICAL_BOUNDARY"
+    },
+    {
+      "id": "REGION_04",
+      "name": "河北",
+      "longitude": 116.1,
+      "latitude": 39.2,
+      "pixel_x": 1773,
+      "pixel_y": 458,
+      "status": "GEOGRAPHIC_NAVIGATION_CANDIDATE_NOT_HISTORICAL_BOUNDARY"
+    },
+    {
+      "id": "REGION_05",
+      "name": "巴蜀",
+      "longitude": 104.2,
+      "latitude": 30.0,
+      "pixel_x": 1154,
+      "pixel_y": 937,
+      "status": "GEOGRAPHIC_NAVIGATION_CANDIDATE_NOT_HISTORICAL_BOUNDARY"
+    },
+    {
+      "id": "REGION_06",
+      "name": "荆襄",
+      "longitude": 111.5,
+      "latitude": 30.6,
+      "pixel_x": 1534,
+      "pixel_y": 906,
+      "status": "GEOGRAPHIC_NAVIGATION_CANDIDATE_NOT_HISTORICAL_BOUNDARY"
+    },
+    {
+      "id": "REGION_07",
+      "name": "江东",
+      "longitude": 120.2,
+      "latitude": 30.8,
+      "pixel_x": 1986,
+      "pixel_y": 895,
+      "status": "GEOGRAPHIC_NAVIGATION_CANDIDATE_NOT_HISTORICAL_BOUNDARY"
+    },
+    {
+      "id": "REGION_08",
+      "name": "岭南",
+      "longitude": 112.5,
+      "latitude": 23.5,
+      "pixel_x": 1586,
+      "pixel_y": 1275,
+      "status": "GEOGRAPHIC_NAVIGATION_CANDIDATE_NOT_HISTORICAL_BOUNDARY"
+    },
+    {
+      "id": "REGION_09",
+      "name": "辽东",
+      "longitude": 123.3,
+      "latitude": 41.7,
+      "pixel_x": 2147,
+      "pixel_y": 328,
+      "status": "GEOGRAPHIC_NAVIGATION_CANDIDATE_NOT_HISTORICAL_BOUNDARY"
+    }
+  ],
+  "city_nodes": [
+    {
+      "id": "PLACE_CHANGAN_HAN",
+      "name": "长安",
+      "px": 1396,
+      "py": 710,
+      "level": "REGION_ONLY",
+      "archaeologySiteApproved": false
+    },
+    {
+      "id": "PLACE_LUOYANG_HANWEI",
+      "name": "洛阳",
+      "px": 1591,
+      "py": 692,
+      "level": "REGION_ONLY",
+      "archaeologySiteApproved": false
+    }
+  ],
+  "historical_boundaries_approved": false,
+  "city_site_coordinates_approved": false,
+  "historical_river_geometry_approved": false,
+  "rendering_notes": "Land colors are derived solely from aligned original geographic pixels; navigation labels are separately rendered RGBA and based on R37 candidate regions; no new river paths or roads have been drawn.",
+  "limitations": [
+    "Terrain is low resolution modern shaded color relief, not surveyed ancient geomorphology",
+    "Art quality requires independent creative review",
+    "Region anchor points are game layout not ancient administrative boundaries"
+  ]
+}

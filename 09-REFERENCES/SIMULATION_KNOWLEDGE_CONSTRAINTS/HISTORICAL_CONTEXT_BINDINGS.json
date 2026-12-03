@@ -1,0 +1,522 @@
+{
+  "kind": "HISTORICAL_CONTEXT_SOURCE_BINDINGS_NOT_RUNTIME_RULES",
+  "scope": "EXTRACTED_FROM_EXISTING_PACKAGE_NO_NEW_HISTORICAL_ASSERTIONS",
+  "bindingPurpose": "Citable history-context candidates for future simulation lookup, not scripted events",
+  "sourceIndexPath": "09-REFERENCES/HISTORICAL_MAP/SOURCES.json",
+  "admissionRequired": [
+    "source license",
+    "time applicability",
+    "historical reviewer",
+    "content version",
+    "specific use"
+  ],
+  "forbiddenOutputs": [
+    "PREWRITTEN_PLOT",
+    "NPC_DECISION",
+    "SETTLEMENT",
+    "CANONICAL_FAMILY_WRITE"
+  ],
+  "records": [
+    {
+      "knowledgeId": "HK-ADMIN-EH_SILI",
+      "category": "ADMINISTRATIVE_NAME_ATTESTATION",
+      "subjectId": "EH_SILI",
+      "displayName": "司隶校尉部",
+      "statementScope": "SOURCE_DOCUMENT_ATTESTS_INSTITUTIONAL_NAME_AND_REPORTED_TALLY",
+      "recordedEntityType": "sili_commandant_district",
+      "reportedCommanderyKingdomCount": 7,
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "ASSUME_SINGLE_YEAR_ADMINS",
+        "GENERATE_COUNTY_BOUNDARIES",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "司隶校尉部不等同于刺史部，七个郡级单位需与十二州所载98另计。"
+    },
+    {
+      "knowledgeId": "HK-ADMIN-EH_YUZHOU",
+      "category": "ADMINISTRATIVE_NAME_ATTESTATION",
+      "subjectId": "EH_YUZHOU",
+      "displayName": "豫州刺史部",
+      "statementScope": "SOURCE_DOCUMENT_ATTESTS_INSTITUTIONAL_NAME_AND_REPORTED_TALLY",
+      "recordedEntityType": "inspectorate",
+      "reportedCommanderyKingdomCount": 6,
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "ASSUME_SINGLE_YEAR_ADMINS",
+        "GENERATE_COUNTY_BOUNDARIES",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "knowledgeId": "HK-ADMIN-EH_JIZHOU",
+      "category": "ADMINISTRATIVE_NAME_ATTESTATION",
+      "subjectId": "EH_JIZHOU",
+      "displayName": "冀州刺史部",
+      "statementScope": "SOURCE_DOCUMENT_ATTESTS_INSTITUTIONAL_NAME_AND_REPORTED_TALLY",
+      "recordedEntityType": "inspectorate",
+      "reportedCommanderyKingdomCount": 9,
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "ASSUME_SINGLE_YEAR_ADMINS",
+        "GENERATE_COUNTY_BOUNDARIES",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "knowledgeId": "HK-ADMIN-EH_YANZHOU",
+      "category": "ADMINISTRATIVE_NAME_ATTESTATION",
+      "subjectId": "EH_YANZHOU",
+      "displayName": "兖州刺史部",
+      "statementScope": "SOURCE_DOCUMENT_ATTESTS_INSTITUTIONAL_NAME_AND_REPORTED_TALLY",
+      "recordedEntityType": "inspectorate",
+      "reportedCommanderyKingdomCount": 8,
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "ASSUME_SINGLE_YEAR_ADMINS",
+        "GENERATE_COUNTY_BOUNDARIES",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "knowledgeId": "HK-ADMIN-EH_XUZHOU",
+      "category": "ADMINISTRATIVE_NAME_ATTESTATION",
+      "subjectId": "EH_XUZHOU",
+      "displayName": "徐州刺史部",
+      "statementScope": "SOURCE_DOCUMENT_ATTESTS_INSTITUTIONAL_NAME_AND_REPORTED_TALLY",
+      "recordedEntityType": "inspectorate",
+      "reportedCommanderyKingdomCount": 5,
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "ASSUME_SINGLE_YEAR_ADMINS",
+        "GENERATE_COUNTY_BOUNDARIES",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "knowledgeId": "HK-ADMIN-EH_QINGZHOU",
+      "category": "ADMINISTRATIVE_NAME_ATTESTATION",
+      "subjectId": "EH_QINGZHOU",
+      "displayName": "青州刺史部",
+      "statementScope": "SOURCE_DOCUMENT_ATTESTS_INSTITUTIONAL_NAME_AND_REPORTED_TALLY",
+      "recordedEntityType": "inspectorate",
+      "reportedCommanderyKingdomCount": 6,
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "ASSUME_SINGLE_YEAR_ADMINS",
+        "GENERATE_COUNTY_BOUNDARIES",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "knowledgeId": "HK-ADMIN-EH_JINGZHOU",
+      "category": "ADMINISTRATIVE_NAME_ATTESTATION",
+      "subjectId": "EH_JINGZHOU",
+      "displayName": "荆州刺史部",
+      "statementScope": "SOURCE_DOCUMENT_ATTESTS_INSTITUTIONAL_NAME_AND_REPORTED_TALLY",
+      "recordedEntityType": "inspectorate",
+      "reportedCommanderyKingdomCount": 7,
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "ASSUME_SINGLE_YEAR_ADMINS",
+        "GENERATE_COUNTY_BOUNDARIES",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "knowledgeId": "HK-ADMIN-EH_YANGZHOU",
+      "category": "ADMINISTRATIVE_NAME_ATTESTATION",
+      "subjectId": "EH_YANGZHOU",
+      "displayName": "扬州刺史部",
+      "statementScope": "SOURCE_DOCUMENT_ATTESTS_INSTITUTIONAL_NAME_AND_REPORTED_TALLY",
+      "recordedEntityType": "inspectorate",
+      "reportedCommanderyKingdomCount": 6,
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "ASSUME_SINGLE_YEAR_ADMINS",
+        "GENERATE_COUNTY_BOUNDARIES",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "knowledgeId": "HK-ADMIN-EH_YIZHOU",
+      "category": "ADMINISTRATIVE_NAME_ATTESTATION",
+      "subjectId": "EH_YIZHOU",
+      "displayName": "益州刺史部",
+      "statementScope": "SOURCE_DOCUMENT_ATTESTS_INSTITUTIONAL_NAME_AND_REPORTED_TALLY",
+      "recordedEntityType": "inspectorate",
+      "reportedCommanderyKingdomCount": 12,
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "ASSUME_SINGLE_YEAR_ADMINS",
+        "GENERATE_COUNTY_BOUNDARIES",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "knowledgeId": "HK-ADMIN-EH_LIANGZHOU",
+      "category": "ADMINISTRATIVE_NAME_ATTESTATION",
+      "subjectId": "EH_LIANGZHOU",
+      "displayName": "凉州刺史部",
+      "statementScope": "SOURCE_DOCUMENT_ATTESTS_INSTITUTIONAL_NAME_AND_REPORTED_TALLY",
+      "recordedEntityType": "inspectorate",
+      "reportedCommanderyKingdomCount": 12,
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "ASSUME_SINGLE_YEAR_ADMINS",
+        "GENERATE_COUNTY_BOUNDARIES",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "knowledgeId": "HK-ADMIN-EH_BINGZHOU",
+      "category": "ADMINISTRATIVE_NAME_ATTESTATION",
+      "subjectId": "EH_BINGZHOU",
+      "displayName": "并州刺史部",
+      "statementScope": "SOURCE_DOCUMENT_ATTESTS_INSTITUTIONAL_NAME_AND_REPORTED_TALLY",
+      "recordedEntityType": "inspectorate",
+      "reportedCommanderyKingdomCount": 9,
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "ASSUME_SINGLE_YEAR_ADMINS",
+        "GENERATE_COUNTY_BOUNDARIES",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "knowledgeId": "HK-ADMIN-EH_YOUZHOU",
+      "category": "ADMINISTRATIVE_NAME_ATTESTATION",
+      "subjectId": "EH_YOUZHOU",
+      "displayName": "幽州刺史部",
+      "statementScope": "SOURCE_DOCUMENT_ATTESTS_INSTITUTIONAL_NAME_AND_REPORTED_TALLY",
+      "recordedEntityType": "inspectorate",
+      "reportedCommanderyKingdomCount": 11,
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "ASSUME_SINGLE_YEAR_ADMINS",
+        "GENERATE_COUNTY_BOUNDARIES",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "knowledgeId": "HK-ADMIN-EH_JIAOZHOU",
+      "category": "ADMINISTRATIVE_NAME_ATTESTATION",
+      "subjectId": "EH_JIAOZHOU",
+      "displayName": "交州刺史部",
+      "statementScope": "SOURCE_DOCUMENT_ATTESTS_INSTITUTIONAL_NAME_AND_REPORTED_TALLY",
+      "recordedEntityType": "inspectorate",
+      "reportedCommanderyKingdomCount": 7,
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "ASSUME_SINGLE_YEAR_ADMINS",
+        "GENERATE_COUNTY_BOUNDARIES",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "knowledgeId": "HK-CHRON-XU_RENAME_221",
+      "category": "TEXT_RECORDED_CHRONOLOGY",
+      "subjectId": "EH_YINGCHUAN_C11",
+      "displayName": "XU_RENAME_221",
+      "eventKind": "RENAME",
+      "recordedYearCE": 221,
+      "recordedNameBefore": "许县",
+      "recordedNameAfter": "许昌县",
+      "timeScope": "SOURCE_DEFINED_EVENT_YEAR_NOT_SEASON_APPROVAL",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_RECORDED_GEOGRAPHY_UNVERIFIED",
+      "sourceIds": [
+        "XUCHANG_JIANAN_HISTORY",
+        "SGZ_WENDI_JI_PRIMARY"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/NAME_EVENTS.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "IMPLY_GEO_RELOCATION",
+        "APPLY_TO_ALL_RUN_YEARS",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "已核《三国志·文帝纪》黄初二年改名；不据此推断城址迁移，具体月日未获批准。"
+    },
+    {
+      "knowledgeId": "HK-CHRON-YINGCHUAN_COUNTY_SUI_583",
+      "category": "TEXT_RECORDED_CHRONOLOGY",
+      "subjectId": null,
+      "displayName": "YINGCHUAN_COUNTY_SUI_583",
+      "eventKind": "RENAME_OUTSIDE_CORE_HAN_WEI",
+      "recordedYearCE": 583,
+      "recordedNameBefore": "长社县",
+      "recordedNameAfter": "颍川县",
+      "timeScope": "SOURCE_DEFINED_EVENT_YEAR_NOT_SEASON_APPROVAL",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "SOURCE_CHECKED_SECONDARY",
+      "sourceIds": [
+        "XUCHANG_JIANAN_HISTORY"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/NAME_EVENTS.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "IMPLY_GEO_RELOCATION",
+        "APPLY_TO_ALL_RUN_YEARS",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": ""
+    },
+    {
+      "knowledgeId": "HK-CHRON-JIANAN_18_NINE_PROVINCES_REORGANIZATION_RECORDED",
+      "category": "TEXT_RECORDED_CHRONOLOGY",
+      "subjectId": null,
+      "displayName": "JIANAN_18_NINE_PROVINCES_REORGANIZATION_RECORDED",
+      "eventKind": "ADMINISTRATIVE_REORGANIZATION_RECORDED",
+      "recordedYearCE": 213,
+      "recordedNameBefore": null,
+      "recordedNameAfter": null,
+      "timeScope": "SOURCE_DEFINED_EVENT_YEAR_NOT_SEASON_APPROVAL",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "TEXT_RECORDED_IMPLEMENTATION_UNVERIFIED",
+      "sourceIds": [
+        "HHS_BAIGUAN_JIANAN18"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/NAME_EVENTS.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "IMPLY_GEO_RELOCATION",
+        "APPLY_TO_ALL_RUN_YEARS",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "史书有九州改革记载，但不可据此断言各州实际控制及地方建置同步发生变化；先做多源、各年与实际执行检验。"
+    },
+    {
+      "knowledgeId": "HK-CHRON-HAN_COURT_MOVES_TO_XU_196",
+      "category": "TEXT_RECORDED_CHRONOLOGY",
+      "subjectId": "EH_YINGCHUAN_C11",
+      "displayName": "HAN_COURT_MOVES_TO_XU_196",
+      "eventKind": "COURT_RELOCATION",
+      "recordedYearCE": 196,
+      "recordedNameBefore": null,
+      "recordedNameAfter": null,
+      "timeScope": "SOURCE_DEFINED_EVENT_YEAR_NOT_SEASON_APPROVAL",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "SOURCE_CHECKED_SECONDARY",
+      "sourceIds": [
+        "XUCHANG_MUNICIPAL_HISTORY"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/NAME_EVENTS.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "IMPLY_GEO_RELOCATION",
+        "APPLY_TO_ALL_RUN_YEARS",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "建安元年迁都许县；政治中心变化不等于县名改为许昌，具体迁都日月待正史交叉校勘。"
+    },
+    {
+      "knowledgeId": "HK-CHRON-WEI_COMMANDERY_SPLIT_221",
+      "category": "TEXT_RECORDED_CHRONOLOGY",
+      "subjectId": "EH_JIZHOU_J01",
+      "displayName": "WEI_COMMANDERY_SPLIT_221",
+      "eventKind": "COMMANDERY_SPLIT_RECORDED",
+      "recordedYearCE": 221,
+      "recordedNameBefore": null,
+      "recordedNameAfter": null,
+      "timeScope": "SOURCE_DEFINED_EVENT_YEAR_NOT_SEASON_APPROVAL",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_RECORDED_GEOGRAPHY_UNVERIFIED",
+      "sourceIds": [
+        "SGZ_WENDI_JI_PRIMARY"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/NAME_EVENTS.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "IMPLY_GEO_RELOCATION",
+        "APPLY_TO_ALL_RUN_YEARS",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "《三国志·文帝纪》载魏郡东部为阳平郡、西部为广平郡；两郡具体县辖、边界与各期上级关系须另考证。"
+    },
+    {
+      "knowledgeId": "HK-CHRON-FANCHANG_ESTABLISHED_220",
+      "category": "TEXT_RECORDED_CHRONOLOGY",
+      "subjectId": null,
+      "displayName": "FANCHANG_ESTABLISHED_220",
+      "eventKind": "COUNTY_ESTABLISHMENT_RECORDED",
+      "recordedYearCE": 220,
+      "recordedNameBefore": null,
+      "recordedNameAfter": null,
+      "timeScope": "SOURCE_DEFINED_EVENT_YEAR_NOT_SEASON_APPROVAL",
+      "seasonValidity": "UNVERIFIED",
+      "evidenceStatus": "PRIMARY_TEXT_RECORDED_GEOGRAPHY_UNVERIFIED",
+      "sourceIds": [
+        "SGZ_WENDI_JI_PRIMARY"
+      ],
+      "originalRecordPath": "09-REFERENCES/HISTORICAL_MAP/NAME_EVENTS.json",
+      "usage": "RESEARCH_CONTEXT_ONLY",
+      "blockedUses": [
+        "IMPLY_GEO_RELOCATION",
+        "APPLY_TO_ALL_RUN_YEARS",
+        "GRANT_OFFICE_AUTHORITY",
+        "ALTER_SIMULATION_STATES",
+        "TRIGGER_STORY"
+      ],
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "notes": "文帝纪黄初元年以颍阴之繁阳亭为繁昌县；不可与颍川县或许昌县混淆。"
+    }
+  ]
+}

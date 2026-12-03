@@ -1,0 +1,295 @@
+{
+  "datasetId": "EH_TOP_LEVEL_DIVISIONS_TEXTUAL_INDEX_001",
+  "status": "SOURCE_CARDS_ONLY_NOT_MAP_APPROVED",
+  "coverageClaim": "THIRTEEN_TOP_LEVEL_UNITS_NOT_SYNCHRONOUS_GAME_MAP",
+  "seasonStartYear": null,
+  "seasonEndYear": null,
+  "scope": "后汉书百官志五所载司隶校尉部和十二州刺史部与郡国数量的制度条目；不代表东汉末/三国任一单一年份的行政区划",
+  "countSummary": {
+    "topLevelUnits": 13,
+    "inspectorates": 12,
+    "siliUnits": 1,
+    "inspectoratesReportedTotal": 98,
+    "siliReportedCount": 7,
+    "combinedInstitutionalCount": 105,
+    "interpretation": "12 inspectorates 98 + Sili 7; heterogeneous historical scope, not an approved map snapshot"
+  },
+  "entities": [
+    {
+      "historicalId": "EH_SILI",
+      "displayName": "司隶校尉部",
+      "entityType": "sili_commandant_district",
+      "parentHistoricalId": null,
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "reportedCommanderyKingdomCount": 7,
+      "countInterpretation": "TEXTUAL_TALLY_NOT_SEASON_SNAPSHOT",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "司隶校尉部不等同于刺史部，七个郡级单位需与十二州所载98另计。"
+    },
+    {
+      "historicalId": "EH_YUZHOU",
+      "displayName": "豫州刺史部",
+      "entityType": "inspectorate",
+      "parentHistoricalId": null,
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "reportedCommanderyKingdomCount": 6,
+      "countInterpretation": "TEXTUAL_TALLY_NOT_SEASON_SNAPSHOT",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "historicalId": "EH_JIZHOU",
+      "displayName": "冀州刺史部",
+      "entityType": "inspectorate",
+      "parentHistoricalId": null,
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "reportedCommanderyKingdomCount": 9,
+      "countInterpretation": "TEXTUAL_TALLY_NOT_SEASON_SNAPSHOT",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "historicalId": "EH_YANZHOU",
+      "displayName": "兖州刺史部",
+      "entityType": "inspectorate",
+      "parentHistoricalId": null,
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "reportedCommanderyKingdomCount": 8,
+      "countInterpretation": "TEXTUAL_TALLY_NOT_SEASON_SNAPSHOT",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "historicalId": "EH_XUZHOU",
+      "displayName": "徐州刺史部",
+      "entityType": "inspectorate",
+      "parentHistoricalId": null,
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "reportedCommanderyKingdomCount": 5,
+      "countInterpretation": "TEXTUAL_TALLY_NOT_SEASON_SNAPSHOT",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "historicalId": "EH_QINGZHOU",
+      "displayName": "青州刺史部",
+      "entityType": "inspectorate",
+      "parentHistoricalId": null,
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "reportedCommanderyKingdomCount": 6,
+      "countInterpretation": "TEXTUAL_TALLY_NOT_SEASON_SNAPSHOT",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "historicalId": "EH_JINGZHOU",
+      "displayName": "荆州刺史部",
+      "entityType": "inspectorate",
+      "parentHistoricalId": null,
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "reportedCommanderyKingdomCount": 7,
+      "countInterpretation": "TEXTUAL_TALLY_NOT_SEASON_SNAPSHOT",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "historicalId": "EH_YANGZHOU",
+      "displayName": "扬州刺史部",
+      "entityType": "inspectorate",
+      "parentHistoricalId": null,
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "reportedCommanderyKingdomCount": 6,
+      "countInterpretation": "TEXTUAL_TALLY_NOT_SEASON_SNAPSHOT",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "historicalId": "EH_YIZHOU",
+      "displayName": "益州刺史部",
+      "entityType": "inspectorate",
+      "parentHistoricalId": null,
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "reportedCommanderyKingdomCount": 12,
+      "countInterpretation": "TEXTUAL_TALLY_NOT_SEASON_SNAPSHOT",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "historicalId": "EH_LIANGZHOU",
+      "displayName": "凉州刺史部",
+      "entityType": "inspectorate",
+      "parentHistoricalId": null,
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "reportedCommanderyKingdomCount": 12,
+      "countInterpretation": "TEXTUAL_TALLY_NOT_SEASON_SNAPSHOT",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "historicalId": "EH_BINGZHOU",
+      "displayName": "并州刺史部",
+      "entityType": "inspectorate",
+      "parentHistoricalId": null,
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "reportedCommanderyKingdomCount": 9,
+      "countInterpretation": "TEXTUAL_TALLY_NOT_SEASON_SNAPSHOT",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "historicalId": "EH_YOUZHOU",
+      "displayName": "幽州刺史部",
+      "entityType": "inspectorate",
+      "parentHistoricalId": null,
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "reportedCommanderyKingdomCount": 11,
+      "countInterpretation": "TEXTUAL_TALLY_NOT_SEASON_SNAPSHOT",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    },
+    {
+      "historicalId": "EH_JIAOZHOU",
+      "displayName": "交州刺史部",
+      "entityType": "inspectorate",
+      "parentHistoricalId": null,
+      "sourceIds": [
+        "HHS_BAIGUAN_ZHI5"
+      ],
+      "reportedCommanderyKingdomCount": 7,
+      "countInterpretation": "TEXTUAL_TALLY_NOT_SEASON_SNAPSHOT",
+      "evidenceStatus": "PRIMARY_TEXT_CHECKED",
+      "timeScope": "HHS_BAIGUAN_ZHI5_HISTORICAL_INSTITUTIONAL_ACCOUNT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "州级制度文献列名与郡国数量；不据此推定精确年份和边界。"
+    }
+  ],
+  "sources": [
+    "HHS_BAIGUAN_ZHI5"
+  ]
+}

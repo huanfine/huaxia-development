@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0",
+  "description": "外部跟踪系统事件格式；仅定义协议，不代表实际已发生事件",
+  "required": [
+    "eventId",
+    "taskId",
+    "eventType",
+    "actorRole",
+    "at",
+    "commandPackageSha256",
+    "evidenceRefs"
+  ],
+  "eventTypes": [
+    "DISPATCHED",
+    "STARTED",
+    "SUBMITTED",
+    "REVIEW_STARTED",
+    "QA_RECORDED",
+    "APPROVAL_RECORDED",
+    "ACCEPTED",
+    "CHANGES_REQUESTED",
+    "BLOCKED_DECISION",
+    "BLOCKED_EVIDENCE",
+    "UNBLOCKED",
+    "DEFECT_REOPENED"
+  ],
+  "constraints": {
+    "eventId": "全局唯一、不可覆写",
+    "taskId": "必须存在于 TASK_QUEUE",
+    "at": "带时区 ISO 8601",
+    "evidenceRefs": "已存储的真实证据 ID 列表，可在签发时为空",
+    "commandPackageSha256": "指挥包发布件 SHA256，关联当前规则基线",
+    "appendOnly": true,
+    "acceptance": "只有协调 Agent 在所需专业/QA 审批均具备可验事实后记录 ACCEPTED"
+  },
+  "eventDetails": {
+    "QA_RECORDED": {
+      "criteriaResults": "键必须与 TASK_QUEUE.acceptance 全文逐一对应，值 PASS/FAIL/NOT_TESTED",
+      "criteriaEvidenceRefs": "键必须与验收条目逐一对应，每个值是非空的证据 ID 数组；证据须出现在同任务 SUBMITTED 或本次 QA_RECORDED 事件中",
+      "evidenceRefs": "QA 检查使用的真实证据 ID 列表"
+    },
+    "ACCEPTED": {
+      "evidenceKinds": "requiredEvidenceKinds 必须覆盖 SUBMITTED、QA_RECORDED 或 APPROVAL_RECORDED 阶段提交的证据；签发附件不算交付成果"
+    }
+  }
+}

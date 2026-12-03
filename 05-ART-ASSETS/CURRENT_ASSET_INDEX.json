@@ -1,0 +1,30 @@
+{
+  "scope": "MODERN_GEOGRAPHY_REFERENCE_ONLY",
+  "authoritativePlacementContract": "05-ART-ASSETS/WORLD_MAP_R50_GEOGRAPHY_ANCHORED_NAVIGATION_CANDIDATE/05_MAP_PLACEMENT_CONTRACT.json",
+  "historicalGeometryApproved": false,
+  "commercialUseApproved": false,
+  "artAdmissionApproved": false,
+  "runtimeAdmissionApproved": false,
+  "assets": [
+    {
+      "assetId": "HX-WMAP-R50-GEO-BASE",
+      "path": "05-ART-ASSETS/WORLD_MAP_R50_GEOGRAPHY_ANCHORED_NAVIGATION_CANDIDATE/00_GEOGRAPHIC_BASE_MODERN_REFERENCE.png",
+      "semanticLayer": "GEOGRAPHIC_BASE",
+      "pixelWidth": 2600,
+      "pixelHeight": 1510,
+      "imageMode": "RGB",
+      "alphaIndependent": false,
+      "geoBboxLonLat": [
+        82,
+        19,
+        132,
+        48
+      ],
+      "pixelAnchorOrigin": "top_left",
+      "sourceHashSha256": "c675e5ec5b33fa4170986ed72fc62ec8fc5f3f79123679c32c31f9f8a16eca8a",
+      "licenseStatus": "NOT_APPROVED_FOR_PRODUCTION",
+      "approvalStatus": "MODERN_REFERENCE_ONLY",
+      "notes": "现代地理定位研究参考，不是汉魏史地成图、视觉母版或运行资源；所有准入状态仍为未批准。"
+    }
+  ]
+}

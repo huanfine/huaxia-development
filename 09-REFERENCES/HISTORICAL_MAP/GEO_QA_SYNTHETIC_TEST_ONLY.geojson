@@ -1,0 +1,48 @@
+{
+  "type": "FeatureCollection",
+  "name": "TEST_ONLY_GEO_VALIDATION_FIXTURE",
+  "crsPolicy": "EPSG:4326",
+  "productionStatus": "TEST_ONLY",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "TEST_FICTITIOUS_POLYGON",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              100.0,
+              30.0
+            ],
+            [
+              100.1,
+              30.0
+            ],
+            [
+              100.1,
+              30.1
+            ],
+            [
+              100.0,
+              30.1
+            ],
+            [
+              100.0,
+              30.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sourceId": "NATURAL_EARTH_OFFICIAL_TERMS",
+        "licenseState": "PUBLIC_DOMAIN_SOURCE_TERMS",
+        "geometryStatus": "TEST_ONLY",
+        "historicalValidity": "NOT_HISTORICAL",
+        "timeScope": null,
+        "locationId": null,
+        "label": "SYNTHETIC_GEOMETRY_NOT_HISTORICAL"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "templateOnly": true,
+  "taskId": null,
+  "assignedAgentId": null,
+  "ownerRole": null,
+  "issuedBy": null,
+  "issuedAt": null,
+  "commandPackageSha256": null,
+  "referenceHashes": [],
+  "acceptedDependencyEvidenceIds": [],
+  "decisionApprovalIds": [],
+  "inputArtifactRefs": [],
+  "outputWorkspaceUri": null,
+  "acceptanceOwnerRole": null,
+  "deadline": null,
+  "scopeExceptions": []
+}

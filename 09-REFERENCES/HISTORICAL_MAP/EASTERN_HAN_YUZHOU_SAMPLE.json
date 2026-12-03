@@ -1,0 +1,511 @@
+{
+  "datasetId": "EH_YUZHOU_JUNGUO_SAMPLE_001",
+  "status": "SOURCE_CARDS_ONLY_NOT_MAP_APPROVED",
+  "scope": "《后汉书》郡国志所载豫州与颍川条目；并非东汉末任何单一年份的完整政区快照",
+  "seasonStartYear": null,
+  "seasonEndYear": null,
+  "coverageClaim": "LIMITED_SAMPLE_NOT_COMPLETE_WORLD",
+  "sources": [
+    "HHS_JUNGUO_YUZHOU",
+    "XUCHANG_JIANAN_HISTORY"
+  ],
+  "entities": [
+    {
+      "historicalId": "EH_YUZHOU",
+      "displayName": "豫州刺史部",
+      "entityType": "province",
+      "parentHistoricalId": "",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "《后汉书》豫州条目；刺史部不得自动转写为现代省界"
+    },
+    {
+      "historicalId": "EH_YUZHOU_P01",
+      "displayName": "颍川郡",
+      "entityType": "commandery_or_kingdom",
+      "parentHistoricalId": "EH_YUZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YUZHOU_P02",
+      "displayName": "汝南郡",
+      "entityType": "commandery_or_kingdom",
+      "parentHistoricalId": "EH_YUZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YUZHOU_P03",
+      "displayName": "梁国",
+      "entityType": "commandery_or_kingdom",
+      "parentHistoricalId": "EH_YUZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YUZHOU_P04",
+      "displayName": "沛国",
+      "entityType": "commandery_or_kingdom",
+      "parentHistoricalId": "EH_YUZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YUZHOU_P05",
+      "displayName": "陈国",
+      "entityType": "commandery_or_kingdom",
+      "parentHistoricalId": "EH_YUZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YUZHOU_P06",
+      "displayName": "鲁国",
+      "entityType": "commandery_or_kingdom",
+      "parentHistoricalId": "EH_YUZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C01",
+      "displayName": "阳翟",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C02",
+      "displayName": "襄",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C03",
+      "displayName": "襄城",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C04",
+      "displayName": "昆阳",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C05",
+      "displayName": "定陵",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C06",
+      "displayName": "舞阳",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C07",
+      "displayName": "郾",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C08",
+      "displayName": "临颍",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C09",
+      "displayName": "颍阳",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C10",
+      "displayName": "颍阴",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C11",
+      "displayName": "许",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [
+        {
+          "name": "许县",
+          "applicable": "EASTERN_HAN_ATTESTED",
+          "sourceIds": [
+            "HHS_JUNGUO_YUZHOU",
+            "XUCHANG_JIANAN_HISTORY"
+          ]
+        },
+        {
+          "name": "许昌县",
+          "startsYearCE": 221,
+          "sourceIds": [
+            "XUCHANG_JIANAN_HISTORY"
+          ],
+          "verificationState": "SECONDARY_SOURCE_CHECKED"
+        }
+      ],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C12",
+      "displayName": "新汲",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C13",
+      "displayName": "鄢陵",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C14",
+      "displayName": "长社",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C15",
+      "displayName": "阳城",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C16",
+      "displayName": "父城",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    },
+    {
+      "historicalId": "EH_YINGCHUAN_C17",
+      "displayName": "轮氏",
+      "entityType": "county_or_city",
+      "parentHistoricalId": "EH_YUZHOU_P01",
+      "sourceIds": [
+        "HHS_JUNGUO_YUZHOU"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED",
+      "timeScope": "EASTERN_HAN_JUNGUOZHI_SOURCE_CONTEXT",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "locationId": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "historicalNameChanges": [],
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献条目已核，行政边界、治所和游戏指定年份仍须逐项核验"
+    }
+  ]
+}

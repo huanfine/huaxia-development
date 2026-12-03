@@ -1,0 +1,615 @@
+{
+  "packageKind": "SOCIAL_SIMULATION_CONSTRAINT_CANDIDATE_NOT_APPROVED_HISTORY",
+  "description": "模拟约束语义表；非事件库、非数值表、非汉魏历史事实数据库",
+  "version": "candidate-1",
+  "references": [
+    "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+    "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
+    "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md"
+  ],
+  "evaluationOrder": [
+    "VERIFY_TIME_REGION_AND_HISTORY",
+    "VERIFY_ACTOR_KNOWLEDGE",
+    "VERIFY_IDENTITY_AND_RESOURCES",
+    "VERIFY_ACTOR_AND_NPC_INTENTS",
+    "RESOLVE_AND_APPEND_CAUSAL_EVENT",
+    "PROJECT_ALLOWED_NARRATION"
+  ],
+  "entries": [
+    {
+      "constraintId": "SOC-001",
+      "title": "身份与职位有效期",
+      "category": "identity_eligibility",
+      "kind": "DESIGN_SEMANTIC_CONTRACT",
+      "status": "IMPLEMENTATION_HANDOFF_CANDIDATE",
+      "historicalFact": false,
+      "timeScope": "RULES_VERSION_GATED",
+      "regionScope": "CONTEXT_DEPENDENT",
+      "appliesTo": [
+        "actorIdentity"
+      ],
+      "eligibilityRule": "只有具备经证明的身份/任职事实且时间范围有效，才可启用身份专属行动。",
+      "forbidden": "禁止由头衔文本或人物标签直接授予官职、权限、资源。",
+      "sourceRefs": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json"
+      ],
+      "legalEffects": [
+        "FILTER_ACTIONS",
+        "FILTER_KNOWLEDGE",
+        "VALIDATE_EVENT"
+      ],
+      "illegalEffects": [
+        "AUTHOR_PLOT",
+        "CREATE_CANONICAL_HISTORY",
+        "WRITE_CANONICAL_FAMILY",
+        "GRANT_SETTLEMENT"
+      ],
+      "needsHistoricalEvidence": true,
+      "evidenceBindingStatus": "UNBOUND"
+    },
+    {
+      "constraintId": "SOC-002",
+      "title": "地方称谓时效",
+      "category": "historical_name",
+      "kind": "DESIGN_SEMANTIC_CONTRACT",
+      "status": "IMPLEMENTATION_HANDOFF_CANDIDATE",
+      "historicalFact": false,
+      "timeScope": "RULES_VERSION_GATED",
+      "regionScope": "CONTEXT_DEPENDENT",
+      "appliesTo": [
+        "placeName"
+      ],
+      "eligibilityRule": "同一地点名称必须经过时间窗口与地域引用解析。",
+      "forbidden": "不能将后世称谓回填为更早历史事实。",
+      "sourceRefs": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json"
+      ],
+      "legalEffects": [
+        "FILTER_ACTIONS",
+        "FILTER_KNOWLEDGE",
+        "VALIDATE_EVENT"
+      ],
+      "illegalEffects": [
+        "AUTHOR_PLOT",
+        "CREATE_CANONICAL_HISTORY",
+        "WRITE_CANONICAL_FAMILY",
+        "GRANT_SETTLEMENT"
+      ],
+      "needsHistoricalEvidence": true,
+      "evidenceBindingStatus": "UNBOUND"
+    },
+    {
+      "constraintId": "SOC-003",
+      "title": "亲属关系来源",
+      "category": "kinship",
+      "kind": "DESIGN_SEMANTIC_CONTRACT",
+      "status": "IMPLEMENTATION_HANDOFF_CANDIDATE",
+      "historicalFact": false,
+      "timeScope": "RULES_VERSION_GATED",
+      "regionScope": "CONTEXT_DEPENDENT",
+      "appliesTo": [
+        "familySnapshot"
+      ],
+      "eligibilityRule": "局内亲属关系从冻结快照读取；新增的 Run 关系仅存在于 Run。",
+      "forbidden": "不能以故事表达推断真实族谱或写回家族。",
+      "sourceRefs": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json"
+      ],
+      "legalEffects": [
+        "FILTER_ACTIONS",
+        "FILTER_KNOWLEDGE",
+        "VALIDATE_EVENT"
+      ],
+      "illegalEffects": [
+        "AUTHOR_PLOT",
+        "CREATE_CANONICAL_HISTORY",
+        "WRITE_CANONICAL_FAMILY",
+        "GRANT_SETTLEMENT"
+      ],
+      "needsHistoricalEvidence": false,
+      "evidenceBindingStatus": "NOT_A_HISTORICAL_FACT"
+    },
+    {
+      "constraintId": "SOC-004",
+      "title": "角色知识边界",
+      "category": "knowledge_visibility",
+      "kind": "DESIGN_SEMANTIC_CONTRACT",
+      "status": "IMPLEMENTATION_HANDOFF_CANDIDATE",
+      "historicalFact": false,
+      "timeScope": "RULES_VERSION_GATED",
+      "regionScope": "CONTEXT_DEPENDENT",
+      "appliesTo": [
+        "beliefsByActor"
+      ],
+      "eligibilityRule": "行动与对话仅可使用角色已观察或可信传达的信息；误解允许存在。",
+      "forbidden": "不得将世界全知事实直接作为人物认知。",
+      "sourceRefs": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json"
+      ],
+      "legalEffects": [
+        "FILTER_ACTIONS",
+        "FILTER_KNOWLEDGE",
+        "VALIDATE_EVENT"
+      ],
+      "illegalEffects": [
+        "AUTHOR_PLOT",
+        "CREATE_CANONICAL_HISTORY",
+        "WRITE_CANONICAL_FAMILY",
+        "GRANT_SETTLEMENT"
+      ],
+      "needsHistoricalEvidence": false,
+      "evidenceBindingStatus": "NOT_A_HISTORICAL_FACT"
+    },
+    {
+      "constraintId": "SOC-005",
+      "title": "位置与往来",
+      "category": "spatial_access",
+      "kind": "DESIGN_SEMANTIC_CONTRACT",
+      "status": "IMPLEMENTATION_HANDOFF_CANDIDATE",
+      "historicalFact": false,
+      "timeScope": "RULES_VERSION_GATED",
+      "regionScope": "CONTEXT_DEPENDENT",
+      "appliesTo": [
+        "actorLocation"
+      ],
+      "eligibilityRule": "接触与出行受角色当前位置、可达性、时间和可用条件约束。",
+      "forbidden": "地点名称不能自动代表即时到达。",
+      "sourceRefs": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json"
+      ],
+      "legalEffects": [
+        "FILTER_ACTIONS",
+        "FILTER_KNOWLEDGE",
+        "VALIDATE_EVENT"
+      ],
+      "illegalEffects": [
+        "AUTHOR_PLOT",
+        "CREATE_CANONICAL_HISTORY",
+        "WRITE_CANONICAL_FAMILY",
+        "GRANT_SETTLEMENT"
+      ],
+      "needsHistoricalEvidence": false,
+      "evidenceBindingStatus": "NOT_A_HISTORICAL_FACT"
+    },
+    {
+      "constraintId": "SOC-006",
+      "title": "资源与交换",
+      "category": "resource_eligibility",
+      "kind": "DESIGN_SEMANTIC_CONTRACT",
+      "status": "IMPLEMENTATION_HANDOFF_CANDIDATE",
+      "historicalFact": false,
+      "timeScope": "RULES_VERSION_GATED",
+      "regionScope": "CONTEXT_DEPENDENT",
+      "appliesTo": [
+        "runResources"
+      ],
+      "eligibilityRule": "交易、馈赠或互助前核对控制权、资源存量和既有承诺；成功须经双方行为解决。",
+      "forbidden": "任何对话不得凭空创造资源或必定成交。",
+      "sourceRefs": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json"
+      ],
+      "legalEffects": [
+        "FILTER_ACTIONS",
+        "FILTER_KNOWLEDGE",
+        "VALIDATE_EVENT"
+      ],
+      "illegalEffects": [
+        "AUTHOR_PLOT",
+        "CREATE_CANONICAL_HISTORY",
+        "WRITE_CANONICAL_FAMILY",
+        "GRANT_SETTLEMENT"
+      ],
+      "needsHistoricalEvidence": false,
+      "evidenceBindingStatus": "NOT_A_HISTORICAL_FACT"
+    },
+    {
+      "constraintId": "SOC-007",
+      "title": "关系与承诺",
+      "category": "relationship_commitment",
+      "kind": "DESIGN_SEMANTIC_CONTRACT",
+      "status": "IMPLEMENTATION_HANDOFF_CANDIDATE",
+      "historicalFact": false,
+      "timeScope": "RULES_VERSION_GATED",
+      "regionScope": "CONTEXT_DEPENDENT",
+      "appliesTo": [
+        "runRelationships"
+      ],
+      "eligibilityRule": "关系变化依已发生的相互行为和可追溯承诺，而不是剧情标签。",
+      "forbidden": "亲疏标签不得直接强制 NPC 配合。",
+      "sourceRefs": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json"
+      ],
+      "legalEffects": [
+        "FILTER_ACTIONS",
+        "FILTER_KNOWLEDGE",
+        "VALIDATE_EVENT"
+      ],
+      "illegalEffects": [
+        "AUTHOR_PLOT",
+        "CREATE_CANONICAL_HISTORY",
+        "WRITE_CANONICAL_FAMILY",
+        "GRANT_SETTLEMENT"
+      ],
+      "needsHistoricalEvidence": false,
+      "evidenceBindingStatus": "NOT_A_HISTORICAL_FACT"
+    },
+    {
+      "constraintId": "SOC-008",
+      "title": "生活劳动与能力",
+      "category": "activity_eligibility",
+      "kind": "DESIGN_SEMANTIC_CONTRACT",
+      "status": "IMPLEMENTATION_HANDOFF_CANDIDATE",
+      "historicalFact": false,
+      "timeScope": "RULES_VERSION_GATED",
+      "regionScope": "CONTEXT_DEPENDENT",
+      "appliesTo": [
+        "actorCapabilities"
+      ],
+      "eligibilityRule": "工作与学习等行动须满足角色处境和可得机会，能力只能影响合法候选之间的倾向。",
+      "forbidden": "不得以性格或能力值绕过硬性制度约束。",
+      "sourceRefs": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json"
+      ],
+      "legalEffects": [
+        "FILTER_ACTIONS",
+        "FILTER_KNOWLEDGE",
+        "VALIDATE_EVENT"
+      ],
+      "illegalEffects": [
+        "AUTHOR_PLOT",
+        "CREATE_CANONICAL_HISTORY",
+        "WRITE_CANONICAL_FAMILY",
+        "GRANT_SETTLEMENT"
+      ],
+      "needsHistoricalEvidence": true,
+      "evidenceBindingStatus": "UNBOUND"
+    },
+    {
+      "constraintId": "SOC-009",
+      "title": "历史事实冻结",
+      "category": "historical_fact",
+      "kind": "DESIGN_SEMANTIC_CONTRACT",
+      "status": "IMPLEMENTATION_HANDOFF_CANDIDATE",
+      "historicalFact": false,
+      "timeScope": "RULES_VERSION_GATED",
+      "regionScope": "CONTEXT_DEPENDENT",
+      "appliesTo": [
+        "historyVersion"
+      ],
+      "eligibilityRule": "经审核的客观历史事实由历史版本提供，对所有同版本 Run 生效。",
+      "forbidden": "随机种子与 LLM 不得改变已批准的真实历史事实。",
+      "sourceRefs": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json"
+      ],
+      "legalEffects": [
+        "FILTER_ACTIONS",
+        "FILTER_KNOWLEDGE",
+        "VALIDATE_EVENT"
+      ],
+      "illegalEffects": [
+        "AUTHOR_PLOT",
+        "CREATE_CANONICAL_HISTORY",
+        "WRITE_CANONICAL_FAMILY",
+        "GRANT_SETTLEMENT"
+      ],
+      "needsHistoricalEvidence": true,
+      "evidenceBindingStatus": "UNBOUND"
+    },
+    {
+      "constraintId": "SOC-010",
+      "title": "自主行为冲突",
+      "category": "multi_actor_resolution",
+      "kind": "DESIGN_SEMANTIC_CONTRACT",
+      "status": "IMPLEMENTATION_HANDOFF_CANDIDATE",
+      "historicalFact": false,
+      "timeScope": "RULES_VERSION_GATED",
+      "regionScope": "CONTEXT_DEPENDENT",
+      "appliesTo": [
+        "npcIntents"
+      ],
+      "eligibilityRule": "NPC 基于自身目标、认知与可行动作独立产生意图，冲突由规则决议并入因果日志。",
+      "forbidden": "玩家选择不能直接操控 NPC 的同意或拒绝。",
+      "sourceRefs": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json"
+      ],
+      "legalEffects": [
+        "FILTER_ACTIONS",
+        "FILTER_KNOWLEDGE",
+        "VALIDATE_EVENT"
+      ],
+      "illegalEffects": [
+        "AUTHOR_PLOT",
+        "CREATE_CANONICAL_HISTORY",
+        "WRITE_CANONICAL_FAMILY",
+        "GRANT_SETTLEMENT"
+      ],
+      "needsHistoricalEvidence": false,
+      "evidenceBindingStatus": "NOT_A_HISTORICAL_FACT"
+    },
+    {
+      "constraintId": "SOC-011",
+      "title": "时钟与跨域写入",
+      "category": "time_boundary",
+      "kind": "DESIGN_SEMANTIC_CONTRACT",
+      "status": "IMPLEMENTATION_HANDOFF_CANDIDATE",
+      "historicalFact": false,
+      "timeScope": "RULES_VERSION_GATED",
+      "regionScope": "CONTEXT_DEPENDENT",
+      "appliesTo": [
+        "runClock"
+      ],
+      "eligibilityRule": "所有局内行为只推进 RunClock；世界时间和真实家族不因人生模拟而推进。",
+      "forbidden": "Run 事件不得直接写 CANONICAL_FAMILY。",
+      "sourceRefs": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json"
+      ],
+      "legalEffects": [
+        "VALIDATE_EVENT"
+      ],
+      "illegalEffects": [
+        "AUTHOR_PLOT",
+        "CREATE_CANONICAL_HISTORY",
+        "WRITE_CANONICAL_FAMILY",
+        "GRANT_SETTLEMENT"
+      ],
+      "needsHistoricalEvidence": false,
+      "evidenceBindingStatus": "NOT_A_HISTORICAL_FACT"
+    },
+    {
+      "constraintId": "SOC-012",
+      "title": "关键抉择入口",
+      "category": "interruption_gate",
+      "kind": "DESIGN_SEMANTIC_CONTRACT",
+      "status": "IMPLEMENTATION_HANDOFF_CANDIDATE",
+      "historicalFact": false,
+      "timeScope": "RULES_VERSION_GATED",
+      "regionScope": "CONTEXT_DEPENDENT",
+      "appliesTo": [
+        "causalLedger"
+      ],
+      "eligibilityRule": "只有符合已批准关键节点规则的处境才触发玩家介入，其余行为自主演化。",
+      "forbidden": "不可按固定章节和预写剧情卡触发。",
+      "sourceRefs": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
+        "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json"
+      ],
+      "legalEffects": [
+        "VALIDATE_EVENT"
+      ],
+      "illegalEffects": [
+        "AUTHOR_PLOT",
+        "CREATE_CANONICAL_HISTORY",
+        "WRITE_CANONICAL_FAMILY",
+        "GRANT_SETTLEMENT"
+      ],
+      "needsHistoricalEvidence": false,
+      "evidenceBindingStatus": "NOT_A_HISTORICAL_FACT"
+    }
+  ],
+  "historicalRuleSamples": [
+    {
+      "sampleId": "HS-01",
+      "sourceId": "HHS_BAIGUAN_ZHI5",
+      "semanticId": "SOC-001",
+      "timeScope": "东汉郡国制度记载",
+      "regionScope": "郡国辖内（具体时点待核）",
+      "sourceObservation": "制度记载郡国岁末举孝廉。",
+      "gameAction": "推荐机会",
+      "designRequiredConditions": [
+        "jurisdiction_valid",
+        "authorized_recommender",
+        "candidate_eligible",
+        "opportunity_open"
+      ],
+      "inferenceLimit": "不把举荐等同任官；不自动套用年龄、名额或全期制度。",
+      "evidenceType": "TEXTUAL_ATTESTATION",
+      "factGradeCandidate": "RECONSTRUCTION",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "reviewer": null,
+      "contentVersion": "candidate-1",
+      "seasonValidity": "UNVERIFIED",
+      "usage": "TEST_ONLY",
+      "scopeApprovalRequired": true,
+      "productionEffects": []
+    },
+    {
+      "sampleId": "HS-02",
+      "sourceId": "HHS_ZHENG_XUAN",
+      "semanticId": "SOC-005",
+      "timeScope": "东汉郑玄游学个案",
+      "regionScope": "太学及传记所述师承地点",
+      "sourceObservation": "郑玄曾在太学及不同师者处求学。",
+      "gameAction": "申请受业",
+      "designRequiredConditions": [
+        "teacher_reachable",
+        "time_available",
+        "teacher_accepts"
+      ],
+      "inferenceLimit": "不是普遍入学资格；师者同意为游戏设计条件。",
+      "evidenceType": "TEXTUAL_ATTESTATION",
+      "factGradeCandidate": "RECONSTRUCTION",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "reviewer": null,
+      "contentVersion": "candidate-1",
+      "seasonValidity": "UNVERIFIED",
+      "usage": "TEST_ONLY",
+      "scopeApprovalRequired": true,
+      "productionEffects": []
+    },
+    {
+      "sampleId": "HS-03",
+      "sourceId": "HHS_ZHENG_XUAN",
+      "semanticId": "SOC-004",
+      "timeScope": "东汉郑玄从马融受业个案",
+      "regionScope": "扶风马融门下",
+      "sourceObservation": "传记记载郑玄曾由高业弟子传授。",
+      "gameAction": "间接学习",
+      "designRequiredConditions": [
+        "intermediary_reachable",
+        "intermediary_accepts",
+        "time_available"
+      ],
+      "inferenceLimit": "不推出所有师门均有中介制度或固定等待年数。",
+      "evidenceType": "TEXTUAL_ATTESTATION",
+      "factGradeCandidate": "RECONSTRUCTION",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "reviewer": null,
+      "contentVersion": "candidate-1",
+      "seasonValidity": "UNVERIFIED",
+      "usage": "TEST_ONLY",
+      "scopeApprovalRequired": true,
+      "productionEffects": []
+    },
+    {
+      "sampleId": "HS-04",
+      "sourceId": "HHS_ZHENG_XUAN",
+      "semanticId": "SOC-001",
+      "timeScope": "东汉郑玄受荐个案",
+      "regionScope": "传记所述征辟场合",
+      "sourceObservation": "传记记载郑玄受举、征召而有不就的经历。",
+      "gameAction": "回应征召",
+      "designRequiredConditions": [
+        "invitation_valid",
+        "actor_knows_invitation"
+      ],
+      "inferenceLimit": "拒绝与接受均不直接等于获任；不得推断所有征召都可自由拒绝。",
+      "evidenceType": "TEXTUAL_ATTESTATION",
+      "factGradeCandidate": "RECONSTRUCTION",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "reviewer": null,
+      "contentVersion": "candidate-1",
+      "seasonValidity": "UNVERIFIED",
+      "usage": "TEST_ONLY",
+      "scopeApprovalRequired": true,
+      "productionEffects": []
+    },
+    {
+      "sampleId": "HS-05",
+      "sourceId": "HHS_ZHENG_XUAN",
+      "semanticId": "SOC-008",
+      "timeScope": "东汉郑玄归乡后个案",
+      "regionScope": "东莱",
+      "sourceObservation": "传记记载郑玄家贫时客耕。",
+      "gameAction": "寻求耕作生计",
+      "designRequiredConditions": [
+        "land_access",
+        "work_capacity",
+        "time_available"
+      ],
+      "inferenceLimit": "不推出普遍土地权属、租率或产量。",
+      "evidenceType": "TEXTUAL_ATTESTATION",
+      "factGradeCandidate": "RECONSTRUCTION",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "reviewer": null,
+      "contentVersion": "candidate-1",
+      "seasonValidity": "UNVERIFIED",
+      "usage": "TEST_ONLY",
+      "scopeApprovalRequired": true,
+      "productionEffects": []
+    },
+    {
+      "sampleId": "HS-06",
+      "sourceId": "HHS_JIANG_GE",
+      "semanticId": "SOC-008",
+      "timeScope": "东汉江革个案",
+      "regionScope": "下邳",
+      "sourceObservation": "传记记载江革以佣作供养母亲。",
+      "gameAction": "佣作",
+      "designRequiredConditions": [
+        "work_opportunity",
+        "work_capacity",
+        "time_available"
+      ],
+      "inferenceLimit": "不推出普遍工资、契约形式或性别限制。",
+      "evidenceType": "TEXTUAL_ATTESTATION",
+      "factGradeCandidate": "RECONSTRUCTION",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "reviewer": null,
+      "contentVersion": "candidate-1",
+      "seasonValidity": "UNVERIFIED",
+      "usage": "TEST_ONLY",
+      "scopeApprovalRequired": true,
+      "productionEffects": []
+    },
+    {
+      "sampleId": "HS-07",
+      "sourceId": "HHS_JIANG_GE",
+      "semanticId": "SOC-003",
+      "timeScope": "东汉江革个案",
+      "regionScope": "下邳",
+      "sourceObservation": "供养母亲是该人物行为的重要背景。",
+      "gameAction": "亲属供养",
+      "designRequiredConditions": [
+        "kinship_verified",
+        "need_known",
+        "resources_available"
+      ],
+      "inferenceLimit": "亲属责任权重属于设计；不推出统一法律义务或自动好感。",
+      "evidenceType": "TEXTUAL_ATTESTATION",
+      "factGradeCandidate": "RECONSTRUCTION",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "reviewer": null,
+      "contentVersion": "candidate-1",
+      "seasonValidity": "UNVERIFIED",
+      "usage": "TEST_ONLY",
+      "scopeApprovalRequired": true,
+      "productionEffects": []
+    },
+    {
+      "sampleId": "HS-08",
+      "sourceId": "SGZ_REN_JUN",
+      "semanticId": "SOC-006",
+      "timeScope": "汉末曹操控制下许下屯田记载",
+      "regionScope": "许下（不扩展至未核地域）",
+      "sourceObservation": "任峻传记载招募百姓屯田并设置田官。",
+      "gameAction": "申请参与屯田",
+      "designRequiredConditions": [
+        "program_active",
+        "jurisdiction_valid",
+        "admission_confirmed",
+        "work_capacity"
+      ],
+      "inferenceLimit": "不推定自由退出、租税比例、所有地区与整个三国时期均适用。",
+      "evidenceType": "TEXTUAL_ATTESTATION",
+      "factGradeCandidate": "RECONSTRUCTION",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "reviewer": null,
+      "contentVersion": "candidate-1",
+      "seasonValidity": "UNVERIFIED",
+      "usage": "TEST_ONLY",
+      "scopeApprovalRequired": true,
+      "productionEffects": []
+    }
+  ]
+}

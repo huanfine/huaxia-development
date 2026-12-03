@@ -1,0 +1,37 @@
+{
+  "status": "IN_PACKAGE_USER_REFERENCES_ONLY_NOT_RUNTIME",
+  "reviewFiles": [
+    {
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_01.png",
+      "sizeBytes": 3495508,
+      "sha256": "9875a87061a61a4f9cac3095577de1c0b07407ab1a6f7afc8766259dd7b4bdb5",
+      "storagePath": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_01.png"
+    },
+    {
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_02.png",
+      "sizeBytes": 2690703,
+      "sha256": "7dad3d20495e71bb3401c54b2b22f122c87104dec861d6d3d8ab8a87db4bb26f",
+      "storagePath": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_02.png"
+    },
+    {
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_USER_COLOR.png",
+      "sizeBytes": 3665279,
+      "sha256": "e3ba2980e1848424a3f71967acba1430b72179a55ff447397560c6dabc063532",
+      "storagePath": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_USER_COLOR.png"
+    },
+    {
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/CAMERA_USER_REFERENCE.png",
+      "sizeBytes": 3473763,
+      "sha256": "bbd2eb4120023573bb83f2560d5559442322f204ffb3108c07946fc6b8a483b8",
+      "storagePath": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/CAMERA_USER_REFERENCE.png"
+    },
+    {
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/FAMILY_HOME_USER_VISUAL_TARGET.png",
+      "sizeBytes": 4146912,
+      "sha256": "8e2685480c6648b81f83236a6dfd9f7c8e1dc825e7b65685f529b73742ef8abf",
+      "storagePath": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/FAMILY_HOME_USER_VISUAL_TARGET.png"
+    }
+  ],
+  "aliases": [],
+  "productionApprovedAssets": []
+}

@@ -1,0 +1,77 @@
+{
+  "registryStatus": "CANDIDATE_NOT_INSTALLED",
+  "authority": "00-START-HERE/START.md",
+  "policy": "10-AGENT-OPERATIONS/SKILL_ROUTING_POLICY.md",
+  "skills": [
+    {
+      "skillId": "huaxia-visual-guardian",
+      "status": "CANDIDATE",
+      "taskIds": [
+        "UX-001",
+        "ART-001",
+        "VISUAL-BASELINE-001",
+        "FAMILY-UX-001",
+        "RUN-UX-001"
+      ],
+      "methodOnly": true,
+      "requiredReview": "visual-approval-and-component-identity",
+      "neverAuthorizes": [
+        "VISUAL_APPROVED",
+        "runtime_acceptance"
+      ]
+    },
+    {
+      "skillId": "huaxia-world-scene",
+      "status": "CANDIDATE",
+      "taskIds": [
+        "HISTORY-001",
+        "ART-001",
+        "FAMILY-UX-001",
+        "RUN-UX-001"
+      ],
+      "methodOnly": true,
+      "requiredReview": "historical-location-and-scene-gates",
+      "neverAuthorizes": [
+        "MAP_ANCHORED",
+        "SCENE_ENTERABLE"
+      ]
+    },
+    {
+      "skillId": "huaxia-life-run",
+      "status": "CANDIDATE",
+      "taskIds": [
+        "PRODUCT-CORE-001",
+        "DATA-001",
+        "RUN-RULES-001",
+        "RUN-SETTLEMENT-001"
+      ],
+      "methodOnly": true,
+      "requiredReview": "world-family-run-state-isolation",
+      "neverAuthorizes": [
+        "approved-settlement-policy",
+        "approved-eligibility"
+      ]
+    },
+    {
+      "skillId": "huaxia-qa-evidence",
+      "status": "CANDIDATE",
+      "taskIds": [
+        "QA-PLAN-001",
+        "QA-001",
+        "VISUAL-BASELINE-001"
+      ],
+      "methodOnly": true,
+      "requiredReview": "external-evidence-and-independent-signoff",
+      "neverAuthorizes": [
+        "ACCEPTED",
+        "RUNTIME_ACCEPTED"
+      ]
+    }
+  ],
+  "thirdPartySkills": {
+    "installation": "DENY_UNTIL_APPROVED",
+    "licenseReviewRequired": true,
+    "pinCommitRequired": true,
+    "scriptReviewRequired": true
+  }
+}

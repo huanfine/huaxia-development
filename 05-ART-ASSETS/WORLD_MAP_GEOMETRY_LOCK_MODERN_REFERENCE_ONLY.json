@@ -1,0 +1,31 @@
+{
+  "assetId": "WORLD_MAP_GEOMETRY_LOCK_MODERN_REFERENCE_R18",
+  "status": "MODERN_REFERENCE_ONLY",
+  "productionEligible": false,
+  "historicalLocationApproved": false,
+  "source": "09-REFERENCES/HISTORICAL_MAP/GEO_PROTOTYPE_ROUND10/land_outline_MODERN_TEST_ONLY.geojson",
+  "sourceSha256": "18e14c116cd9e5c2abbb574ea46033106ece4be61fde0331bea79ddc388fb6dd",
+  "canvasPx": [
+    2400,
+    1430
+  ],
+  "bboxWGS84": [
+    69.0,
+    16.0,
+    138.0,
+    55.0
+  ],
+  "projection": "test-equirectangular image mapping, no historic CRS assertion",
+  "layers": [
+    "ocean_paper_base",
+    "modern_land_outline"
+  ],
+  "doesNotContain": [
+    "historic rivers",
+    "historic mountains",
+    "historic city positions",
+    "administrative borders",
+    "HUD"
+  ],
+  "note": "This low-resolution modern outline is a geometry-preserving aesthetic scaffold, not a Han-Wei historical map."
+}

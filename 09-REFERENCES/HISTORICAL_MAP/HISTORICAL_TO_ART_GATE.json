@@ -1,0 +1,188 @@
+{
+  "documentId": "HAN_WEI_HISTORICAL_ART_ADMISSION_001",
+  "status": "RESEARCH_TO_ART_HANDOFF_CANDIDATE",
+  "seasonStartYear": null,
+  "seasonEndYear": null,
+  "basisFiles": [
+    "EASTERN_HAN_TOP_LEVEL_INDEX.json",
+    "EASTERN_HAN_CATALOGUE_COMPLETENESS.md",
+    "KEY_FIVE_CITIES_SITE_REVIEW.json",
+    "FIVE_CITY_CONNECTIVITY_RESEARCH.json",
+    "NAME_EVENTS.json",
+    "SOURCES.json"
+  ],
+  "visualLayers": [
+    {
+      "id": "ART_PAPER_AND_INK",
+      "allowed": true,
+      "scope": "古纸材质、非写实水墨、非定位装饰纹样",
+      "historicalClaim": false
+    },
+    {
+      "id": "ART_TERRAIN_MOOD",
+      "allowed": true,
+      "scope": "以抽象山势和河谷质感创建风格母版，不声称准确位置或比例",
+      "historicalClaim": false
+    },
+    {
+      "id": "REFERENCE_MODERN_LAND",
+      "allowed": true,
+      "scope": "现代陆海外形仅为构图与坐标测试参考，必须标 TEST_ONLY；正式汉魏地形另审",
+      "historicalClaim": false
+    },
+    {
+      "id": "HISTORICAL_RIVER_GEOMETRY",
+      "allowed": false,
+      "scope": "河流精确走向、古河岸、河道分支",
+      "missing": [
+        "分期河道考证",
+        "史地审核",
+        "可商用几何"
+      ]
+    },
+    {
+      "id": "HISTORICAL_CITY_POINT",
+      "allowed": false,
+      "scope": "古城精确地理锚点与城郭外形",
+      "missing": [
+        "审核后的精确位置",
+        "历史年份范围",
+        "可商用地理来源"
+      ]
+    },
+    {
+      "id": "HISTORICAL_ADMIN_BOUNDARY",
+      "allowed": false,
+      "scope": "州郡国县精确边界、政权控制填色",
+      "missing": [
+        "赛季起止年份",
+        "按年辖境",
+        "商用几何及审核"
+      ]
+    },
+    {
+      "id": "HISTORICAL_ROUTE_GEOMETRY",
+      "allowed": false,
+      "scope": "古道线路、桥梁和关津的精确位置",
+      "missing": [
+        "时期与路径多源考证",
+        "商用几何及审核"
+      ]
+    }
+  ],
+  "fiveCities": [
+    {
+      "id": "PLACE_LUOYANG_HANWEI",
+      "name": "洛阳",
+      "archaeologicalArea": "河南省洛阳市白马寺镇翟泉村一带及相关遗址区域",
+      "status": "REGION_REFERENCE_ONLY",
+      "exactPoint": null,
+      "drawnCityWall": false,
+      "sourceIds": [
+        "LUOYANG_CITY_HANWEI_PROTECTION",
+        "MCT_HANWEI_LUOYANG_MUSEUM"
+      ]
+    },
+    {
+      "id": "PLACE_CHANGAN_HAN",
+      "name": "长安",
+      "archaeologicalArea": "陕西省西安市未央区",
+      "status": "REGION_REFERENCE_ONLY",
+      "exactPoint": null,
+      "drawnCityWall": false,
+      "sourceIds": [
+        "XIAN_HAN_CHANGAN_SITE"
+      ]
+    },
+    {
+      "id": "PLACE_YE_HANWEI",
+      "name": "邺",
+      "archaeologicalArea": "河北省邯郸市临漳县西南香菜营乡、习文乡一带",
+      "status": "REGION_REFERENCE_ONLY",
+      "exactPoint": null,
+      "drawnCityWall": false,
+      "sourceIds": [
+        "HEBEI_YE_ARCHAEOLOGY",
+        "HHS_JUNGUO_JIZHOU"
+      ]
+    },
+    {
+      "id": "PLACE_XU_HAN",
+      "name": "许县",
+      "archaeologicalArea": "河南省许昌市建安区张潘镇古城村及邻近遗址区",
+      "status": "REGION_REFERENCE_ONLY",
+      "exactPoint": null,
+      "drawnCityWall": false,
+      "sourceIds": [
+        "XUCHANG_JIANAN_HISTORY",
+        "XUCHANG_XUDU_SITE",
+        "XUCHANG_MUNICIPAL_HISTORY"
+      ]
+    },
+    {
+      "id": "PLACE_YANGDI_HAN",
+      "name": "阳翟",
+      "archaeologicalArea": "河南省禹州市一带",
+      "status": "REGION_REFERENCE_ONLY",
+      "exactPoint": null,
+      "drawnCityWall": false,
+      "sourceIds": [
+        "YUZHOU_GOV_HISTORY",
+        "XUCHANG_JIANAN_HISTORY",
+        "FUDAN_YANGDI_GAZETTEER"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "COR_LUOYANG_CHANGAN_XIAOHAN",
+      "description": "崤函东西交通走廊",
+      "renderGeometry": null,
+      "status": "HISTORICAL_DESCRIPTION_ONLY",
+      "sourceIds": [
+        "RESEARCH_XIAOHAN_CORRIDOR_2025",
+        "ARCHAEOLOGY_HAN_HANGU_PASS"
+      ]
+    },
+    {
+      "id": "REL_YECHENG_ZHANGHE",
+      "description": "邺城遗址—漳河",
+      "renderGeometry": null,
+      "status": "HISTORICAL_DESCRIPTION_ONLY",
+      "sourceIds": [
+        "HEBEI_YECHENG_ZHANG_RIVER"
+      ]
+    },
+    {
+      "id": "REL_YANGDI_YINGSHUI",
+      "description": "阳翟故城—颍水",
+      "renderGeometry": null,
+      "status": "HISTORICAL_DESCRIPTION_ONLY",
+      "sourceIds": [
+        "SHUIJINGZHU_YINGSHUI_YANGDI"
+      ]
+    },
+    {
+      "id": "REL_LUOYANG_MANG_LUO",
+      "description": "汉魏洛阳故城—邙山、洛水",
+      "renderGeometry": null,
+      "status": "HISTORICAL_DESCRIPTION_ONLY",
+      "sourceIds": [
+        "ARCHAEOLOGY_LUOYANG_NATURAL_CONTEXT"
+      ]
+    }
+  ],
+  "reviewGates": {
+    "artMoodboard": "READY_FOR_VISUAL_REVIEW",
+    "historicallyLocatedMap": "BLOCKED",
+    "historicalWorldMapRelease": "BLOCKED",
+    "gameplayMapLocations": "BLOCKED"
+  },
+  "forbidden": [
+    "不得以现代公路或河岸回填汉魏",
+    "不得把现代市区标作古城",
+    "不得以《后汉书》105名录当同时有效政区图",
+    "不得以抽象水墨山势冒充真实历史地理",
+    "不得把测试视觉稿标记为正式地图"
+  ]
+}

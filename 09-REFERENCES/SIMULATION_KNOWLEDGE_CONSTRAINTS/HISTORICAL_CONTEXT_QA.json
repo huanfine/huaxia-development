@@ -1,0 +1,55 @@
+{
+  "kind": "DOCUMENT_REVIEW_CASES_NOT_RUNTIME_EXECUTION",
+  "cases": [
+    {
+      "id": "C01",
+      "inputSituation": "没有批准赛季年份",
+      "expectedGuard": "所有条目只作为资料候选，不按游戏年代自动激活"
+    },
+    {
+      "id": "C02",
+      "inputSituation": "将司隶视为第十三个刺史部",
+      "expectedGuard": "应保留其 source-defined 类型，不做等同转换"
+    },
+    {
+      "id": "C03",
+      "inputSituation": "查询许县改名年份之前",
+      "expectedGuard": "不能自动使用后来的名称代替当期名称"
+    },
+    {
+      "id": "C04",
+      "inputSituation": "查询许县改名年份之后",
+      "expectedGuard": "即使有记载，仍须审核具体使用范围后进入正式运行"
+    },
+    {
+      "id": "C05",
+      "inputSituation": "把213年改革记载当作各地同步执行",
+      "expectedGuard": "必须阻止政区地图与人物行政状态自动变化"
+    },
+    {
+      "id": "C06",
+      "inputSituation": "把西晋以后名称用于汉魏",
+      "expectedGuard": "应保留超出核心时段的警告"
+    },
+    {
+      "id": "C07",
+      "inputSituation": "无史料许可批准",
+      "expectedGuard": "不得将摘录文本与地图几何自动商用发布"
+    },
+    {
+      "id": "C08",
+      "inputSituation": "用资料卡直接影响NPC决策",
+      "expectedGuard": "阻止; 只供约束引擎在批准后读取"
+    },
+    {
+      "id": "C09",
+      "inputSituation": "同一史料不同Run",
+      "expectedGuard": "historyVersion一致则事实候选来源一致，角色认知仍独立"
+    },
+    {
+      "id": "C10",
+      "inputSituation": "资料无地理坐标",
+      "expectedGuard": "不得自动推断精确城址或者导航位置"
+    }
+  ]
+}

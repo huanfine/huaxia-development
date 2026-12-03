@@ -1,0 +1,61 @@
+{
+  "purpose": "DISPATCH_DECISION_SUPPORT_ONLY",
+  "authority": "00-START-HERE/START.md",
+  "neverAutoDispatch": true,
+  "neverAutoAccept": true,
+  "phases": [
+    {
+      "id": "DESIGN_REVIEW",
+      "required": [
+        "known_task_id",
+        "single_owner_role",
+        "valid_scope_and_references",
+        "valid_external_authority_and_dependencies",
+        "document_unapproved_decisions",
+        "design_acceptance_and_reviewer"
+      ],
+      "notRequired": [
+        "device_runtime_evidence",
+        "all_domain_qa_plan_signoffs",
+        "final_visual_runtime_approval"
+      ],
+      "result": "ELIGIBLE_FOR_DISPATCH_REVIEW"
+    },
+    {
+      "id": "PRODUCTION_READY",
+      "required": [
+        "approved_applicable_domain_rules",
+        "valid_upstream_external_acceptances",
+        "applicable_domain_qa_plan_accepted",
+        "applicable_visual_data_history_gates",
+        "target_engineering_workspace",
+        "independent_review_owner"
+      ],
+      "notRequired": [
+        "unrelated_domain_qa_plan_signoffs",
+        "runtime_success_before_implementation"
+      ],
+      "result": "ELIGIBLE_FOR_DISPATCH_REVIEW"
+    },
+    {
+      "id": "RUNTIME_ACCEPTED",
+      "required": [
+        "real_runtime_artifact",
+        "target_environment_build_details",
+        "reproducible_runtime_evidence",
+        "independent_qa_criterion_results",
+        "coordinator_acceptance_event"
+      ],
+      "notRequired": [
+        "static_pass_as_runtime_evidence"
+      ],
+      "result": "REVIEW_EVIDENCE_ONLY"
+    }
+  ],
+  "crossCutting": [
+    "candidate_skills_disabled_until_approved",
+    "ready_does_not_mean_dispatched",
+    "no_external_events_in_package",
+    "no_hypothetical_acceptances"
+  ]
+}

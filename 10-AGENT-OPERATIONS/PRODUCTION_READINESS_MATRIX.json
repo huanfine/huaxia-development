@@ -1,0 +1,233 @@
+{
+  "project": "华夏世家：汉魏风骨",
+  "purpose": "PRODUCTION_RELEASE_DECISION_SUPPORT",
+  "semantics": {
+    "designAccepted": "上游设计/架构交接完成，不代表工程实现或正式美术批准",
+    "productionReady": "具备签发指定生产任务的前置条件；必须核验外部签收和合法审批",
+    "runtimeAccepted": "真实运行制品、目标环境测试、独立 QA 通过；不可由本静态包推定",
+    "neverAutoUnlock": true,
+    "scope": "本表为指挥决策的静态约束；正式审批/事件/制品全部保存在独立工作区",
+    "transactionEvidenceBoundary": "runtimeEvidence 为本地玩法必需证据；涉及账号、可信世界时间、公共权益、公共成绩的交付还必须提供适用公共接口的真实授权与验证证据。未批准公共功能阻断对应提交，不以本地测试替代。不得从共享规则、backend-agent 角色或服务端重放措辞推定常驻服务端模拟。"
+  },
+  "workstreams": [
+    {
+      "id": "FOUNDING",
+      "scope": "SPLASH、ERA_INTRO及首次建族至FAMILY_NAMING",
+      "designTasks": [
+        "PRODUCT-CORE-001",
+        "FOUNDING-UX-001",
+        "FOUNDING-DATA-001"
+      ],
+      "productionGates": [
+        "approved_layout_and_states",
+        "approved_ui_components",
+        "approved_generation_and_naming_contract",
+        "independent_qa_plan"
+      ],
+      "unresolvedGuards": [
+        "historical_clan_content_approval",
+        "family_generation_rules",
+        "naming_validation_rules"
+      ],
+      "releaseRule": "只允许在设计签收与所有适用规则批准后，协调 Agent 独立签发正式端侧建族实现及适用的公共授权接口；在此之前仅能做 TEST_ONLY 结构验证",
+      "runtimeEvidence": [
+        "cocos_build",
+        "founding_end_to_end_record",
+        "local_founding_transaction_tests",
+        "independent_qa_review"
+      ],
+      "qaPlanRequirement": {
+        "key": "founding_qa_plan",
+        "scope": "首次建族数据、异常、端侧原子建族事务和页面端到端测试；涉及公共授权时另验获批公共接口；不得复用入局专用计划",
+        "acceptance": "必须有外部独立 QA 签收证据；不能用其他模块的测试计划代替，也不能把测试计划视为实际测试通过"
+      }
+    },
+    {
+      "id": "CANONICAL_FAMILY",
+      "scope": "真实宗族首页、族谱、分支、居地、纪事、世界地图、人物档案",
+      "designTasks": [
+        "PRODUCT-CORE-001",
+        "FAMILY-STATE-001",
+        "FAMILY-UX-001",
+        "ART-001"
+      ],
+      "productionGates": [
+        "approved_domain_contract",
+        "approved_family_navigation",
+        "approved_visual_and_scene_baseline",
+        "independent_qa_plan"
+      ],
+      "unresolvedGuards": [
+        "authoritative_world_clock_binding",
+        "family_evolution_policy"
+      ],
+      "releaseRule": "先批准宗族数据域和通用空间基线；世界地图/真实地点场景另按 screenGates 独立准入",
+      "runtimeEvidence": [
+        "family_state_consistency_tests",
+        "trusted_world_anchor_and_local_catchup_tests",
+        "actual_cocos_scene_capture",
+        "cross_family_asset_reuse_proof",
+        "independent_qa_review"
+      ],
+      "qaPlanRequirement": {
+        "key": "canonical_family_qa_plan",
+        "scope": "世界时钟、宗族演化、世系关系、跨家族场景复用和历史地点门禁专属测试计划",
+        "acceptance": "必须有外部独立 QA 签收证据；不能用其他模块的测试计划代替，也不能把测试计划视为实际测试通过"
+      }
+    },
+    {
+      "id": "PRE_RUN",
+      "scope": "随机与指定族人入局、预览、ENTRY_CONFIRM流程",
+      "designTasks": [
+        "UX-001",
+        "ART-001",
+        "DATA-001",
+        "QA-PLAN-001",
+        "VISUAL-BASELINE-001"
+      ],
+      "productionGates": [
+        "approved_visual_baseline",
+        "approved_entry_transaction_contract",
+        "person_snapshot_identity_contract",
+        "independent_qa_plan"
+      ],
+      "unresolvedGuards": [
+        "eligible_person_rules",
+        "target_card_entitlement_policy",
+        "entry_cost_policy"
+      ],
+      "releaseRule": "CLIENT-001严格按现有队列依赖签发；未批准入局策略时不得宣布 Run 已可正式创建",
+      "runtimeEvidence": [
+        "cocos_build",
+        "target_runtime_capture",
+        "local_entry_transaction_tests",
+        "snapshot_identity_regression",
+        "independent_qa_review"
+      ],
+      "qaPlanRequirement": {
+        "key": "entry_qa_plan",
+        "scope": "以 QA-PLAN-001 的真实签收为基础，覆盖资格、权限、人物快照、本地入局事务和适用的公共权益核验",
+        "acceptance": "必须有外部独立 QA 签收证据；不能用其他模块的测试计划代替，也不能把测试计划视为实际测试通过"
+      }
+    },
+    {
+      "id": "RUN",
+      "scope": "场景观察、生活交互、NPC对话、行动反馈、日志及终章",
+      "designTasks": [
+        "RUN-RULES-001",
+        "RUN-UX-001",
+        "RUN-SETTLEMENT-001",
+        "FAMILY-STATE-001"
+      ],
+      "productionGates": [
+        "approved_run_rules",
+        "approved_run_ui_and_camera",
+        "approved_settlement_and_replay_contract",
+        "independent_qa_plan"
+      ],
+      "unresolvedGuards": [
+        "run_eligibility_and_lifecycle_details",
+        "settlement_whitelist",
+        "historical_location_scene_gate"
+      ],
+      "releaseRule": "Run 设计签收不能解锁正式场景、终章或跨域收益；必须有独立的工程实现任务与场景/事务验收",
+      "runtimeEvidence": [
+        "cocos_run_build",
+        "deterministic_replay_tests",
+        "local_settlement_idempotency_tests",
+        "run_family_isolation_tests",
+        "independent_qa_review"
+      ],
+      "qaPlanRequirement": {
+        "key": "run_qa_plan",
+        "scope": "NPC/事件/时间推进/终章/确定性重放、本地结算与 Family 隔离；涉及公共成绩或权益时另验获批公共核验",
+        "acceptance": "必须有外部独立 QA 签收证据；不能用其他模块的测试计划代替，也不能把测试计划视为实际测试通过"
+      }
+    }
+  ],
+  "screenGates": [
+    {
+      "screenIds": [
+        "WORLD_MAP",
+        "RESIDENCES"
+      ],
+      "conditions": [
+        "HISTORY-001 的地点来源及许可审查",
+        "每个将展示或允许进入的地点均具备相应准入状态；未准入仅能做无实地数据的UI信息结构"
+      ],
+      "forbid": [
+        "把SOURCE_CARD_ONLY当地图几何",
+        "未经许可的真实地点可点击进入"
+      ]
+    },
+    {
+      "screenIds": [
+        "FAMILY_HOME"
+      ],
+      "conditions": [
+        "共享乡里统一 CameraProfile 与可复用资产基线正式批准",
+        "历史地点若被具体绑定必须完成对应地点准入"
+      ],
+      "forbid": [
+        "固定家族专属宗祠",
+        "把参考整图当可拆分场景"
+      ]
+    },
+    {
+      "screenIds": [
+        "LOCATION_OVERVIEW_2D",
+        "SITUATION_2D",
+        "DIALOGUE_2D"
+      ],
+      "conditions": [
+        "RUN-RULES-001、RUN-UX-001交接签收",
+        "实际地点 SCENE_ENTERABLE 或明确 TEST_ONLY 中性环境",
+        "镜头、人物视觉身份与交互热区一致"
+      ],
+      "forbid": [
+        "以未准入地点冒充正式游戏地图",
+        "用资料页镜头替代空间场景"
+      ]
+    },
+    {
+      "screenIds": [
+        "RUN_END"
+      ],
+      "conditions": [
+        "RUN-SETTLEMENT-001正式结算契约审查",
+        "合法终章、本地幂等结算与适用公共事务的独立核验机制",
+        "跨域白名单获批准或阻断跨域收益"
+      ],
+      "forbid": [
+        "设计图中的固定奖励作为正式结算",
+        "Run模拟人物经历直接回写FamilyState"
+      ]
+    },
+    {
+      "screenIds": [
+        "TARGET_PERSON_SELECTION",
+        "TARGET_PERSON_PREVIEW",
+        "RANDOM_PERSON_PREVIEW",
+        "RUN_ENTRY_CHOICE"
+      ],
+      "conditions": [
+        "VISUAL-BASELINE-001 四页设计准入适用项",
+        "人物快照和资格/权益校验契约",
+        "正式入局必须通过ENTRY_CONFIRM"
+      ],
+      "forbid": [
+        "名册自由直选或多选",
+        "静态人物占位当正式族人"
+      ]
+    }
+  ],
+  "releaseCheck": [
+    "明确工作域、screenId和目标阶段 DESIGN/PRODUCTION/RUNTIME",
+    "核验队列依赖的真实外部 ACCEPTED 事件及每项验收证据",
+    "核验适用的 screenGates、历史及业务批准，不允许用静态状态替代",
+    "生产工作必须具有独立工程仓库、可测制品和专业 QA 路径",
+    "未包含在 TASK_QUEUE 的生产任务必须正式签发，不能自动从设计任务升级",
+    "上游批准撤销时通知受影响任务重新评估，禁止继续宣称生产就绪",
+    "每条工作主线正式生产前须取得其 qaPlanRequirement 对应的专属 QA 计划及独立签收；QA-PLAN-001 仅覆盖 PRE_RUN"
+  ]
+}

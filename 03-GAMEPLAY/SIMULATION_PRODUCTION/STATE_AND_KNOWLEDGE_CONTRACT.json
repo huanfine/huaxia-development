@@ -1,0 +1,123 @@
+{
+  "kind": "IMPLEMENTATION_HANDOFF_CANDIDATE_NOT_APPROVED_RUNTIME_SCHEMA",
+  "authoritativeReferences": [
+    "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+    "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
+    "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
+    "06-DATA-CONTRACTS/STATE_BOUNDARIES.md"
+  ],
+  "domains": {
+    "CANONICAL_FAMILY": {
+      "immutableWithinRun": [
+        "FamilySnapshot",
+        "WorldClock",
+        "actorHistoricalIdentity"
+      ],
+      "writesFromRun": "SETTLEMENT_APPROVED_WHITELIST_ONLY"
+    },
+    "RUN": {
+      "identity": [
+        "runId",
+        "actorId",
+        "familySnapshotId",
+        "worldAnchor",
+        "rulesVersion",
+        "historyVersion",
+        "seed"
+      ],
+      "state": [
+        "runClock",
+        "actors",
+        "npcActors",
+        "relationships",
+        "resources",
+        "commitments",
+        "beliefsByActor",
+        "memoryByActor",
+        "worldFacts",
+        "pendingIntent",
+        "eventLedger"
+      ],
+      "notes": "字段为语义模型，不规定运行时存储格式"
+    }
+  },
+  "decisionStages": [
+    "history_time_location_gate",
+    "available_actions_gate",
+    "actor_knowledge_projection",
+    "actor_goal_and_intent",
+    "npc_independent_intent",
+    "resolve_action_and_conflict",
+    "append_causal_event",
+    "project_visible_feedback",
+    "key_decision_interrupt_if_eligible"
+  ],
+  "eventSemantics": {
+    "required": [
+      "eventId",
+      "runId",
+      "timeDomain",
+      "timestamp",
+      "actorIds",
+      "actionType",
+      "preconditionsChecked",
+      "causalRefs",
+      "rulesVersion",
+      "visibility",
+      "stateDelta"
+    ],
+    "forbidden": [
+      "fixedPlotCardIdAsPrimaryDriver",
+      "unverifiedHistoryOverride",
+      "canonicalFamilyDirectWrite"
+    ]
+  },
+  "knowledgePolicy": {
+    "separate": [
+      "objectiveFacts",
+      "actorBeliefs",
+      "actorObservations",
+      "playerVisibleKnowledge"
+    ],
+    "rule": "visibility must derive from legal observation and time-lag, not omniscient narrative"
+  },
+  "dynamicActionVocabulary": {
+    "status": "EXAMPLES_NOT_APPROVED_GAMEPLAY",
+    "examples": [
+      "communicate",
+      "travel",
+      "negotiate",
+      "exchange",
+      "seek_help",
+      "decline",
+      "learn",
+      "work",
+      "care_for_relative"
+    ],
+    "rule": "可扩展动作能力，不包含预设故事/成功结局"
+  },
+  "unapprovedParameters": [
+    "actionUtilityWeights",
+    "interruptThresholds",
+    "worldClockMultiplier",
+    "seasonYears",
+    "settlementGrants",
+    "entryCosts",
+    "npcDecisionProbabilities"
+  ],
+  "determinism": {
+    "sameInput": [
+      "snapshot",
+      "historyVersion",
+      "rulesVersion",
+      "seed",
+      "legalCommands"
+    ],
+    "expected": "same event ledger and terminal state"
+  },
+  "integration": {
+    "contentProvider": "audited history constraints with sources/time/region/uncertainty",
+    "ruleEngine": "authority for facts and permitted state transitions",
+    "narration": "projection only; no authoritative side effects"
+  }
+}

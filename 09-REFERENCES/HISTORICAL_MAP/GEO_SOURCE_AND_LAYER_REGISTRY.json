@@ -1,0 +1,93 @@
+{
+  "datasetId": "HAN_WEI_WORLD_GEOGRAPHY_SOURCE_POLICY_001",
+  "purpose": "SOURCE_AND_PIPELINE_CONTRACT_NOT_HISTORICAL_MAP",
+  "seasonStartYear": null,
+  "seasonEndYear": null,
+  "dataFamilies": [
+    {
+      "layerId": "modern_land_coast_reference",
+      "provider": "Natural Earth",
+      "sourceIds": [
+        "NATURAL_EARTH_OFFICIAL_TERMS",
+        "NATURAL_EARTH_DOWNLOADS"
+      ],
+      "historicalValidity": "MODERN_REFERENCE_ONLY",
+      "useFor": [
+        "world_landmass_silhouette_candidate",
+        "broad_visual_geography"
+      ],
+      "forbidFor": [
+        "historical_coastline_fact",
+        "Han_Wei_border",
+        "historical_river_course"
+      ],
+      "licenseCheck": "SOURCE_TERMS_REVIEWED",
+      "mapStatus": "REFERENCE_ONLY"
+    },
+    {
+      "layerId": "historical_rivers",
+      "provider": "HISTORICAL_RESEARCH_REQUIRED",
+      "sourceIds": [],
+      "historicalValidity": "UNVERIFIED",
+      "useFor": [],
+      "forbidFor": [
+        "production_render_until_date_and_geometry_verified"
+      ],
+      "licenseCheck": "PENDING",
+      "mapStatus": "SOURCE_CARD_ONLY"
+    },
+    {
+      "layerId": "historical_admin_boundaries",
+      "provider": "HISTORICAL_RESEARCH_REQUIRED",
+      "sourceIds": [],
+      "historicalValidity": "UNVERIFIED",
+      "useFor": [],
+      "forbidFor": [
+        "modern_admin_reuse",
+        "invent_polygon"
+      ],
+      "licenseCheck": "PENDING",
+      "mapStatus": "SOURCE_CARD_ONLY"
+    },
+    {
+      "layerId": "modern_reference_routes",
+      "provider": "OpenStreetMap",
+      "sourceIds": [
+        "OSMF_LICENSE_FAQ"
+      ],
+      "historicalValidity": "MODERN_REFERENCE_ONLY",
+      "useFor": [
+        "research_search_hint_only"
+      ],
+      "forbidFor": [
+        "historical_transport_route",
+        "automatic_game_wayfinding"
+      ],
+      "licenseCheck": "LEGAL_REVIEW_REQUIRED",
+      "mapStatus": "REFERENCE_ONLY"
+    },
+    {
+      "layerId": "modern_admin_reference",
+      "provider": "geoBoundaries gbOpen",
+      "sourceIds": [
+        "GEOB_OPEN_API"
+      ],
+      "historicalValidity": "MODERN_REFERENCE_ONLY",
+      "useFor": [
+        "modern_place_lookup_hint_only"
+      ],
+      "forbidFor": [
+        "Han_Wei_administrative_boundary"
+      ],
+      "licenseCheck": "PER_LAYER_ATTRIBUTION_REVIEW_REQUIRED",
+      "mapStatus": "REFERENCE_ONLY"
+    }
+  ],
+  "releaseGate": {
+    "historicalChronologyApproved": false,
+    "historicalGeometryReviewed": false,
+    "commercialClearanceComplete": false,
+    "visualStyleApproved": false,
+    "productionMapAllowed": false
+  }
+}

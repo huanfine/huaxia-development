@@ -1,0 +1,509 @@
+{
+  "project": "华夏世家：汉魏风骨",
+  "phase": "CONCEPT",
+  "screens": [
+    {
+      "screenId": "SPLASH",
+      "title": "启动",
+      "dataDomain": "BRAND",
+      "actions": [
+        "ENTER"
+      ],
+      "next": [
+        "ERA_INTRO"
+      ],
+      "dataRequirements": "游戏品牌、第一赛季“汉魏风骨”",
+      "prohibitions": "仅品牌和进入动作",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": ""
+    },
+    {
+      "screenId": "ERA_INTRO",
+      "title": "时代开篇",
+      "dataDomain": "BRAND",
+      "actions": [
+        "CONTINUE"
+      ],
+      "next": [
+        "MODERN_CLUES"
+      ],
+      "dataRequirements": "已批准时代叙事",
+      "prohibitions": "不固定赛季起止年，不默认家族",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": ""
+    },
+    {
+      "screenId": "MODERN_CLUES",
+      "title": "寻根问族",
+      "dataDomain": "PRE_FAMILY",
+      "actions": [
+        "VIEW_CLUES",
+        "SKIP"
+      ],
+      "next": [
+        "CLAN_CANDIDATES",
+        "CLAN_LIBRARY"
+      ],
+      "dataRequirements": "选填当代籍贯、现用姓氏",
+      "prohibitions": "未填可自主选族，当代地域不能充作古代郡望",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": ""
+    },
+    {
+      "screenId": "CLAN_CANDIDATES",
+      "title": "寻踪溯源",
+      "dataDomain": "PRE_FAMILY",
+      "actions": [
+        "REVIEW_EVIDENCE",
+        "CHOOSE",
+        "BROWSE"
+      ],
+      "next": [
+        "CLAN_LIBRARY",
+        "FAMILY_PREVIEW"
+      ],
+      "dataRequirements": "仅审核过的候选与来源、争议状态",
+      "prohibitions": "无可靠候选仍可进氏族库；无血缘概率",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": ""
+    },
+    {
+      "screenId": "CLAN_LIBRARY",
+      "title": "择族立世",
+      "dataDomain": "PRE_FAMILY",
+      "actions": [
+        "SEARCH",
+        "READ",
+        "CHOOSE"
+      ],
+      "next": [
+        "FAMILY_PREVIEW"
+      ],
+      "dataRequirements": "历史氏族ID、有效历史地域、可玩审核状态",
+      "prohibitions": "无可玩审核不能确认",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": ""
+    },
+    {
+      "screenId": "FAMILY_PREVIEW",
+      "title": "家门初立",
+      "dataDomain": "PRE_FAMILY",
+      "actions": [
+        "CONFIRM_PREVIEW",
+        "BACK"
+      ],
+      "next": [
+        "FAMILY_NAMING",
+        "CLAN_LIBRARY"
+      ],
+      "dataRequirements": "本次生成族人、关系、所选氏族背景",
+      "prohibitions": "未完成生成不得提交；人数关系动态",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": ""
+    },
+    {
+      "screenId": "FAMILY_NAMING",
+      "title": "题名立族",
+      "dataDomain": "PRE_FAMILY",
+      "actions": [
+        "CONFIRM_CREATE",
+        "BACK"
+      ],
+      "next": [
+        "FAMILY_HOME",
+        "FAMILY_PREVIEW"
+      ],
+      "dataRequirements": "家族展示名、生成结果、选定史族",
+      "prohibitions": "正式建立幂等；规则未定不擅自规定字符限制",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": ""
+    },
+    {
+      "screenId": "FAMILY_HOME",
+      "title": "宗族首页",
+      "dataDomain": "CANONICAL_FAMILY",
+      "actions": [
+        "OBSERVE",
+        "ENTER_LIFE"
+      ],
+      "next": [
+        "RUN_ENTRY_CHOICE"
+      ],
+      "dataRequirements": "真实家族、世界时间、真实近事、聚落投影",
+      "prohibitions": "不做独占宗祠；默认经独立入局方式页",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "GENEALOGY",
+        "BRANCHES",
+        "RESIDENCES",
+        "CHRONICLE"
+      ]
+    },
+    {
+      "screenId": "GENEALOGY",
+      "title": "族谱",
+      "dataDomain": "CANONICAL_FAMILY",
+      "actions": [
+        "VIEW"
+      ],
+      "next": [
+        "FAMILY_HOME"
+      ],
+      "dataRequirements": "真实成员及亲属事实",
+      "prohibitions": "连线是事实关系，不固定世代",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "FAMILY_HOME",
+        "PERSON_PROFILE"
+      ]
+    },
+    {
+      "screenId": "BRANCHES",
+      "title": "宗族支系",
+      "dataDomain": "CANONICAL_FAMILY",
+      "actions": [
+        "VIEW"
+      ],
+      "next": [
+        "FAMILY_HOME"
+      ],
+      "dataRequirements": "真实支系列表",
+      "prohibitions": "不固定长房次房数量",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "FAMILY_HOME"
+      ]
+    },
+    {
+      "screenId": "RESIDENCES",
+      "title": "宗族居地",
+      "dataDomain": "CANONICAL_FAMILY",
+      "actions": [
+        "VIEW_LOCATION"
+      ],
+      "next": [
+        "FAMILY_HOME",
+        "WORLD_MAP"
+      ],
+      "dataRequirements": "真实居地与locationId",
+      "prohibitions": "非领地经营，地图共用locationId",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "FAMILY_HOME",
+        "WORLD_MAP"
+      ]
+    },
+    {
+      "screenId": "CHRONICLE",
+      "title": "宗族纪事",
+      "dataDomain": "CANONICAL_FAMILY",
+      "actions": [
+        "VIEW"
+      ],
+      "next": [
+        "FAMILY_HOME"
+      ],
+      "dataRequirements": "真实 FamilyState 事件",
+      "prohibitions": "不可显示 Run 的模拟未来",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "FAMILY_HOME"
+      ]
+    },
+    {
+      "screenId": "WORLD_MAP",
+      "title": "历史地图",
+      "dataDomain": "WORLD",
+      "actions": [
+        "VIEW_VERIFIED_LOCATION"
+      ],
+      "next": [
+        "RESIDENCES"
+      ],
+      "dataRequirements": "准入地点、时间与地图几何",
+      "prohibitions": "未准入历史地点阻塞正式绘制",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "RESIDENCES"
+      ]
+    },
+    {
+      "screenId": "RUN_ENTRY_CHOICE",
+      "title": "选择入局方式",
+      "dataDomain": "PRE_RUN",
+      "actions": [
+        "RANDOM",
+        "TARGET_CARD"
+      ],
+      "next": [
+        "RANDOM_PERSON_PREVIEW",
+        "TARGET_PERSON_SELECTION"
+      ],
+      "dataRequirements": "世界时间及宗族身份、指定权限",
+      "prohibitions": "不直接选人物；不编卡售价和数量",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "FAMILY_HOME"
+      ]
+    },
+    {
+      "screenId": "RANDOM_PERSON_PREVIEW",
+      "title": "随机候选族人",
+      "dataDomain": "PRE_RUN",
+      "actions": [
+        "VIEW_PERSON",
+        "CONTINUE"
+      ],
+      "next": [
+        "ENTRY_CONFIRM"
+      ],
+      "dataRequirements": "真实合格族人快照及视觉ID",
+      "prohibitions": "不重抽、不招募、不固定测试人物",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "RUN_ENTRY_CHOICE",
+        "PERSON_PROFILE"
+      ]
+    },
+    {
+      "screenId": "TARGET_PERSON_SELECTION",
+      "title": "指定族人",
+      "dataDomain": "PRE_RUN",
+      "actions": [
+        "CHOOSE_ELIGIBLE"
+      ],
+      "next": [
+        "TARGET_PERSON_PREVIEW"
+      ],
+      "dataRequirements": "有效卡授权内合格人物",
+      "prohibitions": "未经权益核验不得选择",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "RUN_ENTRY_CHOICE",
+        "TARGET_PERSON_PREVIEW",
+        "PERSON_PROFILE"
+      ]
+    },
+    {
+      "screenId": "TARGET_PERSON_PREVIEW",
+      "title": "指定族人预览",
+      "dataDomain": "PRE_RUN",
+      "actions": [
+        "VIEW_PERSON",
+        "CONTINUE"
+      ],
+      "next": [
+        "ENTRY_CONFIRM"
+      ],
+      "dataRequirements": "被选人物同一快照、卡授权",
+      "prohibitions": "与随机预览共享组件，不免除资格",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "TARGET_PERSON_SELECTION",
+        "PERSON_PROFILE"
+      ]
+    },
+    {
+      "screenId": "PERSON_PROFILE",
+      "title": "人物档案",
+      "dataDomain": "ENTRY_SCOPED",
+      "actions": [
+        "VIEW"
+      ],
+      "next": [
+        "CALLER"
+      ],
+      "dataRequirements": "对应入口数据域、概览能力经历关系",
+      "prohibitions": "不可凭空新增技能树和等级",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationMode": "CALLER_RETURN",
+      "allowedContexts": [
+        "CANONICAL_FAMILY",
+        "PRE_RUN",
+        "RUN"
+      ]
+    },
+    {
+      "screenId": "LOCATION_OVERVIEW_2D",
+      "title": "地点观察",
+      "dataDomain": "RUN",
+      "actions": [
+        "OBSERVE",
+        "INTERACT"
+      ],
+      "next": [
+        "SITUATION_2D",
+        "DIALOGUE_2D"
+      ],
+      "dataRequirements": "Run当前地点与NPC状态",
+      "prohibitions": "历史地点必须准入；不得以未经确认的场景冒充正式地点",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "SITUATION_2D"
+      ]
+    },
+    {
+      "screenId": "SITUATION_2D",
+      "title": "生活情境",
+      "dataDomain": "RUN",
+      "actions": [
+        "ACT",
+        "TALK",
+        "OBSERVE"
+      ],
+      "next": [
+        "ACTION_RESULT",
+        "DIALOGUE_2D"
+      ],
+      "dataRequirements": "Run状态、人物、地点、交互对象",
+      "prohibitions": "真实世界时间不等于Run时间",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "LOCATION_OVERVIEW_2D",
+        "RUN_JOURNAL",
+        "PERSON_PROFILE"
+      ]
+    },
+    {
+      "screenId": "DIALOGUE_2D",
+      "title": "人物对话",
+      "dataDomain": "RUN",
+      "actions": [
+        "DIALOGUE"
+      ],
+      "next": [
+        "SITUATION_2D",
+        "ACTION_RESULT"
+      ],
+      "dataRequirements": "与同源背景的NPC身份和对话",
+      "prohibitions": "不可换场景伪作同一背景",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "SITUATION_2D",
+        "PERSON_PROFILE"
+      ]
+    },
+    {
+      "screenId": "ACTION_RESULT",
+      "title": "行动反馈",
+      "dataDomain": "RUN",
+      "actions": [
+        "VIEW_RESULT"
+      ],
+      "next": [
+        "SITUATION_2D"
+      ],
+      "dataRequirements": "实际有据状态变化",
+      "prohibitions": "不可虚构奖励、数值",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "SITUATION_2D",
+        "RUN_JOURNAL"
+      ]
+    },
+    {
+      "screenId": "RUN_JOURNAL",
+      "title": "本局经历",
+      "dataDomain": "RUN",
+      "actions": [
+        "VIEW"
+      ],
+      "next": [
+        "SITUATION_2D"
+      ],
+      "dataRequirements": "仅Run事实日志",
+      "prohibitions": "不当真实宗族纪事",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": "",
+      "navigationTargets": [
+        "SITUATION_2D"
+      ]
+    },
+    {
+      "screenId": "RUN_END",
+      "title": "人生终章",
+      "dataDomain": "RUN",
+      "actions": [
+        "REVIEW",
+        "RETURN"
+      ],
+      "next": [
+        "FAMILY_HOME"
+      ],
+      "dataRequirements": "本局事实、局内关系、合法结算",
+      "prohibitions": "至多一次结算；模拟未来不改真实历史",
+      "status": "CURRENT_SPEC",
+      "visualApproval": "NOT_VERIFIED",
+      "notes": ""
+    }
+  ],
+  "globalRules": [
+    "动态数据绑定，不烘焙入场景图",
+    "竖屏基准375x812、设备安全区适配",
+    "跨屏共用同一HUD组件",
+    "地图地点需正式准入",
+    "独立入局方式页必须存在",
+    "GPT完整页面母版先经用户确认，再拆必要透明图层与公共组件；旧零件拼装不作母版",
+    "场景数据与表现解耦，同一地点复用合法SceneInstance与确认母版"
+  ],
+  "flowNodes": [
+    {
+      "nodeId": "ENTRY_CONFIRM",
+      "kind": "PROCESS_GATE",
+      "dataDomain": "PRE_RUN",
+      "requiredChecks": [
+        "WorldTime",
+        "FamilyRevision",
+        "personEligibility",
+        "entryEntitlement",
+        "approvedEntryCost",
+        "idempotencyKey"
+      ],
+      "onSuccess": "SITUATION_2D",
+      "onFailure": "returnToPersonPreviewWithReason",
+      "uiScreenRequired": false
+    }
+  ],
+  "screenCount": 24,
+  "flowNodeCount": 1,
+  "policy": "Every screen is a renderable view; processing gates are flowNodes, not automatically new screens. Names and states are runtime-bound, not baked into images.",
+  "navigationPolicy": "next is the main flow; navigationTargets is contextual navigation and is subject to authorized caller and permissions. No route entry may create a new Run or change world state. ENTRY_CONFIRM is a process gate only."
+}

@@ -1,0 +1,62 @@
+{
+  "datasetId": "EH_CORE_SEAT_LOCATION_REVIEW_001",
+  "status": "RESEARCH_CANDIDATES_NOT_MAP_ANCHORED",
+  "seasonStartYear": null,
+  "seasonEndYear": null,
+  "scope": "司隶—河南、豫州—颍川、冀州—魏郡首批城市/郡治关联候选；非全国完成、不产生可渲染坐标。",
+  "records": [
+    {
+      "candidateId": "SEAT_YINGCHUAN_YANGDI",
+      "administrativeHistoricalId": "EH_YUZHOU_P01",
+      "placeHistoricalId": "EH_YINGCHUAN_C01",
+      "historicalSeatName": "阳翟",
+      "relationType": "TRADITIONAL_COMMANDERY_SEAT_RESEARCH_CANDIDATE",
+      "modernAreaReference": "今河南禹州一带",
+      "modernAreaIsGeometry": false,
+      "evidenceLevel": "SECONDARY_LOCAL_HISTORY_PLUS_PRIMARY_PLACE_ATTESTATION",
+      "sourceIds": [
+        "XUCHANG_MUNICIPAL_HISTORY",
+        "HHS_JUNGUO_PRIMARY_YUZHOU"
+      ],
+      "reviewNotes": "现有地方史用于阳翟与今禹州及颍川郡治关系；尚需逐期治所考证和古城址考古复核。"
+    },
+    {
+      "candidateId": "PLACE_XU_HAN_CAPITAL",
+      "administrativeHistoricalId": "EH_YUZHOU_P01",
+      "placeHistoricalId": "EH_YINGCHUAN_C11",
+      "historicalSeatName": "许",
+      "relationType": "COURT_LOCATION_196_RESEARCH_CANDIDATE",
+      "modernAreaReference": "今许昌市建安区张潘一带",
+      "modernAreaIsGeometry": false,
+      "evidenceLevel": "SECONDARY_LOCAL_HISTORY_PLUS_PRIMARY_PLACE_ATTESTATION",
+      "sourceIds": [
+        "XUCHANG_MUNICIPAL_HISTORY",
+        "HHS_JUNGUO_PRIMARY_YUZHOU"
+      ],
+      "reviewNotes": "迁都许县不是颍川郡治迁至许县的充分证据；古城址中心点尚未核定。"
+    },
+    {
+      "candidateId": "PLACE_YE_WEI_COMMANDERY",
+      "administrativeHistoricalId": "EH_JIZHOU_J01",
+      "placeHistoricalId": null,
+      "historicalSeatName": "邺",
+      "relationType": "COUNTY_ATTESTATION_SEAT_NOT_YET_APPROVED",
+      "modernAreaReference": null,
+      "modernAreaIsGeometry": false,
+      "evidenceLevel": "PRIMARY_PLACE_ATTESTATION_ONLY",
+      "sourceIds": [
+        "HHS_JUNGUO_PRIMARY_JIZHOU"
+      ],
+      "reviewNotes": "先登记魏郡所载邺县，魏郡治所关系及现代位置需其他史地来源交叉核对；不要先配坐标。"
+    }
+  ],
+  "sharedDefaults": {
+    "coordinates": null,
+    "geometryRef": null,
+    "approvedSeatPoint": null,
+    "mapAdmission": "SOURCE_CARD_ONLY",
+    "commercialGeometryClearance": "PENDING",
+    "seasonValidity": "UNVERIFIED",
+    "reviewerApproval": "PENDING"
+  }
+}

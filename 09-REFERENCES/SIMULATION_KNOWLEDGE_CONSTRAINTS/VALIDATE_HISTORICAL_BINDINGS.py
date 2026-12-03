@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+import json,pathlib
+root=pathlib.Path(__file__).resolve().parents[2]
+base=pathlib.Path(__file__).resolve().parent
+x=json.loads((base/'HISTORICAL_CONTEXT_BINDINGS.json').read_text())['records']
+y=json.loads((root/'09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json').read_text())['entities']
+z=json.loads((root/'09-REFERENCES/HISTORICAL_MAP/NAME_EVENTS.json').read_text())['events']
+ids={s['sourceId'] for s in json.loads((root/'09-REFERENCES/HISTORICAL_MAP/SOURCES.json').read_text())['sources']}
+assert len(x)==len(y)+len(z)
+assert len(set(r['knowledgeId'] for r in x))==len(x)
+for r in x:
+ assert r['usage']=='RESEARCH_CONTEXT_ONLY'
+ assert r['reviewStatus']=='NOT_ADMITTED_FOR_SIMULATION_RUNTIME'
+ assert set(r['sourceIds'])<=ids,r['knowledgeId']
+ assert (root/r['originalRecordPath']).is_file()
+ assert 'TRIGGER_STORY' in r['blockedUses']
+for e in y:
+ r=next(q for q in x if q['knowledgeId']=='HK-ADMIN-'+e['historicalId'])
+ assert r['displayName']==e['displayName']
+ assert r['reportedCommanderyKingdomCount']==e.get('reportedCommanderyKingdomCount')
+ assert r['evidenceStatus']==e.get('evidenceStatus')
+for e in z:
+ r=next(q for q in x if q['knowledgeId']=='HK-CHRON-'+e['eventId'])
+ assert r['recordedYearCE']==e.get('yearCE')
+ assert r['recordedNameBefore']==e.get('fromName')
+ assert r['recordedNameAfter']==e.get('toName')
+print('HISTORICAL_BINDINGS_SOURCE_CONSISTENCY_PASS_NOT_RUNTIME_APPROVAL:',len(x))

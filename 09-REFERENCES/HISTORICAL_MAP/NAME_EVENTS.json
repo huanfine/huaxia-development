@@ -1,0 +1,94 @@
+{
+  "purpose": "chronology_protection",
+  "events": [
+    {
+      "eventId": "XU_RENAME_221",
+      "historicalEntityRef": "EH_YINGCHUAN_C11",
+      "yearCE": 221,
+      "fromName": "许县",
+      "toName": "许昌县",
+      "eventType": "RENAME",
+      "sourceIds": [
+        "XUCHANG_JIANAN_HISTORY",
+        "SGZ_WENDI_JI_PRIMARY"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_RECORDED_GEOGRAPHY_UNVERIFIED",
+      "administrativeEffect": "NAME_ONLY_NO_GEOMETRY_INFERRED",
+      "requiresFurtherReview": true,
+      "reviewNotes": "已核《三国志·文帝纪》黄初二年改名；不据此推断城址迁移，具体月日未获批准。"
+    },
+    {
+      "eventId": "YINGCHUAN_COUNTY_SUI_583",
+      "historicalEntityRef": null,
+      "yearCE": 583,
+      "fromName": "长社县",
+      "toName": "颍川县",
+      "eventType": "RENAME_OUTSIDE_CORE_HAN_WEI",
+      "sourceIds": [
+        "XUCHANG_JIANAN_HISTORY"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED_SECONDARY",
+      "administrativeEffect": "DO_NOT_USE_AS_EASTERN_HAN_COUNTY",
+      "requiresFurtherReview": true
+    },
+    {
+      "eventId": "JIANAN_18_NINE_PROVINCES_REORGANIZATION_RECORDED",
+      "yearCE": 213,
+      "eventType": "ADMINISTRATIVE_REORGANIZATION_RECORDED",
+      "fromSystem": "SILI_AND_TWELVE_INSPECTORATES",
+      "toSystem": "NINE_PROVINCES_RECORDED",
+      "sourceIds": [
+        "HHS_BAIGUAN_JIANAN18"
+      ],
+      "evidenceStatus": "TEXT_RECORDED_IMPLEMENTATION_UNVERIFIED",
+      "requiresFurtherReview": true,
+      "worldMapEffect": "NO_AUTOMATIC_MAP_MUTATION",
+      "reviewNotes": "史书有九州改革记载，但不可据此断言各州实际控制及地方建置同步发生变化；先做多源、各年与实际执行检验。"
+    },
+    {
+      "eventId": "HAN_COURT_MOVES_TO_XU_196",
+      "historicalEntityRef": "EH_YINGCHUAN_C11",
+      "yearCE": 196,
+      "eventType": "COURT_RELOCATION",
+      "sourceIds": [
+        "XUCHANG_MUNICIPAL_HISTORY"
+      ],
+      "evidenceStatus": "SOURCE_CHECKED_SECONDARY",
+      "requiresFurtherReview": true,
+      "administrativeEffect": "COURT_LOCATION_EVENT_NOT_COUNTY_RENAME",
+      "worldMapEffect": "NO_GEOMETRY_INFERRED",
+      "reviewNotes": "建安元年迁都许县；政治中心变化不等于县名改为许昌，具体迁都日月待正史交叉校勘。"
+    },
+    {
+      "eventId": "WEI_COMMANDERY_SPLIT_221",
+      "historicalEntityRef": "EH_JIZHOU_J01",
+      "yearCE": 221,
+      "eventType": "COMMANDERY_SPLIT_RECORDED",
+      "newCommanderyNames": [
+        "阳平郡",
+        "广平郡"
+      ],
+      "sourceIds": [
+        "SGZ_WENDI_JI_PRIMARY"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_RECORDED_GEOGRAPHY_UNVERIFIED",
+      "requiresFurtherReview": true,
+      "worldMapEffect": "NO_AUTOMATIC_BOUNDARY_GENERATION",
+      "reviewNotes": "《三国志·文帝纪》载魏郡东部为阳平郡、西部为广平郡；两郡具体县辖、边界与各期上级关系须另考证。"
+    },
+    {
+      "eventId": "FANCHANG_ESTABLISHED_220",
+      "historicalEntityRef": null,
+      "yearCE": 220,
+      "eventType": "COUNTY_ESTABLISHMENT_RECORDED",
+      "newCountyName": "繁昌县",
+      "sourceIds": [
+        "SGZ_WENDI_JI_PRIMARY"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_RECORDED_GEOGRAPHY_UNVERIFIED",
+      "requiresFurtherReview": true,
+      "worldMapEffect": "NO_GEOMETRY_INFERRED",
+      "reviewNotes": "文帝纪黄初元年以颍阴之繁阳亭为繁昌县；不可与颍川县或许昌县混淆。"
+    }
+  ]
+}

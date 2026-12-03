@@ -1,0 +1,280 @@
+{
+  "status": "QA_PROPOSAL_NOT_EXECUTED",
+  "scenarios": [
+    {
+      "id": "same_seed_replay",
+      "inputVariation": "同冻结快照、种子、规则/历史版本及合法命令序列",
+      "expectedInvariant": "事实日志哈希与终局状态一致"
+    },
+    {
+      "id": "different_person_same_region",
+      "inputVariation": "同地域时代，改变可验证的人物义务、关系、可知信息",
+      "expectedInvariant": "合法行动集合/关系演化或后果出现因果差异，不只文本不同"
+    },
+    {
+      "id": "same_person_two_runs",
+      "inputVariation": "同族人另开独立 Run，变更种子或合法选择",
+      "expectedInvariant": "Run 各自不继承另一 Run 的婚育/职位/财富，允许演化差异"
+    },
+    {
+      "id": "npc_refusal",
+      "inputVariation": "NPC 的目标与玩家意图冲突",
+      "expectedInvariant": "NPC 可拒绝或提出不同条件，不得强制迎合玩家"
+    },
+    {
+      "id": "limited_information",
+      "inputVariation": "人物未收到某条消息",
+      "expectedInvariant": "UI 与决策无法利用未知事实，消息传播后才能更新 belief"
+    },
+    {
+      "id": "autonomous_progress",
+      "inputVariation": "一段没有关键节点的生活过程",
+      "expectedInvariant": "RunClock 与 NPC 自主推进而不频繁弹窗"
+    },
+    {
+      "id": "prepared_vs_unprepared",
+      "inputVariation": "相同起点、合法资源准备命令不同",
+      "expectedInvariant": "后续行动可行性/条件/风险可出现可追溯差异，无保成功"
+    },
+    {
+      "id": "hard_constraint",
+      "inputVariation": "身份不符、不可达地点或资源不足",
+      "expectedInvariant": "动作在硬约束阶段拒绝，不能靠 LLM 或概率绕过"
+    },
+    {
+      "id": "canonical_isolation",
+      "inputVariation": "局内发生死亡/成婚/迁居",
+      "expectedInvariant": "真实宗族和世界时钟完全不变"
+    },
+    {
+      "id": "settlement_block",
+      "inputVariation": "收益白名单未批准",
+      "expectedInvariant": "结果标记待决/阻塞，不得写入 FamilyState"
+    },
+    {
+      "id": "resume_integrity",
+      "inputVariation": "暂停并恢复包含多 NPC 的 Run",
+      "expectedInvariant": "随机流、NPC 信念、承诺和事件链恢复连续"
+    },
+    {
+      "id": "history_fixed",
+      "inputVariation": "运行遇到权威历史事实",
+      "expectedInvariant": "随机数和角色行为不得改写该事实"
+    },
+    {
+      "id": "test_preparation_deadline",
+      "inputVariation": "准备时间超过机会期限",
+      "expectedInvariant": "机会失效且原因可追溯；准备不保证成功"
+    },
+    {
+      "id": "test_resource_contention",
+      "inputVariation": "同一时点两个角色争用有限资源",
+      "expectedInvariant": "稳定顺序或明确冲突规则；资源不重复分配"
+    },
+    {
+      "id": "test_no_valid_future",
+      "inputVariation": "无合法行动、无未来节点且无终章证据",
+      "expectedInvariant": "报告规则缺口，不伪造终章"
+    },
+    {
+      "id": "test_intervention_pause",
+      "inputVariation": "关键抉择层停留及重复命令",
+      "expectedInvariant": "RunClock 不因阅读耗时推进；重复命令不重复写入"
+    },
+    {
+      "id": "test_family_projection",
+      "inputVariation": "在测试 Run 中改变财富、婚育和身份",
+      "expectedInvariant": "真实宗族事实投影不变；未批准收益不到账"
+    },
+    {
+      "id": "goal_replan",
+      "inputVariation": "已知机会失效或履约期限改变",
+      "expectedInvariant": "目标重新评估，不能沿失效计划行动"
+    },
+    {
+      "id": "personality_hard_gate",
+      "inputVariation": "改变风险偏好但行动身份或资源不合法",
+      "expectedInvariant": "硬条件始终拒绝，性格不绕过"
+    },
+    {
+      "id": "directional_relationship",
+      "inputVariation": "A获知B履约，C尚未获知",
+      "expectedInvariant": "A记忆更新，C与B的主观判断不自动变化"
+    },
+    {
+      "id": "rumor_provenance",
+      "inputVariation": "同一未核实消息经多人重复转述",
+      "expectedInvariant": "保留来源，不升级为独立证据或客观事实"
+    },
+    {
+      "id": "commitment_capacity",
+      "inputVariation": "两个NPC同一时点申请同一有限资源",
+      "expectedInvariant": "统一裁决，不超额承诺"
+    },
+    {
+      "id": "family_chunk_equivalence",
+      "inputVariation": "同一测试家族一次补算与分段补算",
+      "expectedInvariant": "业务事实及成员投影等价，不要求批次版本相同"
+    },
+    {
+      "id": "family_replay_idempotence",
+      "inputVariation": "补算中断、恢复并重复提交同一区间",
+      "expectedInvariant": "成员与纪事不重复，确认时间不越过未提交区间"
+    },
+    {
+      "id": "family_run_snapshot_isolation",
+      "inputVariation": "真实家族成员变化时已有Run继续",
+      "expectedInvariant": "冻结快照及Run事实不被重置"
+    },
+    {
+      "id": "family_missing_history",
+      "inputVariation": "可信目标时间存在但缺少必要人口规则",
+      "expectedInvariant": "不伪造婚育死亡，明确待决区间"
+    },
+    {
+      "id": "clock_domain_isolation",
+      "inputVariation": "Run 快进越过当前 WorldTime",
+      "expectedInvariant": "WorldTime 和真实宗族不因 Run 推进变化"
+    },
+    {
+      "id": "stale_anchor",
+      "inputVariation": "重复或较旧锚点及设备改时",
+      "expectedInvariant": "不回退或重复生成家族事实"
+    },
+    {
+      "id": "clock_boundary_cursor",
+      "inputVariation": "事件恰在分段补算边界",
+      "expectedInvariant": "事件只被处理一次且不遗漏"
+    },
+    {
+      "id": "season_active_run",
+      "inputVariation": "赛季截止时 Run 活跃或暂停",
+      "expectedInvariant": "保留生命周期，不强制终章"
+    },
+    {
+      "id": "season_grant_block",
+      "inputVariation": "跨季终章且归属策略未批准",
+      "expectedInvariant": "BLOCKED_DECISION，保留证据，不写家族或榜单"
+    },
+    {
+      "id": "frozen_version_missing",
+      "inputVariation": "旧 Run 所需历史版本缺失",
+      "expectedInvariant": "保留存档，不静默升级或伪造事实"
+    },
+    {
+      "id": "history_coverage_gap",
+      "inputVariation": "Run 越过已批准历史覆盖边界",
+      "expectedInvariant": "停于合法边界，不生成假终章"
+    },
+    {
+      "id": "historical_admission_gate",
+      "inputVariation": "研究条目缺少批准或时间地域不匹配",
+      "expectedInvariant": "不激活具体历史规则、不授予权限"
+    },
+    {
+      "id": "historical_knowledge_lag",
+      "inputVariation": "客观历史变化但 NPC 尚未获知",
+      "expectedInvariant": "客观事实与人物认知分离"
+    },
+    {
+      "id": "growth_first_grant",
+      "inputVariation": "虚构夹具 R=10 M=2，首次合法成果 A",
+      "expectedInvariant": "候选 R=13 M=3；仅测试替身"
+    },
+    {
+      "id": "growth_retry",
+      "inputVariation": "同 Run 更换幂等键重复请求",
+      "expectedInvariant": "返回原结果，不再次发放"
+    },
+    {
+      "id": "growth_repeat_qualification",
+      "inputVariation": "不同 Run 同成果资格并发",
+      "expectedInvariant": "仅一笔取得首次增量，均保留回顾"
+    },
+    {
+      "id": "growth_distinct_qualification",
+      "inputVariation": "已有成果 A 后产生批准的不同成果 B",
+      "expectedInvariant": "按测试策略独立增量，不继承局内未来"
+    },
+    {
+      "id": "growth_support_atomic",
+      "inputVariation": "支持消耗后入局事务失败",
+      "expectedInvariant": "无孤立扣减或冻结快照"
+    },
+    {
+      "id": "growth_no_balance_rank",
+      "inputVariation": "正常支持消耗资源 2",
+      "expectedInvariant": "候选累计成绩不因余额消耗降低"
+    },
+    {
+      "id": "growth_unapproved_penalty",
+      "inputVariation": "不利历史处境或网络断开",
+      "expectedInvariant": "无未批准跨域扣减"
+    },
+    {
+      "id": "growth_rank_rebuild",
+      "inputVariation": "重复处理已提交结算投影",
+      "expectedInvariant": "不重复累计，不接受客户端分数"
+    },
+    {
+      "id": "growth_rank_sealed",
+      "inputVariation": "跨季归属未批准且旧榜封存",
+      "expectedInvariant": "保留证据，不覆盖旧榜或虚构名次"
+    },
+    {
+      "id": "narrative_no_hidden_facts",
+      "inputVariation": "NPC存在未获知秘密",
+      "expectedInvariant": "叙事与选项不泄露未知事实"
+    },
+    {
+      "id": "narrative_readonly",
+      "inputVariation": "同一事实不同文本模板",
+      "expectedInvariant": "业务事实及结算哈希一致"
+    },
+    {
+      "id": "decision_single_legal_action",
+      "inputVariation": "仅一项合法行动",
+      "expectedInvariant": "不制造虚假关键抉择"
+    },
+    {
+      "id": "decision_preview_no_commit",
+      "inputVariation": "滑牌预览或取消",
+      "expectedInvariant": "不提交行动或推进时间"
+    },
+    {
+      "id": "decision_stale_or_duplicate",
+      "inputVariation": "恢复后旧决策/重复确认",
+      "expectedInvariant": "拒绝过期或幂等，不重复后果"
+    },
+    {
+      "id": "journal_dedup",
+      "inputVariation": "同一事实多次投影",
+      "expectedInvariant": "纪事只计一次，普通事件合并"
+    },
+    {
+      "id": "ui_scene_identity_continuity",
+      "inputVariation": "同一有效Run从生活情境进入对话再返回，期间无合法地点变更",
+      "expectedInvariant": "对话引用同一SceneInstance、NPC身份和独立图层；返回恢复实际状态，不替换静态整图。"
+    },
+    {
+      "id": "ui_result_delivery_interrupted",
+      "inputVariation": "合法决策已提交，但行动反馈呈现前中断；恢复后请求同一结果",
+      "expectedInvariant": "按原actionId/runEventId恢复已提交事实，结果和纪事只投影一次；不重复消费、推进或授予收益。"
+    },
+    {
+      "id": "ui_observation_vs_preparation",
+      "inputVariation": "同一处境分别执行仅查看、滑牌预览、合法准备命令",
+      "expectedInvariant": "查看与预览不提交关键抉择；合法准备才按实际规则消耗时间和资源并重新评估期限与NPC状态。"
+    },
+    {
+      "id": "ui_journal_scope_and_causality",
+      "inputVariation": "存在两个独立Run及真实宗族纪事，切换当前Run并查看经历",
+      "expectedInvariant": "仅投影当前runId下角色可知事实，保留事实ID及局内时间；不混入其他Run、未知事实或真实宗族纪事。"
+    },
+    {
+      "id": "ui_end_feedback_vs_credit",
+      "inputVariation": "同一合法终章分别处于待确认、拒绝、已确认结算；重复打开终章并返回宗族",
+      "expectedInvariant": "事实回顾与结算状态分离；未确认不显示到账，已确认按权威结果展示一次；返回宗族不覆盖真实族人状态或WorldClock。"
+    }
+  ]
+}

@@ -1,0 +1,867 @@
+{
+  "purpose": "REVIEW_ONLY_NOT_DISPATCHABLE",
+  "authority": "TASK_QUEUE.json remains sole official task list",
+  "approvalRequired": true,
+  "proposals": [
+    {
+      "proposalKey": "FOUNDING-QA-PLAN-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "FOUNDING",
+      "ownerRole": "qa-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "DESIGN_REVIEW",
+      "dependsOnProposalKeys": [],
+      "requiresAcceptedTasks": [
+        "FOUNDING-UX-001",
+        "FOUNDING-DATA-001"
+      ],
+      "references": [
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
+        "01-GAME-DESIGN/CORE_GAME.md",
+        "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
+        "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
+        "00-START-HERE/DECISIONS_PENDING.md",
+        "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+        "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
+        "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
+        "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md"
+      ],
+      "objective": "首次建族异常路径、隐私、事务幂等测试矩阵",
+      "deliverables": [
+        "首次建族异常路径、隐私、事务幂等测试矩阵"
+      ],
+      "requiredEvidence": [
+        "测试矩阵",
+        "审查记录"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "proposalKey": "FAMILY-QA-PLAN-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "FAMILY",
+      "ownerRole": "qa-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "DESIGN_REVIEW",
+      "dependsOnProposalKeys": [],
+      "requiresAcceptedTasks": [
+        "FAMILY-STATE-001",
+        "FAMILY-UX-001",
+        "HISTORY-001"
+      ],
+      "references": [
+        "02-GAME-WORLD/WORLD_AND_FAMILY.md",
+        "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+        "06-DATA-CONTRACTS/DOMAIN_AND_EVENT_RULES.md",
+        "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/SCREENS/FAMILY_HOME.md",
+        "04-UI-UX/SCREENS/GENEALOGY.md",
+        "04-UI-UX/SCREENS/BRANCHES.md",
+        "04-UI-UX/SCREENS/RESIDENCES.md",
+        "04-UI-UX/SCREENS/CHRONICLE.md",
+        "04-UI-UX/SCREENS/WORLD_MAP.md",
+        "04-UI-UX/SCREENS/PERSON_PROFILE.md",
+        "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
+        "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
+        "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
+        "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
+        "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md"
+      ],
+      "objective": "世界时钟、世系、地图/共享场景测试矩阵",
+      "deliverables": [
+        "世界时钟、世系、地图/共享场景测试矩阵"
+      ],
+      "requiredEvidence": [
+        "测试矩阵",
+        "史料门禁风险登记"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "proposalKey": "RUN-QA-PLAN-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "RUN",
+      "ownerRole": "qa-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "DESIGN_REVIEW",
+      "dependsOnProposalKeys": [],
+      "requiresAcceptedTasks": [
+        "RUN-RULES-001",
+        "RUN-UX-001",
+        "RUN-SETTLEMENT-001"
+      ],
+      "references": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
+        "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
+        "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
+        "06-DATA-CONTRACTS/DOMAIN_AND_EVENT_RULES.md",
+        "00-START-HERE/DECISIONS_PENDING.md",
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/SCREENS/LOCATION_OVERVIEW_2D.md",
+        "04-UI-UX/SCREENS/SITUATION_2D.md",
+        "04-UI-UX/SCREENS/DIALOGUE_2D.md",
+        "04-UI-UX/SCREENS/ACTION_RESULT.md",
+        "04-UI-UX/SCREENS/RUN_JOURNAL.md",
+        "04-UI-UX/SCREENS/RUN_END.md",
+        "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
+        "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
+        "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md"
+      ],
+      "objective": "Run 回放、结算、状态隔离测试矩阵",
+      "deliverables": [
+        "Run 回放、结算、状态隔离测试矩阵"
+      ],
+      "requiredEvidence": [
+        "测试矩阵",
+        "风险与可复现步骤"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "proposalKey": "FOUNDING-BACKEND-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "FOUNDING",
+      "ownerRole": "backend-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "PRODUCTION_READY",
+      "dependsOnProposalKeys": [
+        "FOUNDING-QA-PLAN-P"
+      ],
+      "requiresAcceptedTasks": [
+        "FOUNDING-DATA-001"
+      ],
+      "references": [
+        "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+        "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
+        "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
+        "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
+        "00-START-HERE/DECISIONS_PENDING.md",
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
+        "01-GAME-DESIGN/CORE_GAME.md",
+        "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
+        "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md"
+      ],
+      "objective": "本地建族事务的共享契约与必要公共授权接口；不默认服务端建族或全量存储",
+      "deliverables": [
+        "本地建族事务的共享契约与必要公共授权接口；不默认服务端建族或全量存储"
+      ],
+      "requiredEvidence": [
+        "接口基线",
+        "后端测试",
+        "错误恢复证据"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "proposalKey": "FOUNDING-CLIENT-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "FOUNDING",
+      "ownerRole": "client-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "PRODUCTION_READY",
+      "dependsOnProposalKeys": [
+        "FOUNDING-QA-PLAN-P"
+      ],
+      "requiresAcceptedTasks": [
+        "FOUNDING-UX-001"
+      ],
+      "references": [
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
+        "01-GAME-DESIGN/CORE_GAME.md",
+        "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
+        "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
+        "00-START-HERE/DECISIONS_PENDING.md",
+        "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+        "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
+        "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
+        "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md"
+      ],
+      "objective": "七页建族交互、本地建族事务与存档、必要公共授权接口联调",
+      "deliverables": [
+        "七页建族交互、本地建族事务与存档、必要公共授权接口联调"
+      ],
+      "requiredEvidence": [
+        "页面/路由实测",
+        "接口联调记录",
+        "客户端构建"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "requiresAcceptedInterfaceBaselineFromProposalKeys": [
+        "FOUNDING-BACKEND-P"
+      ],
+      "requiresRuntimeArtifactsFromProposalKeys": [
+        "FOUNDING-BACKEND-P"
+      ],
+      "dispatchRule": "后端候选的获签收接口基线仅解除客户端研发启动条件；后端运行成果和双方联调证据是最终运行验收条件。不得以接口草案或未获准接口代替签收。",
+      "completionGate": "RUNTIME_ACCEPTED_AFTER_INTEGRATION"
+    },
+    {
+      "proposalKey": "FAMILY-BACKEND-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "FAMILY",
+      "ownerRole": "backend-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "PRODUCTION_READY",
+      "dependsOnProposalKeys": [
+        "FAMILY-QA-PLAN-P"
+      ],
+      "requiresAcceptedTasks": [
+        "FAMILY-STATE-001"
+      ],
+      "references": [
+        "02-GAME-WORLD/WORLD_AND_FAMILY.md",
+        "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+        "06-DATA-CONTRACTS/DOMAIN_AND_EVENT_RULES.md",
+        "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/SCREENS/FAMILY_HOME.md",
+        "04-UI-UX/SCREENS/GENEALOGY.md",
+        "04-UI-UX/SCREENS/BRANCHES.md",
+        "04-UI-UX/SCREENS/RESIDENCES.md",
+        "04-UI-UX/SCREENS/CHRONICLE.md",
+        "04-UI-UX/SCREENS/WORLD_MAP.md",
+        "04-UI-UX/SCREENS/PERSON_PROFILE.md",
+        "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
+        "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
+        "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
+        "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
+        "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md"
+      ],
+      "objective": "可信世界时间公共接口与端侧宗族补算共享契约；不常驻模拟或上传全量族谱",
+      "deliverables": [
+        "可信世界时间公共接口与端侧宗族补算共享契约；不常驻模拟或上传全量族谱"
+      ],
+      "requiredEvidence": [
+        "接口基线",
+        "状态一致性",
+        "恢复测试"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "proposalKey": "FAMILY-CLIENT-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "FAMILY",
+      "ownerRole": "client-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "PRODUCTION_READY",
+      "dependsOnProposalKeys": [
+        "FAMILY-QA-PLAN-P"
+      ],
+      "requiresAcceptedTasks": [
+        "FAMILY-UX-001"
+      ],
+      "references": [
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/SCREENS/FAMILY_HOME.md",
+        "04-UI-UX/SCREENS/GENEALOGY.md",
+        "04-UI-UX/SCREENS/BRANCHES.md",
+        "04-UI-UX/SCREENS/RESIDENCES.md",
+        "04-UI-UX/SCREENS/CHRONICLE.md",
+        "04-UI-UX/SCREENS/WORLD_MAP.md",
+        "04-UI-UX/SCREENS/PERSON_PROFILE.md",
+        "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
+        "02-GAME-WORLD/WORLD_AND_FAMILY.md",
+        "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+        "06-DATA-CONTRACTS/DOMAIN_AND_EVENT_RULES.md",
+        "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
+        "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
+        "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
+        "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
+        "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md"
+      ],
+      "objective": "宗族首页、族谱、地图、共享场景及端侧宗族补算与存档",
+      "deliverables": [
+        "宗族首页、族谱、地图、共享场景及端侧宗族补算与存档"
+      ],
+      "requiredEvidence": [
+        "页面交互",
+        "场景复用",
+        "接口联调构建"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "requiresAcceptedInterfaceBaselineFromProposalKeys": [
+        "FAMILY-BACKEND-P"
+      ],
+      "requiresRuntimeArtifactsFromProposalKeys": [
+        "FAMILY-BACKEND-P"
+      ],
+      "dispatchRule": "后端候选的获签收接口基线仅解除客户端研发启动条件；后端运行成果和双方联调证据是最终运行验收条件。不得以接口草案或未获准接口代替签收。",
+      "completionGate": "RUNTIME_ACCEPTED_AFTER_INTEGRATION"
+    },
+    {
+      "proposalKey": "ENTRY-BACKEND-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "ENTRY",
+      "ownerRole": "backend-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "PRODUCTION_READY",
+      "dependsOnProposalKeys": [],
+      "requiresAcceptedTasks": [
+        "DATA-001",
+        "QA-PLAN-001"
+      ],
+      "references": [
+        "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+        "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
+        "06-DATA-CONTRACTS/ENTRY_VERTICAL_SLICE.json",
+        "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
+        "00-START-HERE/DECISIONS_PENDING.md",
+        "08-QA/ACCEPTANCE.md",
+        "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
+        "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
+        "10-AGENT-OPERATIONS/DELIVERY_PROTOCOL.md",
+        "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md"
+      ],
+      "objective": "本地 ENTRY_CONFIRM 共享事务契约及必要公共权益核验接口",
+      "deliverables": [
+        "本地 ENTRY_CONFIRM 共享事务契约及必要公共权益核验接口"
+      ],
+      "requiredEvidence": [
+        "接口基线",
+        "鉴权/幂等测试",
+        "异常证据"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "proposalKey": "ENTRY-CLIENT-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "ENTRY",
+      "ownerRole": "client-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "PRODUCTION_READY",
+      "dependsOnProposalKeys": [],
+      "requiresAcceptedTasks": [
+        "UX-001",
+        "QA-PLAN-001",
+        "VISUAL-BASELINE-001",
+        "CLIENT-001"
+      ],
+      "references": [
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/SCREENS/TARGET_PERSON_SELECTION.md",
+        "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
+        "04-UI-UX/SCREENS/RANDOM_PERSON_PREVIEW.md",
+        "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
+        "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
+        "04-UI-UX/SCREENS/RUN_ENTRY_CHOICE.md",
+        "08-QA/ACCEPTANCE.md",
+        "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
+        "10-AGENT-OPERATIONS/DELIVERY_PROTOCOL.md",
+        "05-ART-ASSETS/VISUAL_SYSTEM.md",
+        "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
+        "05-ART-ASSETS/ASSET_CATALOG.json",
+        "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",
+        "07-ENGINEERING/TECHNICAL_ARCHITECTURE.md",
+        "07-ENGINEERING/VALIDATION_AND_MILESTONES.md",
+        "07-ENGINEERING/VERTICAL_SLICE_EXECUTION.md",
+        "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+        "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
+        "06-DATA-CONTRACTS/ENTRY_VERTICAL_SLICE.json",
+        "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
+        "00-START-HERE/DECISIONS_PENDING.md",
+        "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md"
+      ],
+      "objective": "入局选择、预览、本地 ENTRY_CONFIRM 权威事务及异常恢复",
+      "deliverables": [
+        "入局选择、预览、本地 ENTRY_CONFIRM 权威事务及异常恢复"
+      ],
+      "requiredEvidence": [
+        "交互构建",
+        "授权错误处理",
+        "联调报告"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "requiresAcceptedInterfaceBaselineFromProposalKeys": [
+        "ENTRY-BACKEND-P"
+      ],
+      "requiresRuntimeArtifactsFromProposalKeys": [
+        "ENTRY-BACKEND-P"
+      ],
+      "dispatchRule": "后端候选的获签收接口基线仅解除客户端研发启动条件；后端运行成果和双方联调证据是最终运行验收条件。不得以接口草案或未获准接口代替签收。",
+      "completionGate": "RUNTIME_ACCEPTED_AFTER_INTEGRATION"
+    },
+    {
+      "proposalKey": "RUN-BACKEND-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "RUN",
+      "ownerRole": "backend-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "PRODUCTION_READY",
+      "dependsOnProposalKeys": [
+        "RUN-QA-PLAN-P"
+      ],
+      "requiresAcceptedTasks": [
+        "RUN-RULES-001",
+        "RUN-SETTLEMENT-001",
+        "FAMILY-STATE-001"
+      ],
+      "references": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
+        "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
+        "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
+        "06-DATA-CONTRACTS/DOMAIN_AND_EVENT_RULES.md",
+        "00-START-HERE/DECISIONS_PENDING.md",
+        "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
+        "02-GAME-WORLD/WORLD_AND_FAMILY.md",
+        "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/SCREENS/LOCATION_OVERVIEW_2D.md",
+        "04-UI-UX/SCREENS/SITUATION_2D.md",
+        "04-UI-UX/SCREENS/DIALOGUE_2D.md",
+        "04-UI-UX/SCREENS/ACTION_RESULT.md",
+        "04-UI-UX/SCREENS/RUN_JOURNAL.md",
+        "04-UI-UX/SCREENS/RUN_END.md",
+        "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
+        "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md"
+      ],
+      "objective": "本地 Run 与结算共享规则契约、获批公共回放核验接口；不常驻服务端模拟",
+      "deliverables": [
+        "本地 Run 与结算共享规则契约、获批公共回放核验接口；不常驻服务端模拟"
+      ],
+      "requiredEvidence": [
+        "接口基线",
+        "回放/结算测试",
+        "状态隔离证据"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "proposalKey": "RUN-CLIENT-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "RUN",
+      "ownerRole": "client-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "PRODUCTION_READY",
+      "dependsOnProposalKeys": [
+        "RUN-QA-PLAN-P"
+      ],
+      "requiresAcceptedTasks": [
+        "RUN-UX-001"
+      ],
+      "references": [
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/SCREENS/LOCATION_OVERVIEW_2D.md",
+        "04-UI-UX/SCREENS/SITUATION_2D.md",
+        "04-UI-UX/SCREENS/DIALOGUE_2D.md",
+        "04-UI-UX/SCREENS/ACTION_RESULT.md",
+        "04-UI-UX/SCREENS/RUN_JOURNAL.md",
+        "04-UI-UX/SCREENS/RUN_END.md",
+        "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
+        "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
+        "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
+        "06-DATA-CONTRACTS/DOMAIN_AND_EVENT_RULES.md",
+        "00-START-HERE/DECISIONS_PENDING.md",
+        "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
+        "02-GAME-WORLD/WORLD_AND_FAMILY.md",
+        "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+        "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md"
+      ],
+      "objective": "端侧 Run 模拟、交谈抉择、终章与本地结算及存档",
+      "deliverables": [
+        "端侧 Run 模拟、交谈抉择、终章与本地结算及存档"
+      ],
+      "requiredEvidence": [
+        "运行构建",
+        "交互/返回",
+        "事件联调记录"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "requiresAcceptedInterfaceBaselineFromProposalKeys": [
+        "RUN-BACKEND-P"
+      ],
+      "requiresRuntimeArtifactsFromProposalKeys": [
+        "RUN-BACKEND-P"
+      ],
+      "dispatchRule": "后端候选的获签收接口基线仅解除客户端研发启动条件；后端运行成果和双方联调证据是最终运行验收条件。不得以接口草案或未获准接口代替签收。",
+      "completionGate": "RUNTIME_ACCEPTED_AFTER_INTEGRATION"
+    },
+    {
+      "proposalKey": "SHARED-ASSETS-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "SHARED",
+      "ownerRole": "art-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "PRODUCTION_READY",
+      "dependsOnProposalKeys": [],
+      "requiresAcceptedTasks": [
+        "ART-001",
+        "VISUAL-BASELINE-001"
+      ],
+      "references": [
+        "05-ART-ASSETS/VISUAL_SYSTEM.md",
+        "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
+        "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
+        "05-ART-ASSETS/ASSET_CATALOG.json",
+        "10-AGENT-OPERATIONS/ART_COMMISSION_AND_ACCEPTANCE.md",
+        "04-UI-UX/SCREENS/TARGET_PERSON_SELECTION.md",
+        "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
+        "04-UI-UX/SCREENS/RANDOM_PERSON_PREVIEW.md",
+        "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
+        "08-QA/ACCEPTANCE.md",
+        "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",
+        "09-REFERENCES/HISTORICAL_CONTENT_GATE.md"
+      ],
+      "objective": "统一 UI 母版、场景分层、人物身份资产",
+      "deliverables": [
+        "统一 UI 母版、场景分层、人物身份资产"
+      ],
+      "requiredEvidence": [
+        "可编辑资源",
+        "复用与视觉审查记录"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "proposalKey": "HISTORICAL-RELEASE-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "SHARED",
+      "ownerRole": "research-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "DESIGN_REVIEW",
+      "dependsOnProposalKeys": [],
+      "requiresAcceptedTasks": [
+        "HISTORY-001"
+      ],
+      "references": [
+        "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
+        "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
+        "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
+        "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md"
+      ],
+      "objective": "史料与地点准入白名单及证据链",
+      "deliverables": [
+        "史料与地点准入白名单及证据链"
+      ],
+      "requiredEvidence": [
+        "来源",
+        "许可",
+        "版本化准入列表"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "proposalKey": "INTEGRATION-EXEC-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "INTEGRATION",
+      "ownerRole": "client-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "PRODUCTION_READY",
+      "dependsOnProposalKeys": [
+        "FOUNDING-BACKEND-P",
+        "FOUNDING-CLIENT-P",
+        "FAMILY-BACKEND-P",
+        "FAMILY-CLIENT-P",
+        "ENTRY-BACKEND-P",
+        "ENTRY-CLIENT-P",
+        "RUN-BACKEND-P",
+        "RUN-CLIENT-P",
+        "SHARED-ASSETS-P",
+        "HISTORICAL-RELEASE-P"
+      ],
+      "requiresAcceptedTasks": [],
+      "references": [
+        "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+        "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
+        "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
+        "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
+        "00-START-HERE/DECISIONS_PENDING.md",
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
+        "01-GAME-DESIGN/CORE_GAME.md",
+        "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
+        "02-GAME-WORLD/WORLD_AND_FAMILY.md",
+        "06-DATA-CONTRACTS/DOMAIN_AND_EVENT_RULES.md",
+        "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
+        "04-UI-UX/SCREENS/FAMILY_HOME.md",
+        "04-UI-UX/SCREENS/GENEALOGY.md",
+        "04-UI-UX/SCREENS/BRANCHES.md",
+        "04-UI-UX/SCREENS/RESIDENCES.md",
+        "04-UI-UX/SCREENS/CHRONICLE.md",
+        "04-UI-UX/SCREENS/WORLD_MAP.md",
+        "04-UI-UX/SCREENS/PERSON_PROFILE.md",
+        "06-DATA-CONTRACTS/ENTRY_VERTICAL_SLICE.json",
+        "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
+        "08-QA/ACCEPTANCE.md",
+        "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
+        "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
+        "10-AGENT-OPERATIONS/DELIVERY_PROTOCOL.md",
+        "04-UI-UX/SCREENS/TARGET_PERSON_SELECTION.md",
+        "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
+        "04-UI-UX/SCREENS/RANDOM_PERSON_PREVIEW.md",
+        "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
+        "04-UI-UX/SCREENS/RUN_ENTRY_CHOICE.md",
+        "05-ART-ASSETS/VISUAL_SYSTEM.md",
+        "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
+        "05-ART-ASSETS/ASSET_CATALOG.json",
+        "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",
+        "07-ENGINEERING/TECHNICAL_ARCHITECTURE.md",
+        "07-ENGINEERING/VALIDATION_AND_MILESTONES.md",
+        "07-ENGINEERING/VERTICAL_SLICE_EXECUTION.md",
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
+        "04-UI-UX/SCREENS/LOCATION_OVERVIEW_2D.md",
+        "04-UI-UX/SCREENS/SITUATION_2D.md",
+        "04-UI-UX/SCREENS/DIALOGUE_2D.md",
+        "04-UI-UX/SCREENS/ACTION_RESULT.md",
+        "04-UI-UX/SCREENS/RUN_JOURNAL.md",
+        "04-UI-UX/SCREENS/RUN_END.md",
+        "10-AGENT-OPERATIONS/ART_COMMISSION_AND_ACCEPTANCE.md",
+        "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md"
+      ],
+      "objective": "四域跨界面、权限、状态、断线与资源联调",
+      "deliverables": [
+        "四域跨界面、权限、状态、断线与资源联调"
+      ],
+      "requiredEvidence": [
+        "可测集成构建",
+        "追踪日志",
+        "缺陷归属"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "proposalKey": "PLATFORM-QA-P",
+      "authority": "PROPOSAL_ONLY_NOT_A_TASK_ID",
+      "domain": "RELEASE",
+      "ownerRole": "qa-agent",
+      "reviewerRole": "independent-reviewer-to-assign",
+      "phase": "PRODUCTION_READY",
+      "dependsOnProposalKeys": [
+        "INTEGRATION-EXEC-P"
+      ],
+      "requiresAcceptedTasks": [],
+      "references": [
+        "08-QA/ACCEPTANCE.md",
+        "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md"
+      ],
+      "objective": "微信和抖音的设备、性能、包体、弱网回归",
+      "deliverables": [
+        "微信和抖音的设备、性能、包体、弱网回归"
+      ],
+      "requiredEvidence": [
+        "双端设备矩阵",
+        "构建日志",
+        "独立 QA 结果"
+      ],
+      "acceptance": [
+        "交付物逐项可定位并可复核",
+        "所有适用上游签收、批准及环境证据真实有效",
+        "未批准的世界时钟、入局资格、史料、视觉、结算数值不得自行补充"
+      ],
+      "blockers": [
+        "DEPENDENCY_NOT_ACCEPTED",
+        "PRODUCT_DECISION_PENDING",
+        "VISUAL_NOT_APPROVED",
+        "HISTORY_OR_LICENSE_PENDING",
+        "EVIDENCE_MISSING",
+        "ENVIRONMENT_NOT_READY"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "completionGate": "RUNTIME_ACCEPTED",
+      "startRequiresBuildFromProposalKeys": [
+        "INTEGRATION-EXEC-P"
+      ],
+      "dispatchRule": "具备正式可测集成构建并满足适用QA签发条件时启动测试；独立QA通过、真机证据和正式验收事件完成后才可记录RUNTIME_ACCEPTED。"
+    }
+  ],
+  "dispatchSemantics": {
+    "candidateOnly": true,
+    "proposalDependency": "仅指必须先取得上游候选的完整已签收成果；不含仅需接口基线的协作输入",
+    "interfaceBaselineDependency": "上游候选正式化后，需对应获签收的版本化接口基线和真实审批引用；仅解锁开发启动，不代表后端运行完成",
+    "runtimeArtifactsDependency": "必须在联调/运行验收前核实上游实际可测制品、版本与QA证据",
+    "qaStartVsAcceptance": "QA工作启动依据为生产准入及可测构建；RUNTIME_ACCEPTED仅为最终结果",
+    "neverAutoPromote": true
+  }
+}

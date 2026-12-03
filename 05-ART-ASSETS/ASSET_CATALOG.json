@@ -1,0 +1,66 @@
+{
+  "status": "REFERENCE_ONLY_NO_RUNTIME_APPROVAL",
+  "assets": [
+    {
+      "assetId": "STYLE_01",
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_01.png",
+      "width": 942,
+      "height": 1670,
+      "sha256": "9875a87061a61a4f9cac3095577de1c0b07407ab1a6f7afc8766259dd7b4bdb5",
+      "category": "VISUAL_REFERENCE",
+      "approvalStatus": "REFERENCE_ONLY",
+      "readyForProduction": false,
+      "role": "历史氏族选择视觉语言",
+      "caution": "仅作明确范围内的审美/机位参考，不批准整页、史实、版权或运行资源；不得替代新完整母版。"
+    },
+    {
+      "assetId": "STYLE_02",
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_02.png",
+      "width": 852,
+      "height": 1846,
+      "sha256": "7dad3d20495e71bb3401c54b2b22f122c87104dec861d6d3d8ab8a87db4bb26f",
+      "category": "VISUAL_REFERENCE",
+      "approvalStatus": "REFERENCE_ONLY",
+      "readyForProduction": false,
+      "role": "宗族首页气氛与界面",
+      "caution": "仅作明确范围内的审美/机位参考，不批准整页、史实、版权或运行资源；不得替代新完整母版。"
+    },
+    {
+      "assetId": "STYLE_USER_COLOR",
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_USER_COLOR.png",
+      "width": 941,
+      "height": 1672,
+      "sha256": "e3ba2980e1848424a3f71967acba1430b72179a55ff447397560c6dabc063532",
+      "category": "VISUAL_REFERENCE",
+      "approvalStatus": "REFERENCE_ONLY",
+      "readyForProduction": false,
+      "role": "用户指定色彩与整体美术语言参考",
+      "caution": "仅作明确范围内的审美/机位参考，不批准整页、史实、版权或运行资源；不得替代新完整母版。"
+    },
+    {
+      "assetId": "CAMERA_USER_REFERENCE",
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/CAMERA_USER_REFERENCE.png",
+      "width": 852,
+      "height": 1846,
+      "sha256": "bbd2eb4120023573bb83f2560d5559442322f204ffb3108c07946fc6b8a483b8",
+      "category": "VISUAL_REFERENCE",
+      "approvalStatus": "REFERENCE_ONLY",
+      "readyForProduction": false,
+      "role": "用户曾认可的空间镜头参考；新母版取景仍须确认，不锁定正俯视或3D实现",
+      "caution": "仅作明确范围内的审美/机位参考，不批准整页、史实、版权或运行资源；不得替代新完整母版。"
+    },
+    {
+      "assetId": "FAMILY_HOME_USER_VISUAL_TARGET",
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/FAMILY_HOME_USER_VISUAL_TARGET.png",
+      "width": 852,
+      "height": 1846,
+      "sha256": "8e2685480c6648b81f83236a6dfd9f7c8e1dc825e7b65685f529b73742ef8abf",
+      "category": "VISUAL_REFERENCE",
+      "approvalStatus": "REFERENCE_ONLY",
+      "readyForProduction": false,
+      "role": "用户选定的宗族首页风格与整体质感参考；不等于完整页面批准，不继承旧数据及布局",
+      "caution": "仅作明确范围内的审美/机位参考，不批准整页、史实、版权或运行资源；不得替代新完整母版。"
+    }
+  ],
+  "approvalPolicy": "完整母版经用户确认后，逐项拆图登记来源、哈希、许可、动态绑定与独立验收；只有正式白名单可用于发布。"
+}

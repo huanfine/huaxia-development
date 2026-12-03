@@ -1,0 +1,9 @@
+{
+  "type": "FeatureCollection",
+  "name": "HAN_WEI_HISTORICAL_GEOMETRY_PENDING",
+  "crsPolicy": "geographic-coordinate-claims-need-reviewed-EPSG4326",
+  "seasonStartYear": null,
+  "seasonEndYear": null,
+  "productionStatus": "BLOCKED_PENDING_HISTORICAL_GEOMETRY",
+  "features": []
+}

@@ -1,0 +1,425 @@
+{
+  "datasetPurpose": "RESEARCH_CANDIDATE_ONLY",
+  "sources": [
+    {
+      "sourceId": "HHS_JUNGUO_YUZHOU",
+      "title": "《后汉书》志第二十·郡国二（豫州、颍川郡）",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://www.chinakongzi.org/kzsf/lsjd/houhanshu/200711/t20071126_35849.htm",
+      "evidenceScope": "豫州条目、颍川郡及其十七城名称；不据此推定精确地图边界",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "可读历史文献转录；需校勘字形与底本，非坐标数据授权"
+    },
+    {
+      "sourceId": "XUCHANG_JIANAN_HISTORY",
+      "title": "许昌市建安区人民政府·历史沿革",
+      "sourceType": "GOVERNMENT_LOCAL_HISTORY",
+      "url": "https://www.jianan.gov.cn/jagk/002002/subpage.html",
+      "evidenceScope": "颍川郡治阳翟的当地沿革说明；许县221年更名、颍川县隋代出现",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "地方政府综述，年份与制度事实应与正史和专业史地再交叉核验"
+    },
+    {
+      "sourceId": "CHGIS_V6_LICENSE",
+      "title": "CHGIS V6 数据发布及许可",
+      "sourceType": "DATASET_LICENSE",
+      "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+      "evidenceScope": "V6 数据非商业使用约束；不含我方可使用坐标的许可",
+      "licenseState": "NON_COMMERCIAL_NO_REDISTRIBUTION",
+      "notes": "不能将 CHGIS 数据集或图形直接复制进商业产品；商业授权须单独取得"
+    },
+    {
+      "sourceId": "ZHONGGUO_LISHI_DITUJI_BIBLIO",
+      "title": "《中国历史地图集》第二册东汉、第三册三国西晋的书目说明",
+      "sourceType": "REFERENCE_BIBLIOGRAPHY",
+      "url": "https://lib.zjsru.edu.cn/info/1332/15914.htm",
+      "evidenceScope": "可作为分期核验所需地图集卷册的书目索引；具体图面未经本轮逐幅审阅",
+      "licenseState": "MAP_IMAGE_PERMISSION_PENDING",
+      "notes": "不得将地图集版面复刻为可商用底图"
+    },
+    {
+      "sourceId": "HHS_BAIGUAN_ZHI5",
+      "title": "《后汉书》志第二十八·百官五（州刺史和郡国统计）",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://www.shidianguji.com/book/CADAL01026176/chapter/1lfti2njhwxt0",
+      "evidenceScope": "司隶与十二州刺史部制度、十二州郡国合计九十八；不提供现代坐标/边界或赛季分期快照",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "以原文郡国统计核对：十二州所载98，司隶另记7；历史建置调整使不同年份不可直接复用。"
+    },
+    {
+      "sourceId": "HHS_BAIGUAN_JIANAN18",
+      "title": "《后汉书》百官志五注引《献帝起居注》：建安十八年复九州记载",
+      "sourceType": "PRIMARY_TEXT_WITH_EARLY_COMMENTARY",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B7118",
+      "evidenceScope": "213年有省州并郡复九州的记载；实际执行地域与各年建置需二次考证",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "登记为制度变迁核查事件，禁止直接据此覆盖全部州级实体或自动重算行政版图。"
+    },
+    {
+      "sourceId": "HHS_JUNGUO_SILI",
+      "title": "《后汉书》志第十九·郡国一（司隶）",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://www.njmuseum.org.cn/files/wshl/rbbook/gb/25/houhanshu/hhs118.html",
+      "evidenceScope": "河南、河内、河东、弘农、京兆、冯翊、扶风七项；不含地理坐标及同期有效性证明",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED"
+    },
+    {
+      "sourceId": "HHS_JUNGUO_JIZHOU",
+      "title": "《后汉书》志第二十·郡国二（冀州）",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://skqs.dazhishi.com/show_rwdpkrxxyj.html",
+      "evidenceScope": "冀州九郡国文献列名；不含地理坐标及同期有效性证明",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED"
+    },
+    {
+      "sourceId": "HHS_JUNGUO_YANZHOU_XUZHOU",
+      "title": "《后汉书》志第二十一·郡国三（兖州、徐州）",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://www.chinakongzi.org/content/2865_35848.html",
+      "evidenceScope": "兖州八郡国、徐州五郡国文献列名；不含地理坐标及同期有效性证明",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED"
+    },
+    {
+      "sourceId": "HHS_JUNGUO_QING_JING_YANG",
+      "title": "《后汉书》志第二十二·郡国四（青州、荆州、扬州）",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://www.chinakongzi.org/kzsf/lsjd/houhanshu/200711/t20071126_35847.htm",
+      "evidenceScope": "青州六、荆州七、扬州六的郡国标题及郡国计数；非精确年份、坐标、边界",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "保留原文字形；标题检索使用原典转录，商用地理数据授权需另行审查"
+    },
+    {
+      "sourceId": "HHS_JUNGUO_YIZHOU",
+      "title": "《后汉书》志第二十三·郡国五（益州）",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B7113",
+      "evidenceScope": "益州十二个郡国、属国的文献列名；不可误将益州郡与益州刺史部混同",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "参考文字转录与原文；不导入无商业授权的地图坐标或几何"
+    },
+    {
+      "sourceId": "HHS_JUNGUO_LIANG",
+      "title": "《后汉书》志第二十三·郡国五（凉州刺史部）",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/wiki/後漢書/卷113",
+      "evidenceScope": "凉州所载十二郡/属国的文献标题及总数，不支持任一赛季年份的同期行政版图、坐标或疆界",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "史籍文字与版本注释须校勘，原典可用作事实线索；禁止据此赋予商业地图数据授权。"
+    },
+    {
+      "sourceId": "HHS_JUNGUO_BING",
+      "title": "《后汉书》志第二十三·郡国五（并州刺史部）",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/wiki/後漢書/卷113",
+      "evidenceScope": "并州所载九郡的文献标题及总数，不支持任一赛季年份的同期行政版图、坐标或疆界",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "史籍文字与版本注释须校勘，原典可用作事实线索；禁止据此赋予商业地图数据授权。"
+    },
+    {
+      "sourceId": "HHS_JUNGUO_YOU",
+      "title": "《后汉书》志第二十三·郡国五（幽州刺史部）",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/wiki/後漢書/卷113",
+      "evidenceScope": "幽州所载十一郡/属国的文献标题及总数，不支持任一赛季年份的同期行政版图、坐标或疆界",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "史籍文字与版本注释须校勘，原典可用作事实线索；禁止据此赋予商业地图数据授权。"
+    },
+    {
+      "sourceId": "HHS_JUNGUO_JIAO",
+      "title": "《后汉书》志第二十三·郡国五（交州刺史部）",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/wiki/後漢書/卷113",
+      "evidenceScope": "交州所载七郡的文献标题及总数，不支持任一赛季年份的同期行政版图、坐标或疆界",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "史籍文字与版本注释须校勘，原典可用作事实线索；禁止据此赋予商业地图数据授权。"
+    },
+    {
+      "sourceId": "SGZ_WENDI_JI_PRIMARY",
+      "title": "《三国志》卷二·魏书文帝纪",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+      "evidenceScope": "黄初二年改许县为许昌县；魏郡东部置阳平郡、西部置广平郡；黄初元年颍阴之繁阳亭设置繁昌县",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "用于事实核对，不代表历史地图几何坐标/边界可商用授权；转录文本应与底本校勘。"
+    },
+    {
+      "sourceId": "XUCHANG_MUNICIPAL_HISTORY",
+      "title": "许昌市人民政府·走进许昌·历史沿革",
+      "sourceType": "GOVERNMENT_LOCAL_HISTORY",
+      "url": "https://www.xuchang.gov.cn/zjxc/walkIntoXC.html",
+      "evidenceScope": "建安元年196年献帝迁许县；阳翟与今禹州关联、许故城与今建安区张潘一带关联；都只是现代地域参照而非坐标",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "用于事实核对，不代表历史地图几何坐标/边界可商用授权；转录文本应与底本校勘。"
+    },
+    {
+      "sourceId": "HHS_JUNGUO_PRIMARY_YUZHOU",
+      "title": "《后汉书》志第二十·郡国二·颍川郡",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B7110",
+      "evidenceScope": "阳翟、许及颍川郡十七城原典列名，无可直接使用的地理精确坐标",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "用于事实核对，不代表历史地图几何坐标/边界可商用授权；转录文本应与底本校勘。"
+    },
+    {
+      "sourceId": "HHS_JUNGUO_PRIMARY_JIZHOU",
+      "title": "《后汉书》志第二十·郡国二·冀州",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://www.chinakongzi.org/kzsf/lsjd/houhanshu/200711/t20071126_35849.htm",
+      "evidenceScope": "魏郡邺县等原典列名，不据此自动认定某一时点治所或精确位置",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "用于事实核对，不代表历史地图几何坐标/边界可商用授权；转录文本应与底本校勘。"
+    },
+    {
+      "sourceId": "LUOYANG_CITY_HANWEI_PROTECTION",
+      "title": "洛阳市汉魏故城保护管理条例",
+      "url": "https://lysrd.henanrd.gov.cn/2019/01-10/113767.html",
+      "sourceType": "GOVERNMENT_OR_SCHOLARLY_REFERENCE",
+      "evidenceScope": "东汉、曹魏等汉魏洛阳故城的文保范围及遗址辨识",
+      "licenseState": "CITATION_REFERENCE_ONLY_NO_GEOMETRY_LICENSE",
+      "notes": "仅记事实摘要及公开网页引用；不得自动提取测绘坐标或商用地图数据"
+    },
+    {
+      "sourceId": "MCT_HANWEI_LUOYANG_MUSEUM",
+      "title": "文化和旅游部：汉魏洛阳故城遗址博物馆开馆",
+      "url": "https://www.mct.gov.cn/whzx/qgwhxxlb/hn/202507/t20250731_961501.htm",
+      "sourceType": "GOVERNMENT_OR_SCHOLARLY_REFERENCE",
+      "evidenceScope": "遗址位于洛阳白马寺镇翟泉附近；非精确地图坐标",
+      "licenseState": "CITATION_REFERENCE_ONLY_NO_GEOMETRY_LICENSE",
+      "notes": "仅记事实摘要及公开网页引用；不得自动提取测绘坐标或商用地图数据"
+    },
+    {
+      "sourceId": "XIAN_HAN_CHANGAN_SITE",
+      "title": "西安市文物局：国家重点文物保护单位名录",
+      "url": "https://wwj.xa.gov.cn/xxgk/wbxx/5fbb551ff8fd1c59664b3711.html",
+      "sourceType": "GOVERNMENT_OR_SCHOLARLY_REFERENCE",
+      "evidenceScope": "汉长安城遗址位于今西安未央区",
+      "licenseState": "CITATION_REFERENCE_ONLY_NO_GEOMETRY_LICENSE",
+      "notes": "仅记事实摘要及公开网页引用；不得自动提取测绘坐标或商用地图数据"
+    },
+    {
+      "sourceId": "HEBEI_YE_ARCHAEOLOGY",
+      "title": "河北省文物考古研究院：邺城遗址",
+      "url": "https://www.hbswwkg.com/2021-04/16/content_8466360.html",
+      "sourceType": "GOVERNMENT_OR_SCHOLARLY_REFERENCE",
+      "evidenceScope": "邺城遗址临漳县西南及考古分期；不能以南城代北城",
+      "licenseState": "CITATION_REFERENCE_ONLY_NO_GEOMETRY_LICENSE",
+      "notes": "仅记事实摘要及公开网页引用；不得自动提取测绘坐标或商用地图数据"
+    },
+    {
+      "sourceId": "XUCHANG_XUDU_SITE",
+      "title": "许昌建安区人民政府：汉魏许都故城",
+      "url": "https://www.jianan.gov.cn/jagk/002003/20180711/21d701f7-882c-4a7a-9f56-a59b579a75dc.html",
+      "sourceType": "GOVERNMENT_OR_SCHOLARLY_REFERENCE",
+      "evidenceScope": "张潘镇古城村一带汉魏许都故城遗址",
+      "licenseState": "CITATION_REFERENCE_ONLY_NO_GEOMETRY_LICENSE",
+      "notes": "仅记事实摘要及公开网页引用；不得自动提取测绘坐标或商用地图数据"
+    },
+    {
+      "sourceId": "YUZHOU_GOV_HISTORY",
+      "title": "禹州市人民政府：建置沿革",
+      "url": "https://www.yuzhou.gov.cn/yzgk/002002/20150208/f716dc2b-9262-4f91-a83d-2254e86fbf90.html",
+      "sourceType": "GOVERNMENT_OR_SCHOLARLY_REFERENCE",
+      "evidenceScope": "阳翟及颍川相关建置沿革；需与史籍交叉核对",
+      "licenseState": "CITATION_REFERENCE_ONLY_NO_GEOMETRY_LICENSE",
+      "notes": "仅记事实摘要及公开网页引用；不得自动提取测绘坐标或商用地图数据"
+    },
+    {
+      "sourceId": "FUDAN_YANGDI_GAZETTEER",
+      "title": "复旦历史地名资料：阳翟县",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_82453",
+      "sourceType": "GOVERNMENT_OR_SCHOLARLY_REFERENCE",
+      "evidenceScope": "阳翟历史县名与颍川郡治文献提示；不导入 CHGIS 数据集几何",
+      "licenseState": "CITATION_REFERENCE_ONLY_NO_GEOMETRY_LICENSE",
+      "notes": "仅记事实摘要及公开网页引用；不得自动提取测绘坐标或商用地图数据"
+    },
+    {
+      "sourceId": "RESEARCH_XIAOHAN_CORRIDOR_2025",
+      "title": "中国社会科学网：全面、系统研究崤函古道交通地理",
+      "url": "https://www.cssn.cn/lsx/slcz/202503/t20250303_5855388.shtml",
+      "sourceType": "HISTORICAL_GEOGRAPHY_RESEARCH",
+      "evidenceScope": "洛阳与长安的东西交通走廊，包括崤函古道水陆交通；不能作精确古道线路",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "仅可入研究证据卡；不得复制网站图像、路线矢量、地图底图或商业地理数据库"
+    },
+    {
+      "sourceId": "ARCHAEOLOGY_HAN_HANGU_PASS",
+      "title": "共产党员网转引洛阳市文物考古研究院：洛阳汉函谷关遗址发现丝绸之路千年古道",
+      "url": "https://news.12371.cn/2012/12/24/ARTI1356334950824203.shtml",
+      "sourceType": "ARCHAEOLOGICAL_REPORT_RELAY",
+      "evidenceScope": "汉函谷关遗址确认古道遗迹；不能代替关中至洛阳全线",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "仅可入研究证据卡；不得复制网站图像、路线矢量、地图底图或商业地理数据库"
+    },
+    {
+      "sourceId": "HEBEI_YECHENG_ZHANG_RIVER",
+      "title": "河北省文物考古研究院：邺城遗址",
+      "url": "https://www.hbswwkg.com/2021-04/16/content_8466360.html",
+      "sourceType": "ARCHAEOLOGICAL_SITE_REPORT",
+      "evidenceScope": "漳河穿越邺城遗址区域；不同期城址须拆分考证",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "仅可入研究证据卡；不得复制网站图像、路线矢量、地图底图或商业地理数据库"
+    },
+    {
+      "sourceId": "SHUIJINGZHU_YINGSHUI_YANGDI",
+      "title": "《水经注》卷二十二·颍水（中国哲学书电子化计划转录）",
+      "url": "https://ctext.org/text.pl?if=gb&node=569472&remap=gb",
+      "sourceType": "PRIMARY_GEO_TEXT_TRANSCRIPTION",
+      "evidenceScope": "颍水经阳翟故城北的古籍记载；成书时期与东汉末地貌不可等同",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "仅可入研究证据卡；不得复制网站图像、路线矢量、地图底图或商业地理数据库"
+    },
+    {
+      "sourceId": "ARCHAEOLOGY_LUOYANG_NATURAL_CONTEXT",
+      "title": "中国社会科学院考古研究所编著：《汉魏洛阳故城南郊礼制建筑遗址》书目摘录",
+      "url": "https://discx.libtop.com/book/9280095197875",
+      "sourceType": "ACADEMIC_BOOK_DESCRIPTION",
+      "evidenceScope": "洛阳遗址位于邙山以南、古洛河以北区域；非当期河道矢量",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "仅可入研究证据卡；不得复制网站图像、路线矢量、地图底图或商业地理数据库"
+    },
+    {
+      "sourceId": "NATURAL_EARTH_OFFICIAL_TERMS",
+      "title": "Natural Earth - Terms of Use",
+      "sourceType": "GEODATA_LICENSE_PRIMARY",
+      "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "evidenceScope": "Natural Earth 全版本矢量/栅格数据按其官方说明属 public domain；地形资料主要用于现代地理参考，非汉魏年代核准",
+      "licenseState": "PUBLIC_DOMAIN_SOURCE_TERMS",
+      "notes": "实际使用仍须记录下载版次、来源URL、文件哈希、图层；历史水系/海岸线不可直接套现代地理。"
+    },
+    {
+      "sourceId": "NATURAL_EARTH_DOWNLOADS",
+      "title": "Natural Earth - Downloads",
+      "sourceType": "DATA_CATALOG",
+      "url": "https://www.naturalearthdata.com/downloads/",
+      "evidenceScope": "1:10m, 1:50m, 1:110m 不同比例尺自然地理底图资源",
+      "licenseState": "CATALOG_REFERENCE",
+      "notes": "不同细节级别应按缩放层级使用，不得以现代数据替代历史定年事实。"
+    },
+    {
+      "sourceId": "OSMF_LICENSE_FAQ",
+      "title": "OpenStreetMap Foundation - Licence and Legal FAQ",
+      "sourceType": "GEODATA_LICENSE_PRIMARY",
+      "url": "https://osmfoundation.org/wiki/Licence/Licence_and_Legal_FAQ",
+      "evidenceScope": "OSM 数据遵循 ODbL，需署名并按加工数据库/制成作品分别遵循相关义务",
+      "licenseState": "CONDITIONAL_ODBL",
+      "notes": "商业环境不是自动禁止，但必须经法务/授权责任人审核再采用；现代路网不可作为历史道路。"
+    },
+    {
+      "sourceId": "GEOB_OPEN_API",
+      "title": "geoBoundaries API",
+      "sourceType": "GEODATA_LICENSE_PRIMARY",
+      "url": "https://www.geoboundaries.org/api.html",
+      "evidenceScope": "gbOpen 版本一般为 CC BY 4.0 附带署名；不同数据系列和原始版权应逐项查看元数据",
+      "licenseState": "CONDITIONAL_CC_BY",
+      "notes": "现代政区只可用于现代检索/定位辅助，不作为东汉州郡边界。gbAuthoritative 不可用于商业用途。"
+    },
+    {
+      "sourceId": "ESRI_SPATIAL_REFERENCE",
+      "title": "Esri - Spatial references",
+      "sourceType": "COORDINATE_REFERENCE_DOCUMENTATION",
+      "url": "https://developers.arcgis.com/documentation/spatial-references/",
+      "evidenceScope": "EPSG:4326 地理经纬度及 EPSG:3857 Web Mercator 的常见用途",
+      "licenseState": "DOCUMENTATION_ONLY",
+      "notes": "选定实际渲染投影仍需工程/地图 QA 签收，GIS 经纬度不得与画面像素混淆。"
+    },
+    {
+      "sourceId": "ESRI_MERCATOR_DISTORTION",
+      "title": "Esri - Mercator projection",
+      "sourceType": "PROJECTION_DOCUMENTATION",
+      "url": "https://pro.arcgis.com/en/pro-app/3.5/help/mapping/properties/mercator.htm",
+      "evidenceScope": "Web Mercator 纬度方向变形，不能作为地理面积或距离的权威",
+      "licenseState": "DOCUMENTATION_ONLY",
+      "notes": "按真实地图范围与 UI 需要选投影，严禁用屏幕直线像素估算汉魏交通耗时。"
+    },
+    {
+      "sourceId": "HHS_ZHENG_XUAN",
+      "title": "《后汉书》卷三十五·郑玄传",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh-hant/後漢書/卷35",
+      "evidenceScope": "太学受业、向不同师者学习、间接传授、贫而客耕、被举与不就；个人传记",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "2026-11-28 核读线上原文相关段落；转录版本及商业使用仍需审核。"
+    },
+    {
+      "sourceId": "HHS_JIANG_GE",
+      "title": "《后汉书》卷三十九·江革传",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh-hant/後漢書/卷39",
+      "evidenceScope": "下邳佣作供养母亲；个人传记",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "2026-11-28 核读线上原文相关段落；转录版本及商业使用仍需审核。"
+    },
+    {
+      "sourceId": "SGZ_REN_JUN",
+      "title": "《三国志》卷十六·任峻传",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh/三國志/卷16",
+      "evidenceScope": "汉末许下募民屯田、田官设置；不涵盖各地全部屯田制度",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "2026-11-28 核读线上原文相关段落；转录版本及商业使用仍需审核。"
+    },
+    {
+      "sourceId": "HHS_ZUO_XIONG",
+      "title": "《后汉书》左雄传（在线转录）",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://xuoda.com/ls/hhs/314.htm",
+      "evidenceScope": "孝廉年龄原则、诸生与文吏考核、特殊人才例外；不适用于所有选任方式",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "2026-11-30 核读在线文本；底本待校勘，制度终止时点、地方执行及正式规则均未批准。"
+    },
+    {
+      "sourceId": "ZZTJ_132_SELECTION",
+      "title": "《资治通鉴》卷五十一，阳嘉元年",
+      "sourceType": "HISTORICAL_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷051",
+      "evidenceScope": "132年郡国举孝廉的年龄原则、考核及例外记载；与左雄传对读，非独立同时代证据",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "2026-11-30 核读在线文本；不得以年份粒度推断年初已实施。"
+    },
+    {
+      "sourceId": "HHS_LIANG_HONG_SKQS",
+      "title": "《后汉书》（四库全书本）卷113·梁鸿",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh-hans/后汉书_(四库全书本)/卷113",
+      "evidenceScope": "梁鸿在上林苑养豕、损失补偿、霸陵山耕织、吴地佣作的传记个案",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "2026-11-30 核读在线转录；四库本卷次不同于通行本。仅支持个案，不证明通行报酬、家庭分工或赔偿法律。"
+    },
+    {
+      "sourceId": "MET_EH_COURTYARD_1322085",
+      "title": "大都会艺术博物馆·东汉院落陶明器（13.220.85a–d）",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.metmuseum.org/art/collection/search/49517",
+      "evidenceScope": "东汉馆藏院落模型；仅供建筑组织参考，不能推定普通民居普遍布局、实物尺寸或色彩",
+      "licenseState": "PUBLIC_DOMAIN_IMAGE_LABEL_VERIFIED",
+      "notes": "2026-11-30 在线馆藏说明核读；研究候选，不改变正式资产准入；未下载馆藏图片。"
+    },
+    {
+      "sourceId": "NMC_EH_KITCHEN_FIGURES",
+      "title": "中国国家博物馆·献食陶俑、庖厨陶俑",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/t20211026_251844.shtml",
+      "evidenceScope": "东汉豪强家庭奴婢劳作形象；身份与劳动情境限定，不足以批准通用服饰",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-11-30 在线馆藏说明核读；研究候选，不改变正式资产准入；未下载馆藏图片。"
+    },
+    {
+      "sourceId": "NMC_HAN_STOVE",
+      "title": "中国国家博物馆·陶灶",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/t20211028_251948.shtml",
+      "evidenceScope": "汉代灶具形制存在地域与时代差异；不将船形灶泛化",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-11-30 在线馆藏说明核读；研究候选，不改变正式资产准入；未下载馆藏图片。"
+    },
+    {
+      "sourceId": "NMC_EH_POUNDING_BRICK",
+      "title": "中国国家博物馆·舂米画像砖",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/t20211028_251926.shtml",
+      "evidenceScope": "足碓及手工飏扇的劳动图像；不证明所有舂米方式均相同",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-11-30 在线馆藏说明核读；研究候选，不改变正式资产准入；未下载馆藏图片。"
+    }
+  ]
+}

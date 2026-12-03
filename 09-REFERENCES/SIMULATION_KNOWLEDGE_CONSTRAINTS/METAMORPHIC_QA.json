@@ -1,0 +1,113 @@
+{
+  "kind": "CANDIDATE_QA_NOT_EXECUTED",
+  "cases": [
+    {
+      "testId": "T01",
+      "title": "人物缺少可核实职位",
+      "mutation": "删除任职事实",
+      "expectedInvariant": "职位专属行动不可用",
+      "status": "QA_CANDIDATE",
+      "testNature": "METAMORPHIC_NO_FIXED_STORY",
+      "approval": "PENDING"
+    },
+    {
+      "testId": "T02",
+      "title": "后世地名错位",
+      "mutation": "将地名应用时间移出有效期",
+      "expectedInvariant": "该称谓不作为历史事实输出",
+      "status": "QA_CANDIDATE",
+      "testNature": "METAMORPHIC_NO_FIXED_STORY",
+      "approval": "PENDING"
+    },
+    {
+      "testId": "T03",
+      "title": "人物不知道消息",
+      "mutation": "移除角色可见观察",
+      "expectedInvariant": "该信息不进入角色可选行动推理",
+      "status": "QA_CANDIDATE",
+      "testNature": "METAMORPHIC_NO_FIXED_STORY",
+      "approval": "PENDING"
+    },
+    {
+      "testId": "T04",
+      "title": "NPC 拒绝帮助",
+      "mutation": "保持NPC目标与玩家利益冲突",
+      "expectedInvariant": "不能强制NPC同意",
+      "status": "QA_CANDIDATE",
+      "testNature": "METAMORPHIC_NO_FIXED_STORY",
+      "approval": "PENDING"
+    },
+    {
+      "testId": "T05",
+      "title": "资源不足",
+      "mutation": "资源余额降至行动需求以下",
+      "expectedInvariant": "行动不合法且不产生负库存",
+      "status": "QA_CANDIDATE",
+      "testNature": "METAMORPHIC_NO_FIXED_STORY",
+      "approval": "PENDING"
+    },
+    {
+      "testId": "T06",
+      "title": "已有承诺",
+      "mutation": "引入冲突承诺",
+      "expectedInvariant": "候选行动与后果因果变化",
+      "status": "QA_CANDIDATE",
+      "testNature": "METAMORPHIC_NO_FIXED_STORY",
+      "approval": "PENDING"
+    },
+    {
+      "testId": "T07",
+      "title": "跨域隔离",
+      "mutation": "提交Run内家族变更事件",
+      "expectedInvariant": "CANONICAL_FAMILY不变",
+      "status": "QA_CANDIDATE",
+      "testNature": "METAMORPHIC_NO_FIXED_STORY",
+      "approval": "PENDING"
+    },
+    {
+      "testId": "T08",
+      "title": "同种子可重放",
+      "mutation": "保持相同快照规则版本和命令序列",
+      "expectedInvariant": "事件账本和终态相同",
+      "status": "QA_CANDIDATE",
+      "testNature": "METAMORPHIC_NO_FIXED_STORY",
+      "approval": "PENDING"
+    },
+    {
+      "testId": "T09",
+      "title": "不按固定剧本触发",
+      "mutation": "停用所有预写事件资料",
+      "expectedInvariant": "自主模拟仍可从状态与行动演化",
+      "status": "QA_CANDIDATE",
+      "testNature": "METAMORPHIC_NO_FIXED_STORY",
+      "approval": "PENDING"
+    },
+    {
+      "testId": "T10",
+      "title": "正常生活不被打断",
+      "mutation": "无已批准关键事件条件",
+      "expectedInvariant": "人物继续自主推进",
+      "status": "QA_CANDIDATE",
+      "testNature": "METAMORPHIC_NO_FIXED_STORY",
+      "approval": "PENDING"
+    },
+    {
+      "testId": "T11",
+      "title": "同人不同经历",
+      "mutation": "改变合法接触机会或信息",
+      "expectedInvariant": "行动集合或因果结果产生可解释差异",
+      "status": "QA_CANDIDATE",
+      "testNature": "METAMORPHIC_NO_FIXED_STORY",
+      "approval": "PENDING"
+    },
+    {
+      "testId": "T12",
+      "title": "叙事不改事实",
+      "mutation": "将LLM表述改写",
+      "expectedInvariant": "结构化事件及结算不变",
+      "status": "QA_CANDIDATE",
+      "testNature": "METAMORPHIC_NO_FIXED_STORY",
+      "approval": "PENDING"
+    }
+  ]
+}

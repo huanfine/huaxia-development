@@ -1,0 +1,165 @@
+{
+  "project": "华夏世家：汉魏风骨",
+  "purpose": "COMMAND_SCOPE_TRACEABILITY_ONLY",
+  "rule": "primaryTaskId 是页面契约的主责任任务，不代表页面已批准或已实现；相关史料、玩法、技术与QA任务另按依赖审核。",
+  "pages": [
+    {
+      "screenId": "SPLASH",
+      "primaryTaskId": "FOUNDING-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "ERA_INTRO",
+      "primaryTaskId": "FOUNDING-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "MODERN_CLUES",
+      "primaryTaskId": "FOUNDING-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "CLAN_CANDIDATES",
+      "primaryTaskId": "FOUNDING-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "CLAN_LIBRARY",
+      "primaryTaskId": "FOUNDING-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "FAMILY_PREVIEW",
+      "primaryTaskId": "FOUNDING-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "FAMILY_NAMING",
+      "primaryTaskId": "FOUNDING-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "FAMILY_HOME",
+      "primaryTaskId": "FAMILY-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "GENEALOGY",
+      "primaryTaskId": "FAMILY-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "BRANCHES",
+      "primaryTaskId": "FAMILY-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "RESIDENCES",
+      "primaryTaskId": "FAMILY-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "CHRONICLE",
+      "primaryTaskId": "FAMILY-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "WORLD_MAP",
+      "primaryTaskId": "FAMILY-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "PERSON_PROFILE",
+      "primaryTaskId": "FAMILY-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "RUN_ENTRY_CHOICE",
+      "primaryTaskId": "UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "RANDOM_PERSON_PREVIEW",
+      "primaryTaskId": "UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "TARGET_PERSON_SELECTION",
+      "primaryTaskId": "UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "TARGET_PERSON_PREVIEW",
+      "primaryTaskId": "UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "LOCATION_OVERVIEW_2D",
+      "primaryTaskId": "RUN-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "SITUATION_2D",
+      "primaryTaskId": "RUN-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "DIALOGUE_2D",
+      "primaryTaskId": "RUN-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "ACTION_RESULT",
+      "primaryTaskId": "RUN-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "RUN_JOURNAL",
+      "primaryTaskId": "RUN-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    },
+    {
+      "screenId": "RUN_END",
+      "primaryTaskId": "RUN-UX-001",
+      "status": "PLANNED_NOT_DISPATCHED",
+      "proof": "EXTERNAL_ACCEPTANCE_REQUIRED"
+    }
+  ],
+  "crossDomainGates": [
+    {
+      "gate": "VISUAL-BASELINE-001",
+      "scope": "首批四页预览和宗族首页，仅在获批后支持生产客户端研发"
+    },
+    {
+      "gate": "HISTORY-001",
+      "scope": "历史地点准入，地图与共享乡里正式场景必须单独验证"
+    },
+    {
+      "gate": "RUN-SETTLEMENT-001",
+      "scope": "Run终章结算规则，未批准白名单不可跳过"
+    }
+  ]
+}

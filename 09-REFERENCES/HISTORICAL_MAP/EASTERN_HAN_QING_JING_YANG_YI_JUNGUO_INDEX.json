@@ -1,0 +1,656 @@
+{
+  "datasetId": "EH_FOUR_ADDITIONAL_REGIONS_JUNGUO_TEXT_INDEX_001",
+  "status": "SOURCE_CARDS_ONLY_NOT_MAP_APPROVED",
+  "seasonStartYear": null,
+  "seasonEndYear": null,
+  "sourceContext": "《后汉书》志第二十二·郡国四（青州、荆州、扬州）；志第二十三·郡国五（益州），仅为文献列名，非单一年份的地图快照",
+  "coverageClaim": "QING_JING_YANG_YI_ONLY",
+  "regions": [
+    {
+      "historicalId": "EH_QINGZHOU",
+      "displayName": "青州刺史部",
+      "reportedCount": 6,
+      "sourceId": "HHS_JUNGUO_QING_JING_YANG"
+    },
+    {
+      "historicalId": "EH_JINGZHOU",
+      "displayName": "荆州刺史部",
+      "reportedCount": 7,
+      "sourceId": "HHS_JUNGUO_QING_JING_YANG"
+    },
+    {
+      "historicalId": "EH_YANGZHOU",
+      "displayName": "扬州刺史部",
+      "reportedCount": 6,
+      "sourceId": "HHS_JUNGUO_QING_JING_YANG"
+    },
+    {
+      "historicalId": "EH_YIZHOU",
+      "displayName": "益州刺史部",
+      "reportedCount": 12,
+      "sourceId": "HHS_JUNGUO_YIZHOU"
+    }
+  ],
+  "entities": [
+    {
+      "historicalId": "EH_QING_J01",
+      "displayName": "济南国",
+      "sourceHeading": "济南",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_QINGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_QING_J02",
+      "displayName": "平原郡",
+      "sourceHeading": "平原",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_QINGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_QING_J03",
+      "displayName": "乐安国",
+      "sourceHeading": "乐安",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_QINGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_QING_J04",
+      "displayName": "北海国",
+      "sourceHeading": "北海",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_QINGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_QING_J05",
+      "displayName": "东莱郡",
+      "sourceHeading": "东莱",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_QINGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_QING_J06",
+      "displayName": "齐国",
+      "sourceHeading": "齐国",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_QINGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_JING_J01",
+      "displayName": "南阳郡",
+      "sourceHeading": "南阳",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_JINGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_JING_J02",
+      "displayName": "南郡",
+      "sourceHeading": "南郡",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_JINGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_JING_J03",
+      "displayName": "江夏郡",
+      "sourceHeading": "江夏",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_JINGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_JING_J04",
+      "displayName": "零陵郡",
+      "sourceHeading": "零陵",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_JINGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_JING_J05",
+      "displayName": "桂阳郡",
+      "sourceHeading": "桂阳",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_JINGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_JING_J06",
+      "displayName": "武陵郡",
+      "sourceHeading": "武陵",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_JINGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_JING_J07",
+      "displayName": "长沙郡",
+      "sourceHeading": "长沙",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_JINGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YANG_J01",
+      "displayName": "九江郡",
+      "sourceHeading": "九江",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YANGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YANG_J02",
+      "displayName": "丹阳郡",
+      "sourceHeading": "丹阳",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YANGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YANG_J03",
+      "displayName": "庐江郡",
+      "sourceHeading": "庐江",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YANGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YANG_J04",
+      "displayName": "会稽郡",
+      "sourceHeading": "会稽",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YANGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YANG_J05",
+      "displayName": "吴郡",
+      "sourceHeading": "吴郡",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YANGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YANG_J06",
+      "displayName": "豫章郡",
+      "sourceHeading": "豫章",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YANGZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_QING_JING_YANG"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YI_J01",
+      "displayName": "汉中郡",
+      "sourceHeading": "汉中",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YIZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YIZHOU"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YI_J02",
+      "displayName": "巴郡",
+      "sourceHeading": "巴郡",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YIZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YIZHOU"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YI_J03",
+      "displayName": "广汉郡",
+      "sourceHeading": "广汉",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YIZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YIZHOU"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YI_J04",
+      "displayName": "蜀郡",
+      "sourceHeading": "蜀郡",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YIZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YIZHOU"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YI_J05",
+      "displayName": "犍为郡",
+      "sourceHeading": "犍为",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YIZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YIZHOU"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YI_J06",
+      "displayName": "牂牁郡",
+      "sourceHeading": "牂牁",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YIZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YIZHOU"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YI_J07",
+      "displayName": "越巂郡",
+      "sourceHeading": "越巂",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YIZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YIZHOU"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YI_J08",
+      "displayName": "益州郡",
+      "sourceHeading": "益州",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YIZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YIZHOU"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YI_J09",
+      "displayName": "永昌郡",
+      "sourceHeading": "永昌",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YIZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YIZHOU"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YI_J10",
+      "displayName": "广汉属国",
+      "sourceHeading": "广汉属国",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YIZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YIZHOU"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YI_J11",
+      "displayName": "蜀郡属国",
+      "sourceHeading": "蜀郡属国",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YIZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YIZHOU"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    },
+    {
+      "historicalId": "EH_YI_J12",
+      "displayName": "犍为属国",
+      "sourceHeading": "犍为属国",
+      "entityType": "commandery_or_kingdom_textual",
+      "parentHistoricalId": "EH_YIZHOU",
+      "sourceIds": [
+        "HHS_JUNGUO_YIZHOU"
+      ],
+      "evidenceStatus": "PRIMARY_TEXT_HEADING_CHECKED",
+      "timeScope": "HHS_JUNGUOZHI_TEXTUAL_CATALOGUE_NOT_SYNC_YEAR",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "seatLocation": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "reviewNotes": "文献列名已核对；未核定同期存在、治所、精确年限、几何及商业许可。"
+    }
+  ]
+}

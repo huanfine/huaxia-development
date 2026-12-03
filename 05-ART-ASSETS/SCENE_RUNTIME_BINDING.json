@@ -1,0 +1,167 @@
+{
+  "contractId": "SCENE_RUNTIME_BINDING",
+  "scope": "ENGINEERING_INTERFACE_PROPOSAL",
+  "screenClasses": {
+    "ILLUSTRATION_SCREEN": [
+      "SPLASH",
+      "ERA_INTRO"
+    ],
+    "DATA_UI_SCREEN": [
+      "MODERN_CLUES",
+      "CLAN_CANDIDATES",
+      "CLAN_LIBRARY",
+      "FAMILY_PREVIEW",
+      "FAMILY_NAMING",
+      "GENEALOGY",
+      "BRANCHES",
+      "RESIDENCES",
+      "CHRONICLE",
+      "WORLD_MAP",
+      "RUN_ENTRY_CHOICE",
+      "RANDOM_PERSON_PREVIEW",
+      "TARGET_PERSON_SELECTION",
+      "TARGET_PERSON_PREVIEW",
+      "PERSON_PROFILE",
+      "ACTION_RESULT",
+      "RUN_JOURNAL",
+      "RUN_END"
+    ],
+    "WORLD_SCENE_SCREEN": [
+      "FAMILY_HOME",
+      "LOCATION_OVERVIEW_2D",
+      "SITUATION_2D",
+      "DIALOGUE_2D"
+    ]
+  },
+  "resourceOnlyFields": [
+    "assetId",
+    "templateId",
+    "cameraProfileId",
+    "layerRefs",
+    "occluderRefs",
+    "slotDefinitions",
+    "hitRegionDefinitions",
+    "validPeriodRefs",
+    "validRegionRefs",
+    "licenseStatus",
+    "approvalStatus",
+    "assetVersion",
+    "masterAssetRef",
+    "masterApprovalRef",
+    "semanticHotspots",
+    "environmentStateVariants",
+    "compositionVersion",
+    "renderProfileId"
+  ],
+  "runtimeOnlyFields": [
+    "personId",
+    "visualId",
+    "familyId",
+    "familyRevision",
+    "runId",
+    "runClock",
+    "worldAnchor",
+    "locationId",
+    "npcFacts",
+    "eventFacts",
+    "eligibility",
+    "entitlement",
+    "actionResults"
+  ],
+  "rules": [
+    "No dynamic names, factual fields, NPC or tasks baked into reusable scene backgrounds",
+    "WORLD_SCENE_SCREEN requires authorized locationId and approved scene master before final production render",
+    "SceneInstance projects only authorized FamilyState or RunState; a semantic hotspot never creates a fact or NPC",
+    "Portrait, avatar and scene variant bind the same stable visualId",
+    "InteractionHitRegion resolves a targetRef; business commands are checked by rules engine",
+    "Approved full master is visual source; extraction and runtime asset admission require separate verification",
+    "Static buildings, ground and static shadows may stay composed; separate only required dynamic objects, actors, occluders and UI",
+    "Renderer and camera parameters are not fixed until approved and device validated"
+  ],
+  "requirementsByScreen": {
+    "FAMILY_HOME": [
+      "SharedSettlementScene",
+      "WorldClockHUD",
+      "FamilySummary",
+      "ContextualNav",
+      "ENTER_LIFE"
+    ],
+    "TARGET_PERSON_SELECTION": [
+      "RosterScrollContainer",
+      "ReusableRosterRow",
+      "EligibilityIndicator",
+      "PortraitSlot",
+      "SingleSelectionState",
+      "CTA_VIEW_SELECTED"
+    ],
+    "TARGET_PERSON_PREVIEW": [
+      "HUD_PERSON_SNAPSHOT",
+      "PortraitSlot",
+      "DataField",
+      "CTA_CHECK_ENTRY",
+      "CTA_BACK_ROSTER"
+    ],
+    "RANDOM_PERSON_PREVIEW": [
+      "HUD_PERSON_SNAPSHOT",
+      "PortraitSlot",
+      "DataField",
+      "CTA_CHECK_ENTRY",
+      "CTA_BACK_ENTRY"
+    ],
+    "SITUATION_2D": [
+      "AuthorizedSceneInstance",
+      "RunClockHUD",
+      "NPCSlots",
+      "InteractionHitRegions",
+      "OcclusionOrder"
+    ]
+  },
+  "controlledSceneRequirements": {
+    "productionOrder": [
+      "SEMANTIC_REQUIREMENTS",
+      "FULL_SCENE_MASTER",
+      "USER_APPROVAL",
+      "EXTRACT_REQUIRED_LAYERS",
+      "REGISTER_AND_VALIDATE",
+      "ENGINE_RECONSTRUCTION"
+    ],
+    "fullMasterRequired": true,
+    "freeBuildingAssemblyAllowed": false,
+    "preferredPresentation": "PRE_RENDERED_SPATIAL_DEPTH",
+    "rendererStatus": "PENDING_APPROVAL_AND_DEVICE_TEST",
+    "cameraParametersStatus": "PENDING_APPROVAL",
+    "mapProjection": "geographic_coordinates_independent_of_rendering",
+    "sameLocationSceneInstanceAcrossDialogue": true,
+    "staticCompositionMayBakeStaticObjects": true,
+    "dynamicDataMayBeBaked": false,
+    "assetMetadataRequired": [
+      "assetId",
+      "masterAssetRef",
+      "masterApprovalRef",
+      "cameraProfileId",
+      "pixelBounds",
+      "pivot",
+      "layerOrder",
+      "validRegionRefs",
+      "validPeriodRefs",
+      "approvalStatus",
+      "sourceHashSha256",
+      "licenseStatus"
+    ],
+    "hotspotMetadataRequired": [
+      "hotspotId",
+      "semanticType",
+      "geometry",
+      "targetRefRule",
+      "layerOrder",
+      "availabilityCondition"
+    ],
+    "worldDataLayers": [
+      "GeographicEntity",
+      "LocalSocietyState",
+      "SceneState",
+      "VisualPresentation"
+    ],
+    "runtimeAdmissionApproved": false
+  }
+}

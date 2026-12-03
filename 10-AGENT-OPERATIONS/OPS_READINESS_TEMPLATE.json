@@ -1,0 +1,93 @@
+{
+  "templateOnly": true,
+  "purpose": "OPS_FIRST_WAVE_PREFLIGHT_NOT_EVENT",
+  "packageApprovalId": null,
+  "releaseZipSha256": null,
+  "trackingWorkspaceUri": null,
+  "artifactRepositoryUri": null,
+  "evidenceRootUri": null,
+  "permissionTestEvidenceRefs": [],
+  "authorizedIssuerId": null,
+  "independentOpsReviewerId": null,
+  "qaReviewerId": null,
+  "decisionsPendingRefs": [],
+  "tasks": [
+    {
+      "taskId": "OPS-001",
+      "assignedAgentId": null,
+      "assignedRole": null,
+      "reviewerId": null,
+      "phase": "DESIGN_REVIEW",
+      "preflightDecision": "HOLD",
+      "blockers": [],
+      "proofRefs": [],
+      "dispatchRecordId": null
+    },
+    {
+      "taskId": "PRODUCT-CORE-001",
+      "assignedAgentId": null,
+      "assignedRole": null,
+      "reviewerId": null,
+      "phase": "DESIGN_REVIEW",
+      "preflightDecision": "HOLD",
+      "blockers": [],
+      "proofRefs": [],
+      "dispatchRecordId": null
+    },
+    {
+      "taskId": "UX-001",
+      "assignedAgentId": null,
+      "assignedRole": null,
+      "reviewerId": null,
+      "phase": "DESIGN_REVIEW",
+      "preflightDecision": "HOLD",
+      "blockers": [],
+      "proofRefs": [],
+      "dispatchRecordId": null
+    },
+    {
+      "taskId": "ART-001",
+      "assignedAgentId": null,
+      "assignedRole": null,
+      "reviewerId": null,
+      "phase": "DESIGN_REVIEW",
+      "preflightDecision": "HOLD",
+      "blockers": [],
+      "proofRefs": [],
+      "dispatchRecordId": null
+    },
+    {
+      "taskId": "DATA-001",
+      "assignedAgentId": null,
+      "assignedRole": null,
+      "reviewerId": null,
+      "phase": "DESIGN_REVIEW",
+      "preflightDecision": "HOLD",
+      "blockers": [],
+      "proofRefs": [],
+      "dispatchRecordId": null
+    },
+    {
+      "taskId": "HISTORY-001",
+      "assignedAgentId": null,
+      "assignedRole": null,
+      "reviewerId": null,
+      "phase": "DESIGN_REVIEW",
+      "preflightDecision": "HOLD",
+      "blockers": [],
+      "proofRefs": [],
+      "dispatchRecordId": null
+    },
+    {
+      "taskId": "QA-PLAN-001",
+      "assignedAgentId": null,
+      "assignedRole": null,
+      "reviewerId": null,
+      "phase": "DESIGN_REVIEW",
+      "preflightDecision": "HOLD",
+      "blockers": [],
+      "proofRefs": [],
+      "dispatchRecordId": null
+    }
+  ]
+}

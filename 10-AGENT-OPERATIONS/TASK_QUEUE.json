@@ -1,0 +1,728 @@
+{
+  "project": "华夏世家：汉魏风骨",
+  "purpose": "AGENT_COMMAND_PACKAGE",
+  "statusSemantics": {
+    "READY": "任务定义可评估签发，不等于已经签发或已经执行",
+    "BLOCKED": "静态任务尚有前置依赖；只有上游外部签收证据齐备才可解锁派发",
+    "ACCEPTED": "需外部人工/QA记录，不由此清单自动推定"
+  },
+  "tasks": [
+    {
+      "taskId": "OPS-001",
+      "ownerRole": "coordinator",
+      "status": "READY",
+      "objective": "检查各 Agent 权威入口、冲突与任务分工，建立可追踪任务签收表",
+      "dependsOn": [],
+      "references": [
+        "00-START-HERE/START.md",
+        "10-AGENT-OPERATIONS/OPERATING_RULES.md",
+        "10-AGENT-OPERATIONS/ROLE_CHARTER.md",
+        "00-START-HERE/DECISIONS_PENDING.md"
+      ],
+      "screenIds": [],
+      "deliverables": [
+        "任务分工表",
+        "需批准事项清单",
+        "工作跟踪系统位置"
+      ],
+      "acceptance": [
+        "每个待派任务只有一个负责角色",
+        "所有阻塞被明确记录",
+        "无另建权威入口",
+        "为每类任务在签发单标明强制质量门禁和独立审核角色，不以交付数量作为完成依据"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "外部验收记录；此静态任务清单不提供完成证据",
+      "requiredEvidenceKinds": [
+        "dispatch_plan",
+        "scope_review"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    },
+    {
+      "taskId": "UX-001",
+      "ownerRole": "ux-agent",
+      "status": "READY",
+      "objective": "完成高密度族人名册与共享人物快照的可操作页面交接规格",
+      "dependsOn": [],
+      "references": [
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/SCREENS/TARGET_PERSON_SELECTION.md",
+        "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
+        "04-UI-UX/SCREENS/RANDOM_PERSON_PREVIEW.md",
+        "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
+        "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
+        "04-UI-UX/SCREENS/RUN_ENTRY_CHOICE.md"
+      ],
+      "screenIds": [
+        "TARGET_PERSON_SELECTION",
+        "TARGET_PERSON_PREVIEW",
+        "RANDOM_PERSON_PREVIEW",
+        "RUN_ENTRY_CHOICE"
+      ],
+      "deliverables": [
+        "状态转换图",
+        "可复用组件和字段表",
+        "正常/空态/无权/错误交互规格"
+      ],
+      "acceptance": [
+        "名册单选、可滚动、无虚构属性",
+        "预览身份与名册 personId/visualId 一致",
+        "未核验时不直接创建 Run",
+        "提交可逐状态复核的名册/预览交互证据与动态数据槽位表；必须明确不能用静态稿冒充运行交互",
+        "列出与现行视觉/技术契约的偏差及是否需要审批，禁止擅自改玩法",
+        "输出与四页基线审查矩阵对应的名册及两种人物预览逐状态交接字段，不以整体状态图代替逐屏定义",
+        "入局选择方式页面只允许合法随机或有卡权限入口，必须通过独立入局核验节点"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "外部验收记录；此静态任务清单不提供完成证据",
+      "requiredEvidenceKinds": [
+        "ux_contract",
+        "state_coverage",
+        "independent_ux_review"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    },
+    {
+      "taskId": "ART-001",
+      "ownerRole": "art-agent",
+      "status": "READY",
+      "objective": "依页面与场景契约准备GPT完整母版、用户确认后的必要拆图及跨页工程交接设计",
+      "dependsOn": [],
+      "references": [
+        "05-ART-ASSETS/VISUAL_SYSTEM.md",
+        "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
+        "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
+        "05-ART-ASSETS/ASSET_CATALOG.json",
+        "10-AGENT-OPERATIONS/ART_COMMISSION_AND_ACCEPTANCE.md"
+      ],
+      "screenIds": [
+        "FAMILY_HOME",
+        "TARGET_PERSON_SELECTION",
+        "TARGET_PERSON_PREVIEW"
+      ],
+      "deliverables": [
+        "完整页面/场景母版及明确审批状态",
+        "用户确认后的公共组件与必要动态层拆图映射",
+        "完整共享聚落母版及相机/语义热点/遮挡规范",
+        "资源来源、许可、版本、哈希和状态表"
+      ],
+      "acceptance": [
+        "先完整母版由用户确认，再拆必要图层；不以旧零件拼装或手写UI定稿",
+        "无固定宗祠和虚构历史地点",
+        "候选及概念图不冒充已分层资产或正式批准",
+        "逐项区分整页确认、可编辑生产资源和最终运行视觉的证据",
+        "对照相机、空间、人物身份和跨页HUD的一致性",
+        "覆盖四页公共组件、人物视觉身份及共享聚落空间资产映射；不得以单张概念图替代可装配设计"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "外部验收记录；此静态任务清单不提供完成证据",
+      "requiredEvidenceKinds": [
+        "asset_breakdown",
+        "camera_identity_review",
+        "independent_art_review"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    },
+    {
+      "taskId": "DATA-001",
+      "ownerRole": "backend-agent",
+      "status": "READY",
+      "objective": "细化 Run 入局与 Family/World 状态权威边界的接口与事务验收规格",
+      "dependsOn": [],
+      "references": [
+        "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+        "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
+        "06-DATA-CONTRACTS/ENTRY_VERTICAL_SLICE.json",
+        "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
+        "00-START-HERE/DECISIONS_PENDING.md"
+      ],
+      "screenIds": [
+        "RUN_ENTRY_CHOICE",
+        "TARGET_PERSON_SELECTION",
+        "TARGET_PERSON_PREVIEW"
+      ],
+      "deliverables": [
+        "接口契约",
+        "幂等及并发测试用例",
+        "未批准业务策略阻塞表"
+      ],
+      "acceptance": [
+        "真实人物资格只由可信数据提供",
+        "重复请求不会产生重复事务",
+        "无有效权益或世界时钟时阻塞正式入局",
+        "给出实际服务端验证所需的事务与重试/重复提交测试证据要求；接口文档不等于运行通过"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "外部验收记录；此静态任务清单不提供完成证据",
+      "requiredEvidenceKinds": [
+        "api_contract",
+        "transaction_scenarios",
+        "architecture_review"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    },
+    {
+      "taskId": "VISUAL-BASELINE-001",
+      "ownerRole": "coordinator",
+      "status": "BLOCKED",
+      "objective": "联合审查 UX 与美术输出，批准一份可供 CLIENT-001 使用的跨页面视觉、交互、场景及动态数据基线；若未批准则维持阻塞",
+      "dependsOn": [
+        "UX-001",
+        "ART-001",
+        "QA-PLAN-001"
+      ],
+      "references": [
+        "04-UI-UX/SCREENS/TARGET_PERSON_SELECTION.md",
+        "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
+        "04-UI-UX/SCREENS/RANDOM_PERSON_PREVIEW.md",
+        "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
+        "05-ART-ASSETS/VISUAL_SYSTEM.md",
+        "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
+        "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
+        "05-ART-ASSETS/ASSET_CATALOG.json",
+        "08-QA/ACCEPTANCE.md",
+        "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md"
+      ],
+      "screenIds": [
+        "TARGET_PERSON_SELECTION",
+        "TARGET_PERSON_PREVIEW",
+        "RANDOM_PERSON_PREVIEW",
+        "FAMILY_HOME"
+      ],
+      "deliverables": [
+        "经授权确认的视觉与交互基线索引（含审批记录与适用 screenId）",
+        "跨页面组件、动态字段与状态映射",
+        "镜头/场景模板/人物身份与资产复用对照",
+        "与参考图差异、阻塞项及工程装配风险清单"
+      ],
+      "acceptance": [
+        "每个纳入开发的 screenId 均有可追溯的获批布局与交互状态基线，未通过审批的参考图不能标记为正式母版",
+        "族人名册、随机预览和指定预览复用统一人物身份及可绑定组件，不新增未经批准的数值或玩法",
+        "空间场景镜头、资产锚点、遮挡及历史地点准入边界明确；资料页不强制使用空间镜头",
+        "UX、美术、客户端架构与 QA 完成独立交叉审查，偏差、风险和审批编号可复核",
+        "授权审批未完成时不得解锁正式客户端视觉实现；技术验证可在独立工作区以 TEST_ONLY 进行",
+        "四页逐项基线表必须覆盖 TARGET_PERSON_SELECTION、TARGET_PERSON_PREVIEW、RANDOM_PERSON_PREVIEW、FAMILY_HOME；为每页标出动态字段、合法状态、组件映射、资产来源与审批身份",
+        "人物选择与两种人物预览共用身份及 HUD_PERSON_SNAPSHOT；FAMILY_HOME 使用获批共享聚落完整场景母版与相机，不把资料页改成 NPC 场景",
+        "逐项审核记录对应外部成果哈希和审核角色；任何强制项 FAIL/NOT_TESTED 或无授权的视觉母版均不能 ACCEPTED，也不能解锁 CLIENT-001",
+        "完整页面由用户确认后拆图与登记，旧零件拼装和手写替代UI不得作为视觉基线"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "独立工作区中的正式基线审批记录与逐项专业审查证据；参考图片、静态任务定义和自评不得作为批准事实",
+      "requiredEvidenceKinds": [
+        "approved_visual_baseline",
+        "ux_art_integration_review",
+        "technical_feasibility_review",
+        "independent_qa_review"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    },
+    {
+      "taskId": "CLIENT-001",
+      "ownerRole": "client-agent",
+      "status": "BLOCKED",
+      "objective": "在独立 Cocos 项目中验证族人名册和人物预览 UI 组件工程方案",
+      "dependsOn": [
+        "VISUAL-BASELINE-001",
+        "DATA-001"
+      ],
+      "references": [
+        "07-ENGINEERING/TECHNICAL_ARCHITECTURE.md",
+        "07-ENGINEERING/VALIDATION_AND_MILESTONES.md",
+        "07-ENGINEERING/VERTICAL_SLICE_EXECUTION.md",
+        "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
+        "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md"
+      ],
+      "screenIds": [
+        "TARGET_PERSON_SELECTION",
+        "TARGET_PERSON_PREVIEW"
+      ],
+      "deliverables": [
+        "独立工程仓库地址",
+        "可操作 UI 组件",
+        "编辑器构建和运行证据",
+        "性能和限制记录"
+      ],
+      "acceptance": [
+        "真实 Cocos 项目中触摸与滚动验证",
+        "无外部伪造入局事务",
+        "性能以实测为准",
+        "需提交 Cocos 实际构建与目标设备的截图/录屏和操作路径，不得用 Web/Node 演示替代",
+        "对照已批准视觉与 UX 基线提交运行差异清单，并由独立专业审核",
+        "性能和适配结论必须附设备/构建/测量数据，不得主张未经批准的目标已满足",
+        "实现前读取并锁定已批准的视觉与交互基线；运行截图须与该基线逐状态比对，不得用未经批准的参考图替代",
+        "若视觉审批未完成或发生未批准的镜头/功能降级，客户端任务维持阻塞；可另开 TEST_ONLY 技术验证，不得宣称生产验收"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "外部验收记录；此静态任务清单不提供完成证据",
+      "requiredEvidenceKinds": [
+        "cocos_build",
+        "target_runtime_capture",
+        "interaction_regression",
+        "visual_comparison",
+        "device_measurements"
+      ],
+      "evidenceAcceptanceScope": "RUNTIME_VERIFICATION_REQUIRED"
+    },
+    {
+      "taskId": "QA-001",
+      "ownerRole": "qa-agent",
+      "status": "BLOCKED",
+      "objective": "根据客户端和接口交付验证名册、快照、权限与视觉身份连续性",
+      "dependsOn": [
+        "CLIENT-001",
+        "QA-PLAN-001"
+      ],
+      "references": [
+        "08-QA/ACCEPTANCE.md",
+        "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
+        "08-QA/VALIDATE_VERTICAL_SLICE.py"
+      ],
+      "screenIds": [
+        "TARGET_PERSON_SELECTION",
+        "TARGET_PERSON_PREVIEW"
+      ],
+      "deliverables": [
+        "测试清单",
+        "可复现证据",
+        "问题清单与验收结论"
+      ],
+      "acceptance": [
+        "测试结果包含设备/环境/构建版本",
+        "异常态与身份切换复现",
+        "没有证据不标 ACCEPTED",
+        "每项强制验收标准逐条关联可复核证据，不可用通过次数或静态检测作为正式上线证明",
+        "独立核对运行视觉与 UX 一致性，FAIL/NOT_TESTED 不得签收"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "外部验收记录；此静态任务清单不提供完成证据",
+      "requiredEvidenceKinds": [
+        "test_execution",
+        "target_runtime_capture",
+        "visual_comparison",
+        "independent_qa_review"
+      ],
+      "evidenceAcceptanceScope": "RUNTIME_VERIFICATION_REQUIRED"
+    },
+    {
+      "taskId": "QA-PLAN-001",
+      "ownerRole": "qa-agent",
+      "status": "READY",
+      "objective": "在实现前制定入局与人物身份的可复现测试计划，不出正式验收结论",
+      "dependsOn": [],
+      "references": [
+        "08-QA/ACCEPTANCE.md",
+        "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
+        "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
+        "10-AGENT-OPERATIONS/DELIVERY_PROTOCOL.md"
+      ],
+      "screenIds": [
+        "TARGET_PERSON_SELECTION",
+        "TARGET_PERSON_PREVIEW",
+        "RANDOM_PERSON_PREVIEW"
+      ],
+      "deliverables": [
+        "测试计划与环境矩阵",
+        "证据采集模板",
+        "明确的NOT_TESTED列表"
+      ],
+      "acceptance": [
+        "覆盖空池/无权/串位/快照失效/重复操作",
+        "每项说明证据和通过条件",
+        "未将计划误报为已通过测试",
+        "测试计划覆盖技术合规、运行交互、视觉体验和独立审核的证据采集规则",
+        "明确模拟数据、静态测试、目标真机测试的证据等级，不得互相替代",
+        "预先定义四页基线矩阵每条强制项的验证方法、独立审核角色与可接受证据类型"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "外部验收记录；此静态任务清单不提供完成证据",
+      "requiredEvidenceKinds": [
+        "test_plan",
+        "coverage_review"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    },
+    {
+      "taskId": "HISTORY-001",
+      "ownerRole": "research-agent",
+      "status": "READY",
+      "objective": "核对共享乡里正式地点的来源、几何、场景及商用许可缺口",
+      "dependsOn": [],
+      "references": [
+        "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
+        "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
+        "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md"
+      ],
+      "screenIds": [
+        "WORLD_MAP",
+        "RESIDENCES",
+        "FAMILY_HOME"
+      ],
+      "deliverables": [
+        "地点准入差距表",
+        "证据与许可问题表",
+        "可生产与禁止生产范围"
+      ],
+      "acceptance": [
+        "区分史料来源/地图几何/场景可进入性",
+        "没有凭空提高地点准入等级",
+        "证据不足时明确阻塞而非虚构坐标",
+        "地图、场景和许可分别留证，不以参考图张数或文献数量取代地点准入"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "外部验收记录；此静态任务清单不提供完成证据",
+      "requiredEvidenceKinds": [
+        "source_records",
+        "map_location_review",
+        "license_review"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    },
+    {
+      "taskId": "PRODUCT-CORE-001",
+      "ownerRole": "planning-agent",
+      "status": "READY",
+      "objective": "整理首次建族、宗族自主演化、Run 生命周期的现行产品行为与待批准点；仅交设计契约，不批准新玩法",
+      "dependsOn": [],
+      "references": [
+        "01-GAME-DESIGN/CORE_GAME.md",
+        "01-GAME-DESIGN/CORE_LOOP_AND_EXPERIENCE.md",
+        "02-GAME-WORLD/WORLD_AND_FAMILY.md",
+        "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
+        "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
+        "00-START-HERE/DECISIONS_PENDING.md"
+      ],
+      "screenIds": [],
+      "deliverables": [
+        "四条主流程产品不变量和边界表",
+        "未决决策清单及其阻塞范围",
+        "合法/异常行为用例"
+      ],
+      "acceptance": [
+        "各域规则不交叉写入",
+        "未批准数值维持阻塞",
+        "文档每个行为有权威规范来源，不新增经济/职业/历史年"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "仅外部工作区正式签收与审查证据能够改变状态；本包不提供真实执行记录",
+      "requiredEvidenceKinds": [
+        "gameplay_contract",
+        "independent_design_review"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    },
+    {
+      "taskId": "FOUNDING-UX-001",
+      "ownerRole": "ux-agent",
+      "status": "BLOCKED",
+      "objective": "为首次游玩与建族流程交付逐页可操作契约；不把历史关联当血缘认定",
+      "dependsOn": [
+        "PRODUCT-CORE-001"
+      ],
+      "references": [
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
+        "01-GAME-DESIGN/CORE_GAME.md",
+        "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
+        "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
+        "00-START-HERE/DECISIONS_PENDING.md"
+      ],
+      "screenIds": [
+        "SPLASH",
+        "ERA_INTRO",
+        "MODERN_CLUES",
+        "CLAN_CANDIDATES",
+        "CLAN_LIBRARY",
+        "FAMILY_PREVIEW",
+        "FAMILY_NAMING"
+      ],
+      "deliverables": [
+        "七页页面和状态契约",
+        "选填/跳过/无证据/生成失败及重试路径",
+        "动态字段与可复用组件/资产需求"
+      ],
+      "acceptance": [
+        "每页有正常/空/失败/返回路径",
+        "家族创建不宣称在前端完成",
+        "历史关联仅审核资料；不可自行批准家族命名规则"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "仅外部工作区正式签收与审查证据能够改变状态；本包不提供真实执行记录",
+      "requiredEvidenceKinds": [
+        "ux_contract",
+        "state_coverage",
+        "independent_ux_review"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    },
+    {
+      "taskId": "FOUNDING-DATA-001",
+      "ownerRole": "backend-agent",
+      "status": "BLOCKED",
+      "objective": "明确氏族线索、预览生成和命名建族的权威接口/隐私边界；不宣称实现完成",
+      "dependsOn": [
+        "PRODUCT-CORE-001"
+      ],
+      "references": [
+        "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+        "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
+        "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
+        "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
+        "00-START-HERE/DECISIONS_PENDING.md"
+      ],
+      "screenIds": [
+        "MODERN_CLUES",
+        "CLAN_CANDIDATES",
+        "CLAN_LIBRARY",
+        "FAMILY_PREVIEW",
+        "FAMILY_NAMING"
+      ],
+      "deliverables": [
+        "接口与事务契约",
+        "现代信息隐私数据流和最小留存待决清单",
+        "创建去重、回滚及历史候选审核用例"
+      ],
+      "acceptance": [
+        "推荐数据区分真实证据与玩家输入",
+        "正式创建由权威端提交并具备幂等语义",
+        "测试计划不冒充已运行的服务端事务"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "仅外部工作区正式签收与审查证据能够改变状态；本包不提供真实执行记录",
+      "requiredEvidenceKinds": [
+        "api_contract",
+        "privacy_review",
+        "transaction_scenarios",
+        "architecture_review"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    },
+    {
+      "taskId": "FAMILY-STATE-001",
+      "ownerRole": "backend-agent",
+      "status": "BLOCKED",
+      "objective": "明确真实宗族演化、世界时钟、成员与世系的权威数据投影",
+      "dependsOn": [
+        "PRODUCT-CORE-001"
+      ],
+      "references": [
+        "02-GAME-WORLD/WORLD_AND_FAMILY.md",
+        "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+        "06-DATA-CONTRACTS/DOMAIN_AND_EVENT_RULES.md",
+        "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md"
+      ],
+      "screenIds": [
+        "FAMILY_HOME",
+        "GENEALOGY",
+        "BRANCHES",
+        "RESIDENCES",
+        "CHRONICLE",
+        "PERSON_PROFILE"
+      ],
+      "deliverables": [
+        "WorldClock/FamilyState 读写边界及演化契约",
+        "成员关系、分支、居地、纪事的查询投影接口",
+        "并发演化和跨域隔离测试计划"
+      ],
+      "acceptance": [
+        "真实宗族状态不得由局内模拟覆盖",
+        "世系关系可追溯，时间锚点不可编造",
+        "权威接口需区分已实现与设计建议"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "仅外部工作区正式签收与审查证据能够改变状态；本包不提供真实执行记录",
+      "requiredEvidenceKinds": [
+        "domain_contract",
+        "architecture_review",
+        "state_transition_cases"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    },
+    {
+      "taskId": "FAMILY-UX-001",
+      "ownerRole": "ux-agent",
+      "status": "BLOCKED",
+      "objective": "为宗族观察与历史世界导航交付页面级交互和数据契约",
+      "dependsOn": [
+        "FAMILY-STATE-001"
+      ],
+      "references": [
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/SCREENS/FAMILY_HOME.md",
+        "04-UI-UX/SCREENS/GENEALOGY.md",
+        "04-UI-UX/SCREENS/BRANCHES.md",
+        "04-UI-UX/SCREENS/RESIDENCES.md",
+        "04-UI-UX/SCREENS/CHRONICLE.md",
+        "04-UI-UX/SCREENS/WORLD_MAP.md",
+        "04-UI-UX/SCREENS/PERSON_PROFILE.md",
+        "09-REFERENCES/HISTORICAL_CONTENT_GATE.md"
+      ],
+      "screenIds": [
+        "FAMILY_HOME",
+        "GENEALOGY",
+        "BRANCHES",
+        "RESIDENCES",
+        "CHRONICLE",
+        "WORLD_MAP",
+        "PERSON_PROFILE"
+      ],
+      "deliverables": [
+        "七页页面/导航/空态契约",
+        "真实关系图与场景数据绑定表",
+        "史料地点和场景进入许可标记"
+      ],
+      "acceptance": [
+        "共享乡里不是一族独占",
+        "地图无准入不能伪装可进入",
+        "人物资料必须按调用域读取，不展示全知局内未来"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "仅外部工作区正式签收与审查证据能够改变状态；本包不提供真实执行记录",
+      "requiredEvidenceKinds": [
+        "ux_contract",
+        "data_binding_review",
+        "independent_ux_review"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    },
+    {
+      "taskId": "RUN-RULES-001",
+      "ownerRole": "planning-agent",
+      "status": "BLOCKED",
+      "objective": "完成独立人生最小可执行规则的交接契约，保持 Run 与 Family 正史隔离",
+      "dependsOn": [
+        "PRODUCT-CORE-001",
+        "DATA-001"
+      ],
+      "references": [
+        "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+        "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
+        "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
+        "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
+        "06-DATA-CONTRACTS/DOMAIN_AND_EVENT_RULES.md",
+        "00-START-HERE/DECISIONS_PENDING.md"
+      ],
+      "screenIds": [
+        "RUN_ENTRY_CHOICE",
+        "RANDOM_PERSON_PREVIEW",
+        "TARGET_PERSON_SELECTION",
+        "TARGET_PERSON_PREVIEW",
+        "LOCATION_OVERVIEW_2D",
+        "SITUATION_2D",
+        "DIALOGUE_2D",
+        "ACTION_RESULT",
+        "RUN_JOURNAL",
+        "RUN_END"
+      ],
+      "deliverables": [
+        "局内事件/行动/因果规则输入输出契约",
+        "NPC反馈与承诺一致性用例",
+        "自然终章与合法结算白名单待决检查",
+        "同一乡里两族人、有限准备、NPC自主履约与三件因果相连事务的对照用例（测试范围）"
+      ],
+      "acceptance": [
+        "不添加未经批准的技能卡/职业/奖励",
+        "局内未来不写入真实宗族",
+        "端侧事件及结算可信边界清晰",
+        "人物关系、责任、已知线索与准备代价实际改变行动集合；不干预仍合理推进，后果影响下一事务"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "仅外部工作区正式签收与审查证据能够改变状态；本包不提供真实执行记录",
+      "requiredEvidenceKinds": [
+        "gameplay_contract",
+        "state_transition_cases",
+        "independent_design_review"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    },
+    {
+      "taskId": "RUN-UX-001",
+      "ownerRole": "ux-agent",
+      "status": "BLOCKED",
+      "objective": "完善独立人生场景交互、行动反馈、局内日志及终章的页面级验收设计",
+      "dependsOn": [
+        "RUN-RULES-001"
+      ],
+      "references": [
+        "04-UI-UX/PAGE_REGISTRY.json",
+        "04-UI-UX/SCREENS/LOCATION_OVERVIEW_2D.md",
+        "04-UI-UX/SCREENS/SITUATION_2D.md",
+        "04-UI-UX/SCREENS/DIALOGUE_2D.md",
+        "04-UI-UX/SCREENS/ACTION_RESULT.md",
+        "04-UI-UX/SCREENS/RUN_JOURNAL.md",
+        "04-UI-UX/SCREENS/RUN_END.md",
+        "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md"
+      ],
+      "screenIds": [
+        "LOCATION_OVERVIEW_2D",
+        "SITUATION_2D",
+        "DIALOGUE_2D",
+        "ACTION_RESULT",
+        "RUN_JOURNAL",
+        "RUN_END"
+      ],
+      "deliverables": [
+        "六页场景/状态/交互契约",
+        "动态行动与NPC反馈可视化接口表",
+        "Run 终章无虚构奖励的验收用例"
+      ],
+      "acceptance": [
+        "完整母版空间场景与人物资料视角不混用",
+        "反馈因果来自真实 RunState",
+        "无批准的结算结果不得被展示为已发放",
+        "场景语义热点表现可知异常和期限；仅关键合法路线横滑预览、点按确认"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "仅外部工作区正式签收与审查证据能够改变状态；本包不提供真实执行记录",
+      "requiredEvidenceKinds": [
+        "ux_contract",
+        "state_coverage",
+        "independent_ux_review"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    },
+    {
+      "taskId": "RUN-SETTLEMENT-001",
+      "ownerRole": "backend-agent",
+      "status": "BLOCKED",
+      "objective": "定义独立 Run 服务端重放与终章结算可验证协议，不提前批准白名单",
+      "dependsOn": [
+        "RUN-RULES-001",
+        "FAMILY-STATE-001"
+      ],
+      "references": [
+        "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
+        "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
+        "06-DATA-CONTRACTS/DOMAIN_AND_EVENT_RULES.md",
+        "00-START-HERE/DECISIONS_PENDING.md"
+      ],
+      "screenIds": [
+        "RUN_END"
+      ],
+      "deliverables": [
+        "可信日志/重放/结算接口与错误码契约",
+        "跨域白名单待决/阻塞记录",
+        "重复提交/篡改/断网测试计划"
+      ],
+      "acceptance": [
+        "不得信任客户端自称不可篡改日志",
+        "结算幂等且无模拟婚育死亡回写",
+        "未通过验证不得将终章标记为真实结算"
+      ],
+      "approvalRequired": true,
+      "releaseEvidence": "仅外部工作区正式签收与审查证据能够改变状态；本包不提供真实执行记录",
+      "requiredEvidenceKinds": [
+        "settlement_contract",
+        "transaction_scenarios",
+        "security_review"
+      ],
+      "evidenceAcceptanceScope": "DESIGN_REVIEW_ONLY"
+    }
+  ],
+  "dispatchPolicy": "任务的运行时状态和签收证据必须记录在独立工作跟踪系统；静态 TASK_QUEUE 不能宣称完成",
+  "handoffProtocol": "10-AGENT-OPERATIONS/DELIVERY_PROTOCOL.md",
+  "changeControl": "10-AGENT-OPERATIONS/CHANGE_CONTROL.md",
+  "evidencePolicy": "签收时验证外部证据索引中对应文件的 SHA256、类别、任务归属和审核角色；静态校验不能代替独立的真人/Agent 专业复核与设备实际运行",
+  "visualBaselinePolicy": "CLIENT-001 需 VISUAL-BASELINE-001 与 DATA-001 真实签收；独立 TEST_ONLY 技术验证不解除产品级视觉门禁。",
+  "taskCoveragePolicy": "静态覆盖仅指已明确任务责任；不能证明任务已签发/执行/通过；每个 screenId 至少关联一个主要交接任务，正式运行验收仍须独立安排。"
+}

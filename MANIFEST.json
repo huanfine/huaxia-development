@@ -1,0 +1,894 @@
+{
+  "files": [
+    {
+      "path": "00-START-HERE/CODEX_KICKOFF.md",
+      "sizeBytes": 7020,
+      "sha256": "e5340ecc4e9c84c3e512849ed00dbcc357375e2a486c95c837d91ee8fa523a6a"
+    },
+    {
+      "path": "00-START-HERE/CONTENT_AND_ART_DELIVERY_GUIDE.md",
+      "sizeBytes": 6401,
+      "sha256": "74c8dda5e22e0eb8a12a86f423d3f1d198ea8729f46ebf709775712d875ab6a3"
+    },
+    {
+      "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
+      "sizeBytes": 3744,
+      "sha256": "c672a40fda84aede0e20c2a28afd611bd527172eba26cb2b86b0615b52208727"
+    },
+    {
+      "path": "00-START-HERE/DECISIONS_PENDING.md",
+      "sizeBytes": 6162,
+      "sha256": "29a694c06ee9289c21bc2dd9bca88bfa73fa274b5d10f3f67d47b37956991561"
+    },
+    {
+      "path": "00-START-HERE/GAME_PRODUCTION_BRIEF.md",
+      "sizeBytes": 2985,
+      "sha256": "7a216fe3d460b7621a892a0c4052f906cddf0c8f0db888c44c94520ee754bd1d"
+    },
+    {
+      "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
+      "sizeBytes": 4451,
+      "sha256": "8e5dc6fd438c12b7881b2931a270eb933e0cf43e50a7d7d1397ddf0ccf4f7ad2"
+    },
+    {
+      "path": "00-START-HERE/START.md",
+      "sizeBytes": 7518,
+      "sha256": "daeaebe6825eb09362505ea7ed9957f17824a71dbf4ee680a0eec09e77d343b9"
+    },
+    {
+      "path": "01-GAME-DESIGN/CORE_GAME.md",
+      "sizeBytes": 1672,
+      "sha256": "9c7f05287ffcd0c57ec641c2e493ca29a341483dba92d50684d8826052807e28"
+    },
+    {
+      "path": "01-GAME-DESIGN/CORE_LOOP_AND_EXPERIENCE.md",
+      "sizeBytes": 3882,
+      "sha256": "e39fd260f3152aa6e488ace7ec1289ac99fd21e2d809f6b00f93dc00bbed4d75"
+    },
+    {
+      "path": "02-GAME-WORLD/WORLD_AND_FAMILY.md",
+      "sizeBytes": 14037,
+      "sha256": "8dfe22b04e99da757713b92a0d318a2dc58849ad938f5b46afeaeeaeb2318983"
+    },
+    {
+      "path": "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
+      "sizeBytes": 2855,
+      "sha256": "c22278922ae3f77faf1e24c48fd21b2554ddb3cd5c3b88559a01028e80186f47"
+    },
+    {
+      "path": "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
+      "sizeBytes": 7485,
+      "sha256": "70cc8bb78d2fce756085ba6b30a8379257de9ba40df80875fcff223837cfb0c0"
+    },
+    {
+      "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
+      "sizeBytes": 5407,
+      "sha256": "93d07eae2142c78ac868c90f29faf2c48874448fc9d9a8ff617957404cbfbfb3"
+    },
+    {
+      "path": "03-GAMEPLAY/OFFLINE_AND_AUTH.md",
+      "sizeBytes": 3279,
+      "sha256": "1a02b80471f03df7bf4d8268f8c6328f297aa2f97f30af7ca932bf6ebd6e9699"
+    },
+    {
+      "path": "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
+      "sizeBytes": 3694,
+      "sha256": "b4454b1cac7c4455634545fc9b383a4bfbfeef9c4dccfb9182b820c6b3959635"
+    },
+    {
+      "path": "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
+      "sizeBytes": 8853,
+      "sha256": "620de93b50766c2e903d54c04e29d88fc95187df3f17df6d60e2b3b4bd1babb5"
+    },
+    {
+      "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
+      "sizeBytes": 4105,
+      "sha256": "f48f2dd5a61b48a022d26035c9029e33c43916c4df3ed71c4abf30ba230c9329"
+    },
+    {
+      "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
+      "sizeBytes": 11296,
+      "sha256": "1016fefb8fd09f928c352a5e2b2876889f93f97e9195da77138ca111ec547ce7"
+    },
+    {
+      "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/README.md",
+      "sizeBytes": 2065,
+      "sha256": "13e5b5092a5757a42a305c91ecf9fcbb530f1b85e5ff545968693c0f410bd5b9"
+    },
+    {
+      "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
+      "sizeBytes": 12208,
+      "sha256": "9d98061a74e3a39b326918cfe18f9c7cfb7d6a0c81d66733fcfb3d6bd1c66d0b"
+    },
+    {
+      "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
+      "sizeBytes": 3075,
+      "sha256": "8ea6f380ec90578b046e17d235a011e0353f1ae01ddcb1a57773628af6e7ecdf"
+    },
+    {
+      "path": "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
+      "sizeBytes": 3452,
+      "sha256": "2bc8a08591be2db07ce493b4b5f5d2e8de4e24022d51b98d1c3886b2a06fde72"
+    },
+    {
+      "path": "04-UI-UX/PAGE_CARDS.md",
+      "sizeBytes": 1787,
+      "sha256": "21b357fbda9cf7bb7e09b66f8373b25bf9360f52898614e36d44df6b42028553"
+    },
+    {
+      "path": "04-UI-UX/PAGE_REGISTRY.json",
+      "sizeBytes": 13664,
+      "sha256": "0011b1821c6ba03c815d6cc0d02f45fcc3b5ec6b8b81538201aeebfbcbca4c84"
+    },
+    {
+      "path": "04-UI-UX/PAGE_REGISTRY.md",
+      "sizeBytes": 658,
+      "sha256": "798e869007bded553f69b448a46f62d075e850955ade6415311f3ea633269829"
+    },
+    {
+      "path": "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
+      "sizeBytes": 3700,
+      "sha256": "f66e3329e34e1a1633080838148c68a7277252c08a9d1f53d53c78fe6dcc266e"
+    },
+    {
+      "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
+      "sizeBytes": 2925,
+      "sha256": "1391c5f7094728cd2ff4b3f57355df8ee24cbf2d36feccd54874afe9f4cc1891"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/ACTION_RESULT.md",
+      "sizeBytes": 1968,
+      "sha256": "407fd8ae281b08bc063fb4adef9df359a77eb94ba6b99c464045479c03dff50b"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/BRANCHES.md",
+      "sizeBytes": 1780,
+      "sha256": "a614ff522c2ad5e8886fdb8bd9dc2ccf83ed03451b655824ad7d0b9964c285fa"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/CHRONICLE.md",
+      "sizeBytes": 1761,
+      "sha256": "3c3c7129bda82d759a9675a9fd9041bc76cdb526064ea8cbc6ece407065460ff"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/CLAN_CANDIDATES.md",
+      "sizeBytes": 1807,
+      "sha256": "124f8ca117d88717fb0baea967e4c50a6cececdc7ad767dad1bd8414e721ab3c"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/CLAN_LIBRARY.md",
+      "sizeBytes": 1804,
+      "sha256": "42790ec38b3523ca8ed4178e50fbafc9099c58f4a952d291422415f9e52a6c04"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/DIALOGUE_2D.md",
+      "sizeBytes": 2253,
+      "sha256": "06b9dd2137c7f598d25ff2224db4487535c053b7d620f1230f7a438d99f0f4b0"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/ERA_INTRO.md",
+      "sizeBytes": 1710,
+      "sha256": "14024d87502c639a0815138bde5ef9e17f8f038e8de243c28e7f3dde754b36aa"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/FAMILY_HOME.md",
+      "sizeBytes": 4246,
+      "sha256": "bbccdf12601dde32ab6df91bb14325a28ec22c73d463da645d2a69f4c4901472"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/FAMILY_NAMING.md",
+      "sizeBytes": 1839,
+      "sha256": "c0e84667db2e01f7d1e0675f7e9e764448d1835fbc991a1da0ba9006d615dbbb"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/FAMILY_PREVIEW.md",
+      "sizeBytes": 1831,
+      "sha256": "c768cfac49f1b558d52ccc90c5faa17a8848281a84459fe0d041521ebd02b67d"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/GENEALOGY.md",
+      "sizeBytes": 1796,
+      "sha256": "1f49bddf21d9dc6c0da0a05131fef937c9df0c79d8455e74c87471d3d97e78f6"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/LOCATION_OVERVIEW_2D.md",
+      "sizeBytes": 2129,
+      "sha256": "5e0343186b8c4bc50d29a8389aff327ea2652c13fce43e49f0057ccfd75ef0b8"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/MODERN_CLUES.md",
+      "sizeBytes": 1782,
+      "sha256": "b87659c2b4fe7872ca157b10045945f49754baf16a6f07a7c419c36004148177"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/PERSON_PROFILE.md",
+      "sizeBytes": 2210,
+      "sha256": "e3d01a1676a7cb8d0b6a02a195742934cb2962303414d2bb362895ac305ee39e"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/RANDOM_PERSON_PREVIEW.md",
+      "sizeBytes": 2337,
+      "sha256": "caa407e74173ac0478bcbc3bfa4447ef1426ff041d8fe98ffd6583cd522bbfe9"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/RESIDENCES.md",
+      "sizeBytes": 1762,
+      "sha256": "5aff67b36f274ca45220a8ed21c6dabe5e42a2b18893277460966110c53e9357"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/RUN_END.md",
+      "sizeBytes": 2481,
+      "sha256": "ad2d855d1a63cd94db1f4210752e07db1bbcf51c260537d49a0e7cb588ea904f"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/RUN_ENTRY_CHOICE.md",
+      "sizeBytes": 1817,
+      "sha256": "4674f2e160032cf9973a5b94920e3928040bf428b84975ab0a0fcf4fc9481b67"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/RUN_JOURNAL.md",
+      "sizeBytes": 2278,
+      "sha256": "bd6076352d53093e50a5fe1c53fe0b8168dd439e535e16ab5ff348ac67c04ae8"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/SITUATION_2D.md",
+      "sizeBytes": 2027,
+      "sha256": "e26cb58ffe58d0f9ea1aacb17be563a3fa184b930525b7c0e3b1a057fa326cff"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/SPLASH.md",
+      "sizeBytes": 1720,
+      "sha256": "aeca7ef17aef9b960c64be1b8dc51cd1de693ab02b30d682573fd4f5d617cdbd"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
+      "sizeBytes": 2415,
+      "sha256": "b08b0a881aafee23f98b84764da96ba8af7ab25bc686df8837ae8802213122dc"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/TARGET_PERSON_SELECTION.md",
+      "sizeBytes": 2458,
+      "sha256": "313d037b5619e6f59ea9842899bbf0647e00c2250f17b4dd16950db8476bd14f"
+    },
+    {
+      "path": "04-UI-UX/SCREENS/WORLD_MAP.md",
+      "sizeBytes": 2788,
+      "sha256": "74f1b9e4378945d3cba3855b788f8057a5214a217314ceb3af5a8bcc65bbe7f9"
+    },
+    {
+      "path": "04-UI-UX/UI_COMPONENT_CONTRACT.json",
+      "sizeBytes": 23471,
+      "sha256": "916e42347d832bb2de589e93474b3ace0dc21fa0a066781f6c0cda1b5f382dd6"
+    },
+    {
+      "path": "05-ART-ASSETS/ASSET_CATALOG.json",
+      "sizeBytes": 3242,
+      "sha256": "72167d4c05e32df2d450563c5a773700f57b8b9749f4eae4e7c51f8b1fa9b038"
+    },
+    {
+      "path": "05-ART-ASSETS/ASSET_REVIEW_EXTERNAL.json",
+      "sizeBytes": 1597,
+      "sha256": "35c0d52d63b43f906f62f0dd447a7c0a6a3f4eed74a577a7a8c79ffd900b2c49"
+    },
+    {
+      "path": "05-ART-ASSETS/CURRENT_ASSET_INDEX.json",
+      "sizeBytes": 1143,
+      "sha256": "c84ebb79f25ed5542fb5c62b519ff5c9dd3065a3b6bf9b2dc017bde0ae3c8ada"
+    },
+    {
+      "path": "05-ART-ASSETS/MAP_AND_SCENE_CANVAS_POLICY.md",
+      "sizeBytes": 3779,
+      "sha256": "f34ad2f80f857fffd97465f3a52f359be8f9f7e89b8ced3b49f64a2341e03868"
+    },
+    {
+      "path": "05-ART-ASSETS/MAP_ART_ACCEPTANCE_GATE.md",
+      "sizeBytes": 2379,
+      "sha256": "dcdcdecf104a4cf3eec1ef36c8d06e5d6def08ec15e1c4f7cf483b56fb8b548f"
+    },
+    {
+      "path": "05-ART-ASSETS/RENDERING_AND_UI_PIPELINE.md",
+      "sizeBytes": 2317,
+      "sha256": "257a0e4685fdf5c43e5fcebee42732c3832cf438d316774a796872b86357012a"
+    },
+    {
+      "path": "05-ART-ASSETS/RESOURCE_SYNC_INDEX.json",
+      "sizeBytes": 731,
+      "sha256": "649c53694ee0da0e0c2df3067200248ad324c298a8810ba6def0477b12e249cc"
+    },
+    {
+      "path": "05-ART-ASSETS/RESOURCE_SYNC_README.md",
+      "sizeBytes": 545,
+      "sha256": "299a8cebbc49a35536577574fdaf6bd5a987b467f8aa5efd313ee7d915490e40"
+    },
+    {
+      "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
+      "sizeBytes": 5413,
+      "sha256": "3027e79d9247aa50fc3fb60e6bcd1da5480b0453a45e25910e940c428d3d9ad6"
+    },
+    {
+      "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",
+      "sizeBytes": 4503,
+      "sha256": "f0e3b337f2cd7078fefc8cfd4c26d0988bf74227c6ddff79c8e98e7ce9bd7ea9"
+    },
+    {
+      "path": "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
+      "sizeBytes": 2012,
+      "sha256": "cf9136f10d9ca3c156a86e3b98dc1cdc1ea731a7f914b248b3fd757312d5b140"
+    },
+    {
+      "path": "05-ART-ASSETS/VISUAL_SYSTEM.md",
+      "sizeBytes": 4515,
+      "sha256": "8f15a70c73e6e37f1be20c5233ed419122c205491d759a331a407c4a601bf0aa"
+    },
+    {
+      "path": "05-ART-ASSETS/WORLD_MAP_ART_HANDOFF.md",
+      "sizeBytes": 4036,
+      "sha256": "e0af3103c8ca1b69ff7a566c60deff2340e5efb1290980a06072d5acf1fa3d23"
+    },
+    {
+      "path": "05-ART-ASSETS/WORLD_MAP_GEOMETRY_LOCK_BRIEF.md",
+      "sizeBytes": 1401,
+      "sha256": "c0b0e4f7c0031b4b83294962fae951d442826e39eee591e08461498fd4218e3d"
+    },
+    {
+      "path": "05-ART-ASSETS/WORLD_MAP_GEOMETRY_LOCK_MODERN_REFERENCE_ONLY.json",
+      "sizeBytes": 883,
+      "sha256": "9b40851270b8d9f4a7b9c06c8c8bd69eaa2cae6e3e9ef0f54165ab64f338a6c0"
+    },
+    {
+      "path": "05-ART-ASSETS/WORLD_MAP_R50_GEOGRAPHY_ANCHORED_NAVIGATION_CANDIDATE/00_GEOGRAPHIC_BASE_MODERN_REFERENCE.png",
+      "sizeBytes": 2782788,
+      "sha256": "c675e5ec5b33fa4170986ed72fc62ec8fc5f3f79123679c32c31f9f8a16eca8a"
+    },
+    {
+      "path": "05-ART-ASSETS/WORLD_MAP_R50_GEOGRAPHY_ANCHORED_NAVIGATION_CANDIDATE/05_MAP_PLACEMENT_CONTRACT.json",
+      "sizeBytes": 3388,
+      "sha256": "69af7ffa80a1e77e4ede4dab255149583472cf05ec9f819a5c21b09b499bdbd5"
+    },
+    {
+      "path": "06-DATA-CONTRACTS/DOMAIN_AND_EVENT_RULES.md",
+      "sizeBytes": 1534,
+      "sha256": "9d6061864c53d694c9957b2690627e3fb2fc66a4fb769438b243735781845c4d"
+    },
+    {
+      "path": "06-DATA-CONTRACTS/ENTRY_VERTICAL_SLICE.json",
+      "sizeBytes": 4289,
+      "sha256": "22e3236ca8c9279ec78d45177bba65f701480b2d5889c7dbd04ab9bf36b46e52"
+    },
+    {
+      "path": "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+      "sizeBytes": 1961,
+      "sha256": "f5ed59190c5af84c6322d08024d9dc7a048758792e80af4bd0630600d5be97a2"
+    },
+    {
+      "path": "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
+      "sizeBytes": 6068,
+      "sha256": "b33b42db84b613636dcebdaa8101341efcef297cec415caca504be5ba96c9c22"
+    },
+    {
+      "path": "07-ENGINEERING/DELIVERY_ACCEPTANCE.md",
+      "sizeBytes": 1640,
+      "sha256": "0c2099840c90b4e992be0ddc84a152d26ad3d9b337220a15d24b818c2aeb5577"
+    },
+    {
+      "path": "07-ENGINEERING/HANDOFF.md",
+      "sizeBytes": 1254,
+      "sha256": "a913b834fbd6c9dc75fe8983d420e8f5dcf1d5f2fe4f6214a4f09149769191a8"
+    },
+    {
+      "path": "07-ENGINEERING/TECHNICAL_ARCHITECTURE.md",
+      "sizeBytes": 8235,
+      "sha256": "b3b39c93dccffa21279c1649254abf19318318b618079b413e7bfcdfc393f0e6"
+    },
+    {
+      "path": "07-ENGINEERING/VALIDATION_AND_MILESTONES.md",
+      "sizeBytes": 2591,
+      "sha256": "6e4f8a214cca5b251781d2b2a495fe8ac071a9115d7c960ec6b9c537748534c3"
+    },
+    {
+      "path": "07-ENGINEERING/VERTICAL_SLICE_EXECUTION.md",
+      "sizeBytes": 4764,
+      "sha256": "258f43f66643a077daf40566e6928904f732036204f4055d07173a7e72b97f7f"
+    },
+    {
+      "path": "08-QA/ACCEPTANCE.md",
+      "sizeBytes": 16622,
+      "sha256": "11433be7136f6fc9be3911d9af24fdfd67693ed43e8e710363a9c6ed2479157e"
+    },
+    {
+      "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
+      "sizeBytes": 6774,
+      "sha256": "727e65f496bbe03ec7e2aca0a74e17c906f4ec00481e98aa2427696a037ac392"
+    },
+    {
+      "path": "08-QA/PACKAGE_INTEGRITY.md",
+      "sizeBytes": 3139,
+      "sha256": "e98ce8097165fb43c6f0e2cb2bb6ea3a23320d3d9bf896c332507d13319a27b5"
+    },
+    {
+      "path": "08-QA/REBUILD_MANIFEST.py",
+      "sizeBytes": 736,
+      "sha256": "5723437fb37a0d9b7027a8deb6e66ed053b2f68aee90126d0decb201ef741385"
+    },
+    {
+      "path": "08-QA/VALIDATE_ASSET_INDEXES.py",
+      "sizeBytes": 2369,
+      "sha256": "0b8a657470bf63c67d79e8234bd4e3ea1028709a2fe82ee322c03c02addcc63f"
+    },
+    {
+      "path": "08-QA/VALIDATE_CURRENT_MAP_ASSETS.py",
+      "sizeBytes": 1816,
+      "sha256": "b5d559ec05de894293ebf9c53736e9a3fb71ec71697bc3815727e4d4a882dcb1"
+    },
+    {
+      "path": "08-QA/VALIDATE_LIFETIME_FAMILY_FIXTURE.py",
+      "sizeBytes": 21493,
+      "sha256": "01eaa5b5e660806e26e81338e24228b6eedd8e7622e9c42f368811e944596901"
+    },
+    {
+      "path": "08-QA/VALIDATE_MINIMAL_LIFE_FIXTURE.py",
+      "sizeBytes": 4947,
+      "sha256": "26954c096ab87635fdf410f579d8c58f472f8281b229a337a771a26c98da2ed7"
+    },
+    {
+      "path": "08-QA/VALIDATE_PACKAGE.py",
+      "sizeBytes": 8202,
+      "sha256": "d8899ea52782eaeb2fab6808aa193a48a0fd0cf7df35f7917f2df4ab60f1b87c"
+    },
+    {
+      "path": "08-QA/VALIDATE_UI_COMPONENTS.py",
+      "sizeBytes": 3493,
+      "sha256": "87cfa8ccb71d22c9f7b14fd55717f55b70bd8058c5ba7e0b3ad9d417c36403ff"
+    },
+    {
+      "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",
+      "sizeBytes": 3904,
+      "sha256": "67825017d84a96c57d87ad045f3acb2bfc742c64452c0a60f47b6cebda394580"
+    },
+    {
+      "path": "08-QA/VERIFY_RESOURCE_SYNC.py",
+      "sizeBytes": 1238,
+      "sha256": "a93f0245ea9617c019be5b9de31923f8fae9543b54ca491d755056bd117eb28f"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
+      "sizeBytes": 3068,
+      "sha256": "d6bfaa0325f7204e5026f210a963091e36205ceb5c3d2564542748770835d678"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
+      "sizeBytes": 1487,
+      "sha256": "f5df3f9c663b2c55630bbdbf0f8c591429f608f5765ce0dd20fbcccee3aa973e"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/ADMISSION_RULES.md",
+      "sizeBytes": 10776,
+      "sha256": "b9921eb8d22df2192836efe1a9ab3c349566027b971ce1bc3e794af7d23f65fa"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/CORE_SEATS_RESEARCH_CANDIDATES.json",
+      "sizeBytes": 2515,
+      "sha256": "74730de4510182477c4791440447d5a74340ebb8d543f1fb4a6dbc7e5f02a618"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/DEM_DATA_ACQUISITION_GATE_R25.json",
+      "sizeBytes": 842,
+      "sha256": "948176b0166a5838f39de80b83b8fd5708e52346faffcf0888ba3e7370a34423"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_CATALOGUE_COMPLETENESS.md",
+      "sizeBytes": 931,
+      "sha256": "1b09719557f8c5ffc88692495f058cc84861f22336b0a941d230adcbf3f09045"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_FOUR_REGIONS_JUNGUO_INDEX.json",
+      "sizeBytes": 23212,
+      "sha256": "e6c70a17fbd560115b7c7820fb6710849e9396fe557801aada26aacbf40fe30b"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_LIANG_BING_YOU_JIAO_JUNGUO_INDEX.json",
+      "sizeBytes": 31157,
+      "sha256": "6c5ffae269e03ee5a3f2d8688d9876ddf9f55c20583be7fa454281fc840ceff7"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_QING_JING_YANG_YI_JUNGUO_INDEX.json",
+      "sizeBytes": 24822,
+      "sha256": "633fafa17927b3cde4ae096d7658c616456ce7968113c814586cf0a3db6f2dc4"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
+      "sizeBytes": 11167,
+      "sha256": "8eeb5c34150327a369676c6a9bce136fc27cbd4ba74db9beb5ddbe254bd4c568"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_YUZHOU_SAMPLE.json",
+      "sizeBytes": 17933,
+      "sha256": "5c46bf5ee89e020b0cc62c4636c13e4a620da25e2b0063b231a708d75f00a356"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/FIVE_CITY_CONNECTIVITY_RESEARCH.json",
+      "sizeBytes": 4110,
+      "sha256": "a667bc0fbc5f0fd2719bacb0c6de3c7ca94f6957e496ff8773fecacccc15855b"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/GEO_PROTOTYPE_ROUND10/ROUND10_REPORT.md",
+      "sizeBytes": 2137,
+      "sha256": "1469af9189f14f0a71af6d19458025ab9738dba12de4ba609cb8878fe751c1c0"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/GEO_PROTOTYPE_ROUND10/build_map_prototype.py",
+      "sizeBytes": 1516,
+      "sha256": "494c176f603762a83e40acc8d3b2ad9a2c7efb7824d73af291bc94686eb580cd"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/GEO_PROTOTYPE_ROUND10/land_outline_MODERN_TEST_ONLY.geojson",
+      "sizeBytes": 9449,
+      "sha256": "18e14c116cd9e5c2abbb574ea46033106ece4be61fde0331bea79ddc388fb6dd"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/GEO_PROTOTYPE_ROUND10/region_base_modern_reference_375x812.png",
+      "sizeBytes": 31931,
+      "sha256": "f6fcfa7c6b2ea1fa888eb1d5ff84a5d4470130c481e7268600dcfcf1b86c436f"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/GEO_PROTOTYPE_ROUND10/validate_map_prototype.py",
+      "sizeBytes": 1102,
+      "sha256": "38383d1a273851a280f37508f8d6a0271a8f4626ad82555a646d9345ed58bd8a"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/GEO_PROTOTYPE_ROUND10/viewports.json",
+      "sizeBytes": 983,
+      "sha256": "43e321ed46ebe938de51ce5986b12fcf3179bc43f79c70485208d622cf31b793"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/GEO_PROTOTYPE_ROUND10/world_base_modern_reference_1200x760.png",
+      "sizeBytes": 132056,
+      "sha256": "2ad7bfcbeeff94f935dc6569afbd60cac82c4ef522aa26d95d86383fb83073fd"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/GEO_QA_SYNTHETIC_TEST_ONLY.geojson",
+      "sizeBytes": 1030,
+      "sha256": "0f1e7142e9460c86e376df389d23b6ccac7a38b8fe51bc4b31e0a450e9caa108"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/GEO_SOURCE_AND_LAYER_REGISTRY.json",
+      "sizeBytes": 2586,
+      "sha256": "b4f6c9780d6f7989a72b4d739811ddb48038f5d1595b3b61d55c6ccb257daf41"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/HISTORICAL_TO_ART_GATE.json",
+      "sizeBytes": 5312,
+      "sha256": "3d1a891bb1a95f87acd28606aa6fc65cde683b5d9e7d8f5921b83179d670010f"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/KEY_FIVE_CITIES_SITE_REVIEW.json",
+      "sizeBytes": 5662,
+      "sha256": "2a2cc07644ab42cd366c52061d30509c58f7a892bffb595da5dba4eba33e3382"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/NAME_EVENTS.json",
+      "sizeBytes": 3524,
+      "sha256": "98bf06532602ebb895874fbfa73059dd7c74f8e3e1954076e8d4a464e1e247d5"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/SOURCES.json",
+      "sizeBytes": 25121,
+      "sha256": "c056ec6b94da8685b5756c92e6f036888f53611a1d5b48a88e99d1b438c481d5"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_FIVE_CITY_CONNECTIVITY.py",
+      "sizeBytes": 1324,
+      "sha256": "c383cd5080584dfd87d50e59239174051511ad225aecde70dc8a90ad3b14e6f2"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_FOUR_REGIONS_INDEX.py",
+      "sizeBytes": 1360,
+      "sha256": "be419fcbdc028f617f98eb3e9432496a02b3463bcb75f747a5ae66ea89847161"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_GEO_FOUNDATION.py",
+      "sizeBytes": 1653,
+      "sha256": "1fac55b41c3691c2a27a44788f129b2d855cc13d67c8604a451e5e92813ea2ef"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_HISTORICAL_SAMPLE.py",
+      "sizeBytes": 1530,
+      "sha256": "c43399e334dabdc4812730c72a10e5d6ecd6cfe14d22660be426d7977b520f61"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_KEY_FIVE_CITIES.py",
+      "sizeBytes": 883,
+      "sha256": "ca48b057b36bc3005ed99d00649d1b79af545b2e5da00b39dc32db1268f44cec"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_LAST_FOUR_REGIONS_INDEX.py",
+      "sizeBytes": 1980,
+      "sha256": "bdc31bc0a7b3a2a7eeb58f95143520d728a2863eeec73cf12944fe7e7466c318"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_QING_JING_YANG_YI_INDEX.py",
+      "sizeBytes": 1591,
+      "sha256": "83ac8929564828ea1312cfadefd15797447dcba29d7e1fbee3c58ddd38ad31d5"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_SEATS_AND_CHRONOLOGY.py",
+      "sizeBytes": 1116,
+      "sha256": "73f6715def80d88d5e6ed7ef2392598f6d38ce95c6f3a41a0edc19fd749e062a"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_TOP_LEVEL_INDEX.py",
+      "sizeBytes": 1736,
+      "sha256": "c801132d3e1ab4be5a5e081d82bd71ce7b6a2ae6a303ccf6b1a59f883b788a4f"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/WORLD_GEOGRAPHY_FOUNDATION_CONTRACT.md",
+      "sizeBytes": 4122,
+      "sha256": "bc4242919aea158e12bca505529047a263d6100a854331e02085d59dc91e4444"
+    },
+    {
+      "path": "09-REFERENCES/HISTORICAL_MAP/WORLD_HISTORICAL_FEATURES_PENDING.geojson",
+      "sizeBytes": 284,
+      "sha256": "33543cee9b39c8ffaa9ef83f7908b58d227dc3bd8a121735ee24d9adaf6207e6"
+    },
+    {
+      "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_BINDINGS.json",
+      "sizeBytes": 20949,
+      "sha256": "fe697b011c3067dbb7f811f404a112626e205a399613068ed63a61b284ec84af"
+    },
+    {
+      "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_BINDING_GUIDE.md",
+      "sizeBytes": 6519,
+      "sha256": "145f3ff3c91305cb8628dcc1280f6d961227ebbf15fa954191ce54dadf58808d"
+    },
+    {
+      "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_QA.json",
+      "sizeBytes": 1782,
+      "sha256": "d8d485bdd3d67a71b3dd14576e700e3e40c23bfcdca2c982cfc441f3d3f353cd"
+    },
+    {
+      "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/METAMORPHIC_QA.json",
+      "sizeBytes": 3637,
+      "sha256": "4f04fd53dad1bd8c4319feb3f0a6f792f8d2ee163774b2e595afbf0ee92b5490"
+    },
+    {
+      "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/README.md",
+      "sizeBytes": 7782,
+      "sha256": "3ea371d43a7098e548982ec0a135a1c1d8c4801bb8d25df9ba97053edb663cf9"
+    },
+    {
+      "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/SOCIAL_CONSTRAINTS.json",
+      "sizeBytes": 22170,
+      "sha256": "1eca48fec82b5ce04ddec7e0aa50e7ccd938d1941a027af2dcf3a8b04ef27541"
+    },
+    {
+      "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_HISTORICAL_BINDINGS.py",
+      "sizeBytes": 1449,
+      "sha256": "c0ae0e4fd7ae7d1bf2d50390f4910258041e4bbc463c3684337f5dfb5e22d0f7"
+    },
+    {
+      "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py",
+      "sizeBytes": 2364,
+      "sha256": "4bbcb58c735b09ba37a191f7472ecba42c379daf08589b67ec8cad15bdea573c"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/ACCEPTANCE_RECORD_TEMPLATE.json",
+      "sizeBytes": 726,
+      "sha256": "4099aba79db292d975ba602f77628f9dd66c0c4a2ecba002500c85a9c6d9d8f7"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/AGENT_WORK_ORDERS.md",
+      "sizeBytes": 5086,
+      "sha256": "fa6191693280ee36dd95c0723aa492117a23b904446091eca7e2948289d78e3d"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/ART_COMMISSION_AND_ACCEPTANCE.md",
+      "sizeBytes": 2911,
+      "sha256": "5d17fb6731c614f5c9a520c65c95c7a639c976c029e6a3550501176c541f14d3"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/CHANGE_CONTROL.md",
+      "sizeBytes": 3059,
+      "sha256": "e57ddf38a7b6b43128a3949c9835cde58e13d4e5ab962e1f64f726e501696170"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/COMMAND_INTEGRATION_CHECKLIST.md",
+      "sizeBytes": 1390,
+      "sha256": "4746f7fe4705033ff08be7451104cb5bc8c7581d140786657f6b17b384a02a0b"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/DELIVERY_EVIDENCE_TEMPLATE.json",
+      "sizeBytes": 436,
+      "sha256": "c936f63732b635d1c5b35ba67e1fa152d21dd92e606767c0d2b88fe821b60e73"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/DELIVERY_PROTOCOL.md",
+      "sizeBytes": 8358,
+      "sha256": "5146f75cad9f312e1f651eb4b1764960f6574186a65b28513548598f594d8955"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/DISPATCH_DECISION_PLAYBOOK.md",
+      "sizeBytes": 3221,
+      "sha256": "4a0153ced94959f7873dbd15d115ddd2dc9fde895b8dd4408f22f8c2351f09a2"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/DISPATCH_GATE_MATRIX.json",
+      "sizeBytes": 1732,
+      "sha256": "026be2f1cabf8de435509d2fb012b90d23954f5dfd256ce4544adcbb2062179c"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/DISPATCH_RECORD_TEMPLATE.json",
+      "sizeBytes": 391,
+      "sha256": "c1a2a471d7116aa7d9274c017f73f20a9aaa35f5bf7030df6904abfc6016f8b9"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/DOMAIN_QA_HANDOFF.md",
+      "sizeBytes": 2651,
+      "sha256": "f57ee83d84f789af11c24cfc8e29ffedc860fa9123d71e0a4c7c324d664292e5"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/EXTERNAL_EVENT_GATE.md",
+      "sizeBytes": 3982,
+      "sha256": "ee70130b2925b1bae02438e145b240a4d10c8718f5533de92e70d18ff8ba139e"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/FOUR_DOMAIN_STAGE_VIEW.md",
+      "sizeBytes": 2973,
+      "sha256": "e138320d6185089468fbe8e4af7230b7d4cde5ce31b1187d3f8e94b7ddc6d40e"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/FULL_GAME_WORKSTREAMS.md",
+      "sizeBytes": 14360,
+      "sha256": "49c237f14a1c5a307c7b92387b0c6965fb0b441ec5a60796ad94cc049d89a166"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/OPERATING_RULES.md",
+      "sizeBytes": 3488,
+      "sha256": "7b6ad5302717a1f4ad0489f315501ca5a4dcb3cf9b1244393b5963c217bf5a4f"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/OPS_FIRST_WAVE_LAUNCH.md",
+      "sizeBytes": 5675,
+      "sha256": "cf56dead780edbd19a06f4979e7ae3746553be82e3ee80f97d2916194880ffb7"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/OPS_READINESS_TEMPLATE.json",
+      "sizeBytes": 2293,
+      "sha256": "fdd6c26114f415d901aa9f46a6dfde502ed0a13356c4745f58978115493954c6"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/PAGE_TO_TASK_COVERAGE.json",
+      "sizeBytes": 4890,
+      "sha256": "df4505093b812097932bf43d994357ebe589e5d8c33cd8e49767fac6e90a2bf0"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/PRODUCTION_READINESS_MATRIX.json",
+      "sizeBytes": 9188,
+      "sha256": "96e585043615292cef3ee8c14fa33553c76180f3bb1e1185081bd06b5fb32b4a"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md",
+      "sizeBytes": 4494,
+      "sha256": "057c93091e44766077db9a7e14a883899ebecd360638b419de4fbaf2698124d7"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/PROPOSED_WORK_ORDERS.json",
+      "sizeBytes": 33453,
+      "sha256": "4781581ff9b8d9a20f8554dde5281f6de25852215c21c6f020021a81dcb71a9a"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/REVIEW_CHECKLIST.md",
+      "sizeBytes": 2105,
+      "sha256": "5f24c49adb907793314d5d3be9da4943e54908e4ed1ade2a8e6742695c8c2244"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/ROLE_CHARTER.md",
+      "sizeBytes": 1498,
+      "sha256": "70e75b6d2a951b8d79e876f5efe47c8da8473b590843362c792f1316550f3cde"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/SKILL_ROUTING_POLICY.md",
+      "sizeBytes": 2213,
+      "sha256": "0f3e9f3641035e15dfc421bd23319ef64b23e04270373e357b67d6ff9b2ee2ae"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/SKILL_ROUTING_REGISTRY.json",
+      "sizeBytes": 1875,
+      "sha256": "4e89d4dc91df9437b4add512c0bdbbe185407405212e585072f78e500f62dfdf"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/TASK_EVENT_SCHEMA.json",
+      "sizeBytes": 1573,
+      "sha256": "59638c720ee7c0331b8165ffa0678ed1ec17ab563b6fb9ec4c3f842857d03ba9"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/TASK_HANDOFF_MATRIX.md",
+      "sizeBytes": 3357,
+      "sha256": "1e51cefca858d127b739b07899c7d59b0afdbe46c2f81184a23e2db4bf94b686"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/TASK_QUEUE.json",
+      "sizeBytes": 29194,
+      "sha256": "baeda7d297a9784f487ac865f71d353a78f453731ad10bdbf210ffcbb046a443"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/TASK_STATE_MACHINE.md",
+      "sizeBytes": 2709,
+      "sha256": "14101c43d1da59fd8a706efb3ce18b59280e2daabe86cd2b3587b3d16e8aca0e"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/TASK_TEMPLATE.md",
+      "sizeBytes": 990,
+      "sha256": "f60a7cf4e5e7325a266dcda7d777fe0fbfd47ba94e195832d78ce797a34c02ee"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/VALIDATE_COMMAND.py",
+      "sizeBytes": 7926,
+      "sha256": "8cac9ec1abeb63d6ec69d0a47c6edd657174f1a980a28b3050b22995c81541d9"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/VALIDATE_DISPATCH_INTEGRATION.py",
+      "sizeBytes": 1923,
+      "sha256": "2af796ece8ac44177a41935502ad83f8817510b74206c30a0752dff8965bbf08"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/VALIDATE_OPS_PREFLIGHT.py",
+      "sizeBytes": 892,
+      "sha256": "a4acd1b9a5f0e271c0d04bb0ac06313fd8f956edf75889647e0df78c0582088a"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/VALIDATE_PROPOSALS.py",
+      "sizeBytes": 2139,
+      "sha256": "fb89e3ef482aa91ac9949b2e8b338eb4e10e5f004942bc9232c783b6348c4b09"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/VERIFY_EXTERNAL_TASK_EVENTS.py",
+      "sizeBytes": 15129,
+      "sha256": "4351b7a82c92c02350cbe67fb89349e52c409c6b9a36c7647e55205d4358af2c"
+    },
+    {
+      "path": "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",
+      "sizeBytes": 8911,
+      "sha256": "86aafbc1e83640b9b72811c2f8671263f3b839df12aff4764caaf006681a6bdc"
+    },
+    {
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/CAMERA_USER_REFERENCE.png",
+      "sizeBytes": 3473763,
+      "sha256": "bbd2eb4120023573bb83f2560d5559442322f204ffb3108c07946fc6b8a483b8"
+    },
+    {
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/FAMILY_HOME_USER_VISUAL_TARGET.png",
+      "sizeBytes": 4146912,
+      "sha256": "8e2685480c6648b81f83236a6dfd9f7c8e1dc825e7b65685f529b73742ef8abf"
+    },
+    {
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_01.png",
+      "sizeBytes": 3495508,
+      "sha256": "9875a87061a61a4f9cac3095577de1c0b07407ab1a6f7afc8766259dd7b4bdb5"
+    },
+    {
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_02.png",
+      "sizeBytes": 2690703,
+      "sha256": "7dad3d20495e71bb3401c54b2b22f122c87104dec861d6d3d8ab8a87db4bb26f"
+    },
+    {
+      "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/STYLE_USER_COLOR.png",
+      "sizeBytes": 3665279,
+      "sha256": "e3ba2980e1848424a3f71967acba1430b72179a55ff447397560c6dabc063532"
+    },
+    {
+      "path": "13-RUNTIME-ASSETS/RUNTIME_ASSET_MANIFEST.json",
+      "sizeBytes": 151,
+      "sha256": "7ea8efc1d9d436ebc4c0961d1f58d6b17f89377c6b1d680af6ea5079e72817b7"
+    },
+    {
+      "path": "AGENTS.md",
+      "sizeBytes": 827,
+      "sha256": "dcddbdedec872069fa01585f72ce6255653e140d5cb2777359361f9f4e6dc392"
+    },
+    {
+      "path": "README.md",
+      "sizeBytes": 1379,
+      "sha256": "5838cf13cfc292dc585b8fd5dccbb49899d09ccde4c7a507c64645768cf53835"
+    }
+  ]
+}

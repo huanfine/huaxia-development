@@ -1,0 +1,49 @@
+{
+  "status": "TEST_ONLY",
+  "views": [
+    {
+      "filename": "world_base_modern_reference_1200x760.png",
+      "bboxWgs84": [
+        69,
+        16,
+        138,
+        55
+      ],
+      "canvas": [
+        1200,
+        760
+      ],
+      "coordinateSystem": "EPSG:4326",
+      "renderProjection": "EPSG:3857_TEST_ONLY",
+      "scalePxPerMeter": 0.00013100255915118834,
+      "offsetPx": [
+        96.88173288225352,
+        16.0
+      ]
+    },
+    {
+      "filename": "region_base_modern_reference_375x812.png",
+      "bboxWgs84": [
+        102,
+        20,
+        118,
+        45
+      ],
+      "canvas": [
+        375,
+        812
+      ],
+      "coordinateSystem": "EPSG:4326",
+      "renderProjection": "EPSG:3857_TEST_ONLY",
+      "scalePxPerMeter": 0.00019257633903312224,
+      "offsetPx": [
+        16.0,
+        83.57997341072445
+      ]
+    }
+  ],
+  "historicalLabels": false,
+  "historicalBoundaries": false,
+  "ancientRoutes": false,
+  "historicalRivers": false
+}

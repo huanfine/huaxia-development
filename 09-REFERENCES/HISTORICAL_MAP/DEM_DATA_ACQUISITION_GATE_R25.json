@@ -1,0 +1,28 @@
+{
+  "status": "DATA_NOT_ACQUIRED",
+  "dataset": "ETOPO 2022",
+  "publisher": "NOAA NCEI",
+  "officialLandingPage": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+  "licenseEvidence": "https://data.noaa.gov/metaview/page?header=none&view=getDataView&xml=NOAA%2FNESDIS%2FNGDC%2FMGG%2FDEM%2Fiso%2Fxml%2Fetopo_2022.xml",
+  "claimedLicenseByPublisher": "CC0-1.0",
+  "downloaded": false,
+  "fileSha256": null,
+  "crs": null,
+  "elevationGridShape": null,
+  "regionStudyBBox": [
+    100,
+    28,
+    120,
+    42
+  ],
+  "nextGate": [
+    "obtain official raster",
+    "verify license and raster metadata",
+    "record hash",
+    "clip correct extent",
+    "review art masks",
+    "review historical period layering"
+  ],
+  "lastCheckedRound": 36,
+  "lastAttemptOutcome": "Download blocked by network DNS failure; no new DEM bytes"
+}

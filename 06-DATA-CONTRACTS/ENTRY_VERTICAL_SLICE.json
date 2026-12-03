@@ -1,0 +1,161 @@
+{
+  "contractId": "ENTRY_VERTICAL_SLICE",
+  "scope": "ENGINEERING_INTERFACE_PROPOSAL",
+  "sourceOfTruth": {
+    "family": "CANONICAL_FAMILY_LOCAL",
+    "worldTime": "AUTHORITATIVE_WORLD_CLOCK",
+    "run": "CONFIRMED_RUN_SNAPSHOT",
+    "eligibility": "APPROVED_VERSIONED_POLICY_ONLY",
+    "entitlement": "SERVER_VERIFIED_ONLY"
+  },
+  "routes": [
+    {
+      "source": "FAMILY_HOME",
+      "action": "ENTER_LIFE",
+      "target": "RUN_ENTRY_CHOICE",
+      "guards": [
+        "authenticated",
+        "familyAvailable"
+      ],
+      "mutation": "NO_RUN_CREATE"
+    },
+    {
+      "source": "RUN_ENTRY_CHOICE",
+      "action": "RANDOM",
+      "target": "RANDOM_PERSON_PREVIEW",
+      "guards": [
+        "worldAnchorValid",
+        "familyRevisionCurrent",
+        "eligibilityPolicyApproved",
+        "eligibleCandidateExists"
+      ],
+      "mutation": "NO_RUN_CREATE"
+    },
+    {
+      "source": "RUN_ENTRY_CHOICE",
+      "action": "TARGET_CARD",
+      "target": "TARGET_PERSON_SELECTION",
+      "guards": [
+        "worldAnchorValid",
+        "familyRevisionCurrent",
+        "eligibilityPolicyApproved",
+        "entitlementVerified"
+      ],
+      "mutation": "NO_RUN_CREATE"
+    },
+    {
+      "source": "TARGET_PERSON_SELECTION",
+      "action": "CHOOSE_ELIGIBLE",
+      "target": "TARGET_PERSON_PREVIEW",
+      "guards": [
+        "singleSelection",
+        "personExistsInFamily",
+        "personEligible",
+        "entitlementVerified"
+      ],
+      "mutation": "NO_RUN_CREATE"
+    },
+    {
+      "source": "RANDOM_PERSON_PREVIEW",
+      "action": "CONTINUE",
+      "target": "ENTRY_CONFIRM",
+      "guards": [
+        "snapshotBound",
+        "identityConsistent",
+        "selectedPersonInBoundCandidateList"
+      ],
+      "mutation": "CONFIRM_ENTRY_TRANSACTION_ONLY"
+    },
+    {
+      "source": "TARGET_PERSON_PREVIEW",
+      "action": "CONTINUE",
+      "target": "ENTRY_CONFIRM",
+      "guards": [
+        "snapshotBound",
+        "identityConsistent",
+        "entitlementVerified"
+      ],
+      "mutation": "CONFIRM_ENTRY_TRANSACTION_ONLY"
+    },
+    {
+      "source": "ENTRY_CONFIRM",
+      "action": "APPROVED",
+      "target": "SITUATION_2D",
+      "guards": [
+        "entryTransactionCommitted",
+        "entrySceneAuthorized",
+        "eligibilityRevalidated",
+        "applicableEntitlementVerified",
+        "approvedCostAppliedOnce"
+      ],
+      "mutation": "CREATE_ONE_RUN"
+    },
+    {
+      "source": "ENTRY_CONFIRM",
+      "action": "REJECTED",
+      "target": "CALLER_PREVIEW",
+      "guards": [
+        "entryRejectionReturned"
+      ],
+      "mutation": "NO_RUN_CREATE"
+    }
+  ],
+  "snapshotIdentity": {
+    "required": [
+      "personId",
+      "visualId",
+      "familyId",
+      "familyRevision",
+      "worldAnchor"
+    ],
+    "optionalVisibleFields": [
+      "displayName",
+      "age",
+      "kinship",
+      "residenceLocationId",
+      "knownLifeFacts",
+      "currentSituation"
+    ],
+    "sameAcross": [
+      "TARGET_PERSON_SELECTION",
+      "TARGET_PERSON_PREVIEW",
+      "RUN_START"
+    ],
+    "note": "optionalVisibleFields may be omitted if not known; must not be fabricated"
+  },
+  "uiStates": [
+    "loading",
+    "success",
+    "empty",
+    "invalid",
+    "failure"
+  ],
+  "errorCodes": [
+    "WORLD_ANCHOR_UNAVAILABLE",
+    "FAMILY_REVISION_STALE",
+    "ELIGIBILITY_POLICY_PENDING",
+    "NO_ELIGIBLE_PERSON",
+    "ENTITLEMENT_UNVERIFIED",
+    "PERSON_NOT_ELIGIBLE",
+    "SNAPSHOT_UNAVAILABLE",
+    "SNAPSHOT_IDENTITY_MISMATCH",
+    "ENTRY_POLICY_PENDING",
+    "ENTRY_CONFIRM_REJECTED",
+    "NETWORK_FAILURE"
+  ],
+  "unsupportedDefaultBehaviors": [
+    "FREE_REDRAW",
+    "CARD_PRICE",
+    "CARD_QUANTITY",
+    "ENTRY_COST",
+    "FIXED_ELIGIBILITY_AGE",
+    "AUTO_CONFIRM",
+    "INVENT_PERSON"
+  ],
+  "notes": [
+    "No client preview or selection creates a Run",
+    "Do not mistake an error code list for a product-approved policy or pricing rule",
+    "Local atomic entry commit is distinct from public entitlement verification. Production entry requires a valid authoritative world anchor and approved policy; no new offline Run without approved authorization. Public validation cannot be replaced by a local save.",
+    "Random selection is bound to a persisted candidate list; selecting a person outside it is illegal."
+  ]
+}

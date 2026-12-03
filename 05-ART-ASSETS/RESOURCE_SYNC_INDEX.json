@@ -1,0 +1,18 @@
+{
+  "scope": "CURRENT_REFERENCE_INVENTORY_NOT_RUNTIME",
+  "productionApprovedAssets": [],
+  "reviewInventory": "05-ART-ASSETS/ASSET_REVIEW_EXTERNAL.json",
+  "geographicReferenceIndex": "05-ART-ASSETS/CURRENT_ASSET_INDEX.json",
+  "files": [
+    {
+      "path": "05-ART-ASSETS/WORLD_MAP_R50_GEOGRAPHY_ANCHORED_NAVIGATION_CANDIDATE/00_GEOGRAPHIC_BASE_MODERN_REFERENCE.png",
+      "sizeBytes": 2782788,
+      "sha256": "c675e5ec5b33fa4170986ed72fc62ec8fc5f3f79123679c32c31f9f8a16eca8a"
+    },
+    {
+      "path": "05-ART-ASSETS/WORLD_MAP_R50_GEOGRAPHY_ANCHORED_NAVIGATION_CANDIDATE/05_MAP_PLACEMENT_CONTRACT.json",
+      "sizeBytes": 3388,
+      "sha256": "69af7ffa80a1e77e4ede4dab255149583472cf05ec9f819a5c21b09b499bdbd5"
+    }
+  ]
+}

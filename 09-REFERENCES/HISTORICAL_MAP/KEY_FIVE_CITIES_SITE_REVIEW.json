@@ -1,0 +1,137 @@
+{
+  "datasetId": "HAN_WEI_KEY_FIVE_CITY_SITE_RESEARCH_001",
+  "purpose": "独立史料核查候选；不是游戏地图坐标",
+  "seasonStartYear": null,
+  "seasonEndYear": null,
+  "recordCount": 5,
+  "records": [
+    {
+      "id": "PLACE_LUOYANG_HANWEI",
+      "name": "洛阳",
+      "site": "汉魏洛阳故城",
+      "modern": "河南省洛阳市白马寺镇翟泉村一带及相关遗址区域",
+      "role": "东汉都城及曹魏都城；特定年份政治中心需按时期审核",
+      "evidence": "CULTURAL_HERITAGE_SITE_ATTESTED",
+      "caution": "不得与隋唐洛阳城混为同一遗址或复制北魏、隋唐布局为汉魏时期。",
+      "historicalTimeScope": "EASTERN_HAN_TO_CAOWEI_REVIEW_REQUIRED",
+      "locationIsNotPoint": true,
+      "reviewStatus": "SITE_REGION_IDENTIFIED_PRECISE_POSITION_PENDING",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "approvedSeatPoint": null,
+      "preciseSiteGeometry": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "sourceIds": [
+        "LUOYANG_CITY_HANWEI_PROTECTION",
+        "MCT_HANWEI_LUOYANG_MUSEUM"
+      ]
+    },
+    {
+      "id": "PLACE_CHANGAN_HAN",
+      "name": "长安",
+      "site": "汉长安城遗址",
+      "modern": "陕西省西安市未央区",
+      "role": "西汉都城；东汉末及曹魏的政治地位随时段核对，不得一直显示为东汉首都",
+      "evidence": "CULTURAL_HERITAGE_SITE_ATTESTED",
+      "caution": "汉长安城遗址不能用唐长安城或今日西安城墙、钟楼位置替代。",
+      "historicalTimeScope": "EASTERN_HAN_TO_CAOWEI_REVIEW_REQUIRED",
+      "locationIsNotPoint": true,
+      "reviewStatus": "SITE_REGION_IDENTIFIED_PRECISE_POSITION_PENDING",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "approvedSeatPoint": null,
+      "preciseSiteGeometry": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "sourceIds": [
+        "XIAN_HAN_CHANGAN_SITE"
+      ]
+    },
+    {
+      "id": "PLACE_YE_HANWEI",
+      "name": "邺",
+      "site": "邺城遗址（需区分邺北城与后世邺南城）",
+      "modern": "河北省邯郸市临漳县西南香菜营乡、习文乡一带",
+      "role": "魏郡及东汉末冀州相关政治中心候选，分期都城与治所关系须史籍复核",
+      "evidence": "ARCHAEOLOGICAL_SITE_ATTESTED",
+      "caution": "北城、南城的营建年代不同，不能把东魏北齐南城格局倒用为汉末邺城。",
+      "historicalTimeScope": "EASTERN_HAN_TO_CAOWEI_REVIEW_REQUIRED",
+      "locationIsNotPoint": true,
+      "reviewStatus": "SITE_REGION_IDENTIFIED_PRECISE_POSITION_PENDING",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "approvedSeatPoint": null,
+      "preciseSiteGeometry": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "sourceIds": [
+        "HEBEI_YE_ARCHAEOLOGY",
+        "HHS_JUNGUO_JIZHOU"
+      ]
+    },
+    {
+      "id": "PLACE_XU_HAN",
+      "name": "许县",
+      "site": "汉魏许都故城（张潘故城）",
+      "modern": "河南省许昌市建安区张潘镇古城村及邻近遗址区",
+      "role": "196年汉廷迁驻之地；221年改许昌县，不等于郡治同年迁移",
+      "evidence": "ARCHAEOLOGICAL_SITE_ATTESTED",
+      "caution": "不能用现代许昌市中心或颍阴故城坐标作为许都城址；更名不意味着迁址。",
+      "historicalTimeScope": "EASTERN_HAN_TO_CAOWEI_REVIEW_REQUIRED",
+      "locationIsNotPoint": true,
+      "reviewStatus": "SITE_REGION_IDENTIFIED_PRECISE_POSITION_PENDING",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "approvedSeatPoint": null,
+      "preciseSiteGeometry": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "sourceIds": [
+        "XUCHANG_JIANAN_HISTORY",
+        "XUCHANG_XUDU_SITE",
+        "XUCHANG_MUNICIPAL_HISTORY"
+      ]
+    },
+    {
+      "id": "PLACE_YANGDI_HAN",
+      "name": "阳翟",
+      "site": "阳翟故城地点待考订",
+      "modern": "河南省禹州市一带",
+      "role": "颍川郡治相关历史记载；各期归属及郡治迁移需要进一步核对",
+      "evidence": "HISTORICAL_PLACE_AND_SEAT_ASSOCIATION",
+      "caution": "现代禹州市行政中心不是已经核定的东汉阳翟故城中心；禹州市地方沿革涉及220年变化，须与其他史源交叉校核。",
+      "historicalTimeScope": "EASTERN_HAN_TO_CAOWEI_REVIEW_REQUIRED",
+      "locationIsNotPoint": true,
+      "reviewStatus": "SITE_REGION_IDENTIFIED_PRECISE_POSITION_PENDING",
+      "seasonValidity": "UNVERIFIED",
+      "coordinates": null,
+      "geometryRef": null,
+      "approvedSeatPoint": null,
+      "preciseSiteGeometry": null,
+      "mapAdmission": "SOURCE_CARD_ONLY",
+      "commercialGeometryClearance": "PENDING",
+      "reviewerApproval": "PENDING",
+      "sourceIds": [
+        "YUZHOU_GOV_HISTORY",
+        "XUCHANG_JIANAN_HISTORY",
+        "FUDAN_YANGDI_GAZETTEER"
+      ]
+    }
+  ],
+  "hardExclusions": [
+    "汉魏洛阳故城 ≠ 隋唐洛阳城",
+    "汉长安城 ≠ 唐长安城及今西安城墙",
+    "邺北城 ≠ 后世邺南城",
+    "许都张潘故城 ≠ 现代许昌城区/颍阴城",
+    "阳翟今禹州概略关联 ≠ 精确古城址坐标"
+  ]
+}
