@@ -62,8 +62,8 @@
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
-      "sizeBytes": 5407,
-      "sha256": "93d07eae2142c78ac868c90f29faf2c48874448fc9d9a8ff617957404cbfbfb3"
+      "sizeBytes": 5738,
+      "sha256": "cc2bde294a4878ebd148e12121e6c66f9dd5de6480ef396a262737f7b946fcb0"
     },
     {
       "path": "03-GAMEPLAY/OFFLINE_AND_AUTH.md",
@@ -107,8 +107,8 @@
     },
     {
       "path": "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
-      "sizeBytes": 3452,
-      "sha256": "2bc8a08591be2db07ce493b4b5f5d2e8de4e24022d51b98d1c3886b2a06fde72"
+      "sizeBytes": 3515,
+      "sha256": "995147eebe16e6ab2328ecb27ead0c9e595f474c6e49842696fea321cbe3d445"
     },
     {
       "path": "04-UI-UX/PAGE_CARDS.md",
@@ -172,8 +172,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_HOME.md",
-      "sizeBytes": 4246,
-      "sha256": "bbccdf12601dde32ab6df91bb14325a28ec22c73d463da645d2a69f4c4901472"
+      "sizeBytes": 6071,
+      "sha256": "2cbcaf67f7ddc0c5e5ebee46b224dd4bad0aa15d2d17d8911b959b644afea58a"
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_NAMING.md",
@@ -317,8 +317,8 @@
     },
     {
       "path": "05-ART-ASSETS/VISUAL_SYSTEM.md",
-      "sizeBytes": 4515,
-      "sha256": "8f15a70c73e6e37f1be20c5233ed419122c205491d759a331a407c4a601bf0aa"
+      "sizeBytes": 5826,
+      "sha256": "00b75b92adf52da7e450c3ec07cfd825b3d20494ae9e04c99bd36bb9760a10e3"
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_ART_HANDOFF.md",
@@ -847,8 +847,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",
-      "sizeBytes": 8911,
-      "sha256": "86aafbc1e83640b9b72811c2f8671263f3b839df12aff4764caaf006681a6bdc"
+      "sizeBytes": 8977,
+      "sha256": "b17ef62d7435a4fcd93b9159c5e0914d68de26d949f05a11b11352acc1ba314c"
     },
     {
       "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/CAMERA_USER_REFERENCE.png",
