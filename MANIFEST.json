@@ -2,13 +2,13 @@
   "files": [
     {
       "path": "00-START-HERE/CODEX_KICKOFF.md",
-      "sizeBytes": 7665,
-      "sha256": "d8e7176afd81fae7dee08a3975cc2b1bd85a39b07fefb834235e9a2e28650c61"
+      "sizeBytes": 7115,
+      "sha256": "6b8b6e316511d890875cc790f8761b9648771c06f4aa803ee7d643833b90b6de"
     },
     {
       "path": "00-START-HERE/CONTENT_AND_ART_DELIVERY_GUIDE.md",
-      "sizeBytes": 6533,
-      "sha256": "1a023fb16a5d3e1d3fa259b3f12cbb4936fc8820eb9dd779a4ca01fad807accb"
+      "sizeBytes": 6569,
+      "sha256": "585a59512bba888e73a926ef6e016bdce47bedf1b93b90ec34f2cc1a2ea7028e"
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
