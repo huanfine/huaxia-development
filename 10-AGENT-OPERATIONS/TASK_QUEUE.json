@@ -99,7 +99,8 @@
       "screenIds": [
         "FAMILY_HOME",
         "TARGET_PERSON_SELECTION",
-        "TARGET_PERSON_PREVIEW"
+        "TARGET_PERSON_PREVIEW",
+        "RANDOM_PERSON_PREVIEW"
       ],
       "deliverables": [
         "完整页面/场景母版及明确审批状态",

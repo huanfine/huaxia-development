@@ -6,7 +6,7 @@
 - **任务记录**以 `TASK_QUEUE.json` 为当前下发任务入口；实际执行状态/审批记录由协调 Agent 在工作跟踪系统维护。只允许经过确认的变更写回指挥包。
 
 ## 标准工作流
-`READY → ASSIGNED → IN_PROGRESS → REVIEW → ACCEPTED`；异常可进入 `BLOCKED_DECISION / BLOCKED_EVIDENCE / CHANGES_REQUESTED`。`ACCEPTED` 必须有外部验收记录，禁止仅凭文档自述。
+静态任务定义与外部状态严格分离，流转、异常、依赖失效和恢复以 `TASK_STATE_MACHINE.md` 与 `TASK_EVENT_SCHEMA.json` 为唯一依据。
 
 ## 签发条件
 - 任务拥有唯一 `taskId`、一个负责角色、必要输入、权威引用、范围边界、交付产物、验收与依赖。
@@ -23,7 +23,7 @@
 - 为展示工作量而重复制作已验收模块；先查询任务与资源登记。
 
 ## 签发与验收证据的统一入口
-遵循 `DELIVERY_PROTOCOL.md`，其实际签收及返工要求优先于本文件的简写流程。`CHANGE_CONTROL.md` 管理所有新规则、页面、资产的批准。测试计划可以先行，但未产出实际制品前不能签验收。
+遵循 `DELIVERY_PROTOCOL.md`，按其实际签收及返工要求执行。`CHANGE_CONTROL.md` 管理所有新规则、页面、资产的批准。测试计划可以先行，但未产出实际制品前不能签验收。
 
 ## 指挥记录落地
 外部工作区使用 `TASK_STATE_MACHINE.md` 的事件流转与 `TASK_EVENT_SCHEMA.json` 的追加记录规则。空白签发/交付/签收模板属于协议，不是工作成果。执行 Agent 不直接编辑指挥包状态来声明完成。

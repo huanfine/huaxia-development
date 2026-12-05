@@ -1359,15 +1359,10 @@
       "dynamicFieldSources",
       "referenceFilesAndHashes",
       "layoutRef",
-      "componentSourceBindings",
-      "sourceApprovalRefs",
       "outputViewport",
       "acceptanceCriteria"
     ],
     "worldSceneAdditionalFields": [
-      "sceneTemplateRef",
-      "sceneSourceHash",
-      "cameraProfileRef",
       "sceneInstanceContext",
       "visualIdBindings",
       "allowedCameraTransform"
@@ -1376,7 +1371,7 @@
       "missingInput": "BLOCKED_INPUT",
       "unresolvedContradiction": "BLOCKED_DECISION",
       "unreadableReference": "BLOCKED_REFERENCE",
-      "unapprovedSource": "REVIEW_ONLY",
+      "unapprovedSource": "REVIEW_ONLY; never use rejected material; exact reuse claims require approved source",
       "requireActualImageInspection": true,
       "forbidRejectedReferences": true,
       "requireFullPageApprovalBeforeNewExtraction": true
@@ -1416,6 +1411,48 @@
       "family": "HUD_WORLD_CLOCK: trusted WorldTime",
       "run": "UI_STATUS: RunClock; optional distinct authorized world anchor/status only when required; never reuse live WorldTime as RunClock.",
       "noNewActions": true
+    },
+    "stageInputPolicy": {
+      "status": "PROPOSED_NOT_APPROVED",
+      "FIRST_MASTER_REVIEW": {
+        "required": [
+          "page contract",
+          "layout candidate with review authorization",
+          "actual scoped references inspected and hashed",
+          "legal field and action bindings",
+          "scene concept or actual authorized scene source as applicable"
+        ],
+        "existingApprovedComponents": "Reuse when already approved; new components may be designed inside full-page candidate; no fabricated asset bindings",
+        "newSceneSource": "A first scene master may be created as a candidate; no pre-existing approved scene hash required for that new scene. Existing scene reuse still requires actual source identity and permitted transform.",
+        "output": "ONE_FULL_PAGE_REVIEW_ONLY"
+      },
+      "EXACT_REUSE_REVIEW": {
+        "required": [
+          "actual existing componentSourceBindings",
+          "sourceApprovalRefs",
+          "actual sceneTemplateRef/sceneSourceHash/cameraProfileRef where reusing scene",
+          "identity mappings"
+        ],
+        "output": "ONE_FULL_PAGE_REVIEW_ONLY"
+      },
+      "EXTRACTION": {
+        "required": [
+          "approved full-page or full-scene master",
+          "actual source artifact and hash",
+          "explicit extraction scope"
+        ],
+        "output": "REVIEW_ASSET_NOT_RUNTIME"
+      },
+      "RUNTIME_ADMISSION": {
+        "required": [
+          "actual asset files and hashes",
+          "license",
+          "approval and applicable integration evidence",
+          "runtime manifest admission"
+        ],
+        "output": "APPROVED_ONLY_IF_EXISTING_GATES_PASS"
+      },
+      "rule": "Missing new sources are not a prerequisite for creating those first sources. Missing previously selected or required existing sources remain blocked; this does not waive exact-source recovery, authorization, layout review, or runtime admission."
     }
   },
   "layoutCandidates": {
@@ -1445,7 +1482,8 @@
       "Only scene/map/background may extend horizontally outside safe area; interactive markers must stay in safe area or be clipped/repositioned legally",
       "Regions are containers, not necessarily touch targets or asset dimensions; repeated items use mapped component sizes and dynamic count",
       "Header 50dp; actual capsule exclusion and compact brand fit require device verification",
-      "No layout region authorizes a business action; variants do not force an unavailable action"
+      "No layout region authorizes a business action; variants do not force an unavailable action",
+      "For each active layout variant, non-background sibling regions must not overlap; overlays internal to scene/map regions require separate marker/hitbox tests."
     ],
     "layouts": {
       "SPLASH": {

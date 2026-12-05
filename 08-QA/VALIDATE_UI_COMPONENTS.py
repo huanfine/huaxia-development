@@ -45,6 +45,11 @@ assert pc['retryPolicy']['maxAttemptsWithUnchangedInputs']==1
 assert pc['retryPolicy']['maxRepeatedFailureBeforeStop']==2
 assert pc['referenceRecovery']['status']=='BLOCKED_EXACT_SOURCE'
 assert pc['controlledFinalization']['status']=='PROPOSED_NOT_APPROVED'
+sp=pc['stageInputPolicy']; assert sp['status']=='PROPOSED_NOT_APPROVED'
+assert set(sp)=={'status','FIRST_MASTER_REVIEW','EXACT_REUSE_REVIEW','EXTRACTION','RUNTIME_ADMISSION','rule'}
+assert not {'componentSourceBindings','sourceApprovalRefs'} & set(pc['requiredInputFields'])
+assert 'actual existing componentSourceBindings' in sp['EXACT_REUSE_REVIEW']['required']
+assert 'approved full-page or full-scene master' in sp['EXTRACTION']['required']
 classes=load('05-ART-ASSETS/SCENE_RUNTIME_BINDING.json')['screenClasses']
 class_by_id={sid:k for k,ids in classes.items() for sid in ids}
 assert sum(map(len,classes.values()))==len(m)==len(class_by_id)
@@ -80,10 +85,20 @@ for s in screens:
  for z in rs.values():
   rect_ok(z['rectDp'],z['mode'] in ('scene','map','background'))
   if z['id']=='actions':assert z['rectDp'][3]>=44
- for variant in l['variants'].values():
+ for variant in [{},*l['variants'].values()]:
   assert set(variant.get('hiddenRegions',[]))<=set(rs)
   for rid,rect in variant.get('regionOverrides',{}).items():
    rect_ok(rect,rs[rid]['mode'] in ('scene','map','background'))
+  active=[variant.get('regionOverrides',{}).get(k,z['rectDp']) for k,z in rs.items() if z['mode']!='background' and k not in variant.get('hiddenRegions',[])]
+  for i,(x,y,w,h) in enumerate(active):
+   for a,b,cw,ch in active[i+1:]:
+    assert not (x<a+cw and a<x+w and y<b+ch and b<y+h), (sid,'overlapping active regions')
+ for z in rs.values():
+  for cid in z['components']:
+   cw,ch=c[cid]['designSizeDp']
+   if cid=='HUD_BRAND_SEAL' and z['id']=='header':cw,ch=c[cid]['presentationVariants']['compactHeader']['visualMaxSizeDp']
+   assert cw is None or cw<=z['rectDp'][2], (sid,cid,'component width')
+   assert ch is None or ch<=z['rectDp'][3], (sid,cid,'component height')
 assert lc['layouts']['FAMILY_HOME']['navigationTargets']==['GENEALOGY','BRANCHES','RESIDENCES','CHRONICLE']
 assert 'UI_PERSON_ROW' in m['RANDOM_PERSON_PREVIEW']['components']
 assert 'decision' in lc['layouts']['DIALOGUE_2D']['variants']['ordinary']['hiddenRegions']
