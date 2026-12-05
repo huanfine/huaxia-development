@@ -172,8 +172,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_HOME.md",
-      "sizeBytes": 2433,
-      "sha256": "0337bb5a9ada1d3e7fa93e45bb29abb4a6a6b05a864e73c860379cd825791380"
+      "sizeBytes": 2723,
+      "sha256": "84fc52072733437e1418450508bd31dd59b595a4dfcbb3f373e4cf484095ad48"
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_NAMING.md",
@@ -257,8 +257,8 @@
     },
     {
       "path": "04-UI-UX/UI_COMPONENT_CONTRACT.json",
-      "sizeBytes": 94338,
-      "sha256": "7893431a0887e88688c572f1c3f38d61012ebb9da2e28f62dd9330c0ae051e01"
+      "sizeBytes": 94900,
+      "sha256": "24bcf24240cc16e1465ba2e2a6387d86bc02f103f377f75647069e4f3924d400"
     },
     {
       "path": "05-ART-ASSETS/ASSET_CATALOG.json",
@@ -377,8 +377,8 @@
     },
     {
       "path": "07-ENGINEERING/TECHNICAL_ARCHITECTURE.md",
-      "sizeBytes": 9391,
-      "sha256": "6d5d4ad3ef20bd8a060284ba7d77fc0bdeff528fad1670eee890d0e189cb0f01"
+      "sizeBytes": 9566,
+      "sha256": "805d0685330b90259407d57fe826bb3ec6a4ad00e642beecb02fbc1572cfa0dd"
     },
     {
       "path": "07-ENGINEERING/VALIDATION_AND_MILESTONES.md",

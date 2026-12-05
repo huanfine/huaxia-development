@@ -1235,7 +1235,7 @@
       "用户确认整页后才拆透明图层与公共组件；仅提取确有必要的组件，已批准同源组件跨页复用。",
       "旧零件拼装、手写替代美术、被拒绝稿不得充当母版。",
       "动态文字、时间、身份与数值运行时绑定；不继承参考图的旧规则或功能。",
-      "局部生活空间先完成完整场景母版，预绘制立体表现优先，镜头及渲染技术须经确认。",
+      "局部生活空间先完成完整场景母版，采用预绘制2D、高机位斜俯视；具体镜头参数须经母版确认，实时3D不属于当前生产范围。",
       "正式工程与发布审批保持独立，不凭候选源绑定或静态检查自动准入。"
     ],
     "sourceBindings": [],
@@ -2179,7 +2179,11 @@
               "UI_STATUS"
             ],
             "fields": [
-              "familyDisplayName; trusted WorldTime; actual summary only where approved"
+              "familyDisplayName",
+              "trusted WorldTime",
+              "member overview: approved facts only",
+              "family resource overview: approved facts only",
+              "family reputation overview: approved facts only"
             ],
             "mode": "flow"
           },
@@ -2252,7 +2256,7 @@
           "OBSERVE",
           "ENTER_LIFE"
         ],
-        "notes": "Scene is main visual; no estate or unauthorized quick entry; identity expansion reduces scene height, not text size.",
+        "notes": "Scene is main visual; reserve distinct readable slots for member, resource and reputation overview within UI_FAMILY_SUMMARY; exact field schemas and values remain D-FAMILY-01, unknown/unapproved values are not zero or invented numbers. Review geometry against actual master; identity expansion reduces scene height, not text size. No estate or unauthorized quick entry; map access through RESIDENCES remains the registered route; direct shortcut requires approval.",
         "statePolicyRef": "sharedStatePolicy",
         "variants": {},
         "navigationTargets": [
