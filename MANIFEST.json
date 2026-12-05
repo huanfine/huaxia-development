@@ -262,8 +262,8 @@
     },
     {
       "path": "05-ART-ASSETS/ASSET_CATALOG.json",
-      "sizeBytes": 3242,
-      "sha256": "72167d4c05e32df2d450563c5a773700f57b8b9749f4eae4e7c51f8b1fa9b038"
+      "sizeBytes": 3281,
+      "sha256": "fddd5851556eb96f1aeddb97a2f777754695431b72567648f6ee1aa0451f47d4"
     },
     {
       "path": "05-ART-ASSETS/ASSET_REVIEW_EXTERNAL.json",
@@ -277,18 +277,18 @@
     },
     {
       "path": "05-ART-ASSETS/MAP_AND_SCENE_CANVAS_POLICY.md",
-      "sizeBytes": 4270,
-      "sha256": "adb37cba20ee6486729f7dffe70fe049c2d1a84c407b66d3f148e609192b28e0"
+      "sizeBytes": 3998,
+      "sha256": "1136eaf975c1c1b7d1ae9449fa8f000b3543f5217a843324376956a8cea537d8"
     },
     {
       "path": "05-ART-ASSETS/MAP_ART_ACCEPTANCE_GATE.md",
-      "sizeBytes": 2379,
-      "sha256": "dcdcdecf104a4cf3eec1ef36c8d06e5d6def08ec15e1c4f7cf483b56fb8b548f"
+      "sizeBytes": 2528,
+      "sha256": "eed70c3689b377bd407553c8011bc44898d2c2861b7f099608612808aa6c6215"
     },
     {
       "path": "05-ART-ASSETS/RENDERING_AND_UI_PIPELINE.md",
-      "sizeBytes": 2317,
-      "sha256": "257a0e4685fdf5c43e5fcebee42732c3832cf438d316774a796872b86357012a"
+      "sizeBytes": 2388,
+      "sha256": "7e7f522e768a6a59f7088569aaa2c0c04abbbf3e992de8bb19cc820cb4bdb71e"
     },
     {
       "path": "05-ART-ASSETS/RESOURCE_SYNC_INDEX.json",
@@ -322,13 +322,13 @@
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_ART_HANDOFF.md",
-      "sizeBytes": 4036,
-      "sha256": "e0af3103c8ca1b69ff7a566c60deff2340e5efb1290980a06072d5acf1fa3d23"
+      "sizeBytes": 2190,
+      "sha256": "292d26f9dc5d0690c5443a9b411de6fcf6498bf995a891f0ede4478d9796b373"
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_GEOMETRY_LOCK_BRIEF.md",
-      "sizeBytes": 1401,
-      "sha256": "c0b0e4f7c0031b4b83294962fae951d442826e39eee591e08461498fd4218e3d"
+      "sizeBytes": 1415,
+      "sha256": "181b4c7e35a7790d4dea003f41aa6b6bd7a46638d09772087c6946cfc6cca394"
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_GEOMETRY_LOCK_MODERN_REFERENCE_ONLY.json",
