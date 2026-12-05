@@ -67,8 +67,8 @@
     },
     {
       "path": "03-GAMEPLAY/OFFLINE_AND_AUTH.md",
-      "sizeBytes": 3768,
-      "sha256": "f5cec9cde567c5542a6d55486d32fa7b7be35066b5b61c5f15bfe574a3b49d23"
+      "sizeBytes": 3590,
+      "sha256": "ed08a8e4e9d92b3d8b497be2c8fdaeaedaaa44c43de1f93ab50a028db433890c"
     },
     {
       "path": "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
@@ -82,8 +82,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
-      "sizeBytes": 4224,
-      "sha256": "f36cd33d95a1a1af705bab31d6e0c14ae5c52ae4fe2ad7f7d18528879e132d42"
+      "sizeBytes": 4265,
+      "sha256": "b789d0d735880915aa5d21c36e1833ed7b9f51d2a68332bf3191fb9817fe20c2"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
@@ -347,8 +347,8 @@
     },
     {
       "path": "06-DATA-CONTRACTS/DOMAIN_AND_EVENT_RULES.md",
-      "sizeBytes": 1534,
-      "sha256": "9d6061864c53d694c9957b2690627e3fb2fc66a4fb769438b243735781845c4d"
+      "sizeBytes": 1822,
+      "sha256": "9e584f3ce001f31d536ef7bf2b0e05b33eee9f7beeab56da96e81f152fee608c"
     },
     {
       "path": "06-DATA-CONTRACTS/ENTRY_VERTICAL_SLICE.json",
@@ -357,13 +357,13 @@
     },
     {
       "path": "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
-      "sizeBytes": 1961,
-      "sha256": "f5ed59190c5af84c6322d08024d9dc7a048758792e80af4bd0630600d5be97a2"
+      "sizeBytes": 2257,
+      "sha256": "42f1a37e5d2cb99d0515bd22977bc984cc55814798e6470a5c338171e8ca58ef"
     },
     {
       "path": "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
-      "sizeBytes": 6852,
-      "sha256": "027a93a3d5d919a9434e4f963d4e367e04160d3626df480ed6313c862d2b59e5"
+      "sizeBytes": 6531,
+      "sha256": "b8c1ac86d2209a554123aadac371d68d1e1b050232a4918c0dc6055d57db7f5a"
     },
     {
       "path": "07-ENGINEERING/DELIVERY_ACCEPTANCE.md",
