@@ -89,5 +89,29 @@
     "commercialClearanceComplete": false,
     "visualStyleApproved": false,
     "productionMapAllowed": false
+  },
+  "productionInputProposal": {
+    "status": "PROPOSED_NOT_APPROVED",
+    "requiredLayerEvidence": [
+      "actualSourceArtifactRef",
+      "sha256",
+      "sourceVersion",
+      "crs",
+      "extent",
+      "timeScope",
+      "usageLicenseEvidence",
+      "reviewRef"
+    ],
+    "requiredMapEvidence": [
+      "lockedGeometryVersions",
+      "projectionRef",
+      "controlPointCorrespondence",
+      "topologyComparison",
+      "crossZoomLocationIdentity"
+    ],
+    "missingHistoricalLayer": "BLOCK_PRODUCTION_LAYER_DO_NOT_INVENT",
+    "modernReferenceMayBecomeHistorical": false,
+    "syntheticFixturesRuntimeAllowed": false,
+    "approvedGeometryBindings": []
   }
 }

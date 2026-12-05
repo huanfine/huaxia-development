@@ -29,3 +29,12 @@ for fn in ('WORLD_HISTORICAL_FEATURES_PENDING.geojson','GEO_QA_SYNTHETIC_TEST_ON
   assert p['historicalValidity']!='HISTORICALLY_VERIFIED'
 assert not json.loads((base/'WORLD_HISTORICAL_FEATURES_PENDING.geojson').read_text())['features']
 print('PASS: sources, license gates, CRS geometry fixture, empty historical production geometry')
+
+# Candidate input controls are not historical or commercial approval.
+p=reg['productionInputProposal']
+assert p['status']=='PROPOSED_NOT_APPROVED'
+assert p['approvedGeometryBindings']==[]
+assert not p['modernReferenceMayBecomeHistorical'] and not p['syntheticFixturesRuntimeAllowed']
+assert p['missingHistoricalLayer']=='BLOCK_PRODUCTION_LAYER_DO_NOT_INVENT'
+assert {'sha256','crs','timeScope','usageLicenseEvidence','reviewRef'}<=set(p['requiredLayerEvidence'])
+print('PASS: proposed geometry input controls; production geometry remains blocked')

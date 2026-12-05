@@ -25,3 +25,12 @@ for e in z:
  assert r['recordedNameBefore']==e.get('fromName')
  assert r['recordedNameAfter']==e.get('toName')
 print('HISTORICAL_BINDINGS_SOURCE_CONSISTENCY_PASS_NOT_RUNTIME_APPROVAL:',len(x))
+
+# Review case coverage only, not executed behavior evidence.
+qa=json.loads((base/'HISTORICAL_CONTEXT_QA.json').read_text())
+assert qa['kind']=='DOCUMENT_REVIEW_CASES_NOT_RUNTIME_EXECUTION'
+assert len({c['id'] for c in qa['cases']})==len(qa['cases'])
+assert {'C11','C12','C13','C14','C15'}<={c['id'] for c in qa['cases']}
+assert all(c['inputSituation'] and c['expectedGuard'] for c in qa['cases'])
+assert (root/'09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md').is_file()
+print('PASS: historical review case coverage; no historical or runtime approval')

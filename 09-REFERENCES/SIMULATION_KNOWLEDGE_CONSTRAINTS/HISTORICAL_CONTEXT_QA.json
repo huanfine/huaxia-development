@@ -50,6 +50,31 @@
       "id": "C10",
       "inputSituation": "资料无地理坐标",
       "expectedGuard": "不得自动推断精确城址或者导航位置"
+    },
+    {
+      "id": "C11",
+      "inputSituation": "现代陆地参考被直接声明为汉魏海岸或古河道",
+      "expectedGuard": "拒绝历史图层准入；保留现代参考用途"
+    },
+    {
+      "id": "C12",
+      "inputSituation": "史料支持个案但缺少适用身份或游戏规则批准",
+      "expectedGuard": "不得自动授予行动资格；隔离测试可继续"
+    },
+    {
+      "id": "C13",
+      "inputSituation": "只改变角色可知信息而客观历史相同",
+      "expectedGuard": "客观事实不变；可见信息和合法认知相关行动按规则差异验证"
+    },
+    {
+      "id": "C14",
+      "inputSituation": "同名地点或通用乡里场景被当作真实历史地点",
+      "expectedGuard": "拒绝无依据身份合并和场景准入"
+    },
+    {
+      "id": "C15",
+      "inputSituation": "地图风格化后改变锁定控制点或地理拓扑",
+      "expectedGuard": "退回视觉成果，不改变地理数据以迁就画面"
     }
   ]
 }

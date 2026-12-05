@@ -52,8 +52,8 @@
     },
     {
       "path": "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
-      "sizeBytes": 2855,
-      "sha256": "c22278922ae3f77faf1e24c48fd21b2554ddb3cd5c3b88559a01028e80186f47"
+      "sizeBytes": 3417,
+      "sha256": "dd5afa26178929e3035f5b0f534bf6c1e7837507656b9248850c5f066c825cc5"
     },
     {
       "path": "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
@@ -277,8 +277,8 @@
     },
     {
       "path": "05-ART-ASSETS/MAP_AND_SCENE_CANVAS_POLICY.md",
-      "sizeBytes": 3779,
-      "sha256": "f34ad2f80f857fffd97465f3a52f359be8f9f7e89b8ced3b49f64a2341e03868"
+      "sizeBytes": 4307,
+      "sha256": "cc25beb0bab3a6fed7f9ccfe613841351ee69221081e7cea00f056e61120ad1d"
     },
     {
       "path": "05-ART-ASSETS/MAP_ART_ACCEPTANCE_GATE.md",
@@ -452,18 +452,18 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
-      "sizeBytes": 3068,
-      "sha256": "d6bfaa0325f7204e5026f210a963091e36205ceb5c3d2564542748770835d678"
+      "sizeBytes": 3789,
+      "sha256": "ee2224d220a8fac345a4b185b3912cda89fc2fd0d6b09aa95fd39813926d4422"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
-      "sizeBytes": 1487,
-      "sha256": "f5df3f9c663b2c55630bbdbf0f8c591429f608f5765ce0dd20fbcccee3aa973e"
+      "sizeBytes": 2025,
+      "sha256": "682e5bf93ab5429c6562f19889d3337b2019b3ac0ce510d983a68d758c9b70bb"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/ADMISSION_RULES.md",
-      "sizeBytes": 10776,
-      "sha256": "b9921eb8d22df2192836efe1a9ab3c349566027b971ce1bc3e794af7d23f65fa"
+      "sizeBytes": 11707,
+      "sha256": "b64861c2292ea15a136b479477544d53efe8d32bc7068d4f9806c73acf82fe49"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/CORE_SEATS_RESEARCH_CANDIDATES.json",
@@ -552,8 +552,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/GEO_SOURCE_AND_LAYER_REGISTRY.json",
-      "sizeBytes": 2586,
-      "sha256": "b4f6c9780d6f7989a72b4d739811ddb48038f5d1595b3b61d55c6ccb257daf41"
+      "sizeBytes": 3256,
+      "sha256": "d21c1e17b4d8b95d467706c3599e53adfa9ee314b9de6b78c9e19698f8140da1"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/HISTORICAL_TO_ART_GATE.json",
@@ -587,8 +587,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_GEO_FOUNDATION.py",
-      "sizeBytes": 1653,
-      "sha256": "1fac55b41c3691c2a27a44788f129b2d855cc13d67c8604a451e5e92813ea2ef"
+      "sizeBytes": 2202,
+      "sha256": "462395aee301e646ca831f6b4345c933c44e02c25f6f2aa927196dcf72a39d3a"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_HISTORICAL_SAMPLE.py",
@@ -622,8 +622,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/WORLD_GEOGRAPHY_FOUNDATION_CONTRACT.md",
-      "sizeBytes": 4122,
-      "sha256": "bc4242919aea158e12bca505529047a263d6100a854331e02085d59dc91e4444"
+      "sizeBytes": 4861,
+      "sha256": "4c269a0445feaf6391142aa8426e540fe88c0b4ba71002a0c5949f5e963143b8"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/WORLD_HISTORICAL_FEATURES_PENDING.geojson",
@@ -637,13 +637,13 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_BINDING_GUIDE.md",
-      "sizeBytes": 6519,
-      "sha256": "145f3ff3c91305cb8628dcc1280f6d961227ebbf15fa954191ce54dadf58808d"
+      "sizeBytes": 7260,
+      "sha256": "f6dd5269e651116fb5958d80998a2a9efcab50cd98142c4b94f32807b34c89d3"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_QA.json",
-      "sizeBytes": 1782,
-      "sha256": "d8d485bdd3d67a71b3dd14576e700e3e40c23bfcdca2c982cfc441f3d3f353cd"
+      "sizeBytes": 2779,
+      "sha256": "d20f7dc911ad7b32887d0297e72901f8118aa62bf464f9387de0aea35f113d4b"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/METAMORPHIC_QA.json",
@@ -662,8 +662,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_HISTORICAL_BINDINGS.py",
-      "sizeBytes": 1449,
-      "sha256": "c0ae0e4fd7ae7d1bf2d50390f4910258041e4bbc463c3684337f5dfb5e22d0f7"
+      "sizeBytes": 1999,
+      "sha256": "e843e97fea4b5a773877615c6004093cab5405a0bb39b9ae8f70822e92e4b672"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py",
