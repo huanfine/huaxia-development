@@ -37,8 +37,8 @@
     },
     {
       "path": "01-GAME-DESIGN/CORE_GAME.md",
-      "sizeBytes": 1672,
-      "sha256": "9c7f05287ffcd0c57ec641c2e493ca29a341483dba92d50684d8826052807e28"
+      "sizeBytes": 1546,
+      "sha256": "98a575d66b0d34605d0ab27c0a0d452e9f6aa2e603f3777ab33adffb916d671b"
     },
     {
       "path": "01-GAME-DESIGN/CORE_LOOP_AND_EXPERIENCE.md",
@@ -47,8 +47,8 @@
     },
     {
       "path": "02-GAME-WORLD/WORLD_AND_FAMILY.md",
-      "sizeBytes": 14037,
-      "sha256": "8dfe22b04e99da757713b92a0d318a2dc58849ad938f5b46afeaeeaeb2318983"
+      "sizeBytes": 13784,
+      "sha256": "0c5584a0a8b754284284254932223070ac34a7883adc630fd747c79dec34b010"
     },
     {
       "path": "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
@@ -57,13 +57,13 @@
     },
     {
       "path": "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
-      "sizeBytes": 7516,
-      "sha256": "bfe050b6231af6dc7016edd2bad829269c662e3a0d936cbd5d9af88ea04c93ae"
+      "sizeBytes": 7250,
+      "sha256": "22aec270e49a21fac66816035f96f6eef3c7207dca906c6d51e595fa521ac252"
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
-      "sizeBytes": 5553,
-      "sha256": "c6b210d1abb417a7da3f98978a105e1395000fc3d86691992a980a61b2aab1a2"
+      "sizeBytes": 5203,
+      "sha256": "57e0eec549c6d8eeaf176a3ec6744c5956a922d6e2615e8620a9885e2639e2d8"
     },
     {
       "path": "03-GAMEPLAY/OFFLINE_AND_AUTH.md",
@@ -72,13 +72,13 @@
     },
     {
       "path": "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
-      "sizeBytes": 4213,
-      "sha256": "fe7e6053306b989250b93ec3ad5bfb22896b9cb733a2539b236a7f820b16e79b"
+      "sizeBytes": 2586,
+      "sha256": "1117826f7e77694a83fba7f66580fe5e2566a4d7f13805d83cd906a5e1d7c871"
     },
     {
       "path": "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
-      "sizeBytes": 8853,
-      "sha256": "620de93b50766c2e903d54c04e29d88fc95187df3f17df6d60e2b3b4bd1babb5"
+      "sizeBytes": 8811,
+      "sha256": "a01c5557bc5ace3ea0b430f27daa6a9294f98d0ed26e217b59b3d24d7d2cd7ec"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
@@ -97,8 +97,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
-      "sizeBytes": 12400,
-      "sha256": "990cd47c3eda869ffa36f4f567b5ed78903ea0a7df8259c2c25696e74348475f"
+      "sizeBytes": 12455,
+      "sha256": "28dc6e52e1c0d3f868f2b4afc3e6336a18111c26003f41936aeaf64f3d499524"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
@@ -392,8 +392,8 @@
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
-      "sizeBytes": 16622,
-      "sha256": "11433be7136f6fc9be3911d9af24fdfd67693ed43e8e710363a9c6ed2479157e"
+      "sizeBytes": 16885,
+      "sha256": "5353742285759b64e44bed06b4189621a542c76f6f3f8c89cb562eec887e2e4d"
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
