@@ -697,28 +697,28 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/DELIVERY_EVIDENCE_TEMPLATE.json",
-      "sizeBytes": 436,
-      "sha256": "c936f63732b635d1c5b35ba67e1fa152d21dd92e606767c0d2b88fe821b60e73"
+      "sizeBytes": 719,
+      "sha256": "e16af22c0d3bc9c8762816dff33b6570d13174951a3cb438bdffd85ccb0d2201"
     },
     {
       "path": "10-AGENT-OPERATIONS/DELIVERY_PROTOCOL.md",
-      "sizeBytes": 8358,
-      "sha256": "5146f75cad9f312e1f651eb4b1764960f6574186a65b28513548598f594d8955"
+      "sizeBytes": 10518,
+      "sha256": "0b0a40405e6287916d128bc50eaef8c0b6e5e98b58bca60932cb118f360283bc"
     },
     {
       "path": "10-AGENT-OPERATIONS/DISPATCH_DECISION_PLAYBOOK.md",
-      "sizeBytes": 3221,
-      "sha256": "4a0153ced94959f7873dbd15d115ddd2dc9fde895b8dd4408f22f8c2351f09a2"
+      "sizeBytes": 3760,
+      "sha256": "23e95e0824c0d27bf7fe0f795c1b435c422861aee00d3b0ecd89f2a367e625d3"
     },
     {
       "path": "10-AGENT-OPERATIONS/DISPATCH_GATE_MATRIX.json",
-      "sizeBytes": 1732,
-      "sha256": "026be2f1cabf8de435509d2fb012b90d23954f5dfd256ce4544adcbb2062179c"
+      "sizeBytes": 2382,
+      "sha256": "2f4cdcd7fac22e5896e45055a16134602fb814dcee1028f83026587e3bde8235"
     },
     {
       "path": "10-AGENT-OPERATIONS/DISPATCH_RECORD_TEMPLATE.json",
-      "sizeBytes": 391,
-      "sha256": "c1a2a471d7116aa7d9274c017f73f20a9aaa35f5bf7030df6904abfc6016f8b9"
+      "sizeBytes": 585,
+      "sha256": "7675873aff3c084f6b1b9b7a8488f1b3d06e2bf03ae8bf0e78d8f1baa87e5263"
     },
     {
       "path": "10-AGENT-OPERATIONS/DOMAIN_QA_HANDOFF.md",
@@ -742,8 +742,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/OPERATING_RULES.md",
-      "sizeBytes": 3488,
-      "sha256": "7b6ad5302717a1f4ad0489f315501ca5a4dcb3cf9b1244393b5963c217bf5a4f"
+      "sizeBytes": 3907,
+      "sha256": "f325b7f2c33937793d8e1449dc9a86ed194dd15fdd52c64f0cb49dac639a3864"
     },
     {
       "path": "10-AGENT-OPERATIONS/OPS_FIRST_WAVE_LAUNCH.md",
@@ -817,13 +817,13 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_TEMPLATE.md",
-      "sizeBytes": 990,
-      "sha256": "f60a7cf4e5e7325a266dcda7d777fe0fbfd47ba94e195832d78ce797a34c02ee"
+      "sizeBytes": 1584,
+      "sha256": "754b16b18d7e8fa3add033b53e527b611ffc1d23402b53c3e3746632a592ffdf"
     },
     {
       "path": "10-AGENT-OPERATIONS/VALIDATE_COMMAND.py",
-      "sizeBytes": 7926,
-      "sha256": "8cac9ec1abeb63d6ec69d0a47c6edd657174f1a980a28b3050b22995c81541d9"
+      "sizeBytes": 9308,
+      "sha256": "b073fd76cfe92e5dcf75fe51f295757f2cd3033888294970493938b8858662a5"
     },
     {
       "path": "10-AGENT-OPERATIONS/VALIDATE_DISPATCH_INTEGRATION.py",

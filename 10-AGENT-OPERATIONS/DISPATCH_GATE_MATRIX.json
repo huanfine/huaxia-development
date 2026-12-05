@@ -57,5 +57,26 @@
     "ready_does_not_mean_dispatched",
     "no_external_events_in_package",
     "no_hypothetical_acceptances"
-  ]
+  ],
+  "productionControlProposal": {
+    "status": "PROPOSED_NOT_APPROVED",
+    "preExecutionChecks": [
+      "actual_required_inputs_verified",
+      "authority_and_target_version_locked",
+      "allowed_scope_and_invariants_recorded",
+      "tool_capability_matches_output",
+      "acceptance_method_and_reviewer_defined"
+    ],
+    "deliveryChecks": [
+      "actual_baseline_matches_dispatch_or_approved_change",
+      "actual_diff_within_scope",
+      "invariants_verified",
+      "failures_and_retest_evidence_recorded"
+    ],
+    "appliesTo": [
+      "DESIGN_REVIEW",
+      "PRODUCTION_READY"
+    ],
+    "doesNotChangePhaseRequirements": true
+  }
 }

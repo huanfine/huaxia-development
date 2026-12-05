@@ -14,5 +14,15 @@
   "statusRequested": "SUBMITTED",
   "evidenceRegisterRef": null,
   "evidenceKindsSupplied": [],
-  "artifactVerificationStatus": "NOT_VERIFIED"
+  "artifactVerificationStatus": "NOT_VERIFIED",
+  "productionControlProposal": {
+    "status": "PROPOSED_NOT_APPROVED",
+    "executedBaseline": null,
+    "inputEvidenceRefs": [],
+    "actualChangeScope": [],
+    "invariantChecks": [],
+    "deviationRecords": [],
+    "failureRecoveryRecords": [],
+    "retestEvidenceRefs": []
+  }
 }

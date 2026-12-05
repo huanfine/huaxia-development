@@ -13,5 +13,12 @@
   "outputWorkspaceUri": null,
   "acceptanceOwnerRole": null,
   "deadline": null,
-  "scopeExceptions": []
+  "scopeExceptions": [],
+  "productionControlProposal": {
+    "status": "PROPOSED_NOT_APPROVED",
+    "inputVerification": [],
+    "executionBoundary": null,
+    "acceptancePlan": [],
+    "blockerDisposition": null
+  }
 }

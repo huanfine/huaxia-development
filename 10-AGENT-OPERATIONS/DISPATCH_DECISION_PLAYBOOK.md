@@ -27,3 +27,6 @@
 - `ESCALATE_SPEC_CONFLICT`：原规范冲突，由 `CHANGE_CONTROL.md` 处理。
 
 以上出口属于**决策标签而非现有任务状态**，不得写入 `TASK_QUEUE.json.status` 或伪装成 `TASK_EVENT_SCHEMA.json` 中的新事件类型。
+
+## 执行前后对照（整改候选）
+在原签发模板补充实际输入、执行能力、允许变更范围与不变量、验收方法；缺失必需输入时使用既有 WAIT_UPSTREAM_ACCEPTANCE / WAIT_DOMAIN_PRODUCTION_GATE，冲突使用 ESCALATE_SPEC_CONFLICT。对不依赖缺失项的设计/TEST_ONLY工作仍可按适用阶段评估，不得以生产门禁阻塞全部研究。签发之后按 DELIVERY_PROTOCOL 比较实际输入和差异，连续关键失败停止原方法并复验，不新增决策出口或正式状态。

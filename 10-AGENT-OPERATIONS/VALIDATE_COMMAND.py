@@ -108,3 +108,21 @@ check(bool(release.get('semantics',{}).get('transactionEvidenceBoundary')),'miss
 if errors:
  print('FAIL',len(errors));print('\n'.join(errors));sys.exit(1)
 print(f'PASS: {len(tasks)} task definitions, append-only event schema, three unfilled templates, references intact')
+
+# Check the proposed supplemental records without claiming live execution or approval.
+from pathlib import Path as _ControlPath
+import json as _control_json
+_control_root=_ControlPath(__file__).resolve().parent
+def _control_load(name):
+ return _control_json.loads((_control_root/name).read_text(encoding='utf8'))
+for _name in ('DISPATCH_RECORD_TEMPLATE.json','DELIVERY_EVIDENCE_TEMPLATE.json','DISPATCH_GATE_MATRIX.json'):
+ _proposal=_control_load(_name)['productionControlProposal']
+ assert _proposal['status']=='PROPOSED_NOT_APPROVED'
+_dispatch=_control_load('DISPATCH_RECORD_TEMPLATE.json')['productionControlProposal']
+assert _dispatch['inputVerification']==[] and _dispatch['executionBoundary'] is None and _dispatch['acceptancePlan']==[] and _dispatch['blockerDisposition'] is None
+_delivery=_control_load('DELIVERY_EVIDENCE_TEMPLATE.json')['productionControlProposal']
+assert _delivery['executedBaseline'] is None
+assert all(_delivery[k]==[] for k in ('inputEvidenceRefs','actualChangeScope','invariantChecks','deviationRecords','failureRecoveryRecords','retestEvidenceRefs'))
+_gate=_control_load('DISPATCH_GATE_MATRIX.json')['productionControlProposal']
+assert _gate['doesNotChangePhaseRequirements'] is True and set(_gate['appliesTo'])=={'DESIGN_REVIEW','PRODUCTION_READY'}
+print('PASS: proposed execution control templates remain unfilled; no live dispatch or approval')
