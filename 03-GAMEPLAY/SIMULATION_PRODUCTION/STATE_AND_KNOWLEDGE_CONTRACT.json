@@ -10,10 +10,11 @@
     "CANONICAL_FAMILY": {
       "immutableWithinRun": [
         "FamilySnapshot",
-        "WorldClock",
+        "worldAnchor",
         "actorHistoricalIdentity"
       ],
-      "writesFromRun": "SETTLEMENT_APPROVED_WHITELIST_ONLY"
+      "writesFromRun": "SETTLEMENT_APPROVED_WHITELIST_ONLY",
+      "notes": "The live WorldClock is independent and advances outside RUN; only the frozen entry anchor is immutable within RUN. No live family state is overwritten by RUN."
     },
     "RUN": {
       "identity": [
@@ -23,7 +24,9 @@
         "worldAnchor",
         "rulesVersion",
         "historyVersion",
-        "seed"
+        "seed",
+        "configVersion",
+        "entryTxnId"
       ],
       "state": [
         "runClock",
@@ -70,7 +73,8 @@
       "fixedPlotCardIdAsPrimaryDriver",
       "unverifiedHistoryOverride",
       "canonicalFamilyDirectWrite"
-    ]
+    ],
+    "note": "causalRefs denotes causal references; parentEventIds in prose denotes direct parent-event references within that semantic category, not an additional independently maintained ledger. Final wire schema remains unapproved."
   },
   "knowledgePolicy": {
     "separate": [
@@ -111,7 +115,8 @@
       "historyVersion",
       "rulesVersion",
       "seed",
-      "legalCommands"
+      "legalCommands",
+      "configVersion"
     ],
     "expected": "same event ledger and terminal state"
   },

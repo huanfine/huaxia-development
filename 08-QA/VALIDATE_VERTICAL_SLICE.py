@@ -42,6 +42,8 @@ require('selectedPersonInBoundCandidateList' in random_route['guards'],'random c
 commit=next(r for r in entry['routes'] if r['source']=='ENTRY_CONFIRM' and r['action']=='APPROVED')
 require(set(['entryTransactionCommitted','eligibilityRevalidated','applicableEntitlementVerified','approvedCostAppliedOnce']).issubset(commit['guards']),'entry transaction guards missing')
 require(any(r['condition']=='eligibilityPolicyApproved=false' for r in matrix['rows']),'policy error scenario drift')
+require('applicableRandomCandidateBindingRevalidated' in commit['guards'],'missing random list revalidation at commit')
+require(all(any(r['id']==i and r['screen']=='ENTRY_CONFIRM' and r['expectedState']==s for r in matrix['rows']) for i,s in [('T22','invalid'),('T23','invalid'),('T24','success')]),'missing transaction-level candidate/retry test specifications')
 if errors:
  print('FAIL:',len(errors));print('\n'.join(' - '+s for s in errors));sys.exit(1)
 print(f'PASS: {len(ids)} screen classes, {len(entry["routes"])} guarded transitions, {len(matrix["rows"])} acceptance scenarios')

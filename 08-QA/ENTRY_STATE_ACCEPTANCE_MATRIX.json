@@ -208,6 +208,36 @@
       "requiredError": null,
       "runCreated": false,
       "note": "Both use HUD_PERSON_SNAPSHOT and same component source/size/state and visible field values; mode-specific controls remain distinct; no Run."
+    },
+    {
+      "id": "T22",
+      "screen": "ENTRY_CONFIRM",
+      "condition": "new random entry actor outside persisted candidate list",
+      "expectedState": "invalid",
+      "enabledActions": [],
+      "requiredError": "ENTRY_CONFIRM_REJECTED",
+      "runCreated": false,
+      "note": "Reject even if actor independently eligible; no Run, cost or redraw."
+    },
+    {
+      "id": "T23",
+      "screen": "ENTRY_CONFIRM",
+      "condition": "new random entry candidate list missing or mismatched binding",
+      "expectedState": "invalid",
+      "enabledActions": [],
+      "requiredError": "ENTRY_CONFIRM_REJECTED",
+      "runCreated": false,
+      "note": "Reject new entry; no Run, cost or redraw; recovery follows approved policy."
+    },
+    {
+      "id": "T24",
+      "screen": "ENTRY_CONFIRM",
+      "condition": "authorized identical committed request retried after family revision changes",
+      "expectedState": "success",
+      "enabledActions": [],
+      "requiredError": null,
+      "runCreated": "same runId, exactly once",
+      "note": "Return committed result; no new eligibility/draw, charge or Run."
     }
   ]
 }

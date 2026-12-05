@@ -86,7 +86,8 @@
         "entrySceneAuthorized",
         "eligibilityRevalidated",
         "applicableEntitlementVerified",
-        "approvedCostAppliedOnce"
+        "approvedCostAppliedOnce",
+        "applicableRandomCandidateBindingRevalidated"
       ],
       "mutation": "CREATE_ONE_RUN"
     },
@@ -119,7 +120,8 @@
     "sameAcross": [
       "TARGET_PERSON_SELECTION",
       "TARGET_PERSON_PREVIEW",
-      "RUN_START"
+      "RUN_START",
+      "RANDOM_PERSON_PREVIEW"
     ],
     "note": "optionalVisibleFields may be omitted if not known; must not be fabricated"
   },
@@ -156,6 +158,7 @@
     "No client preview or selection creates a Run",
     "Do not mistake an error code list for a product-approved policy or pricing rule",
     "Local atomic entry commit is distinct from public entitlement verification. Production entry requires a valid authoritative world anchor and approved policy; no new offline Run without approved authorization. Public validation cannot be replaced by a local save.",
-    "Random selection is bound to a persisted candidate list; selecting a person outside it is illegal."
+    "Random selection is bound to a persisted candidate list; selecting a person outside it is illegal.",
+    "For a new RANDOM entry, transaction authority revalidates persisted list membership and family/revision/world anchor/draw request/policy binding. Already committed identical authorized retries return the original result. Interface proposal only; no new approved fields or pricing."
   ]
 }

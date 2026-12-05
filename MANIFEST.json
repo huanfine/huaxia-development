@@ -17,8 +17,8 @@
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
-      "sizeBytes": 6162,
-      "sha256": "29a694c06ee9289c21bc2dd9bca88bfa73fa274b5d10f3f67d47b37956991561"
+      "sizeBytes": 6601,
+      "sha256": "08ead90cb55433dae4c0266dc7dfb66cbc99b6e61113cdef228d0e451612ff17"
     },
     {
       "path": "00-START-HERE/GAME_PRODUCTION_BRIEF.md",
@@ -32,8 +32,8 @@
     },
     {
       "path": "00-START-HERE/START.md",
-      "sizeBytes": 7518,
-      "sha256": "daeaebe6825eb09362505ea7ed9957f17824a71dbf4ee680a0eec09e77d343b9"
+      "sizeBytes": 7859,
+      "sha256": "010d9d8fdcffc3bec7ad1731b85bf1fe149fb235739530f82902f520ff516bc0"
     },
     {
       "path": "01-GAME-DESIGN/CORE_GAME.md",
@@ -42,8 +42,8 @@
     },
     {
       "path": "01-GAME-DESIGN/CORE_LOOP_AND_EXPERIENCE.md",
-      "sizeBytes": 3882,
-      "sha256": "e39fd260f3152aa6e488ace7ec1289ac99fd21e2d809f6b00f93dc00bbed4d75"
+      "sizeBytes": 3945,
+      "sha256": "e0f05c91c05262ff69b3c530a71af0c2c0ef00469daf203bc1bd58026675b99c"
     },
     {
       "path": "02-GAME-WORLD/WORLD_AND_FAMILY.md",
@@ -57,13 +57,13 @@
     },
     {
       "path": "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
-      "sizeBytes": 7485,
-      "sha256": "70cc8bb78d2fce756085ba6b30a8379257de9ba40df80875fcff223837cfb0c0"
+      "sizeBytes": 7516,
+      "sha256": "bfe050b6231af6dc7016edd2bad829269c662e3a0d936cbd5d9af88ea04c93ae"
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
-      "sizeBytes": 5407,
-      "sha256": "93d07eae2142c78ac868c90f29faf2c48874448fc9d9a8ff617957404cbfbfb3"
+      "sizeBytes": 5553,
+      "sha256": "c6b210d1abb417a7da3f98978a105e1395000fc3d86691992a980a61b2aab1a2"
     },
     {
       "path": "03-GAMEPLAY/OFFLINE_AND_AUTH.md",
@@ -72,8 +72,8 @@
     },
     {
       "path": "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
-      "sizeBytes": 3694,
-      "sha256": "b4454b1cac7c4455634545fc9b383a4bfbfeef9c4dccfb9182b820c6b3959635"
+      "sizeBytes": 4213,
+      "sha256": "fe7e6053306b989250b93ec3ad5bfb22896b9cb733a2539b236a7f820b16e79b"
     },
     {
       "path": "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
@@ -82,8 +82,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
-      "sizeBytes": 4105,
-      "sha256": "f48f2dd5a61b48a022d26035c9029e33c43916c4df3ed71c4abf30ba230c9329"
+      "sizeBytes": 4224,
+      "sha256": "f36cd33d95a1a1af705bab31d6e0c14ae5c52ae4fe2ad7f7d18528879e132d42"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
@@ -97,13 +97,13 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
-      "sizeBytes": 12208,
-      "sha256": "9d98061a74e3a39b326918cfe18f9c7cfb7d6a0c81d66733fcfb3d6bd1c66d0b"
+      "sizeBytes": 12400,
+      "sha256": "990cd47c3eda869ffa36f4f567b5ed78903ea0a7df8259c2c25696e74348475f"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
-      "sizeBytes": 3075,
-      "sha256": "8ea6f380ec90578b046e17d235a011e0353f1ae01ddcb1a57773628af6e7ecdf"
+      "sizeBytes": 3559,
+      "sha256": "7506fd424f4d59c6d7b18a5817cd2846b2218efcbdd9cdfa3e6b31d6789a11c9"
     },
     {
       "path": "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
@@ -352,8 +352,8 @@
     },
     {
       "path": "06-DATA-CONTRACTS/ENTRY_VERTICAL_SLICE.json",
-      "sizeBytes": 4289,
-      "sha256": "22e3236ca8c9279ec78d45177bba65f701480b2d5889c7dbd04ab9bf36b46e52"
+      "sizeBytes": 4663,
+      "sha256": "5a8a8195e7a4a92c44194e73aaeeb654117c5b64f3abd0432e98e22193fa0d51"
     },
     {
       "path": "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
@@ -362,8 +362,8 @@
     },
     {
       "path": "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
-      "sizeBytes": 6068,
-      "sha256": "b33b42db84b613636dcebdaa8101341efcef297cec415caca504be5ba96c9c22"
+      "sizeBytes": 6852,
+      "sha256": "027a93a3d5d919a9434e4f963d4e367e04160d3626df480ed6313c862d2b59e5"
     },
     {
       "path": "07-ENGINEERING/DELIVERY_ACCEPTANCE.md",
@@ -397,8 +397,8 @@
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
-      "sizeBytes": 6774,
-      "sha256": "727e65f496bbe03ec7e2aca0a74e17c906f4ec00481e98aa2427696a037ac392"
+      "sizeBytes": 7903,
+      "sha256": "eb347e188b9af1a2c6429b618e9cecb88421001263046670ff5835db619281eb"
     },
     {
       "path": "08-QA/PACKAGE_INTEGRITY.md",
@@ -442,8 +442,8 @@
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",
-      "sizeBytes": 3904,
-      "sha256": "67825017d84a96c57d87ad045f3acb2bfc742c64452c0a60f47b6cebda394580"
+      "sizeBytes": 4268,
+      "sha256": "222dabf2c2eb0fe8c5ca99d964a06fd737c8501cc52eb63afba67d5c4c31c04e"
     },
     {
       "path": "08-QA/VERIFY_RESOURCE_SYNC.py",

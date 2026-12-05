@@ -7,7 +7,7 @@
 - `AutonomousActorScheduler`：在 RunClock 里驱动角色自主行动，必须支持暂停/恢复、局内多 NPC、确定性随机流。
 - `ActionEligibility`：硬约束（时间、位置、身份、资源、知识）先于角色偏好评分；非法动作不得提交。
 - `IntentAndConflictResolver`：角色基于自己的信念/目标独立响应，处理有限资源、相互冲突与 NPC 拒绝。
-- `CausalLedger`：仅追加的局内因果事实、可追溯 parentEventIds；为重放和恢复提供依据。
+- `CausalLedger`：仅追加的局内因果事实、可追溯因果引用（候选语义见 STATE_AND_KNOWLEDGE_CONTRACT 中 causalRefs；直接父事件引用属于该语义，不另建日志）；为重放和恢复提供依据。
 - `PlayerInterventionGate`：只把真正关键的、角色可知的冲突送到玩家操作层；不按预写章节触发。
 - `NarrativeProjection`：将已提交事实映射为可读内容、对话和场景热点；生成文本无跨域写权限。
 - `RunSettlementBoundary`：验证终章与白名单、幂等处理；未批准奖励阻塞。

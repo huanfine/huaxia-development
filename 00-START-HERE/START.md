@@ -42,7 +42,10 @@ Agent 应按自己的正式任务交付**可编辑/可执行成果 + 资产或�
 |---|---|---|
 | 产品目标、双循环 | `01-GAME-DESIGN/CORE_GAME.md`、`CORE_LOOP_AND_EXPERIENCE.md` | 简报只导航，不新设玩法 |
 | 世界、宗族、地点 | `02-GAME-WORLD/` | 史料提供受审约束 |
-| Run 规则 | `03-GAMEPLAY/` 对应玩法合同 | SIMULATION_PRODUCTION 为候选实施补充 |
+| 随机及指定入局 | `03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md` | 页面与事务执行对应权限链 |
+| Run生命周期与结算 | `03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md` | 工程仅实现获批跨域规则 |
+| 人物因果、自主性 | `03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md` | 模拟管线为候选实施补充 |
+| NPC认知及承诺 | `03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md` | 逻辑职责不等于独立系统 |
 | 状态及事务 | `06-DATA-CONTRACTS/STATE_BOUNDARIES.md`、`TRANSACTIONS_AND_VERIFIABILITY.md` | 工程实现不得改写业务语义 |
 | 页面与路由 | `04-UI-UX/PAGE_REGISTRY.json`、`ROUTE_AND_STATE_CONTRACT.md`、对应 SCREENS | 目录不重复定义路由 |
 | UI 风格与空间视角 | `05-ART-ASSETS/VISUAL_SYSTEM.md`、`SCREEN_VS_SCENE_CONTRACT.md`、`MAP_AND_SCENE_CANVAS_POLICY.md` | 页面/任务/QA 引用同一口径 |
