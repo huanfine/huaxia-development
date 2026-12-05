@@ -5,10 +5,10 @@
 **设计状态：** `CURRENT_SPEC`；**美术审批：** `NOT_VERIFIED`
 
 ## 页面职责与绑定
-历史地点Id、时代有效几何、MAP_ANCHORED审批。
+可信 WorldTime、历史地点Id、时代有效几何、MAP_ANCHORED审批。
 
 ## 合法交互与出口
-查阅已审地图点；SCENE_ENTERABLE才可进入场景。
+VIEW_VERIFIED_LOCATION：只读查阅已准入地图点；返回 RESIDENCES。SCENE_ENTERABLE 是场景资源准入条件，不是从世界地图直接进入 Run 的路由授权。
 
 ## 异常及未就绪状态
 仅有证据卡不能作为定位点；地图缺失有降级。

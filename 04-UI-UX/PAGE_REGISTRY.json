@@ -237,8 +237,8 @@
       "next": [
         "RESIDENCES"
       ],
-      "dataRequirements": "准入地点、时间与地图几何",
-      "prohibitions": "未准入历史地点阻塞正式绘制",
+      "dataRequirements": "可信 WorldTime、准入地点、有效历史地图几何",
+      "prohibitions": "未准入地点不上图；只读世界域，不直接进入Run场景",
       "status": "CURRENT_SPEC",
       "visualApproval": "NOT_VERIFIED",
       "notes": "",
@@ -273,12 +273,13 @@
       "dataDomain": "PRE_RUN",
       "actions": [
         "VIEW_PERSON",
+        "CHOOSE_ELIGIBLE",
         "CONTINUE"
       ],
       "next": [
         "ENTRY_CONFIRM"
       ],
-      "dataRequirements": "真实合格族人快照及视觉ID",
+      "dataRequirements": "持久化绑定候选名单、名单内单选、真实人物快照及视觉ID",
       "prohibitions": "不重抽、不招募、不固定测试人物",
       "status": "CURRENT_SPEC",
       "visualApproval": "NOT_VERIFIED",
@@ -432,7 +433,7 @@
       "prohibitions": "不可虚构奖励、数值",
       "status": "CURRENT_SPEC",
       "visualApproval": "NOT_VERIFIED",
-      "notes": "",
+      "notes": "只读已提交行动结果；回看、进入、返回不得重新执行行动或推进时间。",
       "navigationTargets": [
         "SITUATION_2D",
         "RUN_JOURNAL"
@@ -472,7 +473,8 @@
       "prohibitions": "至多一次结算；模拟未来不改真实历史",
       "status": "CURRENT_SPEC",
       "visualApproval": "NOT_VERIFIED",
-      "notes": ""
+      "notes": "由合法终章状态触发或恢复已存在终章，不是普通导航，不新增结束人生操作；结算按权威事务契约。",
+      "entryCondition": "AUTHORIZED_RUN_NATURAL_ENDED_OR_EXISTING_TERMINAL_RESTORE"
     }
   ],
   "globalRules": [

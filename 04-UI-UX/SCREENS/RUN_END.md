@@ -8,7 +8,7 @@
 合法自然终章、冻结Run事件、独立结算状态。
 
 ## 合法交互与出口
-回看经历/提交结算/返回真实宗族。
+REVIEW 回看人生事实，展示独立结算状态；合法结算及恢复按 RUN_STATE_AND_SETTLEMENT 和 TRANSACTIONS_AND_VERIFIABILITY 执行。RETURN 返回 FAMILY_HOME。页面入口由已存在的合法自然终章状态触发，不新增主动结束人生或提前领奖操作。
 
 ## 异常及未就绪状态
 待确认不说奖励已到账；重复结算返回相同结果。

@@ -2809,6 +2809,7 @@
         ],
         "legalActionRefs": [
           "VIEW_PERSON",
+          "CHOOSE_ELIGIBLE",
           "CONTINUE"
         ],
         "notes": "Variable candidate count; single select within persisted list. Shared snapshot with target preview; no redraw. Rows use same source in responsive horizontal variant, no new asset.",

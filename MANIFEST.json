@@ -117,8 +117,8 @@
     },
     {
       "path": "04-UI-UX/PAGE_REGISTRY.json",
-      "sizeBytes": 13664,
-      "sha256": "0011b1821c6ba03c815d6cc0d02f45fcc3b5ec6b8b81538201aeebfbcbca4c84"
+      "sizeBytes": 14101,
+      "sha256": "5b957310a3673f14606d0ffa03a45034de6ed9ab5c90b48df107ef36d2184c40"
     },
     {
       "path": "04-UI-UX/PAGE_REGISTRY.md",
@@ -132,8 +132,8 @@
     },
     {
       "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
-      "sizeBytes": 3505,
-      "sha256": "f0c1fe8378b2c4b9feb1f3b4c9846c9337c9377c1d88da54a59944f18f63f87e"
+      "sizeBytes": 3917,
+      "sha256": "b30186e344e7d16680ccf53b4159d28725940fe5bda1cb8e79ca4c1f423ae313"
     },
     {
       "path": "04-UI-UX/SCREENS/ACTION_RESULT.md",
@@ -217,8 +217,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_END.md",
-      "sizeBytes": 2481,
-      "sha256": "ad2d855d1a63cd94db1f4210752e07db1bbcf51c260537d49a0e7cb588ea904f"
+      "sizeBytes": 2722,
+      "sha256": "b7526dae33682a5c5b4a9dee137665b32a0fdf2a14e76cf2b8ec0d9e792fb9c6"
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_ENTRY_CHOICE.md",
@@ -252,13 +252,13 @@
     },
     {
       "path": "04-UI-UX/SCREENS/WORLD_MAP.md",
-      "sizeBytes": 2788,
-      "sha256": "74f1b9e4378945d3cba3855b788f8057a5214a217314ceb3af5a8bcc65bbe7f9"
+      "sizeBytes": 2927,
+      "sha256": "117eb5bdca7a955398deb4dfb3a94ce75f340e3e07999f162a0db14dc85bc4ed"
     },
     {
       "path": "04-UI-UX/UI_COMPONENT_CONTRACT.json",
-      "sizeBytes": 94338,
-      "sha256": "7893431a0887e88688c572f1c3f38d61012ebb9da2e28f62dd9330c0ae051e01"
+      "sizeBytes": 94367,
+      "sha256": "198ed9678b55a0ddd01e15efe9225da2219d693487357a336f5a76db975c0cec"
     },
     {
       "path": "05-ART-ASSETS/ASSET_CATALOG.json",

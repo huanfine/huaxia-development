@@ -5,6 +5,9 @@
 - `screens[].navigationTargets`：合法上下文内的页面导航入口，不意味着无条件允许访问；必须检查宗族身份、当前 Run、地点准入及可见信息权限。没有授权则拒绝跳转。
 - `navigationMode=CALLER_RETURN`：`PERSON_PROFILE` 只返回其合法调用方，不能根据静态页面名字猜返回首页，更不能从人物档案触发免费指定入局。
 
+- 合法状态触发：RUN_END 的 entryCondition 仅允许已满足合法自然终章的授权 Run，或恢复已存在终章；不新增普通 next、手动终章命令或提前结算资格。ACTION_RESULT 仅查看已提交结果；页面转移不执行业务命令。
+- 地点准入与路由权限分别校验：WORLD_MAP 仅查询世界域已准入地点，不能通过 SCENE_ENTERABLE 直接进入 Run。
+
 ## 首页与人物流转
 - `FAMILY_HOME` 的直接入局动作只进入 `RUN_ENTRY_CHOICE`。族谱、支系、居地、纪事属于只读宗族导航，不能改变入局的权限链。
 - `TARGET_PERSON_SELECTION` 只单选一名权益覆盖且当前合格的真实族人；确认选择进入 `TARGET_PERSON_PREVIEW`，不是直接进入 RUN。
