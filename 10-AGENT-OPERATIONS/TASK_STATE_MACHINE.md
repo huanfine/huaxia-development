@@ -9,7 +9,7 @@
 - `ASSIGNED` 必须有 `DISPATCHED` 事件和有效签发单。
 - `SUBMITTED` 必须有 `SUBMITTED` 事件和交付物/证据索引。
 - `IN_REVIEW` 必须指向指定 QA 或专业审核人。
-- `ACCEPTED` 必须有 QA 对所有必需验收项的实测结果及协调 Agent 签收事件；不得由执行 Agent 自批。
+- `ACCEPTED` 必须按 `TASK_QUEUE.json` 中该任务的 `acceptance`、`requiredEvidenceKinds` 和 `evidenceAcceptanceScope`，完成全部适用验收，取得独立审核及协调 Agent 签收事件；不得由执行 Agent 自批。`DESIGN_REVIEW_ONLY` 仅签收设计与契约成果；`RUNTIME_VERIFICATION_REQUIRED` 必须提供适用目标环境的实际运行证据。设计签收不等于运行验收，也不替代正式生产门禁。
 - 审核不通过：`IN_REVIEW → CHANGES_REQUESTED → IN_PROGRESS`，保留原事件和证据链。
 - 缺少业务审批或历史证据：任何非完成态可进入 `BLOCKED_DECISION` 或 `BLOCKED_EVIDENCE`；解除需新的批准/证据事件，不能自动批准。
 - 上游已签收后发现缺陷：新建关联修复任务，将受影响下游标记为 `AT_RISK`（风险标记，不等于任务完成状态），由协调 Agent 决定是否冻结发布。

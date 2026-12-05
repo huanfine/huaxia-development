@@ -387,8 +387,8 @@
     },
     {
       "path": "07-ENGINEERING/VERTICAL_SLICE_EXECUTION.md",
-      "sizeBytes": 5753,
-      "sha256": "107f79eb2b0d4be3014bcadc1b8038b947acf7d1297ba795a1bc87e9f0816196"
+      "sizeBytes": 6318,
+      "sha256": "0e36917aae396ba70d7dd01f5db0a9e0c2d0347ada4bf3fb66a1ff51cd691612"
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
@@ -812,8 +812,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_STATE_MACHINE.md",
-      "sizeBytes": 2709,
-      "sha256": "14101c43d1da59fd8a706efb3ce18b59280e2daabe86cd2b3587b3d16e8aca0e"
+      "sizeBytes": 3026,
+      "sha256": "12f7d7011b62413fa3d774524d16668f090e5822f3e458fcbb704eeabd81b295"
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_TEMPLATE.md",
