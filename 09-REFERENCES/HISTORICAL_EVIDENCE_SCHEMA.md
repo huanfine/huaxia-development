@@ -12,8 +12,8 @@
 ## 族源推荐规则
 当代籍贯、现用姓氏是玩家自愿输入的检索提示；来源审核、改姓/异写/迁徙时序链及争议必须可复核。没有可信候选时说明无证据且允许自主选族。不显示未经审批的推荐概率或保证真实祖先的描述。
 
-## 地图与场景两级批准
-史料卡不代表已有几何和场景；地图几何须审核来源/许可/时代，场景进一步验证布局、地貌与建筑身份。准入只按 `SOURCE_CARD_ONLY`、`MAP_ANCHORED`、`SCENE_ENTERABLE` 的真实审批状态解锁。
+## 地点准入
+史料卡、地图定位、场景准入是不同用途与审批层级，具体条件及状态统一按 HISTORICAL_MAP/ADMISSION_RULES.md；事实等级不等于地点准入状态。
 
 ## 地图历史证据实例
 第一批出处、名称清单和命名事件位于 `HISTORICAL_MAP/SOURCES.json`、`EASTERN_HAN_YUZHOU_SAMPLE.json`、`NAME_EVENTS.json`。史料来源检查并不自动构成时点行政审定，明确保留 `seasonValidity=UNVERIFIED`。

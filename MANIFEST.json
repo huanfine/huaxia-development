@@ -52,8 +52,8 @@
     },
     {
       "path": "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
-      "sizeBytes": 3645,
-      "sha256": "b354e4992fc259886b8bf4091a4b0d28354eeb9870c0592a5153468c05e34e73"
+      "sizeBytes": 2892,
+      "sha256": "0651fc7a99c6e7fc335655f57c6e83968bb0fde5d51a12ded2792301f941aa26"
     },
     {
       "path": "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
@@ -452,13 +452,13 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
-      "sizeBytes": 3789,
-      "sha256": "ee2224d220a8fac345a4b185b3912cda89fc2fd0d6b09aa95fd39813926d4422"
+      "sizeBytes": 3015,
+      "sha256": "91d5dba538a0586b28dd6350a0aa8c62c9297aa3075139c10a6d0417e1b8ad36"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
-      "sizeBytes": 2025,
-      "sha256": "682e5bf93ab5429c6562f19889d3337b2019b3ac0ce510d983a68d758c9b70bb"
+      "sizeBytes": 1952,
+      "sha256": "f99b40021c56630bed7676df13b28f45ac68345233b02e2f26bd541d01ef126a"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/ADMISSION_RULES.md",
@@ -637,8 +637,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_BINDING_GUIDE.md",
-      "sizeBytes": 7260,
-      "sha256": "f6dd5269e651116fb5958d80998a2a9efcab50cd98142c4b94f32807b34c89d3"
+      "sizeBytes": 6996,
+      "sha256": "162a1824c7a76bcbe2e953a944d7083f495bd16b6a3ccbfe643c26353b4567dc"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_QA.json",
@@ -652,8 +652,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/README.md",
-      "sizeBytes": 7782,
-      "sha256": "3ea371d43a7098e548982ec0a135a1c1d8c4801bb8d25df9ba97053edb663cf9"
+      "sizeBytes": 7427,
+      "sha256": "a6dfec23a356ebfd8d174077fede0fa88a80ea3c46540d8386a30ec90cf9f724"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/SOCIAL_CONSTRAINTS.json",

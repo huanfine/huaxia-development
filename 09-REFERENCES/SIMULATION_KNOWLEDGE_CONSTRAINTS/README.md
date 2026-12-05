@@ -8,14 +8,10 @@
 
 输出：行动是否具备合法性、约束来源与拒绝原因、角色可见信息以及需要留存的因果引用。**不输出**故事章节、固定分支结局、人物命运、经济奖励或者历史事实。
 
-历史资料接入时，每项可执行历史约束必须另附 `sourceId`、时期/地域适用范围、证据等级、争议、授权、审核状态，并与 `09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md` 对齐；未绑定证据时不得启用具体时代制度限制。这里的 `needsHistoricalEvidence` 仅表示将来需要审核，不代表已有材料足以支持具体制度规则。
+历史证据与正式规则接入分别遵循 `09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md` 和 HISTORICAL_CONTEXT_BINDING_GUIDE.md。`needsHistoricalEvidence` 仅表示待审核，不授予具体制度权限。
 
-## 运行阶段（建议，不替代权威合同）
-1. 检查客观历史及地点/身份的时效。
-2. 按人物知识、可达性、资源与承诺过滤合法行为。
-3. 人物与 NPC 独立形成意向，规则引擎处理冲突。
-4. 仅把合法状态变更写入局内因果日志，再生成可见文案。
-5. 重大节点的干预与结算继续以原正式合同及待批准参数为准。
+## 运行边界
+模拟执行顺序统一见 SIMULATION_PIPELINE.md；六重背景及人物自主性见 CAUSE_AND_CHARACTER_AGENCY.md；NPC 交涉与承诺见 NPC_INTERACTION_AND_COMMITMENTS.md。本研究目录只提供待批准约束语义，不另建执行器。
 
 ## 验收
 `METAMORPHIC_QA.json` 是 12 项变形测试候选：通过改变身份、信息、资源等前提，观察行为与因果是否变化，不预设固定故事。12 项规格不是运行时验收。VALIDATE_SOCIAL_CONSTRAINTS.py 另执行八项史料关联样本的合成条件测试，不代表正式游戏引擎验收。
@@ -23,7 +19,7 @@
 ## 后续历史资料工作
 优先补齐真实且确有出处的官职/身份可行性、社会称谓时效、经济生活活动与交通通信约束；只有史料可追溯、授权与时空适用范围经审核后，才把设计语义绑定为具体时代有效的实例。无需为此开展考古级地图测绘，也不得靠虚构剧情填充数据库。
 
-现有 12 条通用语义维持不变；新增 8 条史料关联样本位于同一 SOCIAL_CONSTRAINTS.json 的 historicalRuleSamples。全部 TEST_ONLY，禁止生产调用。
+SOCIAL_CONSTRAINTS.json 含12条通用语义及 historicalRuleSamples 中8条史料关联样本；全部 TEST_ONLY，禁止生产调用。
 
 ## 六类行为研究线索与专项消费（TEST_ONLY）
 以下为史料定位和机制候选，不是已核验制度配置。史传个案不能推广为普遍规律；表中的书目需逐段校勘、登记版本及使用许可、审批时间地域范围。既有 HS 样本和 SOC 语义原样保留，未完成绑定不得用于生产。
