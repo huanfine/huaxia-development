@@ -142,13 +142,13 @@
     },
     {
       "path": "04-UI-UX/SCREENS/BRANCHES.md",
-      "sizeBytes": 1780,
-      "sha256": "a614ff522c2ad5e8886fdb8bd9dc2ccf83ed03451b655824ad7d0b9964c285fa"
+      "sizeBytes": 1017,
+      "sha256": "dba8dc1f41eebf8afab8b088ccc7d2136cd36fbfdec0e16d30773576678d16d5"
     },
     {
       "path": "04-UI-UX/SCREENS/CHRONICLE.md",
-      "sizeBytes": 1761,
-      "sha256": "3c3c7129bda82d759a9675a9fd9041bc76cdb526064ea8cbc6ece407065460ff"
+      "sizeBytes": 1020,
+      "sha256": "3139d509670e8e3e2588d504fff1ab976f787de5c4eeb45e852b80951dee09aa"
     },
     {
       "path": "04-UI-UX/SCREENS/CLAN_CANDIDATES.md",
@@ -187,8 +187,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/GENEALOGY.md",
-      "sizeBytes": 1796,
-      "sha256": "1f49bddf21d9dc6c0da0a05131fef937c9df0c79d8455e74c87471d3d97e78f6"
+      "sizeBytes": 1021,
+      "sha256": "b5a2fe2bae1b3411f409f103cdb9cc5ba960a6e26382bb551e115f804906387f"
     },
     {
       "path": "04-UI-UX/SCREENS/LOCATION_OVERVIEW_2D.md",
@@ -217,18 +217,18 @@
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_END.md",
-      "sizeBytes": 2722,
-      "sha256": "b7526dae33682a5c5b4a9dee137665b32a0fdf2a14e76cf2b8ec0d9e792fb9c6"
+      "sizeBytes": 1888,
+      "sha256": "4519a000586474088fecc43253227a3881d0e5c4d5a43a90fda25f25769c184c"
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_ENTRY_CHOICE.md",
-      "sizeBytes": 1817,
-      "sha256": "4674f2e160032cf9973a5b94920e3928040bf428b84975ab0a0fcf4fc9481b67"
+      "sizeBytes": 1101,
+      "sha256": "51a215d839e8e73c8efa8ebff0003555e67dc0943a0da293f205205b03a90269"
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_JOURNAL.md",
-      "sizeBytes": 2278,
-      "sha256": "bd6076352d53093e50a5fe1c53fe0b8168dd439e535e16ab5ff348ac67c04ae8"
+      "sizeBytes": 1572,
+      "sha256": "1379ec3fcd41dcda1bbb99412ceb467f0b201489d3aecc7857bb5bffd8bdfeb3"
     },
     {
       "path": "04-UI-UX/SCREENS/SITUATION_2D.md",
@@ -252,8 +252,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/WORLD_MAP.md",
-      "sizeBytes": 2927,
-      "sha256": "117eb5bdca7a955398deb4dfb3a94ce75f340e3e07999f162a0db14dc85bc4ed"
+      "sizeBytes": 1894,
+      "sha256": "9b8b55c80a2f9a0c7b38715e1a210223ed4a8cb849067a80d494cebc17fe9ce1"
     },
     {
       "path": "04-UI-UX/UI_COMPONENT_CONTRACT.json",
