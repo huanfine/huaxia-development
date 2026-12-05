@@ -677,13 +677,13 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/AGENT_WORK_ORDERS.md",
-      "sizeBytes": 5086,
-      "sha256": "fa6191693280ee36dd95c0723aa492117a23b904446091eca7e2948289d78e3d"
+      "sizeBytes": 2591,
+      "sha256": "568a3d0e98f46f341c5fec08cc5b195431e948a945e0a69a42ff4e06d99d9155"
     },
     {
       "path": "10-AGENT-OPERATIONS/ART_COMMISSION_AND_ACCEPTANCE.md",
-      "sizeBytes": 3351,
-      "sha256": "f906b61f5f8baf1369dc1624dc5e25c0a94976a97375eead3c65cd3fcd2ded2b"
+      "sizeBytes": 3492,
+      "sha256": "04261318406b34eecfd916d859437779842a8b356275720c1e3234aed005d2b3"
     },
     {
       "path": "10-AGENT-OPERATIONS/CHANGE_CONTROL.md",
@@ -742,8 +742,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/OPERATING_RULES.md",
-      "sizeBytes": 3838,
-      "sha256": "a4a5fb7f3284f916638d77f49d6f8e33e3d2c7a9e41b765a9536afc5bbdd80c8"
+      "sizeBytes": 3900,
+      "sha256": "35437523b1ddc1a50051d2967c499ef32f92d1c4d88361c2b89aeb822b3a45fc"
     },
     {
       "path": "10-AGENT-OPERATIONS/OPS_FIRST_WAVE_LAUNCH.md",
@@ -782,8 +782,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/ROLE_CHARTER.md",
-      "sizeBytes": 1498,
-      "sha256": "70e75b6d2a951b8d79e876f5efe47c8da8473b590843362c792f1316550f3cde"
+      "sizeBytes": 1577,
+      "sha256": "65241c9892364c84c4cf6061d0d8e39e4064bc42b868550388a6466ea8af238e"
     },
     {
       "path": "10-AGENT-OPERATIONS/SKILL_ROUTING_POLICY.md",
@@ -807,8 +807,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_QUEUE.json",
-      "sizeBytes": 29227,
-      "sha256": "928a279e2d6c6eca8e9f7b0c63772d52e685e31075bfc90b1acc8f400ef9e34f"
+      "sizeBytes": 29331,
+      "sha256": "690e03e9cab4c28a2ded05b0d50b2cf55260a88d11294deacd0e6a12623c2dd9"
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_STATE_MACHINE.md",
@@ -847,8 +847,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",
-      "sizeBytes": 8846,
-      "sha256": "85b47c51b37dc5877492d1e12863bce64edd173f146de722ccada8bc186b30c0"
+      "sizeBytes": 8866,
+      "sha256": "66259121de7b316a174b20951f53d11181a9dc4d838e2fbeda2b962f0aa84ebc"
     },
     {
       "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/CAMERA_USER_REFERENCE.png",
