@@ -167,8 +167,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/ERA_INTRO.md",
-      "sizeBytes": 1710,
-      "sha256": "14024d87502c639a0815138bde5ef9e17f8f038e8de243c28e7f3dde754b36aa"
+      "sizeBytes": 810,
+      "sha256": "b10d1333f20115a206056a4f2647139ee80ae85ff5dc9952d3da1ae09854b77d"
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_HOME.md",
@@ -177,13 +177,13 @@
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_NAMING.md",
-      "sizeBytes": 1839,
-      "sha256": "c0e84667db2e01f7d1e0675f7e9e764448d1835fbc991a1da0ba9006d615dbbb"
+      "sizeBytes": 1211,
+      "sha256": "855c4a1d491572a02ab344d26de6463678974b3c59ac8a486e3fb04b0dea64e7"
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_PREVIEW.md",
-      "sizeBytes": 1831,
-      "sha256": "c768cfac49f1b558d52ccc90c5faa17a8848281a84459fe0d041521ebd02b67d"
+      "sizeBytes": 1160,
+      "sha256": "f1b5b171072a665f325e25d9615d286c2aea05c4bd7c41736ff629278701e6fd"
     },
     {
       "path": "04-UI-UX/SCREENS/GENEALOGY.md",
@@ -197,8 +197,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/MODERN_CLUES.md",
-      "sizeBytes": 1782,
-      "sha256": "b87659c2b4fe7872ca157b10045945f49754baf16a6f07a7c419c36004148177"
+      "sizeBytes": 968,
+      "sha256": "adf961a3a53034195270c483dd7786dc369176461db732beffb10670872d75eb"
     },
     {
       "path": "04-UI-UX/SCREENS/PERSON_PROFILE.md",
@@ -237,8 +237,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/SPLASH.md",
-      "sizeBytes": 1720,
-      "sha256": "aeca7ef17aef9b960c64be1b8dc51cd1de693ab02b30d682573fd4f5d617cdbd"
+      "sizeBytes": 850,
+      "sha256": "325a8860e785b570da59ef9395e355abc3a70b6f3457bb1811806407bde11060"
     },
     {
       "path": "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
