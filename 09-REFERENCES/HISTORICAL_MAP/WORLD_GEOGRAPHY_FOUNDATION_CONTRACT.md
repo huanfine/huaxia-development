@@ -20,8 +20,9 @@
 2. `historical_hydrography`：按历史时期另行考证的水系；研究阶段可为空。
 3. `historical_routes`：史料支持、可核年代的古道路线；不得由城市直线自动生成。
 4. `historical_admin`：按历史有效期切片的州/郡/县多边形；无核定几何则不画行政色块。
-5. `location_markers`：仅 `MAP_ANCHORED` 地点使用合法位置，`SOURCE_CARD_ONLY` 不上图。
-6. `runtime_overlays`：世界时间、可选交互、人物事件与统一 HUD，全部复用固定组件。
+5. 政治控制为独立可选表现层，仅当对应玩法/显示需求及历史证据获批才展示；不从行政几何自动推导，不由此新增战争或势力玩法。
+6. `location_markers`：仅 `MAP_ANCHORED` 地点使用合法位置，`SOURCE_CARD_ONLY` 不上图。
+7. `runtime_overlays`：当前合法数据域时间、可选交互、人物事件与统一 HUD，全部复用固定组件。宗族地图使用可信世界时间；Run内合法地图/场景查询使用冻结锚点、RunClock及批准版本，不把局内事件投影到真实世界。
 
 ## 几何准入
 输入单独的 GeoJSON FeatureCollection；每个 Feature 须有 sourceId、licenseState、geometryStatus、timeScope 和现代/历史明确分类；输入必须通过 `VALIDATE_GEO_FOUNDATION.py`。对 `MAP_ANCHORED` 的升格仍须独立的史地审核、合法商业几何、实际地点关联和相应批准记录。未获地理授权的层不得靠视觉插画“补画”。

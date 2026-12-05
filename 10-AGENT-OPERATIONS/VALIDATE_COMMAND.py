@@ -37,6 +37,8 @@ check(bool(client) and {'VISUAL-BASELINE-001','DATA-001'}.issubset(set(client.ge
 # Baseline acceptance cannot silently collapse into a single unspecified artifact.
 baseline_text=(O/'VISUAL_BASELINE_GATE.md').read_text(encoding='utf8')
 mandatory_screens=['TARGET_PERSON_SELECTION','TARGET_PERSON_PREVIEW','RANDOM_PERSON_PREVIEW','FAMILY_HOME']
+art=tasks_by_id.get('ART-001',{})
+check(set(mandatory_screens)<=set(art.get('screenIds',[])),'ART-001 scope must cover four-page acceptance')
 for sid in mandatory_screens:
  check(sid in baseline_text, 'visual baseline missing screen '+sid)
 check('## 可执行的四页视觉—交互基线审查矩阵' in baseline_text,'missing screen-by-screen visual review matrix')
@@ -127,8 +129,3 @@ _gate=_control_load('DISPATCH_GATE_MATRIX.json')['productionControlProposal']
 assert _gate['doesNotChangePhaseRequirements'] is True and set(_gate['appliesTo'])=={'DESIGN_REVIEW','PRODUCTION_READY'}
 print('PASS: proposed execution control templates remain unfilled; no live dispatch or approval')
 
-# ART scope must cover the existing four-page acceptance; no task state changes.
-from pathlib import Path as _ScopePath
-import json as _scope_json
-_art_scope=next(t for t in _scope_json.loads((_ScopePath(__file__).resolve().parent/'TASK_QUEUE.json').read_text(encoding='utf8'))['tasks'] if t['taskId']=='ART-001')
-assert set(_art_scope['screenIds'])>=set(['TARGET_PERSON_SELECTION','TARGET_PERSON_PREVIEW','RANDOM_PERSON_PREVIEW','FAMILY_HOME'])

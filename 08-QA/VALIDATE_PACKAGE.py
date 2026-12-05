@@ -37,12 +37,14 @@ for a in asset['assets']:
  require(a['approvalStatus'] in ('REFERENCE_ONLY','ART_CANDIDATE') and a.get('readyForProduction') is False,'unapproved reference or candidate cannot be admitted to production')
 manifest=json.loads((ROOT/'MANIFEST.json').read_text(encoding='utf8'))
 entries={x['path']:x for x in manifest['files']}
-actual={p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*') if p.is_file() and p!=ROOT/'MANIFEST.json'}
+def package_file(p):
+ return p.is_file() and '.git' not in p.relative_to(ROOT).parts and p!=ROOT/'MANIFEST.json'
+actual={p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*') if package_file(p)}
 require(actual==set(entries),'manifest file paths mismatch')
 require(len(entries)==len(manifest['files']),'duplicate manifest entry')
 root_path=re.compile(r'(?<![A-Za-z0-9_/-])(?:0[0-9]|1[0-4])-[A-Z0-9-]+(?:/[A-Za-z0-9_.-]+)+')
 for f in ROOT.rglob('*'):
- if not f.is_file() or f.name=='MANIFEST.json':continue
+ if not package_file(f):continue
  if f.suffix in ('.json','.geojson','.md','.py'):
   try:
    src=f.read_text(encoding='utf8')
@@ -60,6 +62,7 @@ for name,item in entries.items():
   data=p.read_bytes();require(item['sizeBytes']==len(data),f'bad manifest size {name}')
   require(item['sha256']==hashlib.sha256(data).hexdigest(),f'bad manifest hash {name}')
 for p in ROOT.rglob('*.md'):
+ if not package_file(p):continue
  if p.relative_to(ROOT).parts[0] in ('11-REVIEW-ASSETS','12-TEST-ASSETS','13-RUNTIME-ASSETS','14-HISTORICAL-ARCHIVE'):continue
  src=p.read_text(encoding='utf8')
  for target in re.findall(r'\[[^\]]+\]\(([^)#]+)(?:#[^)]*)?\)',src):
