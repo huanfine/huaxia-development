@@ -3,7 +3,7 @@
   "scenarios": [
     {
       "id": "same_seed_replay",
-      "inputVariation": "同冻结快照、种子、规则/历史版本及合法命令序列",
+      "inputVariation": "同冻结快照、种子、规则/历史/配置版本及合法命令序列",
       "expectedInvariant": "事实日志哈希与终局状态一致"
     },
     {
@@ -44,7 +44,7 @@
     {
       "id": "canonical_isolation",
       "inputVariation": "局内发生死亡/成婚/迁居",
-      "expectedInvariant": "真实宗族和世界时钟完全不变"
+      "expectedInvariant": "真实宗族和 WorldClock 不因 Run 行动发生变化；允许独立的可信世界推进及真实家族演化。"
     },
     {
       "id": "settlement_block",
@@ -79,7 +79,7 @@
     {
       "id": "test_intervention_pause",
       "inputVariation": "关键抉择层停留及重复命令",
-      "expectedInvariant": "RunClock 不因阅读耗时推进；重复命令不重复写入"
+      "expectedInvariant": "隔离测试中 RunClock 及依赖它的 NPC/期限不因阅读耗时推进；重复命令不重复写入，WorldClock 独立推进。"
     },
     {
       "id": "test_family_projection",
@@ -178,7 +178,7 @@
     },
     {
       "id": "growth_first_grant",
-      "inputVariation": "虚构夹具 R=10 M=2，首次合法成果 A",
+      "inputVariation": "RUN_STATE_AND_SETTLEMENT 的局部事务夹具 R=10 M=2，首次合法成果 A（非跨模块联测配置）",
       "expectedInvariant": "候选 R=13 M=3；仅测试替身"
     },
     {
@@ -244,7 +244,7 @@
     {
       "id": "decision_stale_or_duplicate",
       "inputVariation": "恢复后旧决策/重复确认",
-      "expectedInvariant": "拒绝过期或幂等，不重复后果"
+      "expectedInvariant": "同一合法已提交命令恢复原结果；同键不同内容拒绝；新陈旧命令拒绝，不重复后果。"
     },
     {
       "id": "journal_dedup",
