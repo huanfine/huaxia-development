@@ -507,7 +507,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "ILLUSTRATION_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/SPLASH.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/SPLASH",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -515,7 +515,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "ERA_INTRO": {
@@ -532,7 +533,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "ILLUSTRATION_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/ERA_INTRO.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/ERA_INTRO",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -540,7 +541,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "MODERN_CLUES": {
@@ -560,7 +562,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/MODERN_CLUES.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/MODERN_CLUES",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -568,7 +570,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "CLAN_CANDIDATES": {
@@ -589,7 +592,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/CLAN_CANDIDATES.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/CLAN_CANDIDATES",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -597,7 +600,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "CLAN_LIBRARY": {
@@ -619,7 +623,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/CLAN_LIBRARY.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/CLAN_LIBRARY",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -627,7 +631,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "FAMILY_PREVIEW": {
@@ -648,7 +653,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/FAMILY_PREVIEW.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/FAMILY_PREVIEW",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -656,7 +661,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "FAMILY_NAMING": {
@@ -676,7 +682,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/FAMILY_NAMING.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/FAMILY_NAMING",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -684,7 +690,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "FAMILY_HOME": {
@@ -706,7 +713,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "WORLD_SCENE_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/FAMILY_HOME.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/FAMILY_HOME",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -715,7 +722,8 @@
           "invalid",
           "failure"
         ],
-        "sceneBindingRequired": true
+        "sceneBindingRequired": true,
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "GENEALOGY": {
@@ -732,7 +740,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/GENEALOGY.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/GENEALOGY",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -740,7 +748,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "BRANCHES": {
@@ -757,7 +766,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/BRANCHES.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/BRANCHES",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -765,7 +774,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "RESIDENCES": {
@@ -783,7 +793,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/RESIDENCES.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/RESIDENCES",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -791,7 +801,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "CHRONICLE": {
@@ -808,7 +819,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/CHRONICLE.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/CHRONICLE",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -816,7 +827,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "WORLD_MAP": {
@@ -834,7 +846,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/WORLD_MAP.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/WORLD_MAP",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -842,7 +854,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "RUN_ENTRY_CHOICE": {
@@ -859,7 +872,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/RUN_ENTRY_CHOICE.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/RUN_ENTRY_CHOICE",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -867,7 +880,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "RANDOM_PERSON_PREVIEW": {
@@ -877,7 +891,8 @@
         "UI_STATUS",
         "HUD_CTA_PRIMARY",
         "HUD_CTA_SECONDARY",
-        "HUD_PERSON_SNAPSHOT"
+        "HUD_PERSON_SNAPSHOT",
+        "UI_PERSON_ROW"
       ],
       "status": "TEST_ONLY",
       "doesNotAuthorizeActions": true,
@@ -885,7 +900,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/RANDOM_PERSON_PREVIEW.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/RANDOM_PERSON_PREVIEW",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -893,7 +908,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "TARGET_PERSON_SELECTION": {
@@ -911,7 +927,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/TARGET_PERSON_SELECTION.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/TARGET_PERSON_SELECTION",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -919,7 +935,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "TARGET_PERSON_PREVIEW": {
@@ -937,7 +954,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/TARGET_PERSON_PREVIEW",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -945,7 +962,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "PERSON_PROFILE": {
@@ -954,7 +972,8 @@
         "HUD_TITLE",
         "UI_STATUS",
         "HUD_PERSON_SNAPSHOT",
-        "UI_FACT_ROW"
+        "UI_FACT_ROW",
+        "UI_NAV_ITEM"
       ],
       "status": "TEST_ONLY",
       "doesNotAuthorizeActions": true,
@@ -962,7 +981,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/PERSON_PROFILE.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/PERSON_PROFILE",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -970,7 +989,8 @@
           "empty",
           "invalid",
           "failure"
-        ]
+        ],
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "LOCATION_OVERVIEW_2D": {
@@ -987,7 +1007,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "WORLD_SCENE_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/LOCATION_OVERVIEW_2D.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/LOCATION_OVERVIEW_2D",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -997,7 +1017,8 @@
           "failure"
         ],
         "clockBinding": "UI_STATUS_RUN_CLOCK",
-        "sceneBindingRequired": true
+        "sceneBindingRequired": true,
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "SITUATION_2D": {
@@ -1015,7 +1036,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "WORLD_SCENE_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/SITUATION_2D.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/SITUATION_2D",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -1025,7 +1046,8 @@
           "failure"
         ],
         "clockBinding": "UI_STATUS_RUN_CLOCK",
-        "sceneBindingRequired": true
+        "sceneBindingRequired": true,
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "DIALOGUE_2D": {
@@ -1043,7 +1065,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "WORLD_SCENE_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/DIALOGUE_2D.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/DIALOGUE_2D",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -1078,7 +1100,8 @@
             "Use source scene crop/zoom, not a reimagined village",
             "No separate task hall or unauthorized settings"
           ]
-        }
+        },
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "ACTION_RESULT": {
@@ -1095,7 +1118,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/ACTION_RESULT.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/ACTION_RESULT",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -1104,7 +1127,8 @@
           "invalid",
           "failure"
         ],
-        "clockBinding": "UI_STATUS_RUN_CLOCK"
+        "clockBinding": "UI_STATUS_RUN_CLOCK",
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "RUN_JOURNAL": {
@@ -1120,7 +1144,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/RUN_JOURNAL.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/RUN_JOURNAL",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -1129,7 +1153,8 @@
           "invalid",
           "failure"
         ],
-        "clockBinding": "UI_STATUS_RUN_CLOCK"
+        "clockBinding": "UI_STATUS_RUN_CLOCK",
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     },
     "RUN_END": {
@@ -1147,7 +1172,7 @@
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
         "pageContractRef": "04-UI-UX/SCREENS/RUN_END.md",
-        "layoutRef": null,
+        "layoutRef": "#/layoutCandidates/layouts/RUN_END",
         "componentSourceBindings": [],
         "requiredStateIds": [
           "loading",
@@ -1156,7 +1181,8 @@
           "invalid",
           "failure"
         ],
-        "clockBinding": "UI_STATUS_RUN_CLOCK"
+        "clockBinding": "UI_STATUS_RUN_CLOCK",
+        "layoutApproval": "PENDING_USER_REVIEW"
       }
     }
   },
@@ -1390,6 +1416,2173 @@
       "family": "HUD_WORLD_CLOCK: trusted WorldTime",
       "run": "UI_STATUS: RunClock; optional distinct authorized world anchor/status only when required; never reuse live WorldTime as RunClock.",
       "noNewActions": true
+    }
+  },
+  "layoutCandidates": {
+    "status": "PROPOSED_NOT_APPROVED",
+    "coordinateFormat": "[x,y,width,height] dp; half-open rectangle",
+    "viewportDp": [
+      375,
+      812
+    ],
+    "safeRectDp": [
+      16,
+      60,
+      343,
+      718
+    ],
+    "sharedStatePolicy": {
+      "loading": "retain safe layout; disable dependent submit; do not show stale identity as new",
+      "success": "bind verified data and allowed actions only",
+      "empty": "collapse missing content; honest empty state; legal recovery",
+      "invalid": "disable submit; show applicable reason; preserve authorized context",
+      "failure": "show recoverable error; no fake success"
+    },
+    "responsivePolicy": [
+      "Recompute using actual safe area and capsule; no fixed device notch drawing",
+      "Fixed action region remains reachable; if two actions share it use side-by-side widths >=44 and gap >=8; wrap or stack when text requires",
+      "Long content scrolls; minimum touch 44; no shrinking type; scene adjusts before text",
+      "Only scene/map/background may extend horizontally outside safe area; interactive markers must stay in safe area or be clipped/repositioned legally",
+      "Regions are containers, not necessarily touch targets or asset dimensions; repeated items use mapped component sizes and dynamic count",
+      "Header 50dp; actual capsule exclusion and compact brand fit require device verification",
+      "No layout region authorizes a business action; variants do not force an unavailable action"
+    ],
+    "layouts": {
+      "SPLASH": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "illustration",
+            "rectDp": [
+              0,
+              0,
+              375,
+              812
+            ],
+            "components": [],
+            "fields": [
+              "approved brand illustration"
+            ],
+            "mode": "background"
+          },
+          {
+            "id": "brand",
+            "rectDp": [
+              16,
+              224,
+              343,
+              160
+            ],
+            "components": [
+              "HUD_BRAND_SEAL"
+            ],
+            "fields": [
+              "华夏世家; 汉魏风骨"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              648,
+              343,
+              60
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "actual loading, eligibility or error state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "ENTER"
+        ],
+        "notes": "Only brand, launch status and enter; seal not stretched to region.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "ERA_INTRO": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE",
+              "HUD_BRAND_SEAL"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "illustration",
+            "rectDp": [
+              0,
+              118,
+              375,
+              290
+            ],
+            "components": [],
+            "fields": [
+              "approved era illustration"
+            ],
+            "mode": "background"
+          },
+          {
+            "id": "narration",
+            "rectDp": [
+              16,
+              420,
+              343,
+              220
+            ],
+            "components": [],
+            "fields": [
+              "approved era text"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              652,
+              343,
+              56
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "actual loading, eligibility or error state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "CONTINUE"
+        ],
+        "notes": "No invented dates or family.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "MODERN_CLUES": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE",
+              "HUD_BRAND_SEAL"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "steps",
+            "rectDp": [
+              16,
+              118,
+              343,
+              24
+            ],
+            "components": [
+              "HUD_FLOW_STEP"
+            ],
+            "fields": [
+              "registry-derived flow step"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "form",
+            "rectDp": [
+              16,
+              154,
+              343,
+              486
+            ],
+            "components": [
+              "UI_INPUT"
+            ],
+            "fields": [
+              "optional modern origin; optional current surname; non-genealogical explanation"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              652,
+              343,
+              56
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "actual loading, eligibility or error state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY",
+              "HUD_CTA_SECONDARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "VIEW_CLUES",
+          "SKIP"
+        ],
+        "notes": "Two independently optional fields; skip remains available when legal.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "CLAN_CANDIDATES": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE",
+              "HUD_BRAND_SEAL"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "steps",
+            "rectDp": [
+              16,
+              118,
+              343,
+              24
+            ],
+            "components": [
+              "HUD_FLOW_STEP"
+            ],
+            "fields": [
+              "registry-derived flow step"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "candidates",
+            "rectDp": [
+              16,
+              154,
+              343,
+              486
+            ],
+            "components": [
+              "UI_LIST_ROW",
+              "HUD_SOURCE_EVIDENCE"
+            ],
+            "fields": [
+              "reviewed clan candidates; source path; chronology; uncertainty"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              652,
+              343,
+              56
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "actual loading, eligibility or error state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY",
+              "HUD_CTA_SECONDARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "REVIEW_EVIDENCE",
+          "CHOOSE",
+          "BROWSE"
+        ],
+        "notes": "No fabricated match scores; browse library when empty.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "CLAN_LIBRARY": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE",
+              "HUD_BRAND_SEAL"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "steps",
+            "rectDp": [
+              16,
+              118,
+              343,
+              24
+            ],
+            "components": [
+              "HUD_FLOW_STEP"
+            ],
+            "fields": [
+              "registry-derived flow step"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "search",
+            "rectDp": [
+              16,
+              154,
+              343,
+              48
+            ],
+            "components": [
+              "UI_INPUT"
+            ],
+            "fields": [
+              "search query; authorized filters"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "catalog",
+            "rectDp": [
+              16,
+              214,
+              343,
+              426
+            ],
+            "components": [
+              "UI_LIST_ROW",
+              "HUD_SOURCE_EVIDENCE"
+            ],
+            "fields": [
+              "historicalClanId; reviewed name; eligibility; evidence"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              652,
+              343,
+              56
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "actual loading, eligibility or error state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY",
+              "HUD_CTA_SECONDARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "SEARCH",
+          "READ",
+          "CHOOSE"
+        ],
+        "notes": "Variable list; no selection without approval.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "FAMILY_PREVIEW": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE",
+              "HUD_BRAND_SEAL"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "steps",
+            "rectDp": [
+              16,
+              118,
+              343,
+              24
+            ],
+            "components": [
+              "HUD_FLOW_STEP"
+            ],
+            "fields": [
+              "registry-derived flow step"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "preview",
+            "rectDp": [
+              16,
+              154,
+              343,
+              486
+            ],
+            "components": [
+              "UI_PERSON_ROW",
+              "HUD_PERSON_SNAPSHOT"
+            ],
+            "fields": [
+              "selected clan; generated family draft; members; relationships; residences"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              652,
+              343,
+              56
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "actual loading, eligibility or error state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY",
+              "HUD_CTA_SECONDARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "CONFIRM_PREVIEW",
+          "BACK"
+        ],
+        "notes": "Draft only; no invented members or assets.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "FAMILY_NAMING": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE",
+              "HUD_BRAND_SEAL"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "steps",
+            "rectDp": [
+              16,
+              118,
+              343,
+              24
+            ],
+            "components": [
+              "HUD_FLOW_STEP"
+            ],
+            "fields": [
+              "registry-derived flow step"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "name",
+            "rectDp": [
+              16,
+              154,
+              343,
+              486
+            ],
+            "components": [
+              "UI_INPUT"
+            ],
+            "fields": [
+              "familyDisplayName; familyOriginConfig; draft preview"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              652,
+              343,
+              56
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "actual loading, eligibility or error state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY",
+              "HUD_CTA_SECONDARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "CONFIRM_CREATE",
+          "BACK"
+        ],
+        "notes": "Idempotent create; no fixed name rules.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "FAMILY_HOME": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE",
+              "HUD_BRAND_SEAL"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "identity",
+            "rectDp": [
+              16,
+              118,
+              343,
+              62
+            ],
+            "components": [
+              "UI_FAMILY_SUMMARY",
+              "HUD_WORLD_CLOCK",
+              "UI_STATUS"
+            ],
+            "fields": [
+              "familyDisplayName; trusted WorldTime; actual summary only where approved"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "scene",
+            "rectDp": [
+              0,
+              188,
+              375,
+              318
+            ],
+            "components": [
+              "UI_NPC_MARKER"
+            ],
+            "fields": [
+              "shared settlement projection; bound residents only"
+            ],
+            "mode": "scene"
+          },
+          {
+            "id": "recent",
+            "rectDp": [
+              16,
+              518,
+              343,
+              126
+            ],
+            "components": [
+              "UI_FACT_ROW"
+            ],
+            "fields": [
+              "canonical recent facts; honest empty state"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "navigation",
+            "rectDp": [
+              16,
+              656,
+              343,
+              52
+            ],
+            "components": [
+              "UI_NAV_ITEM"
+            ],
+            "fields": [
+              "族谱; 支系; 居地; 纪事"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "OBSERVE",
+          "ENTER_LIFE"
+        ],
+        "notes": "Scene is main visual; no estate or unauthorized quick entry; identity expansion reduces scene height, not text size.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {},
+        "navigationTargets": [
+          "GENEALOGY",
+          "BRANCHES",
+          "RESIDENCES",
+          "CHRONICLE"
+        ]
+      },
+      "GENEALOGY": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "world_clock",
+            "rectDp": [
+              16,
+              118,
+              343,
+              32
+            ],
+            "components": [
+              "HUD_WORLD_CLOCK"
+            ],
+            "fields": [
+              "trusted WorldTime; unknown is syncing"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              158,
+              343,
+              44
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "actual loading, eligibility or error state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "genealogy",
+            "rectDp": [
+              16,
+              214,
+              343,
+              554
+            ],
+            "components": [
+              "UI_PERSON_ROW"
+            ],
+            "fields": [
+              "actual kinship links; personId; visible facts"
+            ],
+            "mode": "scrollY"
+          }
+        ],
+        "legalActionRefs": [
+          "VIEW"
+        ],
+        "notes": "No fake links; read-only focus and authorized profile.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "BRANCHES": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "world_clock",
+            "rectDp": [
+              16,
+              118,
+              343,
+              32
+            ],
+            "components": [
+              "HUD_WORLD_CLOCK"
+            ],
+            "fields": [
+              "trusted WorldTime; unknown is syncing"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              158,
+              343,
+              44
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "actual loading, eligibility or error state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "branches",
+            "rectDp": [
+              16,
+              214,
+              343,
+              554
+            ],
+            "components": [
+              "UI_LIST_ROW"
+            ],
+            "fields": [
+              "branchId; members; origin facts and time"
+            ],
+            "mode": "scrollY"
+          }
+        ],
+        "legalActionRefs": [
+          "VIEW"
+        ],
+        "notes": "No fixed number of branches.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "RESIDENCES": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "world_clock",
+            "rectDp": [
+              16,
+              118,
+              343,
+              32
+            ],
+            "components": [
+              "HUD_WORLD_CLOCK"
+            ],
+            "fields": [
+              "trusted WorldTime; unknown is syncing"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              158,
+              343,
+              44
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "actual loading, eligibility or error state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "residences",
+            "rectDp": [
+              16,
+              214,
+              343,
+              554
+            ],
+            "components": [
+              "UI_LIST_ROW",
+              "UI_MAP_MARKER"
+            ],
+            "fields": [
+              "actual residences; locationId; map admission"
+            ],
+            "mode": "scrollY"
+          }
+        ],
+        "legalActionRefs": [
+          "VIEW_LOCATION"
+        ],
+        "notes": "Only approved location access; no land management.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "CHRONICLE": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "world_clock",
+            "rectDp": [
+              16,
+              118,
+              343,
+              32
+            ],
+            "components": [
+              "HUD_WORLD_CLOCK"
+            ],
+            "fields": [
+              "trusted WorldTime; unknown is syncing"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              158,
+              343,
+              44
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "actual loading, eligibility or error state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "facts",
+            "rectDp": [
+              16,
+              214,
+              343,
+              554
+            ],
+            "components": [
+              "UI_FACT_ROW"
+            ],
+            "fields": [
+              "canonical event facts; world time; source"
+            ],
+            "mode": "scrollY"
+          }
+        ],
+        "legalActionRefs": [
+          "VIEW"
+        ],
+        "notes": "No Run hypothetical events.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "WORLD_MAP": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "world_clock",
+            "rectDp": [
+              16,
+              118,
+              343,
+              32
+            ],
+            "components": [
+              "HUD_WORLD_CLOCK"
+            ],
+            "fields": [
+              "trusted WorldTime; unknown is syncing"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "map",
+            "rectDp": [
+              0,
+              158,
+              375,
+              450
+            ],
+            "components": [
+              "UI_MAP_MARKER"
+            ],
+            "fields": [
+              "approved geometry; time-valid locations"
+            ],
+            "mode": "map"
+          },
+          {
+            "id": "evidence",
+            "rectDp": [
+              16,
+              620,
+              343,
+              148
+            ],
+            "components": [
+              "HUD_SOURCE_EVIDENCE",
+              "UI_STATUS"
+            ],
+            "fields": [
+              "selected location evidence; admission; unavailable fallback"
+            ],
+            "mode": "scrollY"
+          }
+        ],
+        "legalActionRefs": [
+          "VIEW_VERIFIED_LOCATION"
+        ],
+        "notes": "World map geometry independent of viewport; unknown layers not invented.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "RUN_ENTRY_CHOICE": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              118,
+              343,
+              80
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "eligibility summary; entitlement verification"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "random",
+            "rectDp": [
+              16,
+              222,
+              343,
+              174
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY"
+            ],
+            "fields": [
+              "random candidate route; eligible state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "target",
+            "rectDp": [
+              16,
+              420,
+              343,
+              174
+            ],
+            "components": [
+              "HUD_CTA_SECONDARY"
+            ],
+            "fields": [
+              "target card route; entitlement state"
+            ],
+            "mode": "flow"
+          }
+        ],
+        "legalActionRefs": [
+          "RANDOM",
+          "TARGET_CARD"
+        ],
+        "notes": "Both routes independently gated; actual button 48dp within regions; no inventory/price assumptions.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "RANDOM_PERSON_PREVIEW": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "candidates",
+            "rectDp": [
+              16,
+              118,
+              343,
+              96
+            ],
+            "components": [
+              "UI_PERSON_ROW"
+            ],
+            "fields": [
+              "bound candidate list; selected personId; visible identity"
+            ],
+            "mode": "scrollX"
+          },
+          {
+            "id": "snapshot",
+            "rectDp": [
+              16,
+              226,
+              343,
+              410
+            ],
+            "components": [
+              "HUD_PERSON_SNAPSHOT"
+            ],
+            "fields": [
+              "same selected personId/visualId; age; kinship; residence; known facts; situation"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              648,
+              343,
+              60
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "eligibility; snapshot validity; entry-check explanation"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY",
+              "HUD_CTA_SECONDARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "VIEW_PERSON",
+          "CONTINUE"
+        ],
+        "notes": "Variable candidate count; single select within persisted list. Shared snapshot with target preview; no redraw. Rows use same source in responsive horizontal variant, no new asset.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "TARGET_PERSON_SELECTION": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              122,
+              343,
+              56
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "entitlement; eligibility; selection status"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "roster",
+            "rectDp": [
+              16,
+              190,
+              343,
+              518
+            ],
+            "components": [
+              "UI_PERSON_ROW"
+            ],
+            "fields": [
+              "real eligible or explicitly disabled members; avatar; name; kinship; residence; eligibility"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY",
+              "HUD_CTA_SECONDARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "CHOOSE_ELIGIBLE"
+        ],
+        "notes": "72dp base row, 8dp gap; grows for legal long text; virtualized one-person rows; no fixed count.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "TARGET_PERSON_PREVIEW": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "snapshot",
+            "rectDp": [
+              16,
+              226,
+              343,
+              410
+            ],
+            "components": [
+              "HUD_PERSON_SNAPSHOT"
+            ],
+            "fields": [
+              "same selected personId/visualId; age; kinship; residence; known facts; situation"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              648,
+              343,
+              60
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "eligibility; snapshot validity; entry-check explanation"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY",
+              "HUD_CTA_SECONDARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "VIEW_PERSON",
+          "CONTINUE"
+        ],
+        "notes": "Same snapshot layout as random; unused upper region reclaimed by snapshot on short screens, not decorated; no reselection.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {
+          "normal": {
+            "regionOverrides": {
+              "snapshot": [
+                16,
+                118,
+                343,
+                518
+              ]
+            }
+          }
+        }
+      },
+      "PERSON_PROFILE": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "snapshot",
+            "rectDp": [
+              16,
+              118,
+              343,
+              150
+            ],
+            "components": [
+              "HUD_PERSON_SNAPSHOT"
+            ],
+            "fields": [
+              "caller-scoped identity and visible facts"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "tabs",
+            "rectDp": [
+              16,
+              280,
+              343,
+              44
+            ],
+            "components": [
+              "UI_NAV_ITEM"
+            ],
+            "fields": [
+              "概览; 能力; 经历; 关系"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "details",
+            "rectDp": [
+              16,
+              336,
+              343,
+              372
+            ],
+            "components": [
+              "UI_FACT_ROW"
+            ],
+            "fields": [
+              "authorized tab facts only"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "actual loading, eligibility or error state"
+            ],
+            "mode": "flow"
+          }
+        ],
+        "legalActionRefs": [
+          "VIEW"
+        ],
+        "notes": "Four read-only tabs; no new skills or route; return caller.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "LOCATION_OVERVIEW_2D": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              118,
+              343,
+              32
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "RunClock; visible current state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "scene",
+            "rectDp": [
+              0,
+              158,
+              375,
+              610
+            ],
+            "components": [
+              "UI_NPC_MARKER",
+              "UI_MAP_MARKER"
+            ],
+            "fields": [
+              "authorized scene instance; legal location and visible entities"
+            ],
+            "mode": "scene"
+          }
+        ],
+        "legalActionRefs": [
+          "OBSERVE",
+          "INTERACT"
+        ],
+        "notes": "No invented location or paths; marker touch inside safe area.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "SITUATION_2D": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              118,
+              343,
+              32
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "RunClock; visible current state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "scene",
+            "rectDp": [
+              0,
+              158,
+              375,
+              386
+            ],
+            "components": [
+              "UI_NPC_MARKER"
+            ],
+            "fields": [
+              "same Run scene; visible targets and conditions"
+            ],
+            "mode": "scene"
+          },
+          {
+            "id": "decision",
+            "rectDp": [
+              16,
+              554,
+              343,
+              154
+            ],
+            "components": [
+              "UI_DECISION_CARD"
+            ],
+            "fields": [
+              "legal actions only when decision exists"
+            ],
+            "mode": "scrollX"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "ACT",
+          "TALK",
+          "OBSERVE"
+        ],
+        "notes": "Decision region and confirm conditional; normal observation expands scene without forced tasks.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {
+          "observation": {
+            "hiddenRegions": [
+              "decision",
+              "actions"
+            ],
+            "regionOverrides": {
+              "scene": [
+                0,
+                158,
+                375,
+                610
+              ]
+            }
+          },
+          "critical": {
+            "hiddenRegions": []
+          }
+        }
+      },
+      "DIALOGUE_2D": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              118,
+              343,
+              32
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "RunClock; visible current state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "scene",
+            "rectDp": [
+              0,
+              158,
+              375,
+              272
+            ],
+            "components": [],
+            "fields": [
+              "same scene crop; identity-bound portrait within scene; no hidden NPC beliefs"
+            ],
+            "mode": "scene"
+          },
+          {
+            "id": "dialogue",
+            "rectDp": [
+              16,
+              438,
+              343,
+              104
+            ],
+            "components": [
+              "UI_DIALOGUE_PANEL"
+            ],
+            "fields": [
+              "speaker; visible dialogue; approved interaction context"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "decision",
+            "rectDp": [
+              16,
+              554,
+              343,
+              154
+            ],
+            "components": [
+              "UI_DECISION_CARD"
+            ],
+            "fields": [
+              "action; known conditions; actual cost; uncertainty"
+            ],
+            "mode": "scrollX"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "DIALOGUE"
+        ],
+        "notes": "Only critical choice shows horizontal cards; preview not commit. Portrait candidate [16,256,112,174], within scene; no redraw.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {
+          "ordinary": {
+            "hiddenRegions": [
+              "decision"
+            ],
+            "regionOverrides": {
+              "dialogue": [
+                16,
+                438,
+                343,
+                270
+              ]
+            },
+            "actionsPolicy": "only legal conversational action; no critical confirmation if absent"
+          },
+          "critical": {
+            "hiddenRegions": [],
+            "cardRectDp": [
+              51,
+              554,
+              273,
+              154
+            ],
+            "adjacentPreviewWidthDp": 25
+          },
+          "unavailable": {
+            "hiddenRegions": [
+              "decision",
+              "actions"
+            ],
+            "regionOverrides": {
+              "dialogue": [
+                16,
+                438,
+                343,
+                270
+              ]
+            }
+          }
+        }
+      },
+      "ACTION_RESULT": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              118,
+              343,
+              32
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "RunClock; visible current state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "result",
+            "rectDp": [
+              16,
+              158,
+              343,
+              550
+            ],
+            "components": [
+              "UI_RESULT_PANEL"
+            ],
+            "fields": [
+              "ActionResult; runEventId; visible consequence; actual committed state"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "VIEW_RESULT"
+        ],
+        "notes": "Data UI; if scene is shown it must use caller SceneInstance only; no new scene or rewards.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "RUN_JOURNAL": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              118,
+              343,
+              32
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "RunClock; visible current state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "journal",
+            "rectDp": [
+              16,
+              158,
+              343,
+              610
+            ],
+            "components": [
+              "UI_FACT_ROW"
+            ],
+            "fields": [
+              "runId; known events; causal references; RunClock"
+            ],
+            "mode": "scrollY"
+          }
+        ],
+        "legalActionRefs": [
+          "VIEW"
+        ],
+        "notes": "No canonical family facts or omniscience.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      },
+      "RUN_END": {
+        "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+        "regions": [
+          {
+            "id": "header",
+            "rectDp": [
+              16,
+              60,
+              343,
+              50
+            ],
+            "components": [
+              "HUD_BACK",
+              "HUD_TITLE"
+            ],
+            "fields": [
+              "page title; brand only if mapped; authorized back"
+            ],
+            "mode": "fixed"
+          },
+          {
+            "id": "status",
+            "rectDp": [
+              16,
+              118,
+              343,
+              32
+            ],
+            "components": [
+              "UI_STATUS"
+            ],
+            "fields": [
+              "RunClock; visible current state"
+            ],
+            "mode": "flow"
+          },
+          {
+            "id": "retrospective",
+            "rectDp": [
+              16,
+              158,
+              343,
+              370
+            ],
+            "components": [
+              "UI_FACT_ROW"
+            ],
+            "fields": [
+              "legal terminal facts; known life events"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "settlement",
+            "rectDp": [
+              16,
+              540,
+              343,
+              168
+            ],
+            "components": [
+              "UI_RESULT_PANEL"
+            ],
+            "fields": [
+              "independent actual settlement state; approved grants only"
+            ],
+            "mode": "scrollY"
+          },
+          {
+            "id": "actions",
+            "rectDp": [
+              16,
+              720,
+              343,
+              48
+            ],
+            "components": [
+              "HUD_CTA_PRIMARY"
+            ],
+            "fields": [
+              "only authorized actions from page contract; no new route"
+            ],
+            "mode": "fixed"
+          }
+        ],
+        "legalActionRefs": [
+          "REVIEW",
+          "RETURN"
+        ],
+        "notes": "Do not mark pending as settled; no invented gains; return per authorized route.",
+        "statePolicyRef": "sharedStatePolicy",
+        "variants": {}
+      }
     }
   }
 }

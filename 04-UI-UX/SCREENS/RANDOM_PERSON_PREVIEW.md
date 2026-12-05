@@ -38,3 +38,6 @@
 - 与指定人物预览共享快照组件和字段；未加载/失效时不显示一个似已确认的人物与空白资料混搭。
 - 不提供未批准的重抽、免费次数、支付或收益预测。
 - 继续进入 `ENTRY_CONFIRM`，不得绕过 `FamilyRevision`、资格及权威时间重验。
+
+## 布局候选（TEST_ONLY）
+在现有共享人物快照上方设置动态候选选择区，复用 UI_PERSON_ROW 的同源变体，仅显示原绑定名单，数量随实际数据。具体区域见 UI_COMPONENT_CONTRACT.json 的 layoutCandidates/layouts/RANDOM_PERSON_PREVIEW。与指定预览共享快照内部排版；不得固定三人、添加重抽或让选中动作直接创建Run。候选布局不代表资产批准。

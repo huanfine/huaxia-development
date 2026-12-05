@@ -54,10 +54,38 @@ for s in screens:
  sid=s['screenId'];p=m[sid]['productionInput']
  assert p['pageContractRef']==f'04-UI-UX/SCREENS/{sid}.md' and (r/p['pageContractRef']).is_file()
  assert p['screenClass']==class_by_id[sid]
- assert p['status']=='BLOCKED_INPUT' and p['layoutRef'] is None and p['componentSourceBindings']==[]
+ assert p['status']=='BLOCKED_INPUT' and p['layoutRef']==f'#/layoutCandidates/layouts/{sid}' and p['layoutApproval']=='PENDING_USER_REVIEW' and p['componentSourceBindings']==[]
  assert set(p['requiredStateIds'])=={'loading','success','empty','invalid','failure'}
  assert bool(p.get('sceneBindingRequired'))==(class_by_id[sid]=='WORLD_SCENE_SCREEN')
  if s['dataDomain']=='RUN':assert p['clockBinding']=='UI_STATUS_RUN_CLOCK' and 'UI_STATUS' in m[sid]['components']
 assert 'HUD_BRAND_SEAL' in m['FAMILY_HOME']['components']
 assert m['DIALOGUE_2D']['productionInput']['layoutRequirements']['status']=='TEST_ONLY_NEEDS_LAYOUT_APPROVAL'
 print('PASS: production input controls for 24 screens; all unbound layouts blocked; no approval changed')
+
+# Candidate geometry and component coverage only; no source/visual/device approval.
+lc=d['layoutCandidates']; assert lc['status']=='PROPOSED_NOT_APPROVED'
+assert lc['viewportDp']==[375,812] and lc['safeRectDp']==[16,60,343,718]
+assert set(lc['layouts'])==set(m)
+assert set(lc['sharedStatePolicy'])=={'loading','success','empty','invalid','failure'}
+def rect_ok(rect,edge=False):
+ x,y,w,h=rect
+ assert w>0 and h>0 and x>=(0 if edge else 16) and y>=(0 if edge else 60)
+ assert x+w<=(375 if edge else 359) and y+h<=(812 if edge else 778)
+for s in screens:
+ sid=s['screenId'];l=lc['layouts'][sid]
+ assert l['status']=='TEST_ONLY_LAYOUT_CANDIDATE' and l['legalActionRefs']==s['actions']
+ rs={z['id']:z for z in l['regions']}
+ assert len(rs)==len(l['regions'])
+ assert {a for z in rs.values() for a in z['components']}==set(m[sid]['components'])
+ for z in rs.values():
+  rect_ok(z['rectDp'],z['mode'] in ('scene','map','background'))
+  if z['id']=='actions':assert z['rectDp'][3]>=44
+ for variant in l['variants'].values():
+  assert set(variant.get('hiddenRegions',[]))<=set(rs)
+  for rid,rect in variant.get('regionOverrides',{}).items():
+   rect_ok(rect,rs[rid]['mode'] in ('scene','map','background'))
+assert lc['layouts']['FAMILY_HOME']['navigationTargets']==['GENEALOGY','BRANCHES','RESIDENCES','CHRONICLE']
+assert 'UI_PERSON_ROW' in m['RANDOM_PERSON_PREVIEW']['components']
+assert 'decision' in lc['layouts']['DIALOGUE_2D']['variants']['ordinary']['hiddenRegions']
+assert next(z for z in lc['layouts']['RANDOM_PERSON_PREVIEW']['regions'] if z['id']=='snapshot')['rectDp']==next(z for z in lc['layouts']['TARGET_PERSON_PREVIEW']['regions'] if z['id']=='snapshot')['rectDp']
+print('PASS: 24 candidate page layouts, geometry and component coverage; no approved visual or device validation')
