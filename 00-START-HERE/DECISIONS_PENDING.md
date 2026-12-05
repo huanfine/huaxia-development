@@ -13,7 +13,7 @@
 | D-HISTORY-COVERAGE | 氏族推荐排序/证据等级、有效时代覆盖、制度及地名/地理几何、来源许可和地点准入 | HISTORICAL_CONTEXT_BINDING_GUIDE、ADMISSION_RULES；19条来源仍为研究，禁止虚构史实或祖源 |
 | D-PRIVACY-01 | 当代线索留存、删除、告知 | 数据最小化、不得公开个人线索 |
 | D-PLATFORM-01 | 最终双平台验收范围、引擎/Node/ORM版本、设备性能预算、包体及平台兼容性 | 微信先验证；未批准不取消已有抖音验收；按发布时平台规范核实 |
-| D-VISUAL-01 | CameraProfile、PPU、尺度、UI组件尺寸/空态/恢复、正式资产批准 | 预绘制立体表现优先；具体镜头、渲染技术、PPU与设备成本待审批；UI_COMPONENT_CONTRACT 为测试尺寸 |
+| D-VISUAL-01 | CameraProfile具体数值、PPU、尺度、UI组件尺寸/空态/恢复、正式资产批准 | 现阶段预绘制2D、高机位斜俯视方向按 SCENE_ASSEMBLY_CONTRACT；具体角度、尺度、设备成本及 UI_COMPONENT_CONTRACT 候选布局待审 |
 | D-ASSET-PACK | 正式运行纹理分辨率、压缩格式、质量及设备预算 | 运行白名单为空；候选不得上线 |
 | D-ROAD-ZERO | 是否支持孤立道路图块 | 测试阶段拒绝孤立道路，不用石地隐式兜底 |
 

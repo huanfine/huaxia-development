@@ -12,13 +12,13 @@
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
-      "sizeBytes": 3921,
-      "sha256": "ca16e25877d59c5902f99ed83e783c341b4e799d6c7910fdc432211cc3a50df2"
+      "sizeBytes": 3963,
+      "sha256": "b820c2008b8ad5f4bb817b1d9719174cce811bd5947fbcc41ff0b9b7548d56da"
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
-      "sizeBytes": 6601,
-      "sha256": "08ead90cb55433dae4c0266dc7dfb66cbc99b6e61113cdef228d0e451612ff17"
+      "sizeBytes": 6643,
+      "sha256": "11a5e5c659faf3fc17d1bad560744a566d21f7673f1a314a3144d35ab87166f4"
     },
     {
       "path": "00-START-HERE/GAME_PRODUCTION_BRIEF.md",
@@ -32,8 +32,8 @@
     },
     {
       "path": "00-START-HERE/START.md",
-      "sizeBytes": 7859,
-      "sha256": "010d9d8fdcffc3bec7ad1731b85bf1fe149fb235739530f82902f520ff516bc0"
+      "sizeBytes": 7809,
+      "sha256": "a44e9f8a32f201b4e29eb21cc6b2c0d9206f13fa3d6bddf38deee53bfca28b34"
     },
     {
       "path": "01-GAME-DESIGN/CORE_GAME.md",
@@ -162,8 +162,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/DIALOGUE_2D.md",
-      "sizeBytes": 3188,
-      "sha256": "bc23c8189a99be08e4ebf393c2719b0d7885e6bff64b8f60395119ca4d914d27"
+      "sizeBytes": 1814,
+      "sha256": "5162f6b8417cf8549f89130be733cb64ec020c6a124d13a4167aca7e4779dc62"
     },
     {
       "path": "04-UI-UX/SCREENS/ERA_INTRO.md",
@@ -172,8 +172,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_HOME.md",
-      "sizeBytes": 4778,
-      "sha256": "7b7c8266d12d4ec7d127b9d7eb8ada90f47807ef8e256ddd39e30f32bc0503b8"
+      "sizeBytes": 2259,
+      "sha256": "432c129cb5db75a88b7d71abc24ea7fe0860a9960ec02e0115b3a7c5aa5209e4"
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_NAMING.md",
@@ -277,8 +277,8 @@
     },
     {
       "path": "05-ART-ASSETS/MAP_AND_SCENE_CANVAS_POLICY.md",
-      "sizeBytes": 4307,
-      "sha256": "cc25beb0bab3a6fed7f9ccfe613841351ee69221081e7cea00f056e61120ad1d"
+      "sizeBytes": 4270,
+      "sha256": "adb37cba20ee6486729f7dffe70fe049c2d1a84c407b66d3f148e609192b28e0"
     },
     {
       "path": "05-ART-ASSETS/MAP_ART_ACCEPTANCE_GATE.md",
@@ -302,8 +302,8 @@
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
-      "sizeBytes": 5950,
-      "sha256": "7fb0da4f4a8e9a9e28b97643838c8abef92c4d47780476dae57e6bcc347b5713"
+      "sizeBytes": 6370,
+      "sha256": "b3ba212c84061dfca7f94c2850d6c2b2817abcfb0cd0d5361d39eb70d51b89de"
     },
     {
       "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",
@@ -312,13 +312,13 @@
     },
     {
       "path": "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
-      "sizeBytes": 2012,
-      "sha256": "cf9136f10d9ca3c156a86e3b98dc1cdc1ea731a7f914b248b3fd757312d5b140"
+      "sizeBytes": 1084,
+      "sha256": "4ebb7a8cbfa186a3f9c03fb12aa6f0f1d98feb1ffd9b6b75a7659661dd7af08a"
     },
     {
       "path": "05-ART-ASSETS/VISUAL_SYSTEM.md",
-      "sizeBytes": 5862,
-      "sha256": "1ea87c9634c83d0e4b9344fcc1b7900d19aebd52d2663f60b8b657a302638829"
+      "sizeBytes": 3196,
+      "sha256": "66fbc0056c86fb5bc56243ad8fb5468a4eaf32ab147d7c92daf8817295d2aee5"
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_ART_HANDOFF.md",
