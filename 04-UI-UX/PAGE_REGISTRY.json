@@ -273,7 +273,6 @@
       "dataDomain": "PRE_RUN",
       "actions": [
         "VIEW_PERSON",
-        "CHOOSE_ELIGIBLE",
         "CONTINUE"
       ],
       "next": [
@@ -283,7 +282,7 @@
       "prohibitions": "不重抽、不招募、不固定测试人物",
       "status": "CURRENT_SPEC",
       "visualApproval": "NOT_VERIFIED",
-      "notes": "",
+      "notes": "VIEW_PERSON 包含已绑定名单内单选与资料查看；CONTINUE 进入 ENTRY_CONFIRM；不隐式重抽。",
       "navigationTargets": [
         "RUN_ENTRY_CHOICE",
         "PERSON_PROFILE"
@@ -473,8 +472,7 @@
       "prohibitions": "至多一次结算；模拟未来不改真实历史",
       "status": "CURRENT_SPEC",
       "visualApproval": "NOT_VERIFIED",
-      "notes": "由合法终章状态触发或恢复已存在终章，不是普通导航，不新增结束人生操作；结算按权威事务契约。",
-      "entryCondition": "AUTHORIZED_RUN_NATURAL_ENDED_OR_EXISTING_TERMINAL_RESTORE"
+      "notes": "由合法终章状态触发或恢复已存在终章，不是普通导航，不新增结束人生操作；结算按权威事务契约。"
     }
   ],
   "globalRules": [

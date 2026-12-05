@@ -117,8 +117,8 @@
     },
     {
       "path": "04-UI-UX/PAGE_REGISTRY.json",
-      "sizeBytes": 14101,
-      "sha256": "5b957310a3673f14606d0ffa03a45034de6ed9ab5c90b48df107ef36d2184c40"
+      "sizeBytes": 14099,
+      "sha256": "102c83ed92b77601a5e37c96d7e1162bae8395ec30c1ea91c866621be6402bbb"
     },
     {
       "path": "04-UI-UX/PAGE_REGISTRY.md",
@@ -132,8 +132,8 @@
     },
     {
       "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
-      "sizeBytes": 3917,
-      "sha256": "b30186e344e7d16680ccf53b4159d28725940fe5bda1cb8e79ca4c1f423ae313"
+      "sizeBytes": 3913,
+      "sha256": "c6f69957f5710f1c32c9db6a69a62bed5b703dd3be49d6d3a0b7ce52fdd22257"
     },
     {
       "path": "04-UI-UX/SCREENS/ACTION_RESULT.md",
@@ -172,8 +172,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_HOME.md",
-      "sizeBytes": 2259,
-      "sha256": "432c129cb5db75a88b7d71abc24ea7fe0860a9960ec02e0115b3a7c5aa5209e4"
+      "sizeBytes": 2433,
+      "sha256": "0337bb5a9ada1d3e7fa93e45bb29abb4a6a6b05a864e73c860379cd825791380"
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_NAMING.md",
@@ -207,8 +207,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/RANDOM_PERSON_PREVIEW.md",
-      "sizeBytes": 1299,
-      "sha256": "1fe9e45e2dc503e7edea4568840556d4cb722bd1f90691c97153ab63d0629319"
+      "sizeBytes": 1289,
+      "sha256": "ae5b89a5bc3b613df3e4de9b737aabc8fc5aa174cfda7bd7dc403d6578ac0bbf"
     },
     {
       "path": "04-UI-UX/SCREENS/RESIDENCES.md",
@@ -257,8 +257,8 @@
     },
     {
       "path": "04-UI-UX/UI_COMPONENT_CONTRACT.json",
-      "sizeBytes": 94367,
-      "sha256": "198ed9678b55a0ddd01e15efe9225da2219d693487357a336f5a76db975c0cec"
+      "sizeBytes": 94338,
+      "sha256": "7893431a0887e88688c572f1c3f38d61012ebb9da2e28f62dd9330c0ae051e01"
     },
     {
       "path": "05-ART-ASSETS/ASSET_CATALOG.json",
@@ -392,8 +392,8 @@
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
-      "sizeBytes": 16885,
-      "sha256": "5353742285759b64e44bed06b4189621a542c76f6f3f8c89cb562eec887e2e4d"
+      "sizeBytes": 16986,
+      "sha256": "f10e7e6ca04b177b71c983cebb7ece784ad1521a6733dea24a4e5892b2516ba6"
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
