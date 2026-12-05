@@ -137,8 +137,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/ACTION_RESULT.md",
-      "sizeBytes": 1968,
-      "sha256": "407fd8ae281b08bc063fb4adef9df359a77eb94ba6b99c464045479c03dff50b"
+      "sizeBytes": 1154,
+      "sha256": "985d84d1fd3999add4cb87b95eeb55e1d455ac8d7ac85137d1af7ca50a7ae1bf"
     },
     {
       "path": "04-UI-UX/SCREENS/BRANCHES.md",
@@ -152,13 +152,13 @@
     },
     {
       "path": "04-UI-UX/SCREENS/CLAN_CANDIDATES.md",
-      "sizeBytes": 1807,
-      "sha256": "124f8ca117d88717fb0baea967e4c50a6cececdc7ad767dad1bd8414e721ab3c"
+      "sizeBytes": 896,
+      "sha256": "0e80ac4a5d8bf60024b570b6e4aa1fa3c7ca7a80cfa81eb1a033f27065b65ba0"
     },
     {
       "path": "04-UI-UX/SCREENS/CLAN_LIBRARY.md",
-      "sizeBytes": 1804,
-      "sha256": "42790ec38b3523ca8ed4178e50fbafc9099c58f4a952d291422415f9e52a6c04"
+      "sizeBytes": 884,
+      "sha256": "5d452259aec8bf929334cba33cccff8656b1b71b0eb7673dc4f2d74c4ebdce34"
     },
     {
       "path": "04-UI-UX/SCREENS/DIALOGUE_2D.md",
@@ -192,8 +192,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/LOCATION_OVERVIEW_2D.md",
-      "sizeBytes": 2129,
-      "sha256": "5e0343186b8c4bc50d29a8389aff327ea2652c13fce43e49f0057ccfd75ef0b8"
+      "sizeBytes": 1228,
+      "sha256": "675dc00ef2831c0638d4e96991ebe8af33eb8397d45c07022c8d266d38e5f59d"
     },
     {
       "path": "04-UI-UX/SCREENS/MODERN_CLUES.md",
@@ -212,8 +212,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/RESIDENCES.md",
-      "sizeBytes": 1762,
-      "sha256": "5aff67b36f274ca45220a8ed21c6dabe5e42a2b18893277460966110c53e9357"
+      "sizeBytes": 868,
+      "sha256": "5961c58ed04b3c20d44db5237695a5caae3c004e9da3fa19f6022acb76b46567"
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_END.md",
@@ -232,8 +232,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/SITUATION_2D.md",
-      "sizeBytes": 2027,
-      "sha256": "e26cb58ffe58d0f9ea1aacb17be563a3fa184b930525b7c0e3b1a057fa326cff"
+      "sizeBytes": 1189,
+      "sha256": "03d7b98a5d34c4f30eb0f1ec24e454932f1cc2ab389b5d24939b2c59df0320cf"
     },
     {
       "path": "04-UI-UX/SCREENS/SPLASH.md",
