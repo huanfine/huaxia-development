@@ -57,13 +57,13 @@
     },
     {
       "path": "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
-      "sizeBytes": 7250,
-      "sha256": "22aec270e49a21fac66816035f96f6eef3c7207dca906c6d51e595fa521ac252"
+      "sizeBytes": 7090,
+      "sha256": "ce8460af7fbeafb715ce4ff041414a9b9c7676db619607156c5bb299c755fbcd"
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
-      "sizeBytes": 5203,
-      "sha256": "57e0eec549c6d8eeaf176a3ec6744c5956a922d6e2615e8620a9885e2639e2d8"
+      "sizeBytes": 5829,
+      "sha256": "b6abb217d472e66ceec337e7caf3e8d133e545db02d6b8bd988b71d2ef6c6552"
     },
     {
       "path": "03-GAMEPLAY/OFFLINE_AND_AUTH.md",
@@ -97,13 +97,13 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
-      "sizeBytes": 12455,
-      "sha256": "28dc6e52e1c0d3f868f2b4afc3e6336a18111c26003f41936aeaf64f3d499524"
+      "sizeBytes": 12610,
+      "sha256": "cc256fc012c0cfc7d1df37c2a5f26b7ef27ca1d000ee365d5f69688805d18748"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
-      "sizeBytes": 3559,
-      "sha256": "7506fd424f4d59c6d7b18a5817cd2846b2218efcbdd9cdfa3e6b31d6789a11c9"
+      "sizeBytes": 3758,
+      "sha256": "b3abfb0c5c0855947e364ff8d4d64b89a272dc7f832715f34013dc5f9f752289"
     },
     {
       "path": "04-UI-UX/INTERACTION_AND_COMPONENTS.md",

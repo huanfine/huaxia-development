@@ -46,14 +46,14 @@
   },
   "decisionStages": [
     "history_time_location_gate",
-    "available_actions_gate",
     "actor_knowledge_projection",
+    "available_actions_gate",
     "actor_goal_and_intent",
     "npc_independent_intent",
+    "key_decision_interrupt_if_eligible",
     "resolve_action_and_conflict",
     "append_causal_event",
-    "project_visible_feedback",
-    "key_decision_interrupt_if_eligible"
+    "project_visible_feedback"
   ],
   "eventSemantics": {
     "required": [
@@ -74,7 +74,7 @@
       "unverifiedHistoryOverride",
       "canonicalFamilyDirectWrite"
     ],
-    "note": "causalRefs denotes causal references; parentEventIds in prose denotes direct parent-event references within that semantic category, not an additional independently maintained ledger. Final wire schema remains unapproved."
+    "note": "causalRefs denotes causal references; parentEventIds in prose denotes direct parent-event references within that semantic category, not an additional independently maintained ledger. Final wire schema remains unapproved. Pending decisions are not committed facts; a decision triggered by prior committed facts must precede the action it authorizes. Stage labels describe candidate semantics, not new runtime interfaces."
   },
   "knowledgePolicy": {
     "separate": [
