@@ -107,8 +107,8 @@
     },
     {
       "path": "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
-      "sizeBytes": 3545,
-      "sha256": "dfe34126fc2e1530a4d4d7dd110ced41258046513c6a4b550a6428d02ae829df"
+      "sizeBytes": 2671,
+      "sha256": "4cc00f0026574b1f3196a888f1c007000e64664c3b354b5f209051a6d46041fd"
     },
     {
       "path": "04-UI-UX/PAGE_CARDS.md",
@@ -127,8 +127,8 @@
     },
     {
       "path": "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
-      "sizeBytes": 3898,
-      "sha256": "98e3a2ce183bcbb9d3fc1a738636d062fed4b398b27187e8b606f5e572098cb2"
+      "sizeBytes": 4542,
+      "sha256": "6cc450ef62cfe56f1c4a70651e7e6ce23817ffa9557f9cf5d409af28b16064ca"
     },
     {
       "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
@@ -202,13 +202,13 @@
     },
     {
       "path": "04-UI-UX/SCREENS/PERSON_PROFILE.md",
-      "sizeBytes": 2210,
-      "sha256": "e3d01a1676a7cb8d0b6a02a195742934cb2962303414d2bb362895ac305ee39e"
+      "sizeBytes": 1059,
+      "sha256": "2b88d52ea58de81d6d423a5eca5a2a378e05a35ea57e397284a70dd59d9a0fef"
     },
     {
       "path": "04-UI-UX/SCREENS/RANDOM_PERSON_PREVIEW.md",
-      "sizeBytes": 2766,
-      "sha256": "4bd3d36ba7e15ee5de00aa0a479d58df7a088260c435cccceddff38f625afc8f"
+      "sizeBytes": 1299,
+      "sha256": "1fe9e45e2dc503e7edea4568840556d4cb722bd1f90691c97153ab63d0629319"
     },
     {
       "path": "04-UI-UX/SCREENS/RESIDENCES.md",
@@ -242,13 +242,13 @@
     },
     {
       "path": "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
-      "sizeBytes": 2415,
-      "sha256": "b08b0a881aafee23f98b84764da96ba8af7ab25bc686df8837ae8802213122dc"
+      "sizeBytes": 1081,
+      "sha256": "cb08baae73082653758afd123fafc49df6df3647a5a6a19f95d1d1d940c7b028"
     },
     {
       "path": "04-UI-UX/SCREENS/TARGET_PERSON_SELECTION.md",
-      "sizeBytes": 2458,
-      "sha256": "313d037b5619e6f59ea9842899bbf0647e00c2250f17b4dd16950db8476bd14f"
+      "sizeBytes": 1118,
+      "sha256": "c08bcc19f0032b2ea710508fc8dcfca8c037758e2db055c8663545d23d29079c"
     },
     {
       "path": "04-UI-UX/SCREENS/WORLD_MAP.md",
