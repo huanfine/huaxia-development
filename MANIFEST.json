@@ -17,8 +17,8 @@
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
-      "sizeBytes": 6643,
-      "sha256": "11a5e5c659faf3fc17d1bad560744a566d21f7673f1a314a3144d35ab87166f4"
+      "sizeBytes": 6446,
+      "sha256": "0e675b6dffebebd80832563dcf39ace6bac6a5998c21008807c40273708befc6"
     },
     {
       "path": "00-START-HERE/GAME_PRODUCTION_BRIEF.md",
@@ -47,8 +47,8 @@
     },
     {
       "path": "02-GAME-WORLD/WORLD_AND_FAMILY.md",
-      "sizeBytes": 13784,
-      "sha256": "0c5584a0a8b754284284254932223070ac34a7883adc630fd747c79dec34b010"
+      "sizeBytes": 13904,
+      "sha256": "5db7949a3844d2ee5743d7e06b50995bec8693c6fa3cdc0b741238c490ce10f6"
     },
     {
       "path": "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
@@ -77,8 +77,8 @@
     },
     {
       "path": "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
-      "sizeBytes": 8811,
-      "sha256": "a01c5557bc5ace3ea0b430f27daa6a9294f98d0ed26e217b59b3d24d7d2cd7ec"
+      "sizeBytes": 8776,
+      "sha256": "c78d35416685d330fa1dcacceed1188e035da85407b633f77d3f18aad8363d3f"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
