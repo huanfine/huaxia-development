@@ -2,8 +2,8 @@
   "files": [
     {
       "path": "00-START-HERE/CODEX_KICKOFF.md",
-      "sizeBytes": 7020,
-      "sha256": "e5340ecc4e9c84c3e512849ed00dbcc357375e2a486c95c837d91ee8fa523a6a"
+      "sizeBytes": 7665,
+      "sha256": "d8e7176afd81fae7dee08a3975cc2b1bd85a39b07fefb834235e9a2e28650c61"
     },
     {
       "path": "00-START-HERE/CONTENT_AND_ART_DELIVERY_GUIDE.md",
@@ -67,8 +67,8 @@
     },
     {
       "path": "03-GAMEPLAY/OFFLINE_AND_AUTH.md",
-      "sizeBytes": 3279,
-      "sha256": "1a02b80471f03df7bf4d8268f8c6328f297aa2f97f30af7ca932bf6ebd6e9699"
+      "sizeBytes": 3768,
+      "sha256": "f5cec9cde567c5542a6d55486d32fa7b7be35066b5b61c5f15bfe574a3b49d23"
     },
     {
       "path": "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
@@ -367,28 +367,28 @@
     },
     {
       "path": "07-ENGINEERING/DELIVERY_ACCEPTANCE.md",
-      "sizeBytes": 1640,
-      "sha256": "0c2099840c90b4e992be0ddc84a152d26ad3d9b337220a15d24b818c2aeb5577"
+      "sizeBytes": 2255,
+      "sha256": "6f9493b4d438081dc2eaea7097090b2da0f6d856f08c3d51292d1e8798d86853"
     },
     {
       "path": "07-ENGINEERING/HANDOFF.md",
-      "sizeBytes": 1254,
-      "sha256": "a913b834fbd6c9dc75fe8983d420e8f5dcf1d5f2fe4f6214a4f09149769191a8"
+      "sizeBytes": 1864,
+      "sha256": "a6d376d462326c759669faba38834277c45ea3a0ed5beb3e33279f44ef080d43"
     },
     {
       "path": "07-ENGINEERING/TECHNICAL_ARCHITECTURE.md",
-      "sizeBytes": 8235,
-      "sha256": "b3b39c93dccffa21279c1649254abf19318318b618079b413e7bfcdfc393f0e6"
+      "sizeBytes": 9391,
+      "sha256": "6d5d4ad3ef20bd8a060284ba7d77fc0bdeff528fad1670eee890d0e189cb0f01"
     },
     {
       "path": "07-ENGINEERING/VALIDATION_AND_MILESTONES.md",
-      "sizeBytes": 2591,
-      "sha256": "6e4f8a214cca5b251781d2b2a495fe8ac071a9115d7c960ec6b9c537748534c3"
+      "sizeBytes": 2977,
+      "sha256": "fb2033e6a3bbf56ab4cc455a71261908941fb9d3b2697a880012375d1c1bd5a5"
     },
     {
       "path": "07-ENGINEERING/VERTICAL_SLICE_EXECUTION.md",
-      "sizeBytes": 4764,
-      "sha256": "258f43f66643a077daf40566e6928904f732036204f4055d07173a7e72b97f7f"
+      "sizeBytes": 5753,
+      "sha256": "107f79eb2b0d4be3014bcadc1b8038b947acf7d1297ba795a1bc87e9f0816196"
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
