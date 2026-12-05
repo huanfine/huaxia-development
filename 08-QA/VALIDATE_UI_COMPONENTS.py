@@ -20,7 +20,7 @@ lock=d['visualMasterLock'];assert lock['status']=='REPRESENTATIVE_PAGES_PENDING'
 assert [x['screenId'] for x in lock['representativePages']]==['FAMILY_HOME','DIALOGUE_2D']
 assert all(x['status']=='PENDING_USER_APPROVAL' for x in lock['representativePages'])
 assert lock['productionOrder']==['PAGE_CONTRACT','ONE_FULL_PAGE','USER_APPROVE_FULL_PAGE','EXTRACT_REQUIRED_LAYERS','REGISTER_AND_VALIDATE','ENGINE_IMPLEMENTATION','NEXT_PAGE']
-assert lock['sourceBindings']==[]
+assert lock['sourceBindings']==[]  # 当前未获批基线的断言，不是未来审批流程；有实际审批后须同步更新源校验与准入门禁。
 cat=load('05-ART-ASSETS/ASSET_CATALOG.json')['assets']; paths={a['path']:a for a in cat}
 assert {x['path'] for x in lock['referenceSources']}==set(paths)
 for x in lock['referenceSources']:
@@ -37,3 +37,27 @@ assert set(tp['roleBindings'])<=set(c)
 assert all(role in tp['roles'] for fields in tp['roleBindings'].values() for role in fields.values())
 assert all(token in d['tokens'] for role in tp['roles'].values() for token in role.values())
 print('PASS:',len(m),'screen mappings,',len(c),'component tokens, master approval precedes extraction; safe area and typography specifications intact; no visual/device approval')
+
+# Proposed production controls: validate structure, never approve a visual.
+pc=d['productionControls']
+assert pc['status']=='PROPOSED_TEST_ONLY_REVIEW'
+assert pc['retryPolicy']['maxAttemptsWithUnchangedInputs']==1
+assert pc['retryPolicy']['maxRepeatedFailureBeforeStop']==2
+assert pc['referenceRecovery']['status']=='BLOCKED_EXACT_SOURCE'
+assert pc['controlledFinalization']['status']=='PROPOSED_NOT_APPROVED'
+classes=load('05-ART-ASSETS/SCENE_RUNTIME_BINDING.json')['screenClasses']
+class_by_id={sid:k for k,ids in classes.items() for sid in ids}
+assert sum(map(len,classes.values()))==len(m)==len(class_by_id)
+assert set(class_by_id)==set(m)
+assert c['HUD_BRAND_SEAL']['presentationVariants']['compactHeader']['visualMaxSizeDp']==[32,32]
+for s in screens:
+ sid=s['screenId'];p=m[sid]['productionInput']
+ assert p['pageContractRef']==f'04-UI-UX/SCREENS/{sid}.md' and (r/p['pageContractRef']).is_file()
+ assert p['screenClass']==class_by_id[sid]
+ assert p['status']=='BLOCKED_INPUT' and p['layoutRef'] is None and p['componentSourceBindings']==[]
+ assert set(p['requiredStateIds'])=={'loading','success','empty','invalid','failure'}
+ assert bool(p.get('sceneBindingRequired'))==(class_by_id[sid]=='WORLD_SCENE_SCREEN')
+ if s['dataDomain']=='RUN':assert p['clockBinding']=='UI_STATUS_RUN_CLOCK' and 'UI_STATUS' in m[sid]['components']
+assert 'HUD_BRAND_SEAL' in m['FAMILY_HOME']['components']
+assert m['DIALOGUE_2D']['productionInput']['layoutRequirements']['status']=='TEST_ONLY_NEEDS_LAYOUT_APPROVAL'
+print('PASS: production input controls for 24 screens; all unbound layouts blocked; no approval changed')

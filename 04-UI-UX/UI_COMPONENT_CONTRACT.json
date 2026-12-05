@@ -186,7 +186,23 @@
         "disabled",
         "error"
       ],
-      "approval": "TEST_ONLY"
+      "approval": "TEST_ONLY",
+      "presentationVariants": {
+        "standalone": {
+          "designSizeDp": [
+            64,
+            64
+          ]
+        },
+        "compactHeader": {
+          "visualMaxSizeDp": [
+            32,
+            32
+          ],
+          "status": "TEST_ONLY_CANDIDATE",
+          "note": "Same source asset, proportional fit; header remains 48–52dp. Actual aspect ratio and readability await approval."
+        }
+      }
     },
     "HUD_FLOW_STEP": {
       "designSizeDp": [
@@ -486,7 +502,21 @@
         "UI_STATUS"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "ILLUSTRATION_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/SPLASH.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "ERA_INTRO": {
       "components": [
@@ -497,7 +527,21 @@
         "HUD_CTA_PRIMARY"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "ILLUSTRATION_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/ERA_INTRO.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "MODERN_CLUES": {
       "components": [
@@ -511,7 +555,21 @@
         "UI_INPUT"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/MODERN_CLUES.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "CLAN_CANDIDATES": {
       "components": [
@@ -526,7 +584,21 @@
         "HUD_SOURCE_EVIDENCE"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/CLAN_CANDIDATES.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "CLAN_LIBRARY": {
       "components": [
@@ -542,7 +614,21 @@
         "HUD_SOURCE_EVIDENCE"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/CLAN_LIBRARY.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "FAMILY_PREVIEW": {
       "components": [
@@ -557,7 +643,21 @@
         "HUD_PERSON_SNAPSHOT"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/FAMILY_PREVIEW.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "FAMILY_NAMING": {
       "components": [
@@ -571,7 +671,21 @@
         "UI_INPUT"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/FAMILY_NAMING.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "FAMILY_HOME": {
       "components": [
@@ -583,10 +697,26 @@
         "UI_NAV_ITEM",
         "UI_NPC_MARKER",
         "UI_FACT_ROW",
-        "UI_FAMILY_SUMMARY"
+        "UI_FAMILY_SUMMARY",
+        "HUD_BRAND_SEAL"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "WORLD_SCENE_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/FAMILY_HOME.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ],
+        "sceneBindingRequired": true
+      }
     },
     "GENEALOGY": {
       "components": [
@@ -597,7 +727,21 @@
         "UI_PERSON_ROW"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/GENEALOGY.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "BRANCHES": {
       "components": [
@@ -608,7 +752,21 @@
         "UI_LIST_ROW"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/BRANCHES.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "RESIDENCES": {
       "components": [
@@ -620,7 +778,21 @@
         "UI_MAP_MARKER"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/RESIDENCES.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "CHRONICLE": {
       "components": [
@@ -631,7 +803,21 @@
         "UI_FACT_ROW"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/CHRONICLE.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "WORLD_MAP": {
       "components": [
@@ -643,7 +829,21 @@
         "HUD_SOURCE_EVIDENCE"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/WORLD_MAP.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "RUN_ENTRY_CHOICE": {
       "components": [
@@ -654,7 +854,21 @@
         "HUD_CTA_SECONDARY"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/RUN_ENTRY_CHOICE.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "RANDOM_PERSON_PREVIEW": {
       "components": [
@@ -666,7 +880,21 @@
         "HUD_PERSON_SNAPSHOT"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/RANDOM_PERSON_PREVIEW.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "TARGET_PERSON_SELECTION": {
       "components": [
@@ -678,7 +906,21 @@
         "UI_PERSON_ROW"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/TARGET_PERSON_SELECTION.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "TARGET_PERSON_PREVIEW": {
       "components": [
@@ -690,7 +932,21 @@
         "HUD_PERSON_SNAPSHOT"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "PERSON_PROFILE": {
       "components": [
@@ -701,7 +957,21 @@
         "UI_FACT_ROW"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/PERSON_PROFILE.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ]
+      }
     },
     "LOCATION_OVERVIEW_2D": {
       "components": [
@@ -712,7 +982,23 @@
         "UI_MAP_MARKER"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "WORLD_SCENE_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/LOCATION_OVERVIEW_2D.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ],
+        "clockBinding": "UI_STATUS_RUN_CLOCK",
+        "sceneBindingRequired": true
+      }
     },
     "SITUATION_2D": {
       "components": [
@@ -724,7 +1010,23 @@
         "HUD_CTA_PRIMARY"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "WORLD_SCENE_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/SITUATION_2D.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ],
+        "clockBinding": "UI_STATUS_RUN_CLOCK",
+        "sceneBindingRequired": true
+      }
     },
     "DIALOGUE_2D": {
       "components": [
@@ -736,7 +1038,48 @@
         "HUD_CTA_PRIMARY"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "WORLD_SCENE_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/DIALOGUE_2D.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ],
+        "clockBinding": "UI_STATUS_RUN_CLOCK",
+        "sceneBindingRequired": true,
+        "visualStates": [
+          "ordinary_dialogue",
+          "critical_decision_preview",
+          "submitting",
+          "rejected_or_counteroffer",
+          "unavailable_or_stale"
+        ],
+        "layoutRequirements": {
+          "status": "TEST_ONLY_NEEDS_LAYOUT_APPROVAL",
+          "regions": [
+            "compact_shared_header",
+            "same_scene_view",
+            "identity_bound_portrait",
+            "dialogue_panel",
+            "conditional_horizontal_decision_preview",
+            "independent_confirm"
+          ],
+          "constraints": [
+            "All actionable controls inside safe content rectangle; minimum touch 44dp",
+            "Selected card must expose action, known conditions, actual cost and uncertainty; no fixed card count or mandatory illustrations",
+            "Only critical decision state displays decision cards; swipe never commits",
+            "Use source scene crop/zoom, not a reimagined village",
+            "No separate task hall or unauthorized settings"
+          ]
+        }
+      }
     },
     "ACTION_RESULT": {
       "components": [
@@ -747,7 +1090,22 @@
         "HUD_CTA_PRIMARY"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/ACTION_RESULT.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ],
+        "clockBinding": "UI_STATUS_RUN_CLOCK"
+      }
     },
     "RUN_JOURNAL": {
       "components": [
@@ -757,7 +1115,22 @@
         "UI_FACT_ROW"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/RUN_JOURNAL.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ],
+        "clockBinding": "UI_STATUS_RUN_CLOCK"
+      }
     },
     "RUN_END": {
       "components": [
@@ -769,7 +1142,22 @@
         "HUD_CTA_PRIMARY"
       ],
       "status": "TEST_ONLY",
-      "doesNotAuthorizeActions": true
+      "doesNotAuthorizeActions": true,
+      "productionInput": {
+        "status": "BLOCKED_INPUT",
+        "screenClass": "DATA_UI_SCREEN",
+        "pageContractRef": "04-UI-UX/SCREENS/RUN_END.md",
+        "layoutRef": null,
+        "componentSourceBindings": [],
+        "requiredStateIds": [
+          "loading",
+          "success",
+          "empty",
+          "invalid",
+          "failure"
+        ],
+        "clockBinding": "UI_STATUS_RUN_CLOCK"
+      }
     }
   },
   "notes": [
@@ -932,5 +1320,76 @@
       "同一主次按钮不同页面使用同一文字角色和相同状态渲染参数。",
       "真实中文字符覆盖、缺字回退、授权、包体及低端机显示证据齐备才可提交审批。"
     ]
+  },
+  "productionControls": {
+    "status": "PROPOSED_TEST_ONLY_REVIEW",
+    "scope": "ALL_RENDERABLE_SCREENS",
+    "requiredInputFields": [
+      "screenId",
+      "pageContractRef",
+      "screenClass",
+      "stateId",
+      "legalActions",
+      "dynamicFieldSources",
+      "referenceFilesAndHashes",
+      "layoutRef",
+      "componentSourceBindings",
+      "sourceApprovalRefs",
+      "outputViewport",
+      "acceptanceCriteria"
+    ],
+    "worldSceneAdditionalFields": [
+      "sceneTemplateRef",
+      "sceneSourceHash",
+      "cameraProfileRef",
+      "sceneInstanceContext",
+      "visualIdBindings",
+      "allowedCameraTransform"
+    ],
+    "preflight": {
+      "missingInput": "BLOCKED_INPUT",
+      "unresolvedContradiction": "BLOCKED_DECISION",
+      "unreadableReference": "BLOCKED_REFERENCE",
+      "unapprovedSource": "REVIEW_ONLY",
+      "requireActualImageInspection": true,
+      "forbidRejectedReferences": true,
+      "requireFullPageApprovalBeforeNewExtraction": true
+    },
+    "retryPolicy": {
+      "maxAttemptsWithUnchangedInputs": 1,
+      "maxRepeatedFailureBeforeStop": 2,
+      "requireChangedControlMethod": true,
+      "stopOnMissingSource": true
+    },
+    "proof": {
+      "required": [
+        "actualPixelDimensions",
+        "safeAreaGeometry",
+        "componentSourceComparison",
+        "sceneLandmarkComparisonIfApplicable",
+        "legalActionsAndFieldReview",
+        "artifactHash",
+        "reviewDecision"
+      ],
+      "staticEvidenceDoesNotProveRuntime": true
+    },
+    "controlledFinalization": {
+      "status": "PROPOSED_NOT_APPROVED",
+      "allowLockedSourceCompositionForVisualReview": true,
+      "requireWholePageUserApproval": true,
+      "forbidOldUnapprovedParts": true,
+      "forbidHandDrawnSubstitutes": true,
+      "exactReuseRequiresActualSourceFiles": true
+    },
+    "referenceRecovery": {
+      "status": "BLOCKED_EXACT_SOURCE",
+      "selectedDirection": "User-selected FAMILY_HOME visual direction in conversation; exact selected file/hash and full-page approval evidence not recovered here.",
+      "nextAction": "Recover exact selected original and approval scope; inspect, hash and register. Do not regenerate it solely because repository lacks it."
+    },
+    "clockPolicy": {
+      "family": "HUD_WORLD_CLOCK: trusted WorldTime",
+      "run": "UI_STATUS: RunClock; optional distinct authorized world anchor/status only when required; never reuse live WorldTime as RunClock.",
+      "noNewActions": true
+    }
   }
 }
