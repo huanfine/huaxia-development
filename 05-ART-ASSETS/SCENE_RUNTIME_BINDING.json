@@ -73,10 +73,11 @@
     "WORLD_SCENE_SCREEN requires authorized locationId and approved scene master before final production render",
     "SceneInstance projects only authorized FamilyState or RunState; a semantic hotspot never creates a fact or NPC",
     "Portrait, avatar and scene variant bind the same stable visualId",
-    "InteractionHitRegion resolves a targetRef; business commands are checked by rules engine",
+    "InteractionHitRegion resolves a targetRef in the current authorized projection; observation and opening or closing dialogue are navigation only; explicitly submitted business actions are revalidated by the rules engine",
     "Approved full master is visual source; extraction and runtime asset admission require separate verification",
     "Static buildings, ground and static shadows may stay composed; separate only required dynamic objects, actors, occluders and UI",
-    "Renderer and camera parameters are not fixed until approved and device validated"
+    "Renderer and camera parameters are not fixed until approved and device validated",
+    "Shared scene templates share immutable visual resources only, never mutable family or Run state; semantic hotspots are shown only when their authorized target and visibility conditions hold"
   ],
   "requirementsByScreen": {
     "FAMILY_HOME": [

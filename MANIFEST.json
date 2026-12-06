@@ -232,8 +232,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/SITUATION_2D.md",
-      "sizeBytes": 1189,
-      "sha256": "03d7b98a5d34c4f30eb0f1ec24e454932f1cc2ab389b5d24939b2c59df0320cf"
+      "sizeBytes": 1399,
+      "sha256": "8efddcbb406a30d7c718b5976356e029c547aea04132146fd80f3c7bdc6d0ca2"
     },
     {
       "path": "04-UI-UX/SCREENS/SPLASH.md",
@@ -302,13 +302,13 @@
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
-      "sizeBytes": 7662,
-      "sha256": "438a23a28a623f505e336bc49ac29e369b959abfcc01e137061eaa2ed11409fd"
+      "sizeBytes": 10170,
+      "sha256": "aa65709c2b71cc2abb3577e946ac522ed5979634d252b3e1fc95828a6d78349b"
     },
     {
       "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",
-      "sizeBytes": 4503,
-      "sha256": "f0e3b337f2cd7078fefc8cfd4c26d0988bf74227c6ddff79c8e98e7ce9bd7ea9"
+      "sizeBytes": 4830,
+      "sha256": "d13cca56b010aad8bef9fa20900ca52ac6da876a5185862102bca23f30a61ae8"
     },
     {
       "path": "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
@@ -387,8 +387,8 @@
     },
     {
       "path": "07-ENGINEERING/VERTICAL_SLICE_EXECUTION.md",
-      "sizeBytes": 6318,
-      "sha256": "0e36917aae396ba70d7dd01f5db0a9e0c2d0347ada4bf3fb66a1ff51cd691612"
+      "sizeBytes": 6327,
+      "sha256": "aaed4c164a020a85290d3ff2d555da5a5005a3d436b36c45fae334434667b4d6"
     },
     {
       "path": "08-QA/ACCEPTANCE.md",

@@ -14,7 +14,7 @@ OBSERVE 查看可见处境；ACT 提交合法行动后进入 ACTION_RESULT；TAL
 无目标或动作不合法给可解释反馈。
 
 ## 不可违反
-完整场景母版、合法动态NPC、无强制任务。真实世界时间不等于Run时间
+完整场景母版、合法动态NPC、无强制任务。真实世界时间不等于Run时间。首轮乡里空间功能与必要图层按 SCENE_ASSEMBLY_CONTRACT.md；场景异常及人物热点只呈现当前角色可知、确有合法目标的处境，不能把所有背景物件变成任务入口。
 
 ## 公共执行与验收
 通用导航、运行状态及恢复按 ROUTE_AND_STATE_CONTRACT.md；组件、尺寸、安全区与布局按 UI_COMPONENT_CONTRACT.json；美术与资产按 VISUAL_SYSTEM.md；共性验收按 08-QA/ACCEPTANCE.md。

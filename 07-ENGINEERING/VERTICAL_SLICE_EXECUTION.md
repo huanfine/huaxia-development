@@ -19,7 +19,7 @@
 1. 端侧从合法 FamilyState 生成真实家族快照并核验本地人物资格；公共服务提供可信世界时间锚点及必要权益核验，不默认全量上传或服务端生成家族快照；没有正式产品资格策略时返回 `ELIGIBILITY_POLICY_PENDING`，不得自定年龄阈值。
 2. `RUN_ENTRY_CHOICE` 两路径独立判断权限；指定路径不可绕过权益；随机路径只能从持久化的合格候选名单中单选，不能创造新族人或隐式重抽。
 3. `TARGET_PERSON_SELECTION` 单选合格人物后进入 `TARGET_PERSON_PREVIEW`；不得从目录直接开始 Run。
-4. 快照保持 `personId/visualId/FamilyRevision/worldAnchor` 一致，使用 `ENTRY_CONFIRM` 做入局权威事务（本地执行，公共权益独立校验）。新入局请求按事务合同重新核验名单绑定/指定权益、资格和成本；已提交的相同合法幂等请求返回原结果。未批准成本或资格时阻塞实际开局，但仍可测试 UI 和协议骨架。
+4. 快照保持 `familyId/personId/visualId/FamilyRevision/worldAnchor` 一致，使用 `ENTRY_CONFIRM` 做入局权威事务（本地执行，公共权益独立校验）。新入局请求按事务合同重新核验名单绑定/指定权益、资格和成本；已提交的相同合法幂等请求返回原结果。未批准成本或资格时阻塞实际开局，但仍可测试 UI 和协议骨架。
 5. 只有权威入局成功且有合法地点准入时，进入正式 `SITUATION_2D`。技术样场景仅作内部演示，不构成真实历史地点正式开局。
 
 ## 顺序 C：真实世界及 Run 隔离
