@@ -7,8 +7,8 @@
     },
     {
       "path": "00-START-HERE/CONTENT_AND_ART_DELIVERY_GUIDE.md",
-      "sizeBytes": 6569,
-      "sha256": "585a59512bba888e73a926ef6e016bdce47bedf1b93b90ec34f2cc1a2ea7028e"
+      "sizeBytes": 6611,
+      "sha256": "f3e9eb7a32ada5adb3f63204fc2e4188776e248ec723768c41f6555e41a56edf"
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
@@ -32,8 +32,8 @@
     },
     {
       "path": "00-START-HERE/START.md",
-      "sizeBytes": 7809,
-      "sha256": "a44e9f8a32f201b4e29eb21cc6b2c0d9206f13fa3d6bddf38deee53bfca28b34"
+      "sizeBytes": 7912,
+      "sha256": "9a94a84efdd3aee90a3ac47a62da745e4b0809331c4207e044027f1e5498d779"
     },
     {
       "path": "01-GAME-DESIGN/CORE_GAME.md",
@@ -682,8 +682,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/ART_COMMISSION_AND_ACCEPTANCE.md",
-      "sizeBytes": 5406,
-      "sha256": "d07399f16415f7529016218e33cb08df7e898acdd602f0101c6a784b56efe6c0"
+      "sizeBytes": 3872,
+      "sha256": "422460ea62a5b0da8e5985eb96df360221ba797846e4de063883ca3a022d5fdc"
     },
     {
       "path": "10-AGENT-OPERATIONS/CHANGE_CONTROL.md",

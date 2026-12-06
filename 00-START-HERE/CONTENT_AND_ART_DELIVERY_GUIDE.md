@@ -27,7 +27,7 @@ Agent 制作人物、事件、制度、地域、生活设施及社会关系时�
 
 
 ## 代表性页面定型与资产生产顺序
-以 05-ART-ASSETS/VISUAL_SYSTEM.md 为唯一生产顺序，以 UI_COMPONENT_CONTRACT.json 为几何及阶段输入检查依据；完整页面确认后才提取必要源，运行准入独立。
+美术顺序见 VISUAL_SYSTEM，单次制作输入见 ART_COMMISSION_AND_ACCEPTANCE，几何及阶段输入见 UI_COMPONENT_CONTRACT；本指南只负责历史内容与资产交付的衔接，不另定页面、组件或审批规则。
 
 ## 内容生产与复用交接
 

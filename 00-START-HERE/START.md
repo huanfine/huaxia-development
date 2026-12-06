@@ -4,6 +4,8 @@
 
 ## Agent 接包后的阅读顺序
 
+先读 `CURRENT_PRODUCTION_BASELINE.md` 确认本轮生产对象和实际阻塞，再按任务职责阅读下列对应合同；不要求每个制作 Agent 在执行单项任务前通读整个包。
+
 1. **了解开发什么游戏**：`00-START-HERE/GAME_PRODUCTION_BRIEF.md` → `01-GAME-DESIGN/CORE_GAME.md` → `01-GAME-DESIGN/CORE_LOOP_AND_EXPERIENCE.md` → `02-GAME-WORLD/` → `03-GAMEPLAY/`。
 2. **了解怎样实施**：`07-ENGINEERING/TECHNICAL_ARCHITECTURE.md`、`06-DATA-CONTRACTS/`、`04-UI-UX/PAGE_REGISTRY.json` 及所需页面契约。
 3. **获取历史内容**：`00-START-HERE/CONTENT_AND_ART_DELIVERY_GUIDE.md`、`09-REFERENCES/`；不得把研究样本描述为已批准全季数据。
@@ -30,11 +32,7 @@ Agent 应按自己的正式任务交付**可编辑/可执行成果 + 资产或�
 
 ## 当前执行优先级
 
-**优先完成可签收的玩法与页面/数据合同、历史内容游戏化规格、可复用美术资产清单及首批正式资源；地图是其中一个子系统，不再独占整个项目生产主线。** 当前 `TASK_QUEUE.json` 的依赖、状态、审批及实际签收限制保持原样，新增候选任务未获批前不可擅自派单。
-
-详细见 `00-START-HERE/CURRENT_PRODUCTION_BASELINE.md`。
-
-当前资产状态以 `CURRENT_PRODUCTION_BASELINE.md` 和资产目录/索引为准；执行步骤见 `CODEX_KICKOFF.md`。
+唯一当前生产范围与优先级见 `CURRENT_PRODUCTION_BASELINE.md`；实际任务签发仍以 `TASK_QUEUE.json` 及真实上游证据为准。美术制作按 `ART_COMMISSION_AND_ACCEPTANCE.md` 展开单次生成输入；工程接包见 `CODEX_KICKOFF.md`。当前资产状态以实际索引和运行白名单为准。
 
 ## 权威文件归属与冲突处理
 
@@ -50,7 +48,7 @@ Agent 应按自己的正式任务交付**可编辑/可执行成果 + 资产或�
 | 页面与路由 | `04-UI-UX/PAGE_REGISTRY.json`、`ROUTE_AND_STATE_CONTRACT.md`、对应 SCREENS | 目录不重复定义路由 |
 | UI 风格与空间视角 | `05-ART-ASSETS/VISUAL_SYSTEM.md`、`SCREEN_VS_SCENE_CONTRACT.md`、`MAP_AND_SCENE_CANVAS_POLICY.md` | 页面/任务/QA 引用同一口径 |
 | 装配 | `05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md` | 候选样本不批准相机或正式资源 |
-| 资源准入 | `05-ART-ASSETS/ASSET_CATALOG.json`、`RESOURCE_SYNC_INDEX.json` | 索引记录状态，不替代视觉审核 |
+| 资源准入 | `10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md`（视觉审核）、`13-RUNTIME-ASSETS/RUNTIME_ASSET_MANIFEST.json`（运行白名单） | 资产目录与同步索引记录来源、状态及文件一致性，不自行授予准入 |
 | 历史准入 | `09-REFERENCES/HISTORICAL_CONTENT_GATE.md`、`HISTORICAL_MAP/ADMISSION_RULES.md` | 研究数据不自动升格 |
 | 工程技术 | `07-ENGINEERING/TECHNICAL_ARCHITECTURE.md` | 端侧优先；公共验证接口仍待裁决 |
 | 任务 | `10-AGENT-OPERATIONS/TASK_QUEUE.json`、`TASK_STATE_MACHINE.md` | 提案、工作单不得新增任务或伪造状态 |
