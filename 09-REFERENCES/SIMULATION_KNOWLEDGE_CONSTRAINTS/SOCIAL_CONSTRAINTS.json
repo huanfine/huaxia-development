@@ -434,7 +434,14 @@
       "seasonValidity": "UNVERIFIED",
       "usage": "TEST_ONLY",
       "scopeApprovalRequired": true,
-      "productionEffects": []
+      "productionEffects": [],
+      "requestRequiredConditions": [
+        "jurisdiction_valid",
+        "authorized_recommender",
+        "candidate_eligible",
+        "opportunity_open"
+      ],
+      "postResponseRequiredConditions": []
     },
     {
       "sampleId": "HS-02",
@@ -459,7 +466,14 @@
       "seasonValidity": "UNVERIFIED",
       "usage": "TEST_ONLY",
       "scopeApprovalRequired": true,
-      "productionEffects": []
+      "productionEffects": [],
+      "requestRequiredConditions": [
+        "teacher_reachable",
+        "time_available"
+      ],
+      "postResponseRequiredConditions": [
+        "teacher_accepts"
+      ]
     },
     {
       "sampleId": "HS-03",
@@ -484,7 +498,14 @@
       "seasonValidity": "UNVERIFIED",
       "usage": "TEST_ONLY",
       "scopeApprovalRequired": true,
-      "productionEffects": []
+      "productionEffects": [],
+      "requestRequiredConditions": [
+        "intermediary_reachable",
+        "time_available"
+      ],
+      "postResponseRequiredConditions": [
+        "intermediary_accepts"
+      ]
     },
     {
       "sampleId": "HS-04",
@@ -508,7 +529,12 @@
       "seasonValidity": "UNVERIFIED",
       "usage": "TEST_ONLY",
       "scopeApprovalRequired": true,
-      "productionEffects": []
+      "productionEffects": [],
+      "requestRequiredConditions": [
+        "invitation_valid",
+        "actor_knows_invitation"
+      ],
+      "postResponseRequiredConditions": []
     },
     {
       "sampleId": "HS-05",
@@ -533,7 +559,13 @@
       "seasonValidity": "UNVERIFIED",
       "usage": "TEST_ONLY",
       "scopeApprovalRequired": true,
-      "productionEffects": []
+      "productionEffects": [],
+      "requestRequiredConditions": [
+        "land_access",
+        "work_capacity",
+        "time_available"
+      ],
+      "postResponseRequiredConditions": []
     },
     {
       "sampleId": "HS-06",
@@ -558,7 +590,13 @@
       "seasonValidity": "UNVERIFIED",
       "usage": "TEST_ONLY",
       "scopeApprovalRequired": true,
-      "productionEffects": []
+      "productionEffects": [],
+      "requestRequiredConditions": [
+        "work_opportunity",
+        "work_capacity",
+        "time_available"
+      ],
+      "postResponseRequiredConditions": []
     },
     {
       "sampleId": "HS-07",
@@ -583,7 +621,13 @@
       "seasonValidity": "UNVERIFIED",
       "usage": "TEST_ONLY",
       "scopeApprovalRequired": true,
-      "productionEffects": []
+      "productionEffects": [],
+      "requestRequiredConditions": [
+        "kinship_verified",
+        "need_known",
+        "resources_available"
+      ],
+      "postResponseRequiredConditions": []
     },
     {
       "sampleId": "HS-08",
@@ -609,7 +653,15 @@
       "seasonValidity": "UNVERIFIED",
       "usage": "TEST_ONLY",
       "scopeApprovalRequired": true,
-      "productionEffects": []
+      "productionEffects": [],
+      "requestRequiredConditions": [
+        "program_active",
+        "jurisdiction_valid",
+        "work_capacity"
+      ],
+      "postResponseRequiredConditions": [
+        "admission_confirmed"
+      ]
     }
   ]
 }

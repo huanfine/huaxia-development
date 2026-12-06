@@ -2258,7 +2258,27 @@
         ],
         "notes": "Scene is main visual; reserve distinct readable slots for member, resource and reputation overview within UI_FAMILY_SUMMARY; exact field schemas and values remain D-FAMILY-01, unknown/unapproved values are not zero or invented numbers. Review geometry against actual master; identity expansion reduces scene height, not text size. No estate or unauthorized quick entry; map access through RESIDENCES remains the registered route; direct shortcut requires approval.",
         "statePolicyRef": "sharedStatePolicy",
-        "variants": {},
+        "variants": {
+          "recentEmpty": {
+            "hiddenRegions": [],
+            "regionOverrides": {
+              "scene": [
+                0,
+                188,
+                375,
+                398
+              ],
+              "recent": [
+                16,
+                598,
+                343,
+                46
+              ]
+            },
+            "stateCondition": "canonical recent facts verified empty; not loading, unknown or failed",
+            "notes": "Single concise empty message; release 80dp to scene; navigation and actions unchanged. Candidate only."
+          }
+        },
         "navigationTargets": [
           "GENEALOGY",
           "BRANCHES",

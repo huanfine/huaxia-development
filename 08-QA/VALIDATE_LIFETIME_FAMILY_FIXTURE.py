@@ -234,14 +234,14 @@ def verify_opportunities():
         r=deepcopy(saved) if saved is not None else dict(t=0,stock=0,need=3,known=False,asked=False,aid=0,npc_stock=capacity,skill=0,unmet=0,events=[],prompts=[],ended=False)
         while r['t']<coverage and not r['ended']:
             t=r['t']; before=r['stock']; npc_before=r['npc_stock']; income=cost=transfer=0
-            def legal(sid,conditions):
-                return evaluate(samples[sid],conditions,test_mode=True,scope_match=scope)=='TEST_OPPORTUNITY_ONLY'
+            def legal(sid,conditions,stage='implementation'):
+                return evaluate(samples[sid],conditions,test_mode=True,scope_match=scope,stage=stage)=='TEST_OPPORTUNITY_ONLY'
             # Discover a pre-existing contact; discovery never creates the contact or its resources.
             actions=['rest']
             if legal('HS-06',dict(work_opportunity=work,work_capacity=True,time_available=True)): actions.append('work')
             if contact and not r['known']: actions.append('inquire')
-            if r['known'] and not r['asked']: actions.append('request')
-            if r['known'] and legal('HS-03',dict(intermediary_reachable=contact,intermediary_accepts=willing,time_available=True)) and r['aid']>0: actions.append('study')
+            if r['known'] and not r['asked'] and legal('HS-03',dict(intermediary_reachable=contact,time_available=True),stage='request'): actions.append('request')
+            if r['known'] and legal('HS-03',dict(intermediary_reachable=contact,intermediary_accepts=r['aid']>0,time_available=True)) and r['aid']>0: actions.append('study')
             # A material new opportunity is surfaced once; repeated ordinary labor is not a prompt.
             if 'inquire' in actions and 'work' in actions and not any(x['id']=='contact' for x in r['prompts']):
                 r['prompts'].append(dict(id='contact',t=t,options=['work','inquire']))
@@ -271,6 +271,9 @@ def verify_opportunities():
             assert r['ended'] and len(r['prompts'])<=1 and sum(e['action']=='request' for e in r['events'])<=1
             assert all(e['before']+e['income']+e['transfer']-e['cost']-e['used']==e['after']>=0 and e['npc_before']-e['transfer']==e['npc_after']>=0 for e in r['events'])
             if kwargs: assert r['skill']==0
+            if not kwargs.get('scope',True): assert not any(e['action']=='request' for e in r['events'])
+            if not kwargs.get('willing',True) and policy=='explore':
+                assert any(e['action']=='request' for e in r['events']) and not any(e['transfer'] for e in r['events'])
             if not kwargs.get('work',True) or not kwargs.get('scope',True): assert not any(e['income'] for e in r['events'])
             assert digest(r)==digest(simulate(policy,**kwargs))
             partial=simulate(policy,coverage=2,**kwargs)

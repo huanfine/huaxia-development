@@ -257,8 +257,8 @@
     },
     {
       "path": "04-UI-UX/UI_COMPONENT_CONTRACT.json",
-      "sizeBytes": 94900,
-      "sha256": "24bcf24240cc16e1465ba2e2a6387d86bc02f103f377f75647069e4f3924d400"
+      "sizeBytes": 95504,
+      "sha256": "d6aabea7d1ae52371055e9545ec9213ac204259b926c52df6e3b3a1acda7f098"
     },
     {
       "path": "05-ART-ASSETS/ASSET_CATALOG.json",
@@ -422,8 +422,8 @@
     },
     {
       "path": "08-QA/VALIDATE_LIFETIME_FAMILY_FIXTURE.py",
-      "sizeBytes": 21493,
-      "sha256": "01eaa5b5e660806e26e81338e24228b6eedd8e7622e9c42f368811e944596901"
+      "sizeBytes": 21917,
+      "sha256": "67e6d31d9afa603e1dc6010a21e33b82694bf547e5faf424898d80e224995c3e"
     },
     {
       "path": "08-QA/VALIDATE_MINIMAL_LIFE_FIXTURE.py",
@@ -657,8 +657,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/SOCIAL_CONSTRAINTS.json",
-      "sizeBytes": 22170,
-      "sha256": "1eca48fec82b5ce04ddec7e0aa50e7ccd938d1941a027af2dcf3a8b04ef27541"
+      "sizeBytes": 23604,
+      "sha256": "2c1c61cb97cf7703fb71c0e313f02089444a238866b56f9508667962d5a3a392"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_HISTORICAL_BINDINGS.py",
@@ -667,8 +667,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py",
-      "sizeBytes": 2364,
-      "sha256": "4bbcb58c735b09ba37a191f7472ecba42c379daf08589b67ec8cad15bdea573c"
+      "sizeBytes": 3199,
+      "sha256": "42807c7cf4c6785fa6fad773dfee27c6323a68bf7b6be3b2b4a03f8a26c027d9"
     },
     {
       "path": "10-AGENT-OPERATIONS/ACCEPTANCE_RECORD_TEMPLATE.json",
