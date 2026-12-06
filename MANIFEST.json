@@ -127,8 +127,8 @@
     },
     {
       "path": "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
-      "sizeBytes": 4768,
-      "sha256": "230ad165ac0d1e26db29caf24cbedf63cb6a94ff26e909e8cd9a80907bc0f3a9"
+      "sizeBytes": 5021,
+      "sha256": "326bdbc997f943afcfeaf7a8048721f7f82823ecbfb4617c0f83127fb5a26141"
     },
     {
       "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
@@ -287,8 +287,8 @@
     },
     {
       "path": "05-ART-ASSETS/RENDERING_AND_UI_PIPELINE.md",
-      "sizeBytes": 2388,
-      "sha256": "7e7f522e768a6a59f7088569aaa2c0c04abbbf3e992de8bb19cc820cb4bdb71e"
+      "sizeBytes": 2674,
+      "sha256": "b58a48b3301d61f3f9243c5ebc586caeac6d452bafb26cfc91e1b96933d04a15"
     },
     {
       "path": "05-ART-ASSETS/RESOURCE_SYNC_INDEX.json",
@@ -302,13 +302,13 @@
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
-      "sizeBytes": 10170,
-      "sha256": "aa65709c2b71cc2abb3577e946ac522ed5979634d252b3e1fc95828a6d78349b"
+      "sizeBytes": 11998,
+      "sha256": "2f6fe84209c67c00956150b6e4ccd4544e396a3d8dba06d1881015b6096f6271"
     },
     {
       "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",
-      "sizeBytes": 4830,
-      "sha256": "d13cca56b010aad8bef9fa20900ca52ac6da876a5185862102bca23f30a61ae8"
+      "sizeBytes": 4995,
+      "sha256": "45183331de76e6cc1042a0a31650c1b12b7e3233af5fef9408cfd0c200858b06"
     },
     {
       "path": "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",

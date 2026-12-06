@@ -72,7 +72,7 @@
     "No dynamic names, factual fields, NPC or tasks baked into reusable scene backgrounds",
     "WORLD_SCENE_SCREEN requires authorized locationId and approved scene master before final production render",
     "SceneInstance projects only authorized FamilyState or RunState; a semantic hotspot never creates a fact or NPC",
-    "Portrait, avatar and scene variant bind the same stable visualId",
+    "Portrait, avatar and camera-compatible scene variant bind the same stable visualId through individually registered approved assets; visualId is not assetId; missing matching art uses neutral fallback rather than another character",
     "InteractionHitRegion resolves a targetRef in the current authorized projection; observation and opening or closing dialogue are navigation only; explicitly submitted business actions are revalidated by the rules engine",
     "Approved full master is visual source; extraction and runtime asset admission require separate verification",
     "Static buildings, ground and static shadows may stay composed; separate only required dynamic objects, actors, occluders and UI",

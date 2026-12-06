@@ -13,6 +13,6 @@
 世界地图依可信地理坐标渲染，分块/缩放只改变表现，独立叠加合法地点标记与HUD；MAP_ANCHORED 不等于可进入。局部场景独立加载并保持相同 SceneInstance。
 
 ## 资产与设备
-每项登记 assetId、sourceFile、masterAssetRef、masterApprovalRef、assetType、screenIds、locationId/visualId（适用时）、尺寸、pivot、层级、依赖、许可、hash、状态与fallback。压缩产物记录源/输出哈希、尺寸、格式、质量和实测证据，不覆盖母图。完整候选不等于已拆分正式资源；正式发布只加载运行白名单，候选和研究不得全量导入构建。
+每项登记 assetId、sourceFile、masterAssetRef、masterApprovalRef、assetType、screenIds、locationId/visualId（适用时）、尺寸、pivot、层级、依赖、许可、hash、状态与fallback。人物资产登记及派生遵从 SCENE_ASSEMBLY_CONTRACT 的人物身份与变化规则；同一 visualId 的不同用途制品各有实际 assetId、母版来源与批准证据，按当前授权身份、状态与相机选择，不以相似文件名或随机图集索引替代绑定。压缩产物记录源/输出哈希、尺寸、格式、质量和实测证据，不覆盖母图。完整候选不等于已拆分正式资源；正式发布只加载运行白名单，候选和研究不得全量导入构建。
 
 按需加载、释放非当前资源、测量真实包体与峰值内存。高清1125×2436贴图ASTC 6×6仅块数据理论量约1.16 MiB，仍需计算图集、缓存、替代格式和帧缓存；不预设低端机帧率。ASTC/ETC2、PNG/WebP及可选效果依真实微信设备和引擎兼容性决定；设备不支持时明确降级，不改变玩法事实。地图成组缩放时重新验证地理位置；不可单独缩放一层引起漂移。首期仅采用预绘制2D；相机与生活空间方向遵循 SCENE_ASSEMBLY_CONTRACT.md，实时3D不在当前生产范围。
