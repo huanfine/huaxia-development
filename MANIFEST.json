@@ -452,8 +452,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
-      "sizeBytes": 6391,
-      "sha256": "5725fa8a654e2d0f802a58682a1817bc98d8d14ad6cc325690791d5da03b02b7"
+      "sizeBytes": 6838,
+      "sha256": "9ec9f476593d499bf090a9e1ff4f1f0ba59bc4d3827d0bbe5597e4c6a712a4b0"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
@@ -572,8 +572,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/SOURCES.json",
-      "sizeBytes": 31053,
-      "sha256": "14a75d3af0561bfa602b5c0f732aa285bac1a253cd456f5b89289c47f408e9c2"
+      "sizeBytes": 32510,
+      "sha256": "fe026279ab4df59b31b60c6d547e0843c844c7958b89ef335c3cd5689e0ef015"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_FIVE_CITY_CONNECTIVITY.py",
@@ -652,8 +652,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/README.md",
-      "sizeBytes": 7427,
-      "sha256": "a6dfec23a356ebfd8d174077fede0fa88a80ea3c46540d8386a30ec90cf9f724"
+      "sizeBytes": 9187,
+      "sha256": "5fc2629eeb7a61229b77a85ded9330e86ec121d09dea48cf568afe4e1967b919"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/SOCIAL_CONSTRAINTS.json",

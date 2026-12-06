@@ -501,6 +501,24 @@
       "evidenceScope": "馆方定年东汉；用于女性人物形象待核研究，不推定其具体身份、年龄、服饰形制或织物材料",
       "licenseState": "IMAGE_PERMISSION_PENDING",
       "notes": "2026-12-06 核读馆藏网页文字；未下载、未逐件完成图像考据，研究候选，不改变正式准入。"
+    },
+    {
+      "sourceId": "HHS_JIANG_SHI_WIFE_SKQS",
+      "title": "《后汉书》（四库全书本）卷114·列女传·姜诗妻",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh-hans/後漢書_(四庫全書本)/卷114",
+      "evidenceScope": "广汉姜诗妻传记叙述取江水受风延误、纺绩及通过邻人转送食物；属东汉早期道德典范叙事，不证明普遍家庭制度、交通时间或水权",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "2026-12-07 核对维基文库四库本及中国哲学书电子化计划在线转录（https://ctext.org/wiki.pl?chapter=476199&if=en&remap=gb）；未完成底本校勘，排除神异叙事作为机制事实，不获运行准入。"
+    },
+    {
+      "sourceId": "SGZ_DENG_AI_28",
+      "title": "《三国志》魏书卷28·邓艾传",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://www.zhonghuashu.com/wiki/三國志/卷28",
+      "evidenceScope": "传记叙述曹操破荆州后迁居汝南、替农民养犊及随母至颍川；仅限个人经历，不支持普遍儿童劳动年龄、迁徙政策细则、报酬或职业成长概率",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "2026-12-07 对读中华文库卷28及识典古籍在线转录（https://www.shidianguji.com/mid-page/7714079724919078939）；未完成底本校勘及许可审查，研究候选。"
     }
   ]
 }
