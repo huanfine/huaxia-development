@@ -172,8 +172,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_HOME.md",
-      "sizeBytes": 2723,
-      "sha256": "84fc52072733437e1418450508bd31dd59b595a4dfcbb3f373e4cf484095ad48"
+      "sizeBytes": 2918,
+      "sha256": "aff8234028e8f895bf1074868381b41672cf1023dc87b84e0fe43ce3823b3a29"
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_NAMING.md",
@@ -637,8 +637,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_BINDING_GUIDE.md",
-      "sizeBytes": 6996,
-      "sha256": "162a1824c7a76bcbe2e953a944d7083f495bd16b6a3ccbfe643c26353b4567dc"
+      "sizeBytes": 7874,
+      "sha256": "84d26ed0ef5dd160f2ac5ef316dba90f81468655a6a88fc6f7ae5d0097a9484b"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_QA.json",
@@ -682,8 +682,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/ART_COMMISSION_AND_ACCEPTANCE.md",
-      "sizeBytes": 3492,
-      "sha256": "04261318406b34eecfd916d859437779842a8b356275720c1e3234aed005d2b3"
+      "sizeBytes": 5406,
+      "sha256": "d07399f16415f7529016218e33cb08df7e898acdd602f0101c6a784b56efe6c0"
     },
     {
       "path": "10-AGENT-OPERATIONS/CHANGE_CONTROL.md",
