@@ -11,7 +11,7 @@
 - 客户端 ActionLog 永远视为不可信输入，“本地不可篡改”不可作为安全前提。
 
 ## 立族事务
-`familyCreateRequest(account, historicalClanId, generatedFamilyDraft, familyDisplayName, requestFingerprint, idempotencyKey)`：本地事务核验合法选族、生成结果与名称规则；未批准的名称长度/重名规则不得通过样例常量替代。本地存档持久化家族并返回唯一 familyId；相同幂等请求返回相同结果，不允许重复建族或虚构前端成功态。事务恢复及业务规则未批准部分要显式拒绝/阻断。
+`familyCreateRequest(account, historicalClanId, generatedFamilyDraft, familyDisplayName, requestFingerprint, idempotencyKey)`：本地事务核验合法选族、生成结果与名称规则；未批准的名称长度/重名规则不得通过样例常量替代。先核验账号权限、请求身份与指纹并恢复合法已提交的幂等结果；新请求再核验当前有效草案与所选历史氏族、可信时间、适用规则及 WORLD_AND_FAMILY 的事实一致性。草案身份与内容纳入请求指纹，同键不同内容拒绝；预览未提交不得作为真实族人来源。原子持久化同一合法草案的家族事实并返回唯一 familyId；相同幂等请求返回相同结果，不允许重新生成、重复建族或虚构前端成功态。事务恢复及业务规则未批准部分要显式拒绝/阻断。
 
 ## 入局确认事务
 用户已从当前真实家族**合格且存活的**成员随机候选名单中选择一人，或在已验证指定卡权益后选择一名合格成员。`ENTRY_CONFIRM` 是必须执行的流程核验节点，但不自动代表一张新增独立 UI 屏幕。

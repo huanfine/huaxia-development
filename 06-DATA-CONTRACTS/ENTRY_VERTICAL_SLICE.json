@@ -26,8 +26,7 @@
       "guards": [
         "worldAnchorValid",
         "familyRevisionCurrent",
-        "eligibilityPolicyApproved",
-        "eligibleCandidateExists"
+        "eligibilityPolicyApproved"
       ],
       "mutation": "NO_RUN_CREATE"
     },
@@ -159,6 +158,8 @@
     "Do not mistake an error code list for a product-approved policy or pricing rule",
     "Local atomic entry commit is distinct from public entitlement verification. Production entry requires a valid authoritative world anchor and approved policy; no new offline Run without approved authorization. Public validation cannot be replaced by a local save.",
     "Random selection is bound to a persisted candidate list; selecting a person outside it is illegal.",
-    "For a new RANDOM entry, transaction authority revalidates persisted list membership and family/revision/world anchor/draw request/policy binding. Already committed identical authorized retries return the original result. Interface proposal only; no new approved fields or pricing."
+    "For a new RANDOM entry, transaction authority revalidates persisted list membership and family/revision/world anchor/draw request/policy binding. Already committed identical authorized retries return the original result. Interface proposal only; no new approved fields or pricing.",
+    "A valid random draw may return an empty bound list; the preview displays empty and disables CONTINUE. Empty eligible pool is not a missing authorization or a fabricated candidate. An invalid draw or unapproved policy remains blocked.",
+    "APPROVED represents the already committed entry transaction; the transition renders the authorized scene and never creates another Run. CREATE_ONE_RUN describes the transaction outcome, not a second UI mutation."
   ]
 }

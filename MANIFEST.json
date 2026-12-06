@@ -47,8 +47,8 @@
     },
     {
       "path": "02-GAME-WORLD/WORLD_AND_FAMILY.md",
-      "sizeBytes": 13904,
-      "sha256": "5db7949a3844d2ee5743d7e06b50995bec8693c6fa3cdc0b741238c490ce10f6"
+      "sizeBytes": 15369,
+      "sha256": "c3271b4e6a7d1e8f0112aabba378dcf81d3909ded1ebe9a93e94dad6dbc6e246"
     },
     {
       "path": "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
@@ -127,8 +127,8 @@
     },
     {
       "path": "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
-      "sizeBytes": 4542,
-      "sha256": "6cc450ef62cfe56f1c4a70651e7e6ce23817ffa9557f9cf5d409af28b16064ca"
+      "sizeBytes": 4768,
+      "sha256": "230ad165ac0d1e26db29caf24cbedf63cb6a94ff26e909e8cd9a80907bc0f3a9"
     },
     {
       "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
@@ -182,8 +182,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_PREVIEW.md",
-      "sizeBytes": 1160,
-      "sha256": "f1b5b171072a665f325e25d9615d286c2aea05c4bd7c41736ff629278701e6fd"
+      "sizeBytes": 1324,
+      "sha256": "b7cf1108b8ae96f72638051a67daa704675717fdf8f448d6438ce1bc7e458ee0"
     },
     {
       "path": "04-UI-UX/SCREENS/GENEALOGY.md",
@@ -352,8 +352,8 @@
     },
     {
       "path": "06-DATA-CONTRACTS/ENTRY_VERTICAL_SLICE.json",
-      "sizeBytes": 4663,
-      "sha256": "5a8a8195e7a4a92c44194e73aaeeb654117c5b64f3abd0432e98e22193fa0d51"
+      "sizeBytes": 5088,
+      "sha256": "2803cff69c919a92e3746662e9183547536d7cb15cdec11def58ae19af2871c2"
     },
     {
       "path": "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
@@ -362,8 +362,8 @@
     },
     {
       "path": "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
-      "sizeBytes": 6724,
-      "sha256": "baafff79d641cd46d157c252edc51e646bcd0dfa6ff50536386726ac9801b501"
+      "sizeBytes": 7093,
+      "sha256": "47d5119e5f659ecc73f70c7e0a1e89d6000473fac2781825c340775853e4f4a0"
     },
     {
       "path": "07-ENGINEERING/DELIVERY_ACCEPTANCE.md",
