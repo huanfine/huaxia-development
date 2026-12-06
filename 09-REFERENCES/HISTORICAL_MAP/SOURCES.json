@@ -474,6 +474,33 @@
       "evidenceScope": "馆方解释为东汉江南二牛抬杠式犁耕；仅作特定地区耕作方式的证据候选，不推断全境普及、家户牛只、劳动效率或收成",
       "licenseState": "IMAGE_PERMISSION_PENDING",
       "notes": "在线馆藏文字说明核读（2026-12-06）；研究候选，未逐件检查实际图像或下载图片，不改变正式资产与历史规则准入。"
+    },
+    {
+      "sourceId": "MET_EH_ATTENDANT_20006629",
+      "title": "大都会艺术博物馆·东汉跪姿侍从俑（2000.662.9）",
+      "url": "https://www.metmuseum.org/art/collection/search/55425",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "evidenceScope": "东汉带彩陶质随葬人物；仅作侍从形象研究，不推定普通男性身份、真实衣料色彩或日常姿势；不授权游戏跪坐动作",
+      "licenseState": "PUBLIC_DOMAIN_IMAGE_LABEL_VERIFIED",
+      "notes": "2026-12-06 核读馆藏网页文字；未下载、未逐件完成图像考据，研究候选，不改变正式准入。"
+    },
+    {
+      "sourceId": "NMC_FEMALE_ATTENDANT_DRESS_COMPARISON",
+      "title": "中国国家博物馆·陶女俑及三国两晋服饰比较说明",
+      "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211111_252091.shtml",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "evidenceScope": "馆方讨论衣袖与劳动情境、裙长与活动场所及吴、西晋、东晋服式变化；此俑不得直接作为汉魏同期证据，具体年代与出土语境需补证",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-12-06 核读馆藏网页文字；未下载、未逐件完成图像考据，研究候选，不改变正式准入。"
+    },
+    {
+      "sourceId": "MET_EH_WOMAN_52552",
+      "title": "大都会艺术博物馆·东汉女性陶俑（馆藏页面52552）",
+      "url": "https://www.metmuseum.org/art/collection/search/52552",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "evidenceScope": "馆方定年东汉；用于女性人物形象待核研究，不推定其具体身份、年龄、服饰形制或织物材料",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-12-06 核读馆藏网页文字；未下载、未逐件完成图像考据，研究候选，不改变正式准入。"
     }
   ]
 }
