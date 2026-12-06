@@ -420,6 +420,60 @@
       "evidenceScope": "足碓及手工飏扇的劳动图像；不证明所有舂米方式均相同",
       "licenseState": "IMAGE_PERMISSION_PENDING",
       "notes": "2026-11-30 在线馆藏说明核读；研究候选，不改变正式资产准入；未下载馆藏图片。"
+    },
+    {
+      "sourceId": "MET_EH_WELL_200066212",
+      "title": "大都会艺术博物馆·东汉陶井及水桶（2000.662.12a, b）",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.metmuseum.org/art/collection/search/49532",
+      "evidenceScope": "东汉陶明器井口与汲水桶的组合；只支持器物与取水空间参考，不证明井的公共所有权、取水次序、容量、深度或通行规则",
+      "licenseState": "PUBLIC_DOMAIN_IMAGE_LABEL_VERIFIED",
+      "notes": "在线馆藏文字说明核读（2026-12-06）；研究候选，未逐件检查实际图像或下载图片，不改变正式资产与历史规则准入。"
+    },
+    {
+      "sourceId": "MET_EH_GRANARY_1310011",
+      "title": "大都会艺术博物馆·东汉陶仓楼（13.100.11）",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.metmuseum.org/art/collection/search/52010",
+      "evidenceScope": "馆藏粮仓模型，馆方年代为1世纪至3世纪初；仅支持储粮设施形制研究，不代表普通家庭均拥有仓楼、容量或粮食产量",
+      "licenseState": "PUBLIC_DOMAIN_IMAGE_LABEL_VERIFIED",
+      "notes": "在线馆藏文字说明核读（2026-12-06）；研究候选，未逐件检查实际图像或下载图片，不改变正式资产与历史规则准入。"
+    },
+    {
+      "sourceId": "MET_EH_MILL_199460519",
+      "title": "大都会艺术博物馆·东汉陶磨坊模型（1994.605.19）",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.metmuseum.org/art/collection/search/44320",
+      "evidenceScope": "馆藏磨坊模型，馆方年代为1世纪至3世纪初；粮食加工设施研究，不推断动力形式、加工效率、普及率或磨坊所有权",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "在线馆藏文字说明核读（2026-12-06）；研究候选，未逐件检查实际图像或下载图片，不改变正式资产与历史规则准入。"
+    },
+    {
+      "sourceId": "NMC_EH_RICH_COURTYARD_BRICK",
+      "title": "中国国家博物馆·宅院画像砖",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/t20211028_251950.shtml",
+      "evidenceScope": "馆方解释为东汉官绅富豪宅院，画面包含悬山堂屋、院落、井、厨具、望楼及劳作人物；用于身份差异负例，不照搬为普通共享乡里",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "在线馆藏文字说明核读（2026-12-06）；研究候选，未逐件检查实际图像或下载图片，不改变正式资产与历史规则准入。"
+    },
+    {
+      "sourceId": "NMC_HAN_MARKET_BRICK",
+      "title": "中国国家博物馆·市楼画像砖",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/t20211028_251942.shtml",
+      "evidenceScope": "馆方说明城内市肆与居民区分隔、存在市门及交易活动；仅支持城市场景和制度研究，不推广到所有乡里、地域或时段，不设定具体开市时刻",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "在线馆藏文字说明核读（2026-12-06）；研究候选，未逐件检查实际图像或下载图片，不改变正式资产与历史规则准入。"
+    },
+    {
+      "sourceId": "NMC_EH_OX_PLOUGH_RUBBING",
+      "title": "中国国家博物馆·牛耕画像石拓片局部",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.chnmuseum.cn/zp/zpml/201812/t20181218_25748.shtml",
+      "evidenceScope": "馆方解释为东汉江南二牛抬杠式犁耕；仅作特定地区耕作方式的证据候选，不推断全境普及、家户牛只、劳动效率或收成",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "在线馆藏文字说明核读（2026-12-06）；研究候选，未逐件检查实际图像或下载图片，不改变正式资产与历史规则准入。"
     }
   ]
 }

@@ -452,8 +452,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
-      "sizeBytes": 3015,
-      "sha256": "91d5dba538a0586b28dd6350a0aa8c62c9297aa3075139c10a6d0417e1b8ad36"
+      "sizeBytes": 4787,
+      "sha256": "d6f928c4bd6cc44ead69d7a1e9e8e9d540cdaf0d20a14c2a0b88e7fb9a5d8dda"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
@@ -572,8 +572,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/SOURCES.json",
-      "sizeBytes": 25121,
-      "sha256": "c056ec6b94da8685b5756c92e6f036888f53611a1d5b48a88e99d1b438c481d5"
+      "sizeBytes": 29142,
+      "sha256": "b6107b50baf11b6afaa55fd0f98243d45bc84eb28429c908d41b99ab6db6edac"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_FIVE_CITY_CONNECTIVITY.py",
