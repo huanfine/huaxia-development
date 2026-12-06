@@ -52,8 +52,8 @@
     },
     {
       "path": "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
-      "sizeBytes": 2892,
-      "sha256": "0651fc7a99c6e7fc335655f57c6e83968bb0fde5d51a12ded2792301f941aa26"
+      "sizeBytes": 5632,
+      "sha256": "51ceba7963d00b43ad60a552ceb04fea6bb8312e4bf231ca3f8c75def3764316"
     },
     {
       "path": "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
@@ -302,8 +302,8 @@
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
-      "sizeBytes": 6370,
-      "sha256": "b3ba212c84061dfca7f94c2850d6c2b2817abcfb0cd0d5361d39eb70d51b89de"
+      "sizeBytes": 6936,
+      "sha256": "7ec385b615ce69a09610faba9d2bcfa3ec6d257abfbc5209acb0c12cb105413d"
     },
     {
       "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",
