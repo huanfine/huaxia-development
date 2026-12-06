@@ -402,13 +402,13 @@
     },
     {
       "path": "08-QA/PACKAGE_INTEGRITY.md",
-      "sizeBytes": 3299,
-      "sha256": "0e864fa869c1604f99f9feaf855c95df03c0ef0410d1a83a3e3687db583912b4"
+      "sizeBytes": 3664,
+      "sha256": "ccf5f5c9ef1217da8bc1ea4f4f5f6a4ae239bc34bb0ab4fb20969a8d75458982"
     },
     {
       "path": "08-QA/REBUILD_MANIFEST.py",
-      "sizeBytes": 736,
-      "sha256": "5723437fb37a0d9b7027a8deb6e66ed053b2f68aee90126d0decb201ef741385"
+      "sizeBytes": 2007,
+      "sha256": "9ba79d507cb8d957042589cdb67443d7db92b1f78f1d370a8fc890dd9f28eeb8"
     },
     {
       "path": "08-QA/VALIDATE_ASSET_INDEXES.py",
@@ -887,8 +887,8 @@
     },
     {
       "path": "README.md",
-      "sizeBytes": 1379,
-      "sha256": "5838cf13cfc292dc585b8fd5dccbb49899d09ccde4c7a507c64645768cf53835"
+      "sizeBytes": 1591,
+      "sha256": "50bf15b4d120b96f26f8492c2a7798a62bcdcd1a119557268795509e60ff4c38"
     }
   ]
 }
