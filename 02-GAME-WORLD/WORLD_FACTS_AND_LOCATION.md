@@ -15,7 +15,7 @@
 氏族推荐与证据规则统一见 `09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md`；已选历史氏族只作为游戏背景，不是现实血缘认证。
 
 ## 第一赛季历史地图数据入口
-历史地理候选条目、来源记录和时序命名事件见 `09-REFERENCES/HISTORICAL_MAP/`。每一级世界→家族所在地→城市→局部场景必须使用同一合法地点关联链。行政隶属、政治控制与自然地貌分层；仅 `SOURCE_CARD_ONLY` 的候选数据不得升级成可点击地点或具体场景。
+历史地理候选条目、来源记录和时序命名事件见 `09-REFERENCES/HISTORICAL_MAP/`。各尺度世界、区域、宗族居地、城市和局部场景使用同一合法地点关联链；这描述地理语义，不是强制页面顺序或直接进入 Run 的授权。世界地图保持只读，局内地点观察与行动按 PAGE_REGISTRY、ROUTE_AND_STATE_CONTRACT 及实际 Run 权限执行。行政隶属、政治控制与自然地貌分层；仅 `SOURCE_CARD_ONLY` 的候选数据不得升级成可点击地点或具体场景。
 
 ## 地理坐标权威来源
 经核实的经纬度统一描述为 EPSG:4326 参考的 `[lon,lat]`，同时记录史实有效时期和点/范围的证据类别；无核实坐标保持 `null`。地图渲染坐标不等于人物生活场景坐标，须由 locationId 关联。见 `09-REFERENCES/HISTORICAL_MAP/WORLD_GEOGRAPHY_FOUNDATION_CONTRACT.md`。

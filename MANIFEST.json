@@ -52,8 +52,8 @@
     },
     {
       "path": "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
-      "sizeBytes": 5632,
-      "sha256": "51ceba7963d00b43ad60a552ceb04fea6bb8312e4bf231ca3f8c75def3764316"
+      "sizeBytes": 5840,
+      "sha256": "4eb84ee5a5b113be03e91838e8026809d3e94b1d65bc7999d2d2b01d2a69c0e6"
     },
     {
       "path": "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
@@ -212,8 +212,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/RESIDENCES.md",
-      "sizeBytes": 868,
-      "sha256": "5961c58ed04b3c20d44db5237695a5caae3c004e9da3fa19f6022acb76b46567"
+      "sizeBytes": 1036,
+      "sha256": "073f1f6aef9c120e57d3fe7e06d79d3fa54850ad8305db5223d9a8a105ab18fc"
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_END.md",
@@ -252,8 +252,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/WORLD_MAP.md",
-      "sizeBytes": 1894,
-      "sha256": "9b8b55c80a2f9a0c7b38715e1a210223ed4a8cb849067a80d494cebc17fe9ce1"
+      "sizeBytes": 2011,
+      "sha256": "494ac87a8834b845fafdf3f3231b54605d201bbb5449c3718f014bca3f5914c1"
     },
     {
       "path": "04-UI-UX/UI_COMPONENT_CONTRACT.json",
@@ -302,8 +302,8 @@
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
-      "sizeBytes": 6936,
-      "sha256": "7ec385b615ce69a09610faba9d2bcfa3ec6d257abfbc5209acb0c12cb105413d"
+      "sizeBytes": 7662,
+      "sha256": "438a23a28a623f505e336bc49ac29e369b959abfcc01e137061eaa2ed11409fd"
     },
     {
       "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",

@@ -20,7 +20,7 @@ VIEW_VERIFIED_LOCATION：只读查阅已准入地图点；返回 RESIDENCES。SC
 通用导航、运行状态及恢复按 ROUTE_AND_STATE_CONTRACT.md；组件、尺寸、安全区与布局按 UI_COMPONENT_CONTRACT.json；美术与资产按 VISUAL_SYSTEM.md；共性验收按 08-QA/ACCEPTANCE.md。
 
 ## 正俯视地图与独立 UI（当前画面执行约束）
-世界地图与区域/县城级地图依合法 `locationId` 保持正俯视二维位置体系，采用地形/路网/水系/地块的分块与缩放层级。纯底图不得包含地名牌、世界时间、返回/设置、底部导航或虚构示例数值。地点图标及名称独立绑定史料准入状态，未获批准的地点只允许 `REFERENCE_ONLY`；相同 HUD 必须复用 `VISUAL_SYSTEM.md` 规定的源组件。
+世界地图与区域/县城级地图依合法 `locationId` 保持正俯视二维位置体系，采用地形/路网/水系/地块的分块与缩放层级。纯底图不得包含地名牌、世界时间、返回/设置、底部导航或虚构示例数值。地点图标及名称独立绑定史料准入状态；未获地图准入的地点不得出现在正式地图的定位标记或可点击热点中，`REFERENCE_ONLY` 仅限隔离审阅资料，不作为运行地图图层；相同 HUD 必须复用 `VISUAL_SYSTEM.md` 规定的源组件。
 
 ## 地理数据生产阻塞
 正式地图必须通过 `09-REFERENCES/HISTORICAL_MAP/ADMISSION_RULES.md`。当前可做来源卡及交互骨架，不可将豫州或颍川样本视为已审批的地图位置。
