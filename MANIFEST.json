@@ -27,8 +27,8 @@
     },
     {
       "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
-      "sizeBytes": 4526,
-      "sha256": "d1df22862551cd85fc199edfc6c8037e442845bbf9d06e4716607c7403693841"
+      "sizeBytes": 4607,
+      "sha256": "22dae572d09dfac7cc24369b5ad40169fd126de765ce92ef40cb1de22bbfff16"
     },
     {
       "path": "00-START-HERE/START.md",
@@ -62,8 +62,8 @@
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
-      "sizeBytes": 5829,
-      "sha256": "b6abb217d472e66ceec337e7caf3e8d133e545db02d6b8bd988b71d2ef6c6552"
+      "sizeBytes": 6118,
+      "sha256": "8cec593798026a32d8f9f940a004230f6fa6b79b1e387420adc966d35428b7b1"
     },
     {
       "path": "03-GAMEPLAY/OFFLINE_AND_AUTH.md",
@@ -97,8 +97,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
-      "sizeBytes": 12610,
-      "sha256": "cc256fc012c0cfc7d1df37c2a5f26b7ef27ca1d000ee365d5f69688805d18748"
+      "sizeBytes": 12942,
+      "sha256": "2053f65bc9d4ec91c7c8ef7d2907e4b0487a2b2d6ef4a958f9cd3a4005f1bf86"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
@@ -362,8 +362,8 @@
     },
     {
       "path": "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
-      "sizeBytes": 6531,
-      "sha256": "b8c1ac86d2209a554123aadac371d68d1e1b050232a4918c0dc6055d57db7f5a"
+      "sizeBytes": 6724,
+      "sha256": "baafff79d641cd46d157c252edc51e646bcd0dfa6ff50536386726ac9801b501"
     },
     {
       "path": "07-ENGINEERING/DELIVERY_ACCEPTANCE.md",
