@@ -230,8 +230,8 @@ def verify_opportunities():
     root=Path(__file__).resolve().parents[1]
     ns=runpy.run_path(str(root/'09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py'))
     samples={s['sampleId']:s for s in ns['samples']}; evaluate=ns['evaluate']
-    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None):
-        r=deepcopy(saved) if saved is not None else dict(t=0,stock=0,need=3,known=False,asked=False,aid=0,npc_stock=capacity,skill=0,unmet=0,events=[],prompts=[],ended=False)
+    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True):
+        r=deepcopy(saved) if saved is not None else dict(t=0,stock=0,need=3,known=False,asked=False,response=None,aid=0,npc_stock=capacity,skill=0,unmet=0,events=[],prompts=[],ended=False)
         while r['t']<coverage and not r['ended']:
             t=r['t']; before=r['stock']; npc_before=r['npc_stock']; income=cost=transfer=0
             def legal(sid,conditions,stage='implementation'):
@@ -241,12 +241,14 @@ def verify_opportunities():
             if legal('HS-06',dict(work_opportunity=work,work_capacity=True,time_available=True)): actions.append('work')
             if contact and not r['known']: actions.append('inquire')
             if r['known'] and not r['asked'] and legal('HS-03',dict(intermediary_reachable=contact,time_available=True),stage='request'): actions.append('request')
-            if r['known'] and legal('HS-03',dict(intermediary_reachable=contact,intermediary_accepts=r['aid']>0,time_available=True)) and r['aid']>0: actions.append('study')
+            if r['response']=='accepted' and r['aid']==0 and r['skill']==0 and deliver and r['npc_stock']>=2 and legal('HS-03',dict(intermediary_reachable=contact,intermediary_accepts=True,time_available=True)): actions.append('receive')
+            if r['known'] and legal('HS-03',dict(intermediary_reachable=contact,intermediary_accepts=r['response']=='accepted',time_available=True)) and r['aid']>0: actions.append('study')
             # A material new opportunity is surfaced once; repeated ordinary labor is not a prompt.
             if 'inquire' in actions and 'work' in actions and not any(x['id']=='contact' for x in r['prompts']):
                 r['prompts'].append(dict(id='contact',t=t,options=['work','inquire']))
                 action='inquire' if policy=='explore' else 'work'
             elif 'request' in actions: action='request'
+            elif 'receive' in actions: action='receive'
             elif 'study' in actions: action='study'
             elif 'work' in actions: action='work'
             else: action='rest'
@@ -254,9 +256,10 @@ def verify_opportunities():
             elif action=='inquire': r['known']=True
             elif action=='request':
                 r['asked']=True
-                # NPC independently controls finite support; no implicit transfer on refusal.
-                if willing and scope and r['npc_stock']>=2:
-                    transfer=2;r['npc_stock']-=transfer;r['aid']+=1
+                # Acceptance records a response, not a transfer or learning result.
+                r['response']='accepted' if willing and r['npc_stock']>=2 else 'refused'
+            elif action=='receive':
+                transfer=2;r['npc_stock']-=transfer;r['aid']+=1
             elif action=='study': r['aid']-=1;r['skill']+=1
             available=before+income+transfer-cost;used=min(available,r['need'])
             r['stock']=available-used;r['unmet']+=r['need']-used
@@ -278,7 +281,21 @@ def verify_opportunities():
             assert digest(r)==digest(simulate(policy,**kwargs))
             partial=simulate(policy,coverage=2,**kwargs)
             assert digest(r)==digest(simulate(policy,saved=json.loads(digest(partial)),**kwargs))
-    print('PASS: 12 opportunity trajectories, historical sample gates HS-03/06, independent finite aid, one-shot prompts, resource conservation and resume')
+    accepted=simulate('explore',coverage=2)
+    assert accepted['response']=='accepted' and accepted['aid']==accepted['skill']==0
+    assert not any(e['transfer'] for e in accepted['events'])
+    restored=json.loads(digest(accepted))
+    blocked=simulate('explore',saved=restored,deliver=False)
+    assert blocked['response']=='accepted' and blocked['skill']==0 and not any(e['transfer'] for e in blocked['events'])
+    lost_contact=simulate('explore',saved=restored,contact=False)
+    assert lost_contact['skill']==0 and not any(e['transfer'] for e in lost_contact['events'])
+    resumed=simulate('explore',saved=restored,willing=False)
+    assert resumed['skill']==1 and sum(e['transfer'] for e in resumed['events'])==2
+    assert [e['action'] for e in resumed['events']].count('receive')==1
+    delivered=simulate('explore',coverage=3)
+    assert delivered['aid']==1 and delivered['skill']==0
+    assert digest(a)==digest(simulate('explore',saved=json.loads(digest(delivered))))
+    print('PASS: 12 opportunity trajectories plus accepted/unfulfilled, lost contact and restored delivery contrasts; TEST_ONLY')
     print('TEST_ONLY recovery contrast:',[(x['skill'],x['unmet'],len(x['prompts'])) for x in (a,b)])
 
 if __name__=='__main__':

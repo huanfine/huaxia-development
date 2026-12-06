@@ -422,8 +422,8 @@
     },
     {
       "path": "08-QA/VALIDATE_LIFETIME_FAMILY_FIXTURE.py",
-      "sizeBytes": 21917,
-      "sha256": "67e6d31d9afa603e1dc6010a21e33b82694bf547e5faf424898d80e224995c3e"
+      "sizeBytes": 23260,
+      "sha256": "d835ec329e05bc7bfca77bb165182508bc2c5117d6b7aa81a12c307329255956"
     },
     {
       "path": "08-QA/VALIDATE_MINIMAL_LIFE_FIXTURE.py",
@@ -437,8 +437,8 @@
     },
     {
       "path": "08-QA/VALIDATE_UI_COMPONENTS.py",
-      "sizeBytes": 8218,
-      "sha256": "89dec082814670caeffd017651e0b7287b6871cdec85507a9cbd489f8f2aac19"
+      "sizeBytes": 8844,
+      "sha256": "a57d1fb1c3d65b6313bcacc0da9e2ff10eecce4c6d803a15dc8bb205380716f4"
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",

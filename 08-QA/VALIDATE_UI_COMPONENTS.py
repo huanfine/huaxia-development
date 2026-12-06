@@ -93,12 +93,22 @@ for s in screens:
   for i,(x,y,w,h) in enumerate(active):
    for a,b,cw,ch in active[i+1:]:
     assert not (x<a+cw and a<x+w and y<b+ch and b<y+h), (sid,'overlapping active regions')
- for z in rs.values():
-  for cid in z['components']:
-   cw,ch=c[cid]['designSizeDp']
-   if cid=='HUD_BRAND_SEAL' and z['id']=='header':cw,ch=c[cid]['presentationVariants']['compactHeader']['visualMaxSizeDp']
-   assert cw is None or cw<=z['rectDp'][2], (sid,cid,'component width')
-   assert ch is None or ch<=z['rectDp'][3], (sid,cid,'component height')
+  for rid,z in rs.items():
+   if rid in variant.get('hiddenRegions',[]):continue
+   rect=variant.get('regionOverrides',{}).get(rid,z['rectDp'])
+   for cid in z['components']:
+    cw,ch=c[cid]['designSizeDp']
+    if cid=='HUD_BRAND_SEAL' and rid=='header':cw,ch=c[cid]['presentationVariants']['compactHeader']['visualMaxSizeDp']
+    assert cw is None or cw<=rect[2], (sid,rid,cid,'component width')
+    assert ch is None or ch<=rect[3], (sid,rid,cid,'component height')
+   if rid=='actions':assert rect[3]>=sa['minimumTouchDp']
+home=lc['layouts']['FAMILY_HOME']
+empty=home['variants']['recentEmpty']
+assert not empty['hiddenRegions']
+assert set(empty['regionOverrides'])=={'scene','recent'}
+assert 'not loading, unknown or failed' in empty['stateCondition']
+assert empty['regionOverrides']['scene'][3]>next(z['rectDp'][3] for z in home['regions'] if z['id']=='scene')
+assert empty['regionOverrides']['recent'][3]<next(z['rectDp'][3] for z in home['regions'] if z['id']=='recent')
 assert lc['layouts']['FAMILY_HOME']['navigationTargets']==['GENEALOGY','BRANCHES','RESIDENCES','CHRONICLE']
 assert 'UI_PERSON_ROW' in m['RANDOM_PERSON_PREVIEW']['components']
 assert 'decision' in lc['layouts']['DIALOGUE_2D']['variants']['ordinary']['hiddenRegions']
