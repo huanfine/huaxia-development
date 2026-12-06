@@ -519,6 +519,15 @@
       "evidenceScope": "传记叙述曹操破荆州后迁居汝南、替农民养犊及随母至颍川；仅限个人经历，不支持普遍儿童劳动年龄、迁徙政策细则、报酬或职业成长概率",
       "licenseState": "TEXT_USE_REVIEW_REQUIRED",
       "notes": "2026-12-07 对读中华文库卷28及识典古籍在线转录（https://www.shidianguji.com/mid-page/7714079724919078939）；未完成底本校勘及许可审查，研究候选。"
+    },
+    {
+      "sourceId": "NMC_EH_TEXTILE_RUBBING",
+      "title": "中国国家博物馆·纺织画像石拓片",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.chnmuseum.cn/zp/zpml/gjwxbt/202203/t20220301_253937.shtml",
+      "evidenceScope": "东汉齐鲁豪强家庭丝织场景，络车、纬车、织机为形制研究对象；1956年江苏徐州铜山洪楼出土的原石见馆方延伸研究；不证明普通乡民家家拥有织机、普遍性别分工或其他地区同时采用相同技术",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "核读馆藏网页文字及王永红《此衣只应天堂有》https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33077.shtml；两者描述同件文物，不计为独立实物证据；尚未完成原图逐件核验或商业许可审查。"
     }
   ]
 }
