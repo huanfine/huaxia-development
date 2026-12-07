@@ -17,8 +17,8 @@
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
-      "sizeBytes": 6446,
-      "sha256": "0e675b6dffebebd80832563dcf39ace6bac6a5998c21008807c40273708befc6"
+      "sizeBytes": 6515,
+      "sha256": "2d4097777cb059f8c4b491a7fbde9122b81dd900ca667ed2fb15444c5e1b7229"
     },
     {
       "path": "00-START-HERE/GAME_PRODUCTION_BRIEF.md",
@@ -77,8 +77,8 @@
     },
     {
       "path": "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
-      "sizeBytes": 8776,
-      "sha256": "c78d35416685d330fa1dcacceed1188e035da85407b633f77d3f18aad8363d3f"
+      "sizeBytes": 8922,
+      "sha256": "94809b312e442cc41d0f844e83062691008d492cfb81eda3450db2c410438afe"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
@@ -107,8 +107,8 @@
     },
     {
       "path": "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
-      "sizeBytes": 2671,
-      "sha256": "4cc00f0026574b1f3196a888f1c007000e64664c3b354b5f209051a6d46041fd"
+      "sizeBytes": 2944,
+      "sha256": "299c8e6cecc39286c35866ffa0070df5d559b5d00f1f2705717ebce83c150c1e"
     },
     {
       "path": "04-UI-UX/PAGE_CARDS.md",
@@ -137,8 +137,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/ACTION_RESULT.md",
-      "sizeBytes": 1366,
-      "sha256": "f7b34029f01fa372b9fa48d7c8474bf567aa169fca4e8ce491d5c258858dab2c"
+      "sizeBytes": 1489,
+      "sha256": "6d94ed256f12a229ee75fd7830d5d41465c32a69841d4027b7a258fccd83966a"
     },
     {
       "path": "04-UI-UX/SCREENS/BRANCHES.md",
@@ -392,8 +392,8 @@
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
-      "sizeBytes": 14570,
-      "sha256": "c6fde20b5c815174e7379b9f071c974e386ba4736a8c634d3a90dadebe76d997"
+      "sizeBytes": 14819,
+      "sha256": "4bd6c398a0d449d704987ab612027d3622dfd6f00b9fca5de6ffa987561336e6"
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
