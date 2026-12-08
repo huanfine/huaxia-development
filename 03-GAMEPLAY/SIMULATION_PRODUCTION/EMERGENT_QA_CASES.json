@@ -290,6 +290,16 @@
       "id": "test_life_stage_continuity",
       "inputVariation": "同一起点跨合成年龄或责任变化边界，保留未履约承诺；对照不中断和边界前后恢复",
       "expectedInvariant": "合法行动重新评价，原承诺期限、关系、经历与随机流连续；不凭阶段授予资格或结算；历史覆盖缺口不伪造终章"
+    },
+    {
+      "id": "test_history_transition_pending_commitment",
+      "inputVariation": "隔离合成条件下，同一已成立承诺分别在适用条件变化前后履行；角色分别已获知或尚未获知；另设过渡规则缺失及边界恢复对照",
+      "expectedInvariant": "过去事实不被改写；新行动按实际有效约束检查，认知仅随合法消息更新；承诺依获批测试规则处理，不自动履约或违约；缺必要规则保留游标与事实；恢复重放等价"
+    },
+    {
+      "id": "test_regional_context_action_difference",
+      "inputVariation": "固定合成人物、种子、时间与其他条件，仅改变已声明的测试地域适用范围；另设仅替换地名文案的负例",
+      "expectedInvariant": "有效地域条件影响合法行动集合或机会成本；仅更换地名不改变事实；不适用或未批准的真实研究样本不得授予资格"
     }
   ]
 }
