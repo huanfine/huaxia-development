@@ -7,8 +7,8 @@
     },
     {
       "path": "00-START-HERE/CONTENT_AND_ART_DELIVERY_GUIDE.md",
-      "sizeBytes": 12674,
-      "sha256": "ed006f49b47728e4b16baa93bd1307f04ef12b2552217db2dbc1d8118f12f644"
+      "sizeBytes": 15305,
+      "sha256": "14ca14625b74b068be1bfd369ce5c2fbf512bcdab8c15d8205772495a4099536"
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
@@ -637,8 +637,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_BINDING_GUIDE.md",
-      "sizeBytes": 7874,
-      "sha256": "84d26ed0ef5dd160f2ac5ef316dba90f81468655a6a88fc6f7ae5d0097a9484b"
+      "sizeBytes": 8280,
+      "sha256": "2f16fc9062d790513b9f9143d74452538b33fb2d12d0b979380798ded9549760"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_QA.json",
