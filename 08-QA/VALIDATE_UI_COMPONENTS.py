@@ -7,7 +7,11 @@ assert d['status']=='TEST_ONLY_NOT_VISUAL_APPROVED' and d['designViewportDp']==[
 assert set(m)=={s['screenId'] for s in screens}
 for k,v in c.items():
  assert v['assetId'] is None and v['approval']=='TEST_ONLY' and v['implementationKind']=='PENDING_APPROVED_MASTER_EXTRACTION'
- assert set(['default','disabled','loading','error'])<=set(v['states'])
+ assert 'default' in v['states'] and len(v['states'])==len(set(v['states']))
+ assert set(v['states'])<= {'default','disabled','loading','error','pressed','selected'}
+ if k in ('HUD_BRAND_SEAL','HUD_TITLE'):assert v['states']==['default']
+ elif k=='HUD_BACK':assert set(v['states'])=={'default','disabled','pressed'}
+ else:assert {'default','disabled','loading','error'}<=set(v['states'])
  assert len(v['designSizeDp'])==2 and all(x is None or x>0 for x in v['designSizeDp'])
 for k,v in m.items():
  assert v['status']=='TEST_ONLY' and v['doesNotAuthorizeActions'] is True
@@ -112,5 +116,10 @@ assert empty['regionOverrides']['recent'][3]<next(z['rectDp'][3] for z in home['
 assert lc['layouts']['FAMILY_HOME']['navigationTargets']==['GENEALOGY','BRANCHES','RESIDENCES','CHRONICLE']
 assert 'UI_PERSON_ROW' in m['RANDOM_PERSON_PREVIEW']['components']
 assert 'decision' in lc['layouts']['DIALOGUE_2D']['variants']['ordinary']['hiddenRegions']
-assert next(z for z in lc['layouts']['RANDOM_PERSON_PREVIEW']['regions'] if z['id']=='snapshot')['rectDp']==next(z for z in lc['layouts']['TARGET_PERSON_PREVIEW']['regions'] if z['id']=='snapshot')['rectDp']
+random_snapshot=next(z for z in lc['layouts']['RANDOM_PERSON_PREVIEW']['regions'] if z['id']=='snapshot')
+target_snapshot=next(z for z in lc['layouts']['TARGET_PERSON_PREVIEW']['regions'] if z['id']=='snapshot')
+assert random_snapshot['components']==target_snapshot['components']==['HUD_PERSON_SNAPSHOT']
+assert random_snapshot['fields']==target_snapshot['fields']
+assert target_snapshot['rectDp'][1]==118 and target_snapshot['rectDp'][3]>=random_snapshot['rectDp'][3]
+assert set(lc['layouts']['DIALOGUE_2D']['stateVariantPolicy'])==set(m['DIALOGUE_2D']['productionInput']['visualStates'])
 print('PASS: 24 candidate page layouts, geometry and component coverage; no approved visual or device validation')

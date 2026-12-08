@@ -135,11 +135,8 @@
       "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
       "states": [
         "default",
-        "loading",
         "disabled",
-        "error",
-        "pressed",
-        "selected"
+        "pressed"
       ],
       "approval": "TEST_ONLY"
     },
@@ -151,10 +148,7 @@
       "assetId": null,
       "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
       "states": [
-        "default",
-        "loading",
-        "disabled",
-        "error"
+        "default"
       ],
       "approval": "TEST_ONLY"
     },
@@ -181,10 +175,7 @@
       "assetId": null,
       "implementationKind": "PENDING_APPROVED_MASTER_EXTRACTION",
       "states": [
-        "default",
-        "loading",
-        "disabled",
-        "error"
+        "default"
       ],
       "approval": "TEST_ONLY",
       "presentationVariants": {
@@ -1189,7 +1180,8 @@
   "notes": [
     "尺寸及状态为设计/测试契约，不代表获批资产；全部组件等待从获批完整母版提取。",
     "同一公共组件仅有一个权威资产源；动态数据独立绑定；不在代码中重绘替代美术。",
-    "字体许可、真机安全区、字宽/换行及适配必须另行验证。"
+    "字体许可、真机安全区、字宽/换行及适配必须另行验证。",
+    "Component states describe applicable presentation behavior, not a requirement for separate artwork per state; page loading/error remain governed by sharedStatePolicy. Static title and brand use one source."
   ],
   "visualMasterLock": {
     "status": "REPRESENTATIVE_PAGES_PENDING",
@@ -2741,7 +2733,7 @@
           "RANDOM",
           "TARGET_CARD"
         ],
-        "notes": "Both routes independently gated; actual button 48dp within regions; no inventory/price assumptions.",
+        "notes": "Both routes independently gated; actual button 48dp within regions; no inventory/price assumptions. Random and target regions are content containers, not stretched button assets; keep shared CTA height and source, place explanation outside button artwork.",
         "statePolicyRef": "sharedStatePolicy",
         "variants": {}
       },
@@ -2835,7 +2827,7 @@
           "VIEW_PERSON",
           "CONTINUE"
         ],
-        "notes": "Variable candidate count; single select within persisted list. Shared snapshot with target preview; no redraw. Rows use same source in responsive horizontal variant, no new asset.",
+        "notes": "Variable candidate count; single select within persisted list. Shared snapshot with target preview; no redraw. Rows use same source in responsive horizontal variant, no new asset. Horizontal row width is content-responsive; preserve readable identity and minimum touch size, allow horizontal scrolling without clipping selected identity; no fixed visible candidate count or new asset.",
         "statePolicyRef": "sharedStatePolicy",
         "variants": {}
       },
@@ -2940,9 +2932,9 @@
             "id": "snapshot",
             "rectDp": [
               16,
-              226,
+              118,
               343,
-              410
+              518
             ],
             "components": [
               "HUD_PERSON_SNAPSHOT"
@@ -2990,20 +2982,9 @@
           "VIEW_PERSON",
           "CONTINUE"
         ],
-        "notes": "Same snapshot layout as random; unused upper region reclaimed by snapshot on short screens, not decorated; no reselection.",
+        "notes": "Reuse the same HUD_PERSON_SNAPSHOT source, field structure, typography and identity as random preview; container adapts to available space without a reserved candidate strip; no reselection. Candidate geometry only.",
         "statePolicyRef": "sharedStatePolicy",
-        "variants": {
-          "normal": {
-            "regionOverrides": {
-              "snapshot": [
-                16,
-                118,
-                343,
-                518
-              ]
-            }
-          }
-        }
+        "variants": {}
       },
       "PERSON_PROFILE": {
         "status": "TEST_ONLY_LAYOUT_CANDIDATE",
@@ -3414,6 +3395,13 @@
               ]
             }
           }
+        },
+        "stateVariantPolicy": {
+          "ordinary_dialogue": "ordinary",
+          "critical_decision_preview": "critical",
+          "submitting": "preserve originating ordinary or critical layout; disable submission and prevent duplicate command; no new fact",
+          "rejected_or_counteroffer": "ordinary or critical according to revalidated legal options; show actual visible response; no automatic confirmation",
+          "unavailable_or_stale": "unavailable; preserve authorized context; no submission until revalidated"
         }
       },
       "ACTION_RESULT": {
