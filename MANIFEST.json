@@ -72,8 +72,8 @@
     },
     {
       "path": "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
-      "sizeBytes": 2586,
-      "sha256": "1117826f7e77694a83fba7f66580fe5e2566a4d7f13805d83cd906a5e1d7c871"
+      "sizeBytes": 3407,
+      "sha256": "3fdff48dbc0987b2ff35003f0b9a6a498847337449e12477dd0773765c8ab45e"
     },
     {
       "path": "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
@@ -97,8 +97,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
-      "sizeBytes": 12942,
-      "sha256": "2053f65bc9d4ec91c7c8ef7d2907e4b0487a2b2d6ef4a958f9cd3a4005f1bf86"
+      "sizeBytes": 13709,
+      "sha256": "9ee885e6ba0c06ffb4f30b871211b2f28f263992d2b47e132ed5cbc34e9a2bd2"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
@@ -392,8 +392,8 @@
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
-      "sizeBytes": 14819,
-      "sha256": "4bd6c398a0d449d704987ab612027d3622dfd6f00b9fca5de6ffa987561336e6"
+      "sizeBytes": 15527,
+      "sha256": "b88684d7e356d0df83e29bb194e8bdabb28ee36babe00915b34bc6fa25368430"
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
