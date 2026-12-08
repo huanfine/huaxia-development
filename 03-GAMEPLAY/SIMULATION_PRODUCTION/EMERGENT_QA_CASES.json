@@ -275,6 +275,26 @@
       "id": "ui_end_feedback_vs_credit",
       "inputVariation": "同一合法终章分别处于待确认、拒绝、已确认结算；重复打开终章并返回宗族",
       "expectedInvariant": "事实回顾与结算状态分离；未确认不显示到账，已确认按权威结果展示一次；返回宗族不覆盖真实族人状态或WorldClock。"
+    },
+    {
+      "id": "life_experience_changes_later_eligibility",
+      "inputVariation": "同一合成起点与规则，A实际完成获准学习或协作，B仅取得承诺，C合法请求被拒；在后续共同处境比较行动集合",
+      "expectedInvariant": "只有符合既有资格规则的已提交事实可改变后续行动；承诺、拒绝与文案不直接授予资格；保留前因引用及实际成本"
+    },
+    {
+      "id": "life_stage_resume_and_open_obligation",
+      "inputVariation": "同一命令序列，在生活重点变化前后分别保存恢复；另有未到期承诺及共享资源竞争",
+      "expectedInvariant": "连续与恢复执行等价；阶段标签不重置时间、资源、义务、随机流或机会；不触发结算"
+    },
+    {
+      "id": "life_cross_role_reciprocity",
+      "inputVariation": "同一合作语义，实际履约前后分别由原请求者面对另一角色的合法请求；另设无余量及未获知既往履约的对照",
+      "expectedInvariant": "角色转为协助者须满足当前资源、权限、义务及独立意愿；记忆只在合法认知域影响排序，不强制回报或复制收益"
+    },
+    {
+      "id": "life_multirun_meaningful_difference",
+      "inputVariation": "两位不同冻结族人及同一族人的两条合法选择路径，在同一地域及通用动作机制下比较后续事务；仅换姓名立绘作为负对照",
+      "expectedInvariant": "实际条件或经历变化可形成可追溯的不同机会及责任；纯表现替换不改变规则结果；各Run独立，无未经批准家族收益"
     }
   ]
 }
