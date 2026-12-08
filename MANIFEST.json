@@ -257,8 +257,8 @@
     },
     {
       "path": "04-UI-UX/UI_COMPONENT_CONTRACT.json",
-      "sizeBytes": 95701,
-      "sha256": "b6ef9c5e79c666cf2ecfbbb3acc60619050f9abbfe9358f44e255baedf704f9b"
+      "sizeBytes": 95937,
+      "sha256": "9a6e806e9895e6a16d1f5f4dbd9ab99bde8c429106751b6d961fa4fdcd84ce12"
     },
     {
       "path": "05-ART-ASSETS/ASSET_CATALOG.json",
@@ -317,8 +317,8 @@
     },
     {
       "path": "05-ART-ASSETS/VISUAL_SYSTEM.md",
-      "sizeBytes": 3196,
-      "sha256": "66fbc0056c86fb5bc56243ad8fb5468a4eaf32ab147d7c92daf8817295d2aee5"
+      "sizeBytes": 3383,
+      "sha256": "94bb733ad7057c9dc64639b084c5b3518b931f4e1385fb7c33cb3974de022d0e"
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_ART_HANDOFF.md",
@@ -437,8 +437,8 @@
     },
     {
       "path": "08-QA/VALIDATE_UI_COMPONENTS.py",
-      "sizeBytes": 8844,
-      "sha256": "a57d1fb1c3d65b6313bcacc0da9e2ff10eecce4c6d803a15dc8bb205380716f4"
+      "sizeBytes": 8962,
+      "sha256": "eec38c038d48f1c2dea5167ca124339e98d4a1a1d53743c8ea3ad93c4c050bd2"
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",
@@ -847,8 +847,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",
-      "sizeBytes": 8866,
-      "sha256": "66259121de7b316a174b20951f53d11181a9dc4d838e2fbeda2b962f0aa84ebc"
+      "sizeBytes": 9140,
+      "sha256": "d1ca017faa39487b04bd6a54a0a48d7439c0ad754a2d3abd6c7fa28289eb362f"
     },
     {
       "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/CAMERA_USER_REFERENCE.png",

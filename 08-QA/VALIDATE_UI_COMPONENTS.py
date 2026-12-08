@@ -19,7 +19,8 @@ assert all('HUD_PERSON_SNAPSHOT' in m[k]['components'] for k in ['RANDOM_PERSON_
 lock=d['visualMasterLock'];assert lock['status']=='REPRESENTATIVE_PAGES_PENDING' and lock['nextProductionScreen']=='FAMILY_HOME'
 assert [x['screenId'] for x in lock['representativePages']]==['FAMILY_HOME','DIALOGUE_2D']
 assert all(x['status']=='PENDING_USER_APPROVAL' for x in lock['representativePages'])
-assert lock['productionOrder']==['PAGE_CONTRACT','ONE_FULL_PAGE','USER_APPROVE_FULL_PAGE','EXTRACT_REQUIRED_LAYERS','REGISTER_AND_VALIDATE','ENGINE_IMPLEMENTATION','NEXT_PAGE']
+assert lock['productionOrder']==['PAGE_CONTRACT','ONE_FULL_PAGE','USER_APPROVE_FULL_PAGE','EXTRACT_REQUIRED_LAYERS','REGISTER_AND_VALIDATE','NEXT_PAGE']
+assert any('下一页不等待正式工程实现' in rule and 'VISUAL-BASELINE-001' in rule and 'DATA-001' in rule for rule in lock['rules'])
 assert lock['sourceBindings']==[]  # 当前未获批基线的断言，不是未来审批流程；有实际审批后须同步更新源校验与准入门禁。
 cat=load('05-ART-ASSETS/ASSET_CATALOG.json')['assets']; paths={a['path']:a for a in cat}
 assert {x['path'] for x in lock['referenceSources']}==set(paths)
