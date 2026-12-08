@@ -57,8 +57,8 @@
     },
     {
       "path": "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
-      "sizeBytes": 7090,
-      "sha256": "ce8460af7fbeafb715ce4ff041414a9b9c7676db619607156c5bb299c755fbcd"
+      "sizeBytes": 8331,
+      "sha256": "630b6d827d0522caade29087265b26e71bec7d2a2447954a51a04caa9359439b"
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
@@ -77,8 +77,8 @@
     },
     {
       "path": "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
-      "sizeBytes": 8776,
-      "sha256": "c78d35416685d330fa1dcacceed1188e035da85407b633f77d3f18aad8363d3f"
+      "sizeBytes": 9277,
+      "sha256": "ab16022bb0b502fd4990290de346d2ae710dc9e06295bcee7abb201f12cf79fa"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
@@ -132,8 +132,8 @@
     },
     {
       "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
-      "sizeBytes": 5594,
-      "sha256": "1756a2da24a4be854763fd32a1135ed797d685ee9834fea775152448cfa2ae3a"
+      "sizeBytes": 5960,
+      "sha256": "f6267b6b84e38b46f07476d21a44af66d79395bb7c0234e1a8b30fa9aa463e92"
     },
     {
       "path": "04-UI-UX/SCREENS/ACTION_RESULT.md",

@@ -9,7 +9,7 @@
 - 入局消耗及终章白名单成果分别通过幂等权威事务确认；冻结终章文字不作为经济结算依据。
 
 ## 可实施的生命周期骨架
-`active <-> paused`; `active -> natural-ended -> settlement-pending -> settled`；`active/paused -> abandoned`。放弃是否进入结算及具体奖励策略均待确定。失败或回连时不得重开已经结束的 Run。
+`active <-> paused`; `active -> natural-ended -> settlement-pending -> settled`；`active/paused -> abandoned`。放弃是否进入结算及具体奖励策略均待确定。失败或回连时不得重开已经结束的 Run。已合法提交的 abandoned 为不可恢复模拟的终止状态，保留原 Run 身份及已提交事实，不伪造死亡、自然终章或结算资格；重复放弃请求不得产生额外后果。暂停、退出页面、进程中断和网络失败不得隐式转换为 abandoned。主动放弃的操作开放条件、交互出口及奖惩仍待既有产品决策，未批准不得开放正式操作。
 
 ## 记录和状态
 `RunIdentity`需包含 runId、actorId、entryTxnId、familySnapshotId、worldAnchor、rulesVersion、historyVersion、configVersion、seed 等语义；局内事件含 eventId、causalRefs、timeDomain、rulesVersion。字段名和格式由共享 schema 统一。
@@ -51,4 +51,4 @@
 支持用途按 WORLD_AND_FAMILY.md，原子消耗、冻结条件、资格与重试按 TRANSACTIONS_AND_VERIFIABILITY.md 的成长事务测试。待结算、已到账、已消费分别显示；并发申请不得超额，不能以陈旧快照覆盖真实宗族。未批准支持、费用或补偿策略不得开放生产操作。公共成绩与可消费余额分离，榜单语义按 WORLD_AND_FAMILY.md。
 
 ## 阶段归结的产品决策边界（D-SIM-01 / D-FAMILY-01 / D-SEASON-01）
-允许阶段性体验组织不等于允许阶段提前结算。现行生命周期骨架保持不变，合法自然终章外的阶段归结、主动放弃收益及跨季结算归属均待批准，不新增正式结束状态或奖励入口。候选需验证已兑现事实、未履约义务、已发生损失及提前退出套利；不能用人为扣分公式替代实际事实。暂停可恢复，不发放新增成果。人生回顾与家族收益分别显示；早逝不是自动失败或额外奖励，寿命与点击次数不直接作为奖励依据。未批准策略保持 BLOCKED_DECISION。
+阶段连续性与隔离对照按 CAUSE_AND_CHARACTER_AGENCY.md 的人生阶段候选执行。允许阶段性体验组织不等于允许阶段提前结算。现行生命周期骨架保持不变，合法自然终章外的阶段归结、主动放弃收益及跨季结算归属均待批准，不新增正式结束状态或奖励入口。候选需验证已兑现事实、未履约义务、已发生损失及提前退出套利；不能用人为扣分公式替代实际事实。暂停可恢复，不发放新增成果。人生回顾与家族收益分别显示；早逝不是自动失败或额外奖励，寿命与点击次数不直接作为奖励依据。未批准策略保持 BLOCKED_DECISION。
