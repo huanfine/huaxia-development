@@ -402,8 +402,8 @@
     },
     {
       "path": "08-QA/PACKAGE_INTEGRITY.md",
-      "sizeBytes": 3664,
-      "sha256": "ccf5f5c9ef1217da8bc1ea4f4f5f6a4ae239bc34bb0ab4fb20969a8d75458982"
+      "sizeBytes": 3911,
+      "sha256": "d33f55c3f183421c2663c8804617ce0082e56d3bd78c13c9705ac774d620f495"
     },
     {
       "path": "08-QA/REBUILD_MANIFEST.py",
@@ -442,8 +442,8 @@
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",
-      "sizeBytes": 4268,
-      "sha256": "222dabf2c2eb0fe8c5ca99d964a06fd737c8501cc52eb63afba67d5c4c31c04e"
+      "sizeBytes": 5443,
+      "sha256": "4abc18c65aa7a7df228f83064e8683c7719cc1cdad85caab157cf104627f9f40"
     },
     {
       "path": "08-QA/VERIFY_RESOURCE_SYNC.py",
@@ -662,8 +662,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_HISTORICAL_BINDINGS.py",
-      "sizeBytes": 1999,
-      "sha256": "e843e97fea4b5a773877615c6004093cab5405a0bb39b9ae8f70822e92e4b672"
+      "sizeBytes": 2005,
+      "sha256": "1128f1aa8e72672d7d4a390adfeeb08289f39da73022a16c46e2ac34ad960fcb"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py",
