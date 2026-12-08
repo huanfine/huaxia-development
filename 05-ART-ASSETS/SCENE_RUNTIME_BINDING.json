@@ -76,7 +76,7 @@
     "InteractionHitRegion resolves a targetRef in the current authorized projection; observation and opening or closing dialogue are navigation only; explicitly submitted business actions are revalidated by the rules engine",
     "Approved full master is visual source; extraction and runtime asset admission require separate verification",
     "Static buildings, ground and static shadows may stay composed; separate only required dynamic objects, actors, occluders and UI",
-    "Renderer and camera parameters are not fixed until approved and device validated",
+    "Current production uses pre-rendered 2D only; renderer implementation and camera parameters require approval and device validation; real-time 3D is out of scope.",
     "Shared scene templates share immutable visual resources only, never mutable family or Run state; semantic hotspots are shown only when their authorized target and visibility conditions hold"
   ],
   "requirementsByScreen": {
@@ -115,6 +115,15 @@
       "NPCSlots",
       "InteractionHitRegions",
       "OcclusionOrder"
+    ],
+    "DIALOGUE_2D": [
+      "AuthorizedSceneInstance",
+      "RunClockHUD",
+      "SameSceneCrop",
+      "StableVisualIdPortrait",
+      "VisibleDialogue",
+      "ConditionalCriticalDecisionPreview",
+      "IndependentAuthorizedConfirmation"
     ]
   },
   "controlledSceneRequirements": {
@@ -163,6 +172,7 @@
       "SceneState",
       "VisualPresentation"
     ],
-    "runtimeAdmissionApproved": false
+    "runtimeAdmissionApproved": false,
+    "presentationConstraint": "PRE_RENDERED_2D_ONLY"
   }
 }

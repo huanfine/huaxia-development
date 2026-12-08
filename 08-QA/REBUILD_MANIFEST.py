@@ -17,6 +17,12 @@ def index(items):
         raise SystemExit('duplicate manifest entry')
     return result
 
+for p in r.rglob('*'):
+ rel=p.relative_to(r)
+ if '.git' in rel.parts:continue
+ if p.is_symlink() or any(x in ('__pycache__','.DS_Store','.pytest_cache') for x in rel.parts) or p.name.endswith(('.pyc','.pyo')) or p.name.startswith('.manifest-'):
+  raise SystemExit('unsafe or temporary package path: '+rel.as_posix())
+
 old = index(json.loads(m.read_text(encoding='utf8'))['files'])
 items = [entry(p) for p in sorted(r.rglob('*')) if p.is_file() and '.git' not in p.relative_to(r).parts and p != m]
 new = index(items)

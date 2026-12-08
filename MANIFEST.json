@@ -297,8 +297,8 @@
     },
     {
       "path": "05-ART-ASSETS/RESOURCE_SYNC_README.md",
-      "sizeBytes": 545,
-      "sha256": "299a8cebbc49a35536577574fdaf6bd5a987b467f8aa5efd313ee7d915490e40"
+      "sizeBytes": 1275,
+      "sha256": "7f9ca272600333abcb1ff92801eff51fc2328bb4e5dc1b300a4c676b9b076613"
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
@@ -307,8 +307,8 @@
     },
     {
       "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",
-      "sizeBytes": 4995,
-      "sha256": "45183331de76e6cc1042a0a31650c1b12b7e3233af5fef9408cfd0c200858b06"
+      "sizeBytes": 5378,
+      "sha256": "a2e30931b64bf4bad1cdde62f13bb50c089e7868220d5afd10d2092e78cfed40"
     },
     {
       "path": "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
@@ -407,13 +407,13 @@
     },
     {
       "path": "08-QA/REBUILD_MANIFEST.py",
-      "sizeBytes": 2007,
-      "sha256": "9ba79d507cb8d957042589cdb67443d7db92b1f78f1d370a8fc890dd9f28eeb8"
+      "sizeBytes": 2325,
+      "sha256": "147518057dc4c01111cbf7efb476f73deca41c664d97f4feed2d37183629e956"
     },
     {
       "path": "08-QA/VALIDATE_ASSET_INDEXES.py",
-      "sizeBytes": 2369,
-      "sha256": "0b8a657470bf63c67d79e8234bd4e3ea1028709a2fe82ee322c03c02addcc63f"
+      "sizeBytes": 2573,
+      "sha256": "551a5afa32429ae56e300aca151b9616a5d75bb77289493164c71c042916c222"
     },
     {
       "path": "08-QA/VALIDATE_CURRENT_MAP_ASSETS.py",
@@ -432,8 +432,8 @@
     },
     {
       "path": "08-QA/VALIDATE_PACKAGE.py",
-      "sizeBytes": 8301,
-      "sha256": "cb92c310fa29df6f06d29504a2540e5e39e227bf6784163a479c46531f7c7f33"
+      "sizeBytes": 8686,
+      "sha256": "1fd4338c4f44d8e6f410373c0c2077cd82b5feab4dda1212d0d0392dc331274d"
     },
     {
       "path": "08-QA/VALIDATE_UI_COMPONENTS.py",
@@ -447,8 +447,8 @@
     },
     {
       "path": "08-QA/VERIFY_RESOURCE_SYNC.py",
-      "sizeBytes": 1238,
-      "sha256": "a93f0245ea9617c019be5b9de31923f8fae9543b54ca491d755056bd117eb28f"
+      "sizeBytes": 2506,
+      "sha256": "d94747eeaa72b1e9b52948307b2b6cf8414d35f72d0d9b0622bbf7601d9ad10f"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",

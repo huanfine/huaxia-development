@@ -27,5 +27,7 @@ assert len({x['path'] for x in sync['files']})==len(sync['files'])
 for a in sync['files']:
  assert a['path'] in files and a['path'] not in review; verify(a['path'],a['sha256'],a['sizeBytes']); assert a['sha256']==files[a['path']]['sha256']
 assert {a['path'] for a in sync['files']}=={a['path'] for a in mapidx['assets']}|{mapidx['authoritativePlacementContract']}
-assert read('13-RUNTIME-ASSETS/RUNTIME_ASSET_MANIFEST.json')['assets']==[]
+runtime=read('13-RUNTIME-ASSETS/RUNTIME_ASSET_MANIFEST.json')
+assert runtime['status']=='BLOCKED_NO_APPROVED_ASSETS' and not runtime['assets']
+# Formal admission remains blocked pending approved evidence schema; recursive runtime inventory is checked by VERIFY_RESOURCE_SYNC.py.
 print('PASS: canonical reference catalog, modern geography, resource sync, manifest, empty runtime whitelist; no production approval')

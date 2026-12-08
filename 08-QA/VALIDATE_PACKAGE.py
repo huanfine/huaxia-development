@@ -39,6 +39,12 @@ manifest=json.loads((ROOT/'MANIFEST.json').read_text(encoding='utf8'))
 entries={x['path']:x for x in manifest['files']}
 def package_file(p):
  return p.is_file() and '.git' not in p.relative_to(ROOT).parts and p!=ROOT/'MANIFEST.json'
+for p in ROOT.rglob('*'):
+ rel=p.relative_to(ROOT)
+ if '.git' in rel.parts:continue
+ require(not p.is_symlink() and not any(x in ('__pycache__','.DS_Store','.pytest_cache') for x in rel.parts) and not p.name.endswith(('.pyc','.pyo')) and not p.name.startswith('.manifest-'),'unsafe or temporary package path '+rel.as_posix())
+if errors:
+ print('FAIL:',*errors,sep='\n - ');sys.exit(1)
 actual={p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*') if package_file(p)}
 require(actual==set(entries),'manifest file paths mismatch')
 require(len(entries)==len(manifest['files']),'duplicate manifest entry')
