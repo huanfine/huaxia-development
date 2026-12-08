@@ -295,6 +295,21 @@
       "id": "life_multirun_meaningful_difference",
       "inputVariation": "两位不同冻结族人及同一族人的两条合法选择路径，在同一地域及通用动作机制下比较后续事务；仅换姓名立绘作为负对照",
       "expectedInvariant": "实际条件或经历变化可形成可追溯的不同机会及责任；纯表现替换不改变规则结果；各Run独立，无未经批准家族收益"
+    },
+    {
+      "id": "family_next_entry_support_counterfactual",
+      "inputVariation": "第一局同一合法终章，分别为待结算、已确认及重复资格；第二局固定同一合格人物、锚点、种子和合法命令，对照不使用支持与使用获准测试支持",
+      "expectedInvariant": "只有已确认可用余额可用于支持；支持与入局原子提交并冻结实际条件；既有Run不改变；支持改变合法准备条件或成本，不保证NPC同意、成功或额外奖励"
+    },
+    {
+      "id": "family_support_no_self_financing_repeat",
+      "inputVariation": "同一族人反复体验同一成果类别；使用统一跨模块测试配置，比较首次合格、重复资格、不同成果以及未批准/失败支持；不混用局部夹具",
+      "expectedInvariant": "按已批准测试资格规则去重，不通过支持消费、种子或幂等键重置资格；未提交入局不扣减，已提交重试不重复扣减；公共累计成绩不随余额消费变化；不声称测试参数已平衡"
+    },
+    {
+      "id": "family_return_distinct_sources",
+      "inputVariation": "旧Run终章前后真实家族按可信世界时间发生独立成员变化；返回时同时存在真实纪事、局内回顾、待确认或已确认收益及候选失效",
+      "expectedInvariant": "各来源及时间域分别呈现，当前家族版本决定新入局资格；局内未来不进入真实纪事，已冻结Run不被更新；无合法候选不伪造人物"
     }
   ]
 }

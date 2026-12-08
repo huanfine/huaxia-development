@@ -47,8 +47,8 @@
     },
     {
       "path": "02-GAME-WORLD/WORLD_AND_FAMILY.md",
-      "sizeBytes": 15369,
-      "sha256": "c3271b4e6a7d1e8f0112aabba378dcf81d3909ded1ebe9a93e94dad6dbc6e246"
+      "sizeBytes": 17144,
+      "sha256": "395e4c5776febadfd8ec40a8e423f8af183f1795cd3f2dfb43db6ba960f6c668"
     },
     {
       "path": "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
@@ -87,8 +87,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
-      "sizeBytes": 13212,
-      "sha256": "6757dfb608e38aaf227ff32658f4c63112351be67e0258a483d30c8183cf0cd4"
+      "sizeBytes": 14732,
+      "sha256": "ff9758ff68cf2d0742607b8052917679f1ce206070ec2e281c7e38530c414c47"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/README.md",
