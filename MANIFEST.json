@@ -807,8 +807,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_QUEUE.json",
-      "sizeBytes": 29331,
-      "sha256": "690e03e9cab4c28a2ded05b0d50b2cf55260a88d11294deacd0e6a12623c2dd9"
+      "sizeBytes": 30188,
+      "sha256": "40d3a6503fd1153238176ef88080903f9315b71a2d46de3bdc84f0615a56fa66"
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_STATE_MACHINE.md",
