@@ -310,6 +310,21 @@
       "id": "family_return_distinct_sources",
       "inputVariation": "旧Run终章前后真实家族按可信世界时间发生独立成员变化；返回时同时存在真实纪事、局内回顾、待确认或已确认收益及候选失效",
       "expectedInvariant": "各来源及时间域分别呈现，当前家族版本决定新入局资格；局内未来不进入真实纪事，已冻结Run不被更新；无合法候选不伪造人物"
+    },
+    {
+      "id": "npc_third_party_knowledge_vs_capacity",
+      "inputVariation": "合成A与B实际履约，C有独立待办；固定真实资源变化，分别令C合法见证、延迟收到消息或完全不知；另设仅接受未履约对照",
+      "expectedInvariant": "实际资源和承诺占用按已提交事实影响合法容量；C的主观判断仅随合法获知更新；不把承诺当履约，不向不知情者泄露底层原因；后续请求仍独立校验"
+    },
+    {
+      "id": "npc_network_shared_capacity_and_autonomy",
+      "inputVariation": "合成A与C分别向B提出合法请求，共享有限劳力与期限；改变请求顺序、资源余量及玩家不介入路径；含B自主向C提出请求",
+      "expectedInvariant": "同一时点按统一调度裁决实际容量，不重复占用，不按玩家身份优先；只有真实需要、可知来源与合法意图形成后续事务；保留拒绝与未完成义务"
+    },
+    {
+      "id": "npc_network_rumor_correction_replay",
+      "inputVariation": "同一事实经B与C转述到A，消息重复、迟到或矛盾；中途保存恢复，再通过合法探询核验",
+      "expectedInvariant": "转述保留原始出处，重复不增加独立证据；纠正只更新合法知情者的认知及受影响意图，不倒改既有已提交事实；连续与恢复执行一致，其他Run不受影响"
     }
   ]
 }

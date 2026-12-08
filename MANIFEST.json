@@ -62,8 +62,8 @@
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
-      "sizeBytes": 6411,
-      "sha256": "b146c5b9cb5977c8de35ae5fff19f20bea9e0448be80963ff4dcc4d1bc0b3d77"
+      "sizeBytes": 8396,
+      "sha256": "cc54de87f93555eadb65855e5d61f706a331b06a7f607567b4cb9d979f732fca"
     },
     {
       "path": "03-GAMEPLAY/OFFLINE_AND_AUTH.md",
@@ -87,8 +87,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
-      "sizeBytes": 14732,
-      "sha256": "ff9758ff68cf2d0742607b8052917679f1ce206070ec2e281c7e38530c414c47"
+      "sizeBytes": 16132,
+      "sha256": "f55227869f566f18b690ee44a47505a3f5e8a492079d1974a88e94b09e7a722f"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/README.md",
