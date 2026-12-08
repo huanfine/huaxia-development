@@ -5,7 +5,7 @@
 **设计状态：** `CURRENT_SPEC`；**美术审批：** `NOT_VERIFIED`
 
 ## 页面职责与绑定
-合法locationId、场景模板、人物/物件投影。
+合法locationId、场景模板、人物/物件投影。作为 SITUATION_2D 的可选地点信息浏览入口，不是第二个生活主界面或入局后的必经步骤；复用同一授权 SceneInstance、场景源和可见状态，不另行初始化人物、事务或模拟时钟。返回或进入合法对话时按当前状态重新核验目标。
 
 ## 合法交互与出口
 OBSERVE 查看当前合法地点及可见信息；INTERACT 进入合法 SITUATION_2D 或 DIALOGUE_2D。仅导航不提交行动。

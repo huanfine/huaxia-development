@@ -87,8 +87,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
-      "sizeBytes": 14631,
-      "sha256": "1b384b78a2b3b45c204417a718c8dcc5286fb8a7e3c6d6b4f69a729e76ac7e8f"
+      "sizeBytes": 15704,
+      "sha256": "fd2f056d6fdab425a981430a3970dbcddc0fb91c0b2f238f9fe311edf7f34f54"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/README.md",
@@ -132,8 +132,8 @@
     },
     {
       "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
-      "sizeBytes": 5594,
-      "sha256": "1756a2da24a4be854763fd32a1135ed797d685ee9834fea775152448cfa2ae3a"
+      "sizeBytes": 6176,
+      "sha256": "591865e57a081d96b6beab1af6a7c03551c3fe31c435b31c2e3eac0f190fdf39"
     },
     {
       "path": "04-UI-UX/SCREENS/ACTION_RESULT.md",
@@ -192,8 +192,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/LOCATION_OVERVIEW_2D.md",
-      "sizeBytes": 1228,
-      "sha256": "675dc00ef2831c0638d4e96991ebe8af33eb8397d45c07022c8d266d38e5f59d"
+      "sizeBytes": 1523,
+      "sha256": "aacba6066609449abcd70b891e563fe86a4dd97c19535fa41bc7c3ca713d5ca4"
     },
     {
       "path": "04-UI-UX/SCREENS/MODERN_CLUES.md",
@@ -232,8 +232,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/SITUATION_2D.md",
-      "sizeBytes": 1761,
-      "sha256": "cc4daedfd4cf6b56f1f222926083a50b33dbada1dc69fdcd09f4cb7cb5150652"
+      "sizeBytes": 2066,
+      "sha256": "81af21324a6d45e61afd482b6ced38f074a461e3f67518b2a2acb282d82594c3"
     },
     {
       "path": "04-UI-UX/SCREENS/SPLASH.md",
