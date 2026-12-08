@@ -20,4 +20,4 @@ VIEW_RESULT 仅查看已提交行动反馈；返回 SITUATION_2D 或按注册表
 通用导航、运行状态及恢复按 ROUTE_AND_STATE_CONTRACT.md；组件、尺寸、安全区与布局按 UI_COMPONENT_CONTRACT.json；美术与资产按 VISUAL_SYSTEM.md；共性验收按 08-QA/ACCEPTANCE.md。
 
 ## 动态叙事候选（TEST_ONLY）
-结果仅渲染已提交的因果事实，引用 actionId/factId；隐藏原因不得泄露，重复提交不产生重复后果。 以 SIMULATION_PIPELINE.md 为规则权威。
+结果仅渲染已提交的因果事实，引用 actionId/factId；隐藏原因不得泄露，重复提交不产生重复后果。承诺成立、实际履约、合法拒绝及非法命令校验反馈不得使用同一成功文案；只呈现实际可知的变化与期限。文案样板统一见 CONTENT_AND_ART_DELIVERY_GUIDE.md，以 SIMULATION_PIPELINE.md 为规则权威。

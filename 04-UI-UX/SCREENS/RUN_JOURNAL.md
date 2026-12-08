@@ -20,7 +20,7 @@ VIEW 按 RunTime 查看已有记录，返回 SITUATION_2D。回看不提交行�
 通用导航、运行状态及恢复按 ROUTE_AND_STATE_CONTRACT.md；组件、尺寸、安全区与布局按 UI_COMPONENT_CONTRACT.json；美术与资产按 VISUAL_SYSTEM.md；共性验收按 08-QA/ACCEPTANCE.md。
 
 ## 动态叙事候选（TEST_ONLY）
-日常事实可按时段聚合；保留事实 ID 与因果引用，不将未发生的推测写为纪事。 以 SIMULATION_PIPELINE.md 为规则权威。
+日常事实可按时段聚合；保留事实 ID 与因果引用，不将未发生的推测写为纪事。约定与兑现分别按实际事实记录，消息按人物合法知悉时间及来源投影；迟到消息不得使早期纪事表现为当时已经知情。重复打开或重试不重复追加事实。文案样板统一见 CONTENT_AND_ART_DELIVERY_GUIDE.md，以 SIMULATION_PIPELINE.md 为规则权威。
 
 ## 人物记忆反馈候选（TEST_ONLY）
 对已知关键经历可展示人物、当时处境、已发生行为及其可见后果，引用同一事实记录。无事实则保持空态；不预告未来、不把评价当事实。回顾不修改世界状态，不触发奖励。跨局档案入口未批准，保持现有路由与数据域。

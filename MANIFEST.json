@@ -7,8 +7,8 @@
     },
     {
       "path": "00-START-HERE/CONTENT_AND_ART_DELIVERY_GUIDE.md",
-      "sizeBytes": 15305,
-      "sha256": "14ca14625b74b068be1bfd369ce5c2fbf512bcdab8c15d8205772495a4099536"
+      "sizeBytes": 18705,
+      "sha256": "7a683af886e399535fccc9881816b1a21506b157d37007ba17a5c0b5d742e64e"
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
@@ -137,8 +137,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/ACTION_RESULT.md",
-      "sizeBytes": 1366,
-      "sha256": "f7b34029f01fa372b9fa48d7c8474bf567aa169fca4e8ce491d5c258858dab2c"
+      "sizeBytes": 1567,
+      "sha256": "b6d914d9975779d66c9b29e6fe218af6895cbcd4d33e1bc8289b841ebd269fed"
     },
     {
       "path": "04-UI-UX/SCREENS/BRANCHES.md",
@@ -162,8 +162,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/DIALOGUE_2D.md",
-      "sizeBytes": 2144,
-      "sha256": "792733faae63465da0d3d4ba8c5ae81725e0a9613a3285933d530771974695ac"
+      "sizeBytes": 2584,
+      "sha256": "a0cd046c1cb16954a009e6fb1f2ee77b23e0bd883f3a359d63c77e2a1f38d041"
     },
     {
       "path": "04-UI-UX/SCREENS/ERA_INTRO.md",
@@ -227,8 +227,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_JOURNAL.md",
-      "sizeBytes": 1572,
-      "sha256": "1379ec3fcd41dcda1bbb99412ceb467f0b201489d3aecc7857bb5bffd8bdfeb3"
+      "sizeBytes": 1833,
+      "sha256": "1da60f960ee0be8063e62c6591fba9e89b9d1029cfda04a2ba6bc27b7bbc491d"
     },
     {
       "path": "04-UI-UX/SCREENS/SITUATION_2D.md",
