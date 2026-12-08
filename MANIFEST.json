@@ -57,8 +57,8 @@
     },
     {
       "path": "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
-      "sizeBytes": 8331,
-      "sha256": "630b6d827d0522caade29087265b26e71bec7d2a2447954a51a04caa9359439b"
+      "sizeBytes": 9097,
+      "sha256": "5674c02c9c744e5744e1c51767eb480b3a757f8e976efcdd2493b4cc390746c8"
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
@@ -87,8 +87,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
-      "sizeBytes": 16891,
-      "sha256": "eea50235a0f02f7299d06cf4446e526b13e9323b6e1eb7db599cfae82514bf2a"
+      "sizeBytes": 17631,
+      "sha256": "dfdfb4f318e6f83278648d9d83d46d93fe1347a0e236de48488a16a0fc2939db"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/README.md",
@@ -392,8 +392,8 @@
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
-      "sizeBytes": 15219,
-      "sha256": "651d659995dc4ac590c52bacf8a62f5b1c636dd52291b98932f422919ecefe86"
+      "sizeBytes": 15395,
+      "sha256": "f61d5a0648b3d6973945594e86e6d7e7e691a7c238b252239873bbd9d4abe66a"
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
