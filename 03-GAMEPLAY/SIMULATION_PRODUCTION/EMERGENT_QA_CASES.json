@@ -275,6 +275,21 @@
       "id": "ui_end_feedback_vs_credit",
       "inputVariation": "同一合法终章分别处于待确认、拒绝、已确认结算；重复打开终章并返回宗族",
       "expectedInvariant": "事实回顾与结算状态分离；未确认不显示到账，已确认按权威结果展示一次；返回宗族不覆盖真实族人状态或WorldClock。"
+    },
+    {
+      "id": "test_growth_evidence_and_eligibility",
+      "inputVariation": "同起点对照仅获学习机会、实际获得知识、重复投影已提交事实、随后失去合法资格；固定无关条件",
+      "expectedInvariant": "仅实际获知知识可作为候选成长证据；后续行动重新核验资格及硬条件；重试/投影不新增经历；失效不抹除过去，不自动发放家族收益"
+    },
+    {
+      "id": "test_growth_visible_causal_feedback",
+      "inputVariation": "对照实际履约与仅接受承诺；同一已知事实在行动反馈与本局经历重复查看，并加入另一NPC未知的消息",
+      "expectedInvariant": "可知成长或关系变化引用真实因果事实，承诺与履约分别呈现；未知信息不泄露，查看不改变状态，不新增经验或奖励"
+    },
+    {
+      "id": "test_life_stage_continuity",
+      "inputVariation": "同一起点跨合成年龄或责任变化边界，保留未履约承诺；对照不中断和边界前后恢复",
+      "expectedInvariant": "合法行动重新评价，原承诺期限、关系、经历与随机流连续；不凭阶段授予资格或结算；历史覆盖缺口不伪造终章"
     }
   ]
 }

@@ -57,8 +57,8 @@
     },
     {
       "path": "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
-      "sizeBytes": 7090,
-      "sha256": "ce8460af7fbeafb715ce4ff041414a9b9c7676db619607156c5bb299c755fbcd"
+      "sizeBytes": 7760,
+      "sha256": "26a57c670525f6b62e582aab6639c75b955d8fb8cf5cbd93427fd06034837b28"
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
@@ -87,8 +87,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
-      "sizeBytes": 11590,
-      "sha256": "92b2446d81c5148973b99e9f3166bb90f528079fb2b7e24a58c9f9c44ed44811"
+      "sizeBytes": 12810,
+      "sha256": "2be9e895cc89f16a17006e429b755495b28ebaeac827cc060d6ba12d3a9eedd8"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/README.md",
@@ -227,8 +227,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_JOURNAL.md",
-      "sizeBytes": 1572,
-      "sha256": "1379ec3fcd41dcda1bbb99412ceb467f0b201489d3aecc7857bb5bffd8bdfeb3"
+      "sizeBytes": 1871,
+      "sha256": "e88d37bbae96cff390c0bcd29d3f4d493cfaab26a4c6d1be8e6e50b474015803"
     },
     {
       "path": "04-UI-UX/SCREENS/SITUATION_2D.md",
