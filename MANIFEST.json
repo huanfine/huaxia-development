@@ -7,8 +7,8 @@
     },
     {
       "path": "00-START-HERE/CONTENT_AND_ART_DELIVERY_GUIDE.md",
-      "sizeBytes": 10332,
-      "sha256": "2891f4e4d524276c10384f7cd46dad177fe494239a6ad9751ca2ea01adddede6"
+      "sizeBytes": 12674,
+      "sha256": "ed006f49b47728e4b16baa93bd1307f04ef12b2552217db2dbc1d8118f12f644"
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
@@ -72,8 +72,8 @@
     },
     {
       "path": "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
-      "sizeBytes": 2586,
-      "sha256": "1117826f7e77694a83fba7f66580fe5e2566a4d7f13805d83cd906a5e1d7c871"
+      "sizeBytes": 2932,
+      "sha256": "1a5240ea5a275cca31c6ca965737a1ba06ccf4dcbea0711e306ed5676aa98e2e"
     },
     {
       "path": "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
@@ -127,8 +127,8 @@
     },
     {
       "path": "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
-      "sizeBytes": 5021,
-      "sha256": "326bdbc997f943afcfeaf7a8048721f7f82823ecbfb4617c0f83127fb5a26141"
+      "sizeBytes": 5459,
+      "sha256": "741fb3b9defff14c3e89b7efb268fd3e250a0d27aa167f22a681d55ced9f1463"
     },
     {
       "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
