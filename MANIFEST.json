@@ -62,8 +62,8 @@
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
-      "sizeBytes": 6118,
-      "sha256": "8cec593798026a32d8f9f940a004230f6fa6b79b1e387420adc966d35428b7b1"
+      "sizeBytes": 6411,
+      "sha256": "b146c5b9cb5977c8de35ae5fff19f20bea9e0448be80963ff4dcc4d1bc0b3d77"
     },
     {
       "path": "03-GAMEPLAY/OFFLINE_AND_AUTH.md",
@@ -352,8 +352,8 @@
     },
     {
       "path": "06-DATA-CONTRACTS/ENTRY_VERTICAL_SLICE.json",
-      "sizeBytes": 5088,
-      "sha256": "2803cff69c919a92e3746662e9183547536d7cb15cdec11def58ae19af2871c2"
+      "sizeBytes": 5218,
+      "sha256": "0df544b255047a778ea4fd54123209588fac1f850355e423f83237a6b8d9a30f"
     },
     {
       "path": "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
@@ -362,8 +362,8 @@
     },
     {
       "path": "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
-      "sizeBytes": 7093,
-      "sha256": "47d5119e5f659ecc73f70c7e0a1e89d6000473fac2781825c340775853e4f4a0"
+      "sizeBytes": 7376,
+      "sha256": "417e906e851a9dc30bf3293549a33181974edbcb065d79a53be398429e09d649"
     },
     {
       "path": "07-ENGINEERING/DELIVERY_ACCEPTANCE.md",

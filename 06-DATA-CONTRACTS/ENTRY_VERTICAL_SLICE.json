@@ -88,7 +88,7 @@
         "approvedCostAppliedOnce",
         "applicableRandomCandidateBindingRevalidated"
       ],
-      "mutation": "CREATE_ONE_RUN"
+      "mutation": "NO_RUN_CREATE"
     },
     {
       "source": "ENTRY_CONFIRM",
@@ -160,6 +160,6 @@
     "Random selection is bound to a persisted candidate list; selecting a person outside it is illegal.",
     "For a new RANDOM entry, transaction authority revalidates persisted list membership and family/revision/world anchor/draw request/policy binding. Already committed identical authorized retries return the original result. Interface proposal only; no new approved fields or pricing.",
     "A valid random draw may return an empty bound list; the preview displays empty and disables CONTINUE. Empty eligible pool is not a missing authorization or a fabricated candidate. An invalid draw or unapproved policy remains blocked.",
-    "APPROVED represents the already committed entry transaction; the transition renders the authorized scene and never creates another Run. CREATE_ONE_RUN describes the transaction outcome, not a second UI mutation."
+    "APPROVED represents the already committed entry transaction; the transition renders the authorized scene and never creates another Run. The entry transaction creates exactly one Run; this route only reads that committed Run and renders its authorized scene. Scene loading failure preserves the committed Run and does not repeat entry or cost."
   ]
 }
