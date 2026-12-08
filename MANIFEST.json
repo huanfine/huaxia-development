@@ -52,8 +52,8 @@
     },
     {
       "path": "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
-      "sizeBytes": 5840,
-      "sha256": "4eb84ee5a5b113be03e91838e8026809d3e94b1d65bc7999d2d2b01d2a69c0e6"
+      "sizeBytes": 6187,
+      "sha256": "54e48435ee3adf136eac6233c463d83ec9aa54019ffecf9fb1f432cbdfedfa94"
     },
     {
       "path": "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
@@ -452,8 +452,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
-      "sizeBytes": 7434,
-      "sha256": "284b4dee3b2532d71e36aac3b891c42b113ec6b42ce9e245fa50f99ab6a9c11e"
+      "sizeBytes": 7790,
+      "sha256": "da543ec5b2788898644a7ddf0d0a83e914c37c9db6a427e3e4efb29813347f8f"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
@@ -462,8 +462,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/ADMISSION_RULES.md",
-      "sizeBytes": 12027,
-      "sha256": "1b233287b49a418e2bd2f8603cd8a5b0b666b37297246dc0af9e3f5519c51280"
+      "sizeBytes": 13554,
+      "sha256": "34656f68a6a5d344fc49471e77362f7e99ed4d74c0618a0cc2ccb8a6904a9043"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/CORE_SEATS_RESEARCH_CANDIDATES.json",
