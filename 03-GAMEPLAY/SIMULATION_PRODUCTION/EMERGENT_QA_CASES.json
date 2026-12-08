@@ -300,6 +300,16 @@
       "id": "test_regional_context_action_difference",
       "inputVariation": "固定合成人物、种子、时间与其他条件，仅改变已声明的测试地域适用范围；另设仅替换地名文案的负例",
       "expectedInvariant": "有效地域条件影响合法行动集合或机会成本；仅更换地名不改变事实；不适用或未批准的真实研究样本不得授予资格"
+    },
+    {
+      "id": "test_scene_observation_vs_action",
+      "inputVariation": "同一获准测试母版与场景实例，对照可见但不可行动对象、合法观察、合法准备及过期热点；固定其他条件",
+      "expectedInvariant": "可见对象不因行动失效被删除；无虚假任务入口；观察不提交业务；准备仅凭合法命令提交；过期热点重验不产生额外事实"
+    },
+    {
+      "id": "test_scene_commitment_vs_fulfillment",
+      "inputVariation": "同一合成乡里事务依次出现合法请求、承诺成立、实际履行或拒绝及后续需求；对话/结果中断后恢复",
+      "expectedInvariant": "同一场景源与身份连续；可知承诺和已实际履行分开投影；资源及必要物件状态仅随提交事实变化；重开反馈不重复消费；后续热点依当前合法事实重新计算"
     }
   ]
 }

@@ -20,4 +20,4 @@ OBSERVE 查看可见处境；ACT 提交合法行动后进入 ACTION_RESULT；TAL
 通用导航、运行状态及恢复按 ROUTE_AND_STATE_CONTRACT.md；组件、尺寸、安全区与布局按 UI_COMPONENT_CONTRACT.json；美术与资产按 VISUAL_SYSTEM.md；共性验收按 08-QA/ACCEPTANCE.md。
 
 ## 动态叙事候选（TEST_ONLY）
-处境提示按事实语义去重；观察点击不提交抉择；仅合法且具有实质差异的关键选项开放滑牌。 以 SIMULATION_PIPELINE.md 为规则权威。
+处境提示按事实语义去重；观察点击不提交抉择；仅合法且具有实质差异的关键选项开放滑牌。 可见对象与可提交行动分离；仅因行动资格失效不删除仍可见的人物或物件。承诺成立不提前表现资源交付或任务完成；已提交可知事实变化后重新评估热点及必要状态层。具体对照按 SCENE_ASSEMBLY_CONTRACT.md 的乡里事务与表现绑定候选；无新页面、图标体系或正式布局批准。 以 SIMULATION_PIPELINE.md 为规则权威。
