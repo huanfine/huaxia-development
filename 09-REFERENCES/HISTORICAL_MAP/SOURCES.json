@@ -546,6 +546,24 @@
       "evidenceScope": "别传记载幼年丧父、家贫及接触邻近书舍；个人经历",
       "licenseState": "TEXT_USE_REVIEW_REQUIRED",
       "notes": "在线检索核对该段；具体资助细节及底本待复核，不推定普遍免费教育、婚育或社会流动概率。"
+    },
+    {
+      "sourceId": "SGZ_WANG_XIU_11",
+      "title": "《三国志》魏书卷11·王修传",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://ctext.org/text.pl?if=gb&node=602456&remap=gb",
+      "evidenceScope": "北海营陵人物传记中的丧母、次年社日感念及邻里回应；另载照料患病的刘奉一家。",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "在线转录与识典古籍、维基文库卷11对读；非独立同时代证据。未完成底本校勘及适用范围、许可、产品审核；不推定亲属义务、疾病概率或社日普遍习俗。"
+    },
+    {
+      "sourceId": "SGZ_CHANG_LIN_23",
+      "title": "《三国志》魏书卷23·常林传及裴注引《魏略》",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://ctext.org/text.pl?if=gb&node=603000&remap=gb",
+      "evidenceScope": "河内温人常林的传记及魏略引文中的贫困、学习与耕作、妻馈食、避地上党耕种等个人经历。",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "在线转录及识典古籍卷23对读；正文与注引材料分辨使用；未完成底本校勘及许可审核。不推出普遍婚姻分工、迁徙政策、耕作权属或产量。"
     }
   ]
 }
