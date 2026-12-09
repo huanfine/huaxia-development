@@ -12,8 +12,8 @@
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
-      "sizeBytes": 3963,
-      "sha256": "b820c2008b8ad5f4bb817b1d9719174cce811bd5947fbcc41ff0b9b7548d56da"
+      "sizeBytes": 4116,
+      "sha256": "1428e6daea310521a0e484274c6c7cb9c05c265543f562824f5d5132955d1d3b"
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
@@ -27,8 +27,8 @@
     },
     {
       "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
-      "sizeBytes": 4654,
-      "sha256": "bc0c4c166b25812399d755dae71bcd79b47813bfce6c25255a6c6f52af6d72e8"
+      "sizeBytes": 4741,
+      "sha256": "8c5fdb9673bc3455ee6e408337de32a358dc2bcf41cb87aba91aed5b3b469e22"
     },
     {
       "path": "00-START-HERE/START.md",
