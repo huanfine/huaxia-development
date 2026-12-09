@@ -45,3 +45,5 @@
 3. `PERSON_PROFILE` 返回调用方；不能免费指定人物。
 4. 新入局请求的资格变更、可信世界锚点失效、人物快照或候选名单过期时主操作禁用；已提交请求的幂等恢复另按事务契约，不重复消耗。
 5. `ENTRY_CONFIRM` 不被 UI 生成 Agent 当作新增屏幕。
+
+注册表的 next/navigationTargets 为合法目标而非每次必经路径。SITUATION_2D 是主要生活场景；LOCATION_OVERVIEW_2D 为可选浏览；ACTION_RESULT 仅反馈已提交事实，普通自主行为和普通交谈不强制逐次进入结果页。观察、对话、结果及返回复用合法场景上下文并重验当前状态；导航本身不提交命令或直接推进 RunClock，实际调度遵从 SIMULATION_PIPELINE.md。不新增路由或跳过业务核验。

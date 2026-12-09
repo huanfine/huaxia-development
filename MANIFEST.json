@@ -17,8 +17,8 @@
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
-      "sizeBytes": 6446,
-      "sha256": "0e675b6dffebebd80832563dcf39ace6bac6a5998c21008807c40273708befc6"
+      "sizeBytes": 6515,
+      "sha256": "2d4097777cb059f8c4b491a7fbde9122b81dd900ca667ed2fb15444c5e1b7229"
     },
     {
       "path": "00-START-HERE/GAME_PRODUCTION_BRIEF.md",
@@ -57,8 +57,8 @@
     },
     {
       "path": "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
-      "sizeBytes": 9097,
-      "sha256": "5674c02c9c744e5744e1c51767eb480b3a757f8e976efcdd2493b4cc390746c8"
+      "sizeBytes": 9519,
+      "sha256": "b6ba3e912aaba18a8c0d02f02fb4b755fa90ef011cf0f1b773436d88b54e0fcc"
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
@@ -72,13 +72,13 @@
     },
     {
       "path": "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
-      "sizeBytes": 2932,
-      "sha256": "1a5240ea5a275cca31c6ca965737a1ba06ccf4dcbea0711e306ed5676aa98e2e"
+      "sizeBytes": 3304,
+      "sha256": "421ae002b1c76026e47f7f8b3b300de9573c49793e4adc9c1f264bf806228c0e"
     },
     {
       "path": "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
-      "sizeBytes": 9277,
-      "sha256": "ab16022bb0b502fd4990290de346d2ae710dc9e06295bcee7abb201f12cf79fa"
+      "sizeBytes": 9426,
+      "sha256": "da1bf59c82cda8d83859400a679043f9e923200ae00bb8f53e40339e100b026d"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
@@ -107,8 +107,8 @@
     },
     {
       "path": "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
-      "sizeBytes": 3162,
-      "sha256": "18a8992ff333f7686c764b8647370c3134e516e508a5edd80d6552e0f352723b"
+      "sizeBytes": 3488,
+      "sha256": "b04210ae21e542ab82f279c9514f34aeeedb4376c99fff166d8b1e38c6a2e87d"
     },
     {
       "path": "04-UI-UX/PAGE_CARDS.md",
@@ -132,13 +132,13 @@
     },
     {
       "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
-      "sizeBytes": 5960,
-      "sha256": "f6267b6b84e38b46f07476d21a44af66d79395bb7c0234e1a8b30fa9aa463e92"
+      "sizeBytes": 6444,
+      "sha256": "9f21b9d314005ffb648f1d967fb739543fd25fb74c471b0357832c53fb5178d1"
     },
     {
       "path": "04-UI-UX/SCREENS/ACTION_RESULT.md",
-      "sizeBytes": 1567,
-      "sha256": "b6d914d9975779d66c9b29e6fe218af6895cbcd4d33e1bc8289b841ebd269fed"
+      "sizeBytes": 1687,
+      "sha256": "f6896526dc7a5507becf1df50b9e47286758aefc1e6b0fc2dc5a1e17a87663c6"
     },
     {
       "path": "04-UI-UX/SCREENS/BRANCHES.md",
@@ -192,8 +192,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/LOCATION_OVERVIEW_2D.md",
-      "sizeBytes": 1228,
-      "sha256": "675dc00ef2831c0638d4e96991ebe8af33eb8397d45c07022c8d266d38e5f59d"
+      "sizeBytes": 1495,
+      "sha256": "88ceabbd9065ef90f6f1fe552b5729a7067f013372a15082df15471e88a6bcba"
     },
     {
       "path": "04-UI-UX/SCREENS/MODERN_CLUES.md",
@@ -227,13 +227,13 @@
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_JOURNAL.md",
-      "sizeBytes": 1833,
-      "sha256": "1da60f960ee0be8063e62c6591fba9e89b9d1029cfda04a2ba6bc27b7bbc491d"
+      "sizeBytes": 2138,
+      "sha256": "98ef031d82b1739655a78dfac39cbe644edeba0f137e5a1852ec856c2fdbee90"
     },
     {
       "path": "04-UI-UX/SCREENS/SITUATION_2D.md",
-      "sizeBytes": 1399,
-      "sha256": "8efddcbb406a30d7c718b5976356e029c547aea04132146fd80f3c7bdc6d0ca2"
+      "sizeBytes": 1858,
+      "sha256": "d832623a025f5a086387d87b554a179459e7a0dde50698baf9f019d9a280431f"
     },
     {
       "path": "04-UI-UX/SCREENS/SPLASH.md",
