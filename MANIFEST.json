@@ -572,8 +572,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/SOURCES.json",
-      "sizeBytes": 33358,
-      "sha256": "60fa184a7b78f5eac36d4778d117a6d012cea09a8143cfd22546b777004176a2"
+      "sizeBytes": 34473,
+      "sha256": "0ada82d323c0cc823e45f0da42f587ec62554bc9197dbc78b2a11118a8a89f02"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_FIVE_CITY_CONNECTIVITY.py",
@@ -652,8 +652,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/README.md",
-      "sizeBytes": 10605,
-      "sha256": "6e2e9834a76c33aa8966420a8f2a661360ff82b1ebb2b6083fb46845459b29fd"
+      "sizeBytes": 11382,
+      "sha256": "04bc55f65153adf38ca535e290365b1cb9d9f41fcb3cbead8a01d116d8dff89c"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/SOCIAL_CONSTRAINTS.json",

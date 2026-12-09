@@ -528,6 +528,24 @@
       "evidenceScope": "东汉齐鲁豪强家庭丝织场景，络车、纬车、织机为形制研究对象；1956年江苏徐州铜山洪楼出土的原石见馆方延伸研究；不证明普通乡民家家拥有织机、普遍性别分工或其他地区同时采用相同技术",
       "licenseState": "IMAGE_PERMISSION_PENDING",
       "notes": "核读馆藏网页文字及王永红《此衣只应天堂有》https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33077.shtml；两者描述同件文物，不计为独立实物证据；尚未完成原图逐件核验或商业许可审查。"
+    },
+    {
+      "sourceId": "HHS_ZHONGCHANG_TONG_SKQS",
+      "title": "《后汉书》（四库全书本）卷79·仲长统传",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh/後漢書_(四庫全書本)/卷079",
+      "evidenceScope": "汉末思想论述中的豪强财富与田园生活志向；社会批评和理想描述，并非家户调查",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "在线转录核读；底本、许可、时空适用与产品批准未完成；不得推算资源分布或正式参数。"
+    },
+    {
+      "sourceId": "SGZ_BING_YUAN_11",
+      "title": "《三国志》卷11·邴原传裴注引《邴原别传》",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh/三國志/卷11",
+      "evidenceScope": "别传记载幼年丧父、家贫及接触邻近书舍；个人经历",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "在线检索核对该段；具体资助细节及底本待复核，不推定普遍免费教育、婚育或社会流动概率。"
     }
   ]
 }
