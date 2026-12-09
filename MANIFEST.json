@@ -87,8 +87,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
-      "sizeBytes": 21822,
-      "sha256": "b10130a725713273d30ba14c8ae8b3aeeee01339c129ea5474eed4a45b925dd9"
+      "sizeBytes": 25423,
+      "sha256": "d22ea122f50b913caec2add2f28be888b3bcbfe72650c9fc42c6be0171c33d88"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/README.md",
@@ -97,8 +97,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
-      "sizeBytes": 17682,
-      "sha256": "04cf4dd9690c0ca58bc154569ff858829ef3d77551ea22236f12c996e9767278"
+      "sizeBytes": 17979,
+      "sha256": "8401d2663649dd15bc8929bcbb067898dfca8909892b0864d183645f4b85f4db"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
@@ -257,8 +257,8 @@
     },
     {
       "path": "04-UI-UX/UI_COMPONENT_CONTRACT.json",
-      "sizeBytes": 96528,
-      "sha256": "ed9c7239865a336e3a32dde464a10f2ad140a2f3a131b49278c21605b653c70c"
+      "sizeBytes": 96764,
+      "sha256": "fb894282d76ffcec9cf4dece103bc67aa9c5920eb583603780ae4d623b8867a5"
     },
     {
       "path": "05-ART-ASSETS/ASSET_CATALOG.json",
@@ -302,8 +302,8 @@
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
-      "sizeBytes": 11998,
-      "sha256": "2f6fe84209c67c00956150b6e4ccd4544e396a3d8dba06d1881015b6096f6271"
+      "sizeBytes": 12414,
+      "sha256": "6605b1c60c88bb0d243484bd90aa6028f771951c7237e9888db2051157169640"
     },
     {
       "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",
@@ -317,8 +317,8 @@
     },
     {
       "path": "05-ART-ASSETS/VISUAL_SYSTEM.md",
-      "sizeBytes": 3196,
-      "sha256": "66fbc0056c86fb5bc56243ad8fb5468a4eaf32ab147d7c92daf8817295d2aee5"
+      "sizeBytes": 3356,
+      "sha256": "92441375d9005158456813468113eae33305c2c2054f3c6636748f83728b94f5"
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_ART_HANDOFF.md",
@@ -392,8 +392,8 @@
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
-      "sizeBytes": 16349,
-      "sha256": "6063ba89dce3f002b840f8636c8e248cdc215f4ad0b2bf8ed254c7040f4a2df7"
+      "sizeBytes": 17054,
+      "sha256": "135dec89ccbc4a59811d1f31d0da6ea4cfca039e383980dfcacccbb9b4975f1d"
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
@@ -402,8 +402,8 @@
     },
     {
       "path": "08-QA/PACKAGE_INTEGRITY.md",
-      "sizeBytes": 3664,
-      "sha256": "ccf5f5c9ef1217da8bc1ea4f4f5f6a4ae239bc34bb0ab4fb20969a8d75458982"
+      "sizeBytes": 3811,
+      "sha256": "f8bcf40d98d52ec5f55e1caf2309e132495d13c88b5fcb77af746c6b2f85ed0e"
     },
     {
       "path": "08-QA/REBUILD_MANIFEST.py",
@@ -437,13 +437,13 @@
     },
     {
       "path": "08-QA/VALIDATE_UI_COMPONENTS.py",
-      "sizeBytes": 9542,
-      "sha256": "4d90bfe9e2da3015c77b4432bb6b4bc88ecb2651ad97a9d7ae1f3a702fa440e5"
+      "sizeBytes": 9660,
+      "sha256": "d05d5bf8a785cd539817cd41d3aae2abe625da2ceeb57e717e8d36733b6df316"
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",
-      "sizeBytes": 4268,
-      "sha256": "222dabf2c2eb0fe8c5ca99d964a06fd737c8501cc52eb63afba67d5c4c31c04e"
+      "sizeBytes": 5419,
+      "sha256": "f7eb41309e4d0508f50a3770dcf9815bb608dff7d24b329757a27b1c652aa616"
     },
     {
       "path": "08-QA/VERIFY_RESOURCE_SYNC.py",
@@ -642,8 +642,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_QA.json",
-      "sizeBytes": 2779,
-      "sha256": "d20f7dc911ad7b32887d0297e72901f8118aa62bf464f9387de0aea35f113d4b"
+      "sizeBytes": 3138,
+      "sha256": "a12c1e2314b5f1f45229da6fcacc3bdcdfa071b98fa263427553fe4a59ffbae3"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/METAMORPHIC_QA.json",
@@ -662,8 +662,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_HISTORICAL_BINDINGS.py",
-      "sizeBytes": 1999,
-      "sha256": "e843e97fea4b5a773877615c6004093cab5405a0bb39b9ae8f70822e92e4b672"
+      "sizeBytes": 2005,
+      "sha256": "1128f1aa8e72672d7d4a390adfeeb08289f39da73022a16c46e2ac34ad960fcb"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py",
@@ -807,8 +807,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_QUEUE.json",
-      "sizeBytes": 29331,
-      "sha256": "690e03e9cab4c28a2ded05b0d50b2cf55260a88d11294deacd0e6a12623c2dd9"
+      "sizeBytes": 30188,
+      "sha256": "40d3a6503fd1153238176ef88080903f9315b71a2d46de3bdc84f0615a56fa66"
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_STATE_MACHINE.md",
@@ -847,8 +847,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",
-      "sizeBytes": 8866,
-      "sha256": "66259121de7b316a174b20951f53d11181a9dc4d838e2fbeda2b962f0aa84ebc"
+      "sizeBytes": 9084,
+      "sha256": "e557bf39bc424ec3ad602b06cf7f0b1ce8dffd994cf3be7b66003ba04e40fa11"
     },
     {
       "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/CAMERA_USER_REFERENCE.png",

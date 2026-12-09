@@ -44,6 +44,16 @@ require(set(['entryTransactionCommitted','eligibilityRevalidated','applicableEnt
 require(any(r['condition']=='eligibilityPolicyApproved=false' for r in matrix['rows']),'policy error scenario drift')
 require('applicableRandomCandidateBindingRevalidated' in commit['guards'],'missing random list revalidation at commit')
 require(all(any(r['id']==i and r['screen']=='ENTRY_CONFIRM' and r['expectedState']==s for r in matrix['rows']) for i,s in [('T22','invalid'),('T23','invalid'),('T24','success')]),'missing transaction-level candidate/retry test specifications')
+# Candidate definitions only, not executed gameplay.
+qa=read('03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json')
+require(qa.get('status')=='QA_PROPOSAL_NOT_EXECUTED','candidate cases cannot claim execution')
+cases=qa['scenarios']
+require(isinstance(cases,list) and bool(cases),'missing proposed gameplay cases')
+require(all(isinstance(c,dict) and all(isinstance(c.get(k),str) and c[k].strip() for k in ('id','inputVariation','expectedInvariant')) for c in cases),'invalid gameplay candidate fields')
+case_ids=[c['id'] for c in cases]
+require(len(case_ids)==len(set(case_ids)),'duplicate gameplay candidate IDs')
+require({'same_seed_replay','life_experience_changes_later_eligibility','ui_journal_scope_and_causality','life_stage_resume_and_open_obligation','historical_transition_pending_obligations','test_regional_context_action_difference','ui_observation_vs_preparation','ui_scene_identity_continuity','test_optional_location_overview','test_optional_action_feedback_navigation'}<=set(case_ids),'missing core gameplay regression coverage')
 if errors:
  print('FAIL:',len(errors));print('\n'.join(' - '+s for s in errors));sys.exit(1)
 print(f'PASS: {len(ids)} screen classes, {len(entry["routes"])} guarded transitions, {len(matrix["rows"])} acceptance scenarios')
+print(f'PASS: {len(cases)} proposed gameplay case definitions; NOT EXECUTED; no runtime approval')

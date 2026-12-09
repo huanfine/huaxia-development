@@ -109,3 +109,5 @@
 
 ## 性能与资源运行反证（TEST_ONLY，尚未执行）
 在既有首轮切片与技术验证范围内记录真实微信及目标抖音设备、系统/运行时/构建版本、网络及冷/热缓存；对照首开、场景切换、地图缩放、反复进出交谈、长跨度补算、前后台中断、存档恢复与资源缓存驱逐。记录构建主包/分包/远程资源体积、帧耗时分位数、峰值/稳定内存、加载与模拟耗时，检查切片接缝、热点坐标、字体缺字、母版还原及内存持续增长。固定快照、种子和输入，改变推进批次及中断位置，最终事实、期限、资源与结算应等价。模拟器、静态检查及理论纹理内存不代替真机测量；未批准性能阈值仅记录基线，不虚报通过。公共验证未批准不得发布排行榜成绩。无新增正式任务。
+
+阶段、场景及反馈反证（TEST_ONLY，尚未执行）：显式测试终章的事务验证与规则驱动自然终章分别记录；前者不能代替后者。复用 life_stage_resume_and_open_obligation、life_experience_changes_later_eligibility、ui_scene_identity_continuity、ui_observation_vs_preparation、test_optional_location_overview、test_optional_action_feedback_navigation、test_regional_context_action_difference 的对照；逐次结果页确认不是普通行动前置条件。阶段切换不重置承诺或结算，历史缺证停止，连续与中断恢复等价；可见物件与可提交行动分别验证，记录实际因果与 PASS/FAIL/NOT_TESTED，不批准新规则。
