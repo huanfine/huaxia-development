@@ -47,8 +47,8 @@
     },
     {
       "path": "02-GAME-WORLD/WORLD_AND_FAMILY.md",
-      "sizeBytes": 17144,
-      "sha256": "395e4c5776febadfd8ec40a8e423f8af183f1795cd3f2dfb43db6ba960f6c668"
+      "sizeBytes": 17743,
+      "sha256": "36bc25cd173f9eae4b487ebf7e2801c6ef81fdf7b06607b22946dfcdcf5c97cb"
     },
     {
       "path": "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
@@ -572,8 +572,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/SOURCES.json",
-      "sizeBytes": 35763,
-      "sha256": "f84f4d49d5fe109838c7809a3bc387e9c75a424e71052cb88df2165270fedf2b"
+      "sizeBytes": 37793,
+      "sha256": "ffada78a0f8cb2cf861ba5dcee6334176f690f55c94349fbc4052cf9b5ad087f"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_FIVE_CITY_CONNECTIVITY.py",
@@ -652,8 +652,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/README.md",
-      "sizeBytes": 12758,
-      "sha256": "1e4507456861ed03e23ad5d23584f9c9c094d325b7698ad0e3d39da44eacf668"
+      "sizeBytes": 13567,
+      "sha256": "43bd083b36f9ef0b5a2abbc08312d70a380939bb596c9c0b6c751154ab9df8f0"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/SOCIAL_CONSTRAINTS.json",

@@ -564,6 +564,33 @@
       "evidenceScope": "河内温人常林的传记及魏略引文中的贫困、学习与耕作、妻馈食、避地上党耕种等个人经历。",
       "licenseState": "TEXT_USE_REVIEW_REQUIRED",
       "notes": "在线转录及识典古籍卷23对读；正文与注引材料分辨使用；未完成底本校勘及许可审核。不推出普遍婚姻分工、迁徙政策、耕作权属或产量。"
+    },
+    {
+      "sourceId": "HHS_HENAN_CENSUS_140",
+      "title": "《后汉书》志第十九·郡国一·河南尹永和五年户口",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh-hans/後漢書/卷109",
+      "evidenceScope": "永和五年（140）河南尹登记户208486、口1010827；仅为文献所载行政统计，不是宗族规模或人口自然增长参数。",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "与识典古籍同卷在线转录对读：https://www.shidianguji.com/ens/book/LS0003/chapter/1j7lpp6k02wbp_286；非独立同时代证据；底本、登记口径和许可待审。"
+    },
+    {
+      "sourceId": "ZHANGJIASHAN_ZHIHOU_STUDY_2016",
+      "title": "张家山汉简《二年律令》置后律的构成与内容研究（2016）",
+      "sourceType": "ACADEMIC_RESEARCH_ABSTRACT",
+      "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002143072",
+      "evidenceScope": "摘要讨论西汉初期置后律的爵与户继承规则；仅为跨时代比较线索，不作为东汉或曹魏继承制度证据。",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "仅核读公开摘要，未核读简牍释文及论文全文，不据此设定继承人资格、财产份额或分家政策。"
+    },
+    {
+      "sourceId": "THREE_KINGDOMS_POPULATION_STUDY_SUN_ZHU",
+      "title": "孙祥伟、朱子彦《三国人口辨析》在线转载",
+      "sourceType": "ACADEMIC_RESEARCH_REPRINT",
+      "url": "https://lfglib.cn/ecohistory/hantang/217024.html",
+      "evidenceScope": "讨论三国人口统计缺漏及民户、兵、吏统计口径的辨析；为人口数据可比性研究线索，不作为确定人口总量。",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "在线转载，原刊版本及引用链待核；不直接采用作者估算、增长率或死亡率，不复制论文。"
     }
   ]
 }
