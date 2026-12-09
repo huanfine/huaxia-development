@@ -19,7 +19,8 @@ print('SOCIAL_CONSTRAINTS_SCHEMA_PASS; NOT_RUNTIME_QA')
 # Data-driven eligibility fixture, not production engine or historical approval.
 samples=p['historicalRuleSamples']
 sources={s['sourceId']:s for s in json.loads((root/'09-REFERENCES/HISTORICAL_MAP/SOURCES.json').read_text())['sources']}
-assert len(samples)==len({s['sampleId'] for s in samples})==8
+assert len(samples)==len({s['sampleId'] for s in samples})==11
+assert {s['sampleId'] for s in samples}=={f'HS-{i:02d}' for i in range(1,12)}
 checks=0
 def evaluate(sample,conditions,*,test_mode,scope_match,stage='implementation'):
  if not test_mode or sample['usage']!='TEST_ONLY': return 'NOT_ADMITTED'

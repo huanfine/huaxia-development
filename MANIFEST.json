@@ -27,8 +27,8 @@
     },
     {
       "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
-      "sizeBytes": 4607,
-      "sha256": "22dae572d09dfac7cc24369b5ad40169fd126de765ce92ef40cb1de22bbfff16"
+      "sizeBytes": 4654,
+      "sha256": "bc0c4c166b25812399d755dae71bcd79b47813bfce6c25255a6c6f52af6d72e8"
     },
     {
       "path": "00-START-HERE/START.md",
@@ -652,13 +652,13 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/README.md",
-      "sizeBytes": 13567,
-      "sha256": "43bd083b36f9ef0b5a2abbc08312d70a380939bb596c9c0b6c751154ab9df8f0"
+      "sizeBytes": 14232,
+      "sha256": "61167211172cb370ea09ce2ae10e5d69f83084f47dca2013f428b52129c56207"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/SOCIAL_CONSTRAINTS.json",
-      "sizeBytes": 23604,
-      "sha256": "2c1c61cb97cf7703fb71c0e313f02089444a238866b56f9508667962d5a3a392"
+      "sizeBytes": 27453,
+      "sha256": "b74a22a7d31a6fe35fa576bc9d640c26c8ccf17a28e51fd4f291e63861f57f23"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_HISTORICAL_BINDINGS.py",
@@ -667,8 +667,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py",
-      "sizeBytes": 3199,
-      "sha256": "42807c7cf4c6785fa6fad773dfee27c6323a68bf7b6be3b2b4a03f8a26c027d9"
+      "sizeBytes": 3278,
+      "sha256": "7090fd70bbe9d743201b2a54c9625af0daa7c57ee60ce394f23879d642923322"
     },
     {
       "path": "10-AGENT-OPERATIONS/ACCEPTANCE_RECORD_TEMPLATE.json",

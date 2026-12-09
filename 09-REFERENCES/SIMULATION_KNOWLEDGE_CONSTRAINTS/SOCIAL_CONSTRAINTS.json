@@ -662,6 +662,107 @@
       "postResponseRequiredConditions": [
         "admission_confirmed"
       ]
+    },
+    {
+      "sampleId": "HS-09",
+      "sourceId": "SGZ_BING_YUAN_11",
+      "semanticId": "SOC-008",
+      "timeScope": "邴原别传所载早年个案（具体时点待核）",
+      "regionScope": "传记所述邻近书舍（地点待核）",
+      "sourceObservation": "别传记载家贫及接触邻近书舍的经历。",
+      "gameAction": "请求学习协助",
+      "requestRequiredConditions": [
+        "teacher_reachable",
+        "time_available"
+      ],
+      "postResponseRequiredConditions": [
+        "teacher_accepts",
+        "study_resources_available"
+      ],
+      "inferenceLimit": "协助及可用学习条件属于合成设计，不认定普遍免费教育或固定资助额度；接受不等于实际受业。",
+      "designRequiredConditions": [
+        "teacher_reachable",
+        "time_available",
+        "teacher_accepts",
+        "study_resources_available"
+      ],
+      "evidenceType": "TEXTUAL_ATTESTATION",
+      "factGradeCandidate": "RECONSTRUCTION",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "reviewer": null,
+      "contentVersion": "candidate-1",
+      "seasonValidity": "UNVERIFIED",
+      "usage": "TEST_ONLY",
+      "scopeApprovalRequired": true,
+      "productionEffects": []
+    },
+    {
+      "sampleId": "HS-10",
+      "sourceId": "SGZ_WANG_XIU_11",
+      "semanticId": "SOC-007",
+      "timeScope": "王修传所载照料个案（具体时点待核）",
+      "regionScope": "传记所述刘奉一家（地点待核）",
+      "sourceObservation": "传记记载照料刘奉患病家人。",
+      "gameAction": "提出邻里照料协助",
+      "requestRequiredConditions": [
+        "need_known",
+        "recipient_reachable",
+        "time_available",
+        "care_capacity"
+      ],
+      "postResponseRequiredConditions": [
+        "recipient_accepts"
+      ],
+      "inferenceLimit": "接受条件为合成设计；不推定亲属关系、固定道德义务、疾病概率或自动名望；接受不等于实际照料。",
+      "designRequiredConditions": [
+        "need_known",
+        "recipient_reachable",
+        "time_available",
+        "care_capacity",
+        "recipient_accepts"
+      ],
+      "evidenceType": "TEXTUAL_ATTESTATION",
+      "factGradeCandidate": "RECONSTRUCTION",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "reviewer": null,
+      "contentVersion": "candidate-1",
+      "seasonValidity": "UNVERIFIED",
+      "usage": "TEST_ONLY",
+      "scopeApprovalRequired": true,
+      "productionEffects": []
+    },
+    {
+      "sampleId": "HS-11",
+      "sourceId": "SGZ_CHANG_LIN_23",
+      "semanticId": "SOC-008",
+      "timeScope": "常林传所载汉末避地个案（具体时点待核）",
+      "regionScope": "传记所述上党",
+      "sourceObservation": "传记记载避地上党及耕种经历。",
+      "gameAction": "迁居后寻找耕作机会",
+      "requestRequiredConditions": [
+        "land_access",
+        "work_capacity",
+        "time_available"
+      ],
+      "postResponseRequiredConditions": [],
+      "inferenceLimit": "仅在已提交合法迁居后重新核验当前地点条件；不自动继承旧地点土地资格，不推断迁徙政策、产量或收益。",
+      "designRequiredConditions": [
+        "land_access",
+        "work_capacity",
+        "time_available"
+      ],
+      "evidenceType": "TEXTUAL_ATTESTATION",
+      "factGradeCandidate": "RECONSTRUCTION",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "reviewStatus": "NOT_ADMITTED_FOR_SIMULATION_RUNTIME",
+      "reviewer": null,
+      "contentVersion": "candidate-1",
+      "seasonValidity": "UNVERIFIED",
+      "usage": "TEST_ONLY",
+      "scopeApprovalRequired": true,
+      "productionEffects": []
     }
   ]
 }
