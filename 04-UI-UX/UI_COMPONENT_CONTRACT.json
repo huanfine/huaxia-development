@@ -1395,9 +1395,13 @@
       "exactReuseRequiresActualSourceFiles": true
     },
     "referenceRecovery": {
-      "status": "BLOCKED_EXACT_SOURCE",
-      "selectedDirection": "User-selected FAMILY_HOME visual direction in conversation; exact selected file/hash and full-page approval evidence not recovered here.",
-      "nextAction": "Recover exact selected original and approval scope; inspect, hash and register. Do not regenerate it solely because repository lacks it."
+      "status": "REGISTERED_REFERENCE_ONLY",
+      "selectedDirection": "用户选定的 FAMILY_HOME 整体视觉目标；仅限视觉参考，不继承旧布局、字段或功能。",
+      "referencePath": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/FAMILY_HOME_USER_VISUAL_TARGET.png",
+      "sha256": "8e2685480c6648b81f83236a6dfd9f7c8e1dc825e7b65685f529b73742ef8abf",
+      "scope": "FAMILY_HOME_VISUAL_TARGET_ONLY",
+      "masterApproval": "PENDING_USER_APPROVAL",
+      "nextAction": "出图前实际读取并检查已登记原图与哈希；不可读取或哈希不符则 BLOCKED_REFERENCE。新完整母版仍须独立审批，不开放拆图或运行准入。"
     },
     "clockPolicy": {
       "family": "HUD_WORLD_CLOCK: trusted WorldTime",
