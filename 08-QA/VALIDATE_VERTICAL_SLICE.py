@@ -40,9 +40,15 @@ require(entry['sourceOfTruth']['entitlement']=='SERVER_VERIFIED_ONLY','public en
 random_route=next(r for r in entry['routes'] if r['source']=='RANDOM_PERSON_PREVIEW')
 require('selectedPersonInBoundCandidateList' in random_route['guards'],'random candidate guard missing')
 commit=next(r for r in entry['routes'] if r['source']=='ENTRY_CONFIRM' and r['action']=='APPROVED')
-require(set(['entryTransactionCommitted','eligibilityRevalidated','applicableEntitlementVerified','approvedCostAppliedOnce']).issubset(commit['guards']),'entry transaction guards missing')
+require(set(commit['guards'])=={'entryTransactionCommitted','entrySceneAuthorized'},'committed-entry render guards must not revalidate new-entry eligibility')
+require(set(commit.get('newTransactionChecks',[]))=={'eligibilityRevalidated','applicableEntitlementVerified','approvedCostAppliedOnce','applicableRandomCandidateBindingRevalidated'},'new entry transaction checks missing or drifted')
 require(any(r['condition']=='eligibilityPolicyApproved=false' for r in matrix['rows']),'policy error scenario drift')
-require('applicableRandomCandidateBindingRevalidated' in commit['guards'],'missing random list revalidation at commit')
+require('applicableRandomCandidateBindingRevalidated' in commit['newTransactionChecks'],'missing random list revalidation for new commit')
+rows_by_id={r['id']:r for r in matrix['rows']}
+require(rows_by_id['T03']['expectedState']=='success' and rows_by_id['T03']['enabledActions']==['RANDOM'] and rows_by_id['T03']['requiredError'] is None,'invalid target entitlement must not block valid random entry')
+require(rows_by_id['T02']['expectedState']=='empty' and rows_by_id['T02']['enabledActions']==[] and 'target path guards also fail' in rows_by_id['T02']['condition'],'empty pool fixture must state both path conditions')
+require(all(rows_by_id[i]['expectedState']=='loading' and rows_by_id[i]['requiredError'] is None for i in ('T07','T15')),'normal loading or stale response must not raise a user-visible error')
+require(rows_by_id['T06']['expectedState']=='invalid' and rows_by_id['T06']['requiredError']=='SNAPSHOT_IDENTITY_MISMATCH','current snapshot mismatch must remain blocked')
 require(all(any(r['id']==i and r['screen']=='ENTRY_CONFIRM' and r['expectedState']==s for r in matrix['rows']) for i,s in [('T22','invalid'),('T23','invalid'),('T24','success')]),'missing transaction-level candidate/retry test specifications')
 # Candidate definitions only, not executed gameplay.
 qa=read('03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json')

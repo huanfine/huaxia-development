@@ -17,8 +17,8 @@
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
-      "sizeBytes": 6515,
-      "sha256": "2d4097777cb059f8c4b491a7fbde9122b81dd900ca667ed2fb15444c5e1b7229"
+      "sizeBytes": 6572,
+      "sha256": "d1322a1d7fb87e74c312a18e37291b0c684460789d2a139063995811bdb8a84d"
     },
     {
       "path": "00-START-HERE/GAME_PRODUCTION_BRIEF.md",
@@ -352,8 +352,8 @@
     },
     {
       "path": "06-DATA-CONTRACTS/ENTRY_VERTICAL_SLICE.json",
-      "sizeBytes": 5218,
-      "sha256": "0df544b255047a778ea4fd54123209588fac1f850355e423f83237a6b8d9a30f"
+      "sizeBytes": 5723,
+      "sha256": "c8e5624c429ab172bbb6310d4fe4e23a2035ffa0336f5a22f08476b8b9b3f4a1"
     },
     {
       "path": "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
@@ -397,8 +397,8 @@
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
-      "sizeBytes": 7903,
-      "sha256": "eb347e188b9af1a2c6429b618e9cecb88421001263046670ff5835db619281eb"
+      "sizeBytes": 8225,
+      "sha256": "0fcb215fea1ed0dbf735a55ea420acd7a49593b4c205112c834897586be3f11f"
     },
     {
       "path": "08-QA/PACKAGE_INTEGRITY.md",
@@ -442,8 +442,8 @@
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",
-      "sizeBytes": 5419,
-      "sha256": "f7eb41309e4d0508f50a3770dcf9815bb608dff7d24b329757a27b1c652aa616"
+      "sizeBytes": 6490,
+      "sha256": "b078f961503e64a9af45fb708e0220ed21781e091ec81136c8814420459e2e64"
     },
     {
       "path": "08-QA/VERIFY_RESOURCE_SYNC.py",
