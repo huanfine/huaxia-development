@@ -307,13 +307,13 @@
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
-      "sizeBytes": 12414,
-      "sha256": "6605b1c60c88bb0d243484bd90aa6028f771951c7237e9888db2051157169640"
+      "sizeBytes": 14596,
+      "sha256": "b0024f07a545ee05a6b5cbeb01e2d9263683cb3f3f4b40eb421ace38cec18b47"
     },
     {
       "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",
-      "sizeBytes": 5378,
-      "sha256": "a2e30931b64bf4bad1cdde62f13bb50c089e7868220d5afd10d2092e78cfed40"
+      "sizeBytes": 7042,
+      "sha256": "13cc53c9085972749e3db1005400b8fa12310054969d772ff076742b4fd955f6"
     },
     {
       "path": "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
@@ -442,8 +442,8 @@
     },
     {
       "path": "08-QA/VALIDATE_UI_COMPONENTS.py",
-      "sizeBytes": 10148,
-      "sha256": "c6fd26b35e9908f5718e63c0e6b92ee7364b549827829c71effef7f6e585da93"
+      "sizeBytes": 11318,
+      "sha256": "ce20473e73871d38a78f80839003cf42c89cfbbd26844573ae20025bb90f8576"
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",

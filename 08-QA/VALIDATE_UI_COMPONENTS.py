@@ -130,3 +130,15 @@ assert random_snapshot['fields']==target_snapshot['fields']
 assert target_snapshot['rectDp'][1]==118 and target_snapshot['rectDp'][3]>=random_snapshot['rectDp'][3]
 assert set(lc['layouts']['DIALOGUE_2D']['stateVariantPolicy'])==set(m['DIALOGUE_2D']['productionInput']['visualStates'])
 print('PASS: 24 candidate page layouts, geometry and component coverage; no approved visual or device validation')
+
+# Spatial handoff structure only; does not execute engine touch or approve art.
+sh=load('05-ART-ASSETS/SCENE_RUNTIME_BINDING.json')['controlledSceneRequirements']['spatialHandoff']
+assert sh['status']=='PROPOSED_TEST_ONLY_NOT_RUNTIME_SCHEMA'
+assert all((r/p).is_file() for p in sh['authorityRefs'])
+assert sh['identityChain']==['historicalEvidenceOrApprovedParentRef','authorizedLocationId','approvedTemplateIdAndVersion','currentAuthorizedSceneInstance','visibleTargetRef']
+assert sh['coordinateSpaces']==['GEOGRAPHIC','MASTER_IMAGE_PIXELS','VIEWPORT_DP']
+assert not sh['mapToScenePixelContinuityRequired'] and not sh['geographicCoordinatesFromArtAllowed']
+assert sh['scopeRules']==dict(familyHome='FAMILY_ONLY',runScene='CURRENT_RUN_ONLY',sharedTemplate='IMMUTABLE_VISUAL_ONLY',navigationCreatesFacts=False)
+assert sh['masterApproval']=='PENDING_USER_APPROVAL' and sh['actualBindings']==[] and not sh['runtimeAdmissionApproved']
+assert 'currentAuthorizedTarget' in sh['hotspotProjection'] and 'viewportClip' in sh['hotspotProjection']
+print('PASS: scene spatial handoff structure, coordinate separation and admission unchanged; no actual master or touch validation')

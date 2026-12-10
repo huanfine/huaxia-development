@@ -173,6 +173,59 @@
       "VisualPresentation"
     ],
     "runtimeAdmissionApproved": false,
-    "presentationConstraint": "PRE_RENDERED_2D_ONLY"
+    "presentationConstraint": "PRE_RENDERED_2D_ONLY",
+    "spatialHandoff": {
+      "status": "PROPOSED_TEST_ONLY_NOT_RUNTIME_SCHEMA",
+      "authorityRefs": [
+        "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
+        "09-REFERENCES/HISTORICAL_MAP/ADMISSION_RULES.md",
+        "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md"
+      ],
+      "identityChain": [
+        "historicalEvidenceOrApprovedParentRef",
+        "authorizedLocationId",
+        "approvedTemplateIdAndVersion",
+        "currentAuthorizedSceneInstance",
+        "visibleTargetRef"
+      ],
+      "coordinateSpaces": [
+        "GEOGRAPHIC",
+        "MASTER_IMAGE_PIXELS",
+        "VIEWPORT_DP"
+      ],
+      "mapToScenePixelContinuityRequired": false,
+      "geographicCoordinatesFromArtAllowed": false,
+      "masterGeometryRequiredAfterApproval": [
+        "masterAssetRef",
+        "sourceHashSha256",
+        "pixelBounds",
+        "cameraProfileId",
+        "semanticHotspots",
+        "actorGroundContact",
+        "occlusionOrder"
+      ],
+      "hotspotProjection": [
+        "masterGeometry",
+        "sameSourceCropScaleTranslation",
+        "viewportClip",
+        "currentAuthorizedTarget",
+        "visibilityAndAvailability"
+      ],
+      "scopeRules": {
+        "familyHome": "FAMILY_ONLY",
+        "runScene": "CURRENT_RUN_ONLY",
+        "sharedTemplate": "IMMUTABLE_VISUAL_ONLY",
+        "navigationCreatesFacts": false
+      },
+      "blockedStates": [
+        "MISSING_LOCATION_ADMISSION",
+        "MISSING_MASTER_APPROVAL",
+        "SOURCE_VERSION_MISMATCH",
+        "STALE_OR_UNAUTHORIZED_TARGET"
+      ],
+      "masterApproval": "PENDING_USER_APPROVAL",
+      "actualBindings": [],
+      "runtimeAdmissionApproved": false
+    }
   }
 }
