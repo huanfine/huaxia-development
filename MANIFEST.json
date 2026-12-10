@@ -47,8 +47,8 @@
     },
     {
       "path": "02-GAME-WORLD/WORLD_AND_FAMILY.md",
-      "sizeBytes": 17743,
-      "sha256": "36bc25cd173f9eae4b487ebf7e2801c6ef81fdf7b06607b22946dfcdcf5c97cb"
+      "sizeBytes": 18174,
+      "sha256": "95bf3705278fc4602fc6fd1b51ca3193170124d33ea4ea3592c755d28bba68ea"
     },
     {
       "path": "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
@@ -87,8 +87,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
-      "sizeBytes": 25423,
-      "sha256": "d22ea122f50b913caec2add2f28be888b3bcbfe72650c9fc42c6be0171c33d88"
+      "sizeBytes": 26254,
+      "sha256": "731d7e4b5a939aa4dcd582ca1e97b79d0ed64f1e0d9bfb78643100e4b9183304"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/README.md",
@@ -362,8 +362,8 @@
     },
     {
       "path": "06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md",
-      "sizeBytes": 7376,
-      "sha256": "417e906e851a9dc30bf3293549a33181974edbcb065d79a53be398429e09d649"
+      "sizeBytes": 9408,
+      "sha256": "d31eb5eba59e6d624dfb9abbb13bbf17e63c819ab91d7c51fe2e1e1f7627ecba"
     },
     {
       "path": "07-ENGINEERING/DELIVERY_ACCEPTANCE.md",
