@@ -230,12 +230,21 @@ def verify_opportunities():
     root=Path(__file__).resolve().parents[1]
     ns=runpy.run_path(str(root/'09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py'))
     samples={s['sampleId']:s for s in ns['samples']}; evaluate=ns['evaluate']
-    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True):
+    # Synthetic intervals and identifiers, never actual Han/Wei chronology.
+    # Scope is independently resolved per rule at the current local time.
+    default_scopes={
+        'HS-03':dict(start=0,end=8,places=('A',),roles=('adult',)),
+        'HS-06':dict(start=0,end=8,places=('A','B'),roles=('adult','worker')),
+    }
+    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True, scopes=None, place='A', role='adult'):
+        active_scopes=default_scopes if scopes is None else scopes
         r=deepcopy(saved) if saved is not None else dict(t=0,stock=0,need=3,known=False,asked=False,response=None,aid=0,npc_stock=capacity,skill=0,unmet=0,events=[],prompts=[],ended=False)
         while r['t']<coverage and not r['ended']:
             t=r['t']; before=r['stock']; npc_before=r['npc_stock']; income=cost=transfer=0
             def legal(sid,conditions,stage='implementation'):
-                return evaluate(samples[sid],conditions,test_mode=True,scope_match=scope,stage=stage)=='TEST_OPPORTUNITY_ONLY'
+                window=active_scopes.get(sid)
+                matches=bool(scope and window and window['start']<=t<window['end'] and place in window['places'] and role in window['roles'])
+                return evaluate(samples[sid],conditions,test_mode=True,scope_match=matches,stage=stage)=='TEST_OPPORTUNITY_ONLY'
             # Discover a pre-existing contact; discovery never creates the contact or its resources.
             actions=['rest']
             if legal('HS-06',dict(work_opportunity=work,work_capacity=True,time_available=True)): actions.append('work')
@@ -295,6 +304,25 @@ def verify_opportunities():
     delivered=simulate('explore',coverage=3)
     assert delivered['aid']==1 and delivered['skill']==0
     assert digest(a)==digest(simulate('explore',saved=json.loads(digest(delivered))))
+    # Mixed applicability: a blocked study rule must not disable unrelated work.
+    only_work=simulate('explore',place='B')
+    assert only_work['skill']==0 and not any(e['action']=='request' for e in only_work['events'])
+    assert any(e['action']=='work' for e in only_work['events'])
+    worker=simulate('explore',role='worker')
+    assert worker['skill']==0 and any(e['income'] for e in worker['events'])
+    no_work=simulate('explore',scopes={'HS-03':default_scopes['HS-03']})
+    assert not any(e['income'] for e in no_work['events'])
+    # Window expires after a request is accepted, before actual delivery.
+    expiring={**default_scopes,'HS-03':{**default_scopes['HS-03'],'end':2}}
+    before_boundary=simulate('explore',scopes=expiring,coverage=2)
+    assert before_boundary['response']=='accepted' and before_boundary['skill']==0
+    after_boundary=simulate('explore',scopes=expiring,saved=json.loads(digest(before_boundary)))
+    assert after_boundary['response']=='accepted' and after_boundary['skill']==0
+    assert not any(e['transfer'] for e in after_boundary['events'])
+    assert any(e['income'] for e in after_boundary['events'] if e['t']>=2)
+    assert after_boundary['events'][:len(before_boundary['events'])]==before_boundary['events']
+    assert digest(after_boundary)==digest(simulate('explore',scopes=expiring))
+    print('PASS: independent synthetic scope windows, place/role contrasts, expiry after acceptance, boundary replay; NOT_RUNTIME_APPROVAL')
     print('PASS: 12 opportunity trajectories plus accepted/unfulfilled, lost contact and restored delivery contrasts; TEST_ONLY')
     print('TEST_ONLY recovery contrast:',[(x['skill'],x['unmet'],len(x['prompts'])) for x in (a,b)])
 
