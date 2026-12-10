@@ -62,8 +62,8 @@
     },
     {
       "path": "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
-      "sizeBytes": 9906,
-      "sha256": "b3ada32a020859727ad86afc0e3c2af10f2a332a343c34881c2532ef48e444b2"
+      "sizeBytes": 10203,
+      "sha256": "7c0b57ca19f2c7e70f015db3b7ffa6ff89a50e488cf363657ac2fd56aabd7963"
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
@@ -427,8 +427,8 @@
     },
     {
       "path": "08-QA/VALIDATE_LIFETIME_FAMILY_FIXTURE.py",
-      "sizeBytes": 24983,
-      "sha256": "74b7e863377f64cace56a7c67c29475aab672a987313cbbf42ce73d9ac64532b"
+      "sizeBytes": 27905,
+      "sha256": "cfa62606f1d507aae77d68a361b5aad79032ebf1a545217a13e13649b2c3bceb"
     },
     {
       "path": "08-QA/VALIDATE_MINIMAL_LIFE_FIXTURE.py",

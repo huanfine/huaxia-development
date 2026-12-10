@@ -155,6 +155,10 @@ def options(r):
     if r['contact'] and not r['known']: a.append('inquire')
     if r['known'] and r['stock']>=2: a.append('study')
     if r['skill']>=2 and r['known']: a.append('request')
+    # Pre-existing synthetic obligation; its terms survive capacity changes.
+    c=r.get('phase_commitment')
+    if c and c['status']=='OPEN' and r['t']<=c['due'] and r['stock']>=c['cost']:
+        if c['kind']=='care' or 'work' in a: a.append('fulfill')
     return a
 
 def integrated_step(r, coverage, decision=None):
@@ -163,6 +167,8 @@ def integrated_step(r, coverage, decision=None):
     a=options(r)
     # Opportunity cost arises from competing legal actions, not a fixed date.
     conflict='study' in a and r['stock']<r['need']+3
+    c=r.get('phase_commitment')
+    conflict=conflict or bool(c and 'fulfill' in a and len(a)>1)
     if r['pending'] is None and conflict:
         r['pending']={'version':r['t'],'options':a}; return 'PENDING'
     if r['pending'] is not None:
@@ -177,6 +183,8 @@ def integrated_step(r, coverage, decision=None):
         action=max(a,key=lambda k:(weights[k],-a.index(k)))
     before=r['stock'];income=cost=0;accepted=None
     if action=='work': income=3
+    elif action=='fulfill':
+        cost=c['cost'];c['status']='FULFILLED';c['resolvedAt']=r['t']
     elif action=='inquire': r['known']=True
     elif action=='study': cost=2;r['skill']+=1
     elif action=='request':
@@ -185,6 +193,11 @@ def integrated_step(r, coverage, decision=None):
         else: r['trust']-=1
     available=before+income-cost;used=min(available,r['need']);r['stock']=available-used;r['unmet']+=r['need']-used
     r['events'].append(dict(t=r['t'],action=action,before=before,income=income,cost=cost,used=used,after=r['stock'],accepted=accepted))
+    if c and c['status']=='OPEN' and r['t']==c['due']:
+        c['status']='BREACHED';c['resolvedAt']=r['t']
+    if c:
+        r['events'][-1]['commitmentRef']=c['id']
+        r['events'][-1]['commitmentStatus']=c['status']
     r['t']+=1;r['age']+=1
     if r['age']>=r['limit']: r['ended']=True
     return 'OK'
@@ -377,3 +390,46 @@ def verify_phase_continuity():
     print('PASS: synthetic capacity boundary, knowledge and needs continuity, stale and illegal action rejection, pending resume, terminal immutability')
 
 if __name__=='__main__': verify_phase_continuity()
+
+
+# TEST_ONLY: one pre-existing obligation across the same capacity boundary.
+# Care and labor are abstract legal-action classes, not historical age rules.
+def verify_phase_commitment():
+    def start(kind):
+        r=integrated(stock=8,age=5,limit=8)
+        r.update(phase_test=True,need=2,phase_commitment=dict(
+            id='C1',kind=kind,due=1,cost=1,status='OPEN'))
+        assert integrated_step(r,20)=='PENDING'
+        assert integrated_step(r,20,dict(version=0,action='work'))=='OK'
+        assert r['age']==6 and r['phase_commitment']['status']=='OPEN'
+        assert r['phase_commitment']['id']=='C1' and r['phase_commitment']['due']==1
+        assert r['need']==2
+        return r
+    a=start('care');b=start('labor')
+    assert 'fulfill' in options(a) and 'fulfill' not in options(b)
+    saved=json.loads(digest(a));assert integrated_step(saved,1)=='BLOCKED_HISTORY'
+    assert digest(saved)==digest(a)
+    assert integrated_step(a,20)==integrated_step(saved,20)=='PENDING'
+    before=digest(saved)
+    assert integrated_step(saved,20,dict(version=0,action='fulfill'))=='ILLEGAL'
+    assert digest(saved)==before
+    for r in (a,saved):
+        assert integrated_step(r,20,dict(version=1,action='fulfill'))=='OK'
+        assert r['phase_commitment']['status']=='FULFILLED'
+        assert r['events'][-1]['cost']==1
+        assert r['events'][-1]['commitmentRef']=='C1'
+    assert digest(a)==digest(saved)
+    before=digest(b)
+    assert integrated_step(b,20,dict(version=1,action='fulfill'))=='ILLEGAL'
+    assert digest(b)==before
+    assert integrated_step(b,20)=='OK'
+    assert b['phase_commitment']['status']=='BREACHED'
+    assert b['events'][-1]['cost']==0 and b['phase_commitment']['resolvedAt']==1
+    for r in (a,b):
+        assert 'fulfill' not in options(r)
+        assert integrated_step(r,20)=='OK' and r['ended']
+        assert all(e['before']+e['income']-e['cost']-e['used']==e['after']>=0 for e in r['events'])
+    assert a['phase_commitment']['status']=='FULFILLED' and b['phase_commitment']['status']=='BREACHED'
+    print('PASS: synthetic cross-phase obligation retention, feasible fulfillment vs capacity loss, deadline and replay, no duplicate fulfillment')
+
+if __name__=='__main__': verify_phase_commitment()
