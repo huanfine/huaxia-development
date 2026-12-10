@@ -191,6 +191,12 @@ def options(r):
     c=r.get('phase_commitment')
     if c and c['status']=='OPEN' and r['t']<=c['due'] and r['stock']>=c['cost']:
         if c['kind']=='care' or 'work' in a: a.append('fulfill')
+    # Optional isolated production slice: no historical yield or price claim.
+    p=r.get('production_test')
+    if p:
+        if p['land'] and p['raw']>=1 and 'work' in a: a.append('farm')
+        if p['facility'] and p['raw']>=1 and 'work' in a: a.append('process')
+        if p['contact'] and p['raw']>=1 and p['counter_food']>=2: a.append('exchange')
     return a
 
 def integrated_step(r, coverage, decision=None):
@@ -201,6 +207,8 @@ def integrated_step(r, coverage, decision=None):
     conflict=('study' in a and r['stock']<r['need']+3) or bool(r.get('support_contrast') and 'inquire' in a and 'work' in a)
     c=r.get('phase_commitment')
     conflict=conflict or bool(c and 'fulfill' in a and len(a)>1)
+    p=r.get('production_test')
+    conflict=conflict or bool(p and any(k in a for k in ('farm','process','exchange')) and len(a)>1)
     if r['pending'] is None and conflict:
         r['pending']={'version':r['t'],'options':a}; return 'PENDING'
     if r['pending'] is not None:
@@ -214,7 +222,22 @@ def integrated_step(r, coverage, decision=None):
                  'request':5 if r['supported']==0 else -1}
         action=max(a,key=lambda k:(weights[k],-a.index(k)))
     before=r['stock'];income=cost=0;accepted=None
+    raw_before=counter_food_before=counter_raw_before=0
+    raw_in=raw_out=raw_transfer=food_transfer=0
+    if p:
+        raw_before=p['raw'];counter_food_before=p['counter_food'];counter_raw_before=p['counter_raw']
     if action=='work': income=3
+    elif action=='farm':
+        raw_out=1;raw_in=3;p['raw']+=raw_in-raw_out
+    elif action=='process':
+        raw_out=1;p['raw']-=raw_out;income=2
+    elif action=='exchange':
+        # A legal attempt can be refused independently. Only actual delivery moves both sides.
+        accepted=p['willing']
+        if accepted and p['delivery']:
+            raw_transfer=1;food_transfer=2
+            p['raw']-=raw_transfer;p['counter_raw']+=raw_transfer
+            p['counter_food']-=food_transfer;income=food_transfer
     elif action=='fulfill':
         cost=c['cost'];c['status']='FULFILLED';c['resolvedAt']=r['t']
     elif action=='inquire': r['known']=True
@@ -225,6 +248,11 @@ def integrated_step(r, coverage, decision=None):
         else: r['trust']-=1
     available=before+income-cost;used=min(available,r['need']);r['stock']=available-used;r['unmet']+=r['need']-used
     r['events'].append(dict(t=r['t'],action=action,before=before,income=income,cost=cost,used=used,after=r['stock'],accepted=accepted))
+    if p:
+        r['events'][-1].update(raw_before=raw_before,raw_in=raw_in,raw_out=raw_out,
+            raw_transfer=raw_transfer,raw_after=p['raw'],food_transfer=food_transfer,
+            counter_food_before=counter_food_before,counter_food_after=p['counter_food'],
+            counter_raw_before=counter_raw_before,counter_raw_after=p['counter_raw'])
     if c and c['status']=='OPEN' and r['t']==c['due']:
         c['status']='BREACHED';c['resolvedAt']=r['t']
     if c:
@@ -753,3 +781,69 @@ def verify_cross_run_support():
     print('TEST_ONLY: local support cost and receipt adapter; no concurrent database, historical eligibility, real entry service or economy balance proved')
 
 if __name__=='__main__': verify_cross_run_support()
+
+# Combined production/household slice in the existing integrated reducer.
+# Abstract units and immediate synthetic operations only; no production economy or crop calendar.
+def verify_production_care_exchange():
+    def start(**changes):
+        r=integrated(stock=3,need=1,contact=False,age=3,limit=8)
+        r['phase_commitment']=dict(id='CARE',kind='care',status='OPEN',due=2,cost=1)
+        r['production_test']=dict(raw=1,counter_food=4,counter_raw=0,land=True,
+            facility=True,contact=True,willing=True,delivery=True)
+        r['production_test'].update(changes)
+        return r
+    def advance(r, commands, stop=5):
+        while r['t']<stop and not r['ended']:
+            i=r['t']; result=integrated_step(r,20)
+            if result=='PENDING':
+                chosen=commands[i]
+                assert chosen in r['pending']['options'],(i,chosen,r['pending'])
+                assert integrated_step(r,20,dict(version=i,action=chosen))=='OK'
+            else:
+                assert result=='OK' and r['events'][-1]['action']==commands[i]
+        return r
+    care_first=['farm','process','fulfill','exchange','work']
+    trade_first=['farm','process','exchange','work','work']
+    full=advance(start(),care_first); other=advance(start(),trade_first)
+    assert full['ended'] and other['ended']
+    assert full['phase_commitment']['status']=='FULFILLED'
+    assert other['phase_commitment']['status']=='BREACHED'
+    assert full['phase_commitment']['resolvedAt']==other['phase_commitment']['resolvedAt']==2
+    assert full['events'][2]['cost']==1 and other['events'][2]['cost']==0
+    assert full['production_test']['counter_food']==other['production_test']['counter_food']==2
+    assert full['production_test']['counter_raw']==other['production_test']['counter_raw']==1
+    for commands in (care_first,trade_first):
+        expected=advance(start(),commands)
+        for boundary in range(1,5):
+            partial=advance(start(),commands,boundary)
+            assert digest(expected)==digest(advance(json.loads(digest(partial)),commands))
+        for e in expected['events']:
+            assert e['before']+e['income']-e['cost']-e['used']==e['after']>=0
+            assert e['raw_before']+e['raw_in']-e['raw_out']-e['raw_transfer']==e['raw_after']>=0
+            assert e['counter_food_before']-e['food_transfer']==e['counter_food_after']>=0
+            assert e['counter_raw_before']+e['raw_transfer']==e['counter_raw_after']>=0
+        assert len(expected['events'])==expected['t']==5
+    for changes, forbidden in ((dict(land=False),'farm'),(dict(facility=False),'process'),
+                               (dict(contact=False),'exchange'),(dict(counter_food=0),'exchange'),
+                               (dict(raw=0),'farm')):
+        r=start(**changes);assert forbidden not in options(r)
+        assert integrated_step(r,20)=='PENDING'
+        before=digest(r)
+        assert integrated_step(r,20,dict(version=0,action=forbidden))=='ILLEGAL'
+        assert digest(r)==before
+    for changes in (dict(willing=False),dict(delivery=False)):
+        r=start(**changes);assert 'exchange' in options(r)
+        assert integrated_step(r,20)=='PENDING'
+        assert integrated_step(r,20,dict(version=0,action='exchange'))=='OK'
+        e=r['events'][-1]
+        assert e['raw_transfer']==e['food_transfer']==0
+        assert e['accepted']==changes.get('willing',True)
+        assert r['production_test']['raw']==1 and r['production_test']['counter_food']==4
+        assert r['t']==1
+        before=digest(r)
+        assert integrated_step(r,20,dict(version=0,action='exchange')) in ('PENDING','ILLEGAL')
+        # A stale command may first encounter a newly pending decision, but cannot transfer.
+        assert r['production_test']['raw']==1 and r['production_test']['counter_food']==4 and r['t']==1
+    print('PASS: existing reducer production, bilateral delivery and care deadline; 8 recovery contrasts; isolated abstract units only')
+
+if __name__=='__main__': verify_production_care_exchange()
