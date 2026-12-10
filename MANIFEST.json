@@ -427,8 +427,8 @@
     },
     {
       "path": "08-QA/VALIDATE_LIFETIME_FAMILY_FIXTURE.py",
-      "sizeBytes": 52955,
-      "sha256": "2a1acfa73ce772ba6cf86cc073d441f1caabc39072f0e755ec99b9a0f7514ae7"
+      "sizeBytes": 53059,
+      "sha256": "c142a52815b523dfedc645238334018f1b66c64e9a2d67b137f3237080d51c95"
     },
     {
       "path": "08-QA/VALIDATE_MINIMAL_LIFE_FIXTURE.py",
@@ -672,8 +672,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py",
-      "sizeBytes": 4661,
-      "sha256": "f1fecc62669ed5b310a0993c1337d3f0b25711a12e445991729ec0becceea03e"
+      "sizeBytes": 5207,
+      "sha256": "259b9f6bec6be20cf5f5b9404f3fba4e8269a9057c507496a938110050f6c83e"
     },
     {
       "path": "10-AGENT-OPERATIONS/ACCEPTANCE_RECORD_TEMPLATE.json",

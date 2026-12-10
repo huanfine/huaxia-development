@@ -244,7 +244,8 @@ def verify_opportunities():
             t=r['t']; before=r['stock']; npc_before=r['npc_stock']; income=cost=transfer=0
             def legal(sid,conditions,stage='implementation'):
                 window=active_scopes.get(sid)
-                matches=bool(scope and window and window['start']<=t<window['end'] and place in window['places'] and role in window['roles'])
+                # Missing research scope is not evidence of historical inapplicability.
+                matches=None if not scope or window is None else (window['start']<=t<window['end'] and place in window['places'] and role in window['roles'])
                 return evaluate(samples[sid],conditions,test_mode=True,scope_match=matches,stage=stage)=='TEST_OPPORTUNITY_ONLY'
             # Discover a pre-existing contact; discovery never creates the contact or its resources.
             actions=['rest']
