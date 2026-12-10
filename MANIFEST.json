@@ -457,8 +457,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
-      "sizeBytes": 8792,
-      "sha256": "9a695567dc2a9ffa392b8fa0d1b7aecf957ce31dcfdc3e5e9e4e57808b2e8397"
+      "sizeBytes": 9612,
+      "sha256": "b16a25007948f9bc213bb735e1db0f23c615c653d3d5fbb6cbed71ce7893391d"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
@@ -577,8 +577,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/SOURCES.json",
-      "sizeBytes": 39409,
-      "sha256": "42655edbdf74a57e283892540a8108ca5b550853b7e4bc2a2a6b36d7ef7b2d5f"
+      "sizeBytes": 40955,
+      "sha256": "fbab1e611c8c8a26fcc8c376a368088d866758cd9f0f9b50e734daeb5b5ed305"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_FIVE_CITY_CONNECTIVITY.py",
@@ -687,8 +687,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/ART_COMMISSION_AND_ACCEPTANCE.md",
-      "sizeBytes": 3872,
-      "sha256": "422460ea62a5b0da8e5985eb96df360221ba797846e4de063883ca3a022d5fdc"
+      "sizeBytes": 4191,
+      "sha256": "9e3106b1fb74936a7bc64885944496057c078addec7602443087aac92c3f76ba"
     },
     {
       "path": "10-AGENT-OPERATIONS/CHANGE_CONTROL.md",

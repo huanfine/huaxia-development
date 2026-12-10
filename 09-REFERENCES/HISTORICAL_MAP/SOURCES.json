@@ -609,6 +609,24 @@
       "evidenceScope": "摘要说明原书亡佚及后世引录，并呈现庄园经济解释与更广泛农村生活解释的争议；不独立证明具体农事或家庭资产。",
       "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
       "notes": "2026-12-10 核读北京大学期刊平台公开摘要，未核读全文或解决学术争议；不得以该摘要断定所有普通家庭适用或复制论文。"
+    },
+    {
+      "sourceId": "DEYANG_EH_SI_WORKER_FIGURE",
+      "title": "德阳市博物馆·东汉灰陶执耜俑",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://deyangmuseum.cn/fuwu/489.html",
+      "evidenceScope": "馆方定年东汉，文字描述立姿、平巾帻、圆领窄袖短衣、短裤及耜、罐；支持一种劳动人物组合的形制研究，不推断确切出土地、身份法律地位、面貌、颜色、织物或全地域通行服式。",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读馆藏页面文字；页面未明确出土地和更细年代，未完成原图审阅及图像商用许可核验，未下载或分发图片。"
+    },
+    {
+      "sourceId": "DPM_EH_COOK_109121",
+      "title": "故宫博物院·陶庖厨男俑（新00109121）",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.dpm.org.cn/collection/sculpture/233370.html",
+      "evidenceScope": "馆方定年东汉，描述帻、右衽衣、挽袖及庖厨操作，称同类见于四川东汉墓；仅支持特定劳动情境的衣式与生活器物研究，不由此确认本件出土地、人物自由身份、普通家庭服饰、器物普及率或其他地域形制。",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读故宫藏品说明及登记号；未逐件核验实际图像、考古报告或图像商用许可，未下载或分发图片；跪坐与具体操作仅属文物所示情境，不新增游戏动作。"
     }
   ]
 }
