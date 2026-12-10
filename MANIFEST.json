@@ -12,8 +12,8 @@
     },
     {
       "path": "00-START-HERE/CONTENT_AND_ART_DELIVERY_GUIDE.md",
-      "sizeBytes": 18705,
-      "sha256": "7a683af886e399535fccc9881816b1a21506b157d37007ba17a5c0b5d742e64e"
+      "sizeBytes": 19572,
+      "sha256": "ff7790fe86ff3c7e1ad5061caf9137cc69df2778383b41fbfa2492ed5d3678ed"
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
@@ -457,8 +457,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
-      "sizeBytes": 7790,
-      "sha256": "da543ec5b2788898644a7ddf0d0a83e914c37c9db6a427e3e4efb29813347f8f"
+      "sizeBytes": 8792,
+      "sha256": "9a695567dc2a9ffa392b8fa0d1b7aecf957ce31dcfdc3e5e9e4e57808b2e8397"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
@@ -577,8 +577,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/SOURCES.json",
-      "sizeBytes": 37793,
-      "sha256": "ffada78a0f8cb2cf861ba5dcee6334176f690f55c94349fbc4052cf9b5ad087f"
+      "sizeBytes": 39409,
+      "sha256": "42655edbdf74a57e283892540a8108ca5b550853b7e4bc2a2a6b36d7ef7b2d5f"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_FIVE_CITY_CONNECTIVITY.py",

@@ -591,6 +591,24 @@
       "evidenceScope": "讨论三国人口统计缺漏及民户、兵、吏统计口径的辨析；为人口数据可比性研究线索，不作为确定人口总量。",
       "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
       "notes": "在线转载，原刊版本及引用链待核；不直接采用作者估算、增长率或死亡率，不复制论文。"
+    },
+    {
+      "sourceId": "CUI_SHI_SIMIN_YUELING_RECONSTRUCTED",
+      "title": "崔寔《四民月令》辑佚本·三月、五月",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh-hans/四民月令",
+      "evidenceScope": "三月条记农事间隙修沟、墙屋及门户，并述青黄不接时量力赡助；五月条述备粮薪以应雨季道路受阻。仅证明传世辑佚文本中的建议，不证明所有家户实际遵行、精确气候日期、普遍产权、固定工时或物资定额。",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "2026-12-10 核读维基文库辑佚文本三月、五月及其所列辑校说明；原书亡佚，尚未逐条核对引书原卷、版本异文与具体地区。家庭类型解释有争议，参见 SIMIN_YUELING_LI_1994_ABSTRACT；不作为正式历史时间表、行为权限或资源配置。"
+    },
+    {
+      "sourceId": "SIMIN_YUELING_LI_1994_ABSTRACT",
+      "title": "李成贵《四民月令》探讨（1994年第2期，71—74页）",
+      "sourceType": "ACADEMIC_RESEARCH_ABSTRACT",
+      "url": "https://ccj.pku.edu.cn/Article/info?aid=286660116",
+      "evidenceScope": "摘要说明原书亡佚及后世引录，并呈现庄园经济解释与更广泛农村生活解释的争议；不独立证明具体农事或家庭资产。",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读北京大学期刊平台公开摘要，未核读全文或解决学术争议；不得以该摘要断定所有普通家庭适用或复制论文。"
     }
   ]
 }
