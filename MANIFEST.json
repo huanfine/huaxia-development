@@ -12,13 +12,13 @@
     },
     {
       "path": "00-START-HERE/CONTENT_AND_ART_DELIVERY_GUIDE.md",
-      "sizeBytes": 44765,
-      "sha256": "a0ad7a4fd747ee6d4e9ca5e1e7ab03455fc52f3d2c4067fffa5d7de43a4b73b1"
+      "sizeBytes": 45067,
+      "sha256": "f75aed9686ceb35f378a01c9876b8da39a367352eb7c9b15a26b2cbcffcd88ab"
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
-      "sizeBytes": 4116,
-      "sha256": "1428e6daea310521a0e484274c6c7cb9c05c265543f562824f5d5132955d1d3b"
+      "sizeBytes": 4377,
+      "sha256": "b1bd2e3d3257e059afa3636200342dbb9a6e461d3cc344e95f4f93cd06fb5bca"
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
@@ -32,13 +32,13 @@
     },
     {
       "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
-      "sizeBytes": 6373,
-      "sha256": "02d4e1acd1665d020267c0451fd2b9b29f164fbc14d41430075d1c812bfa3d72"
+      "sizeBytes": 6566,
+      "sha256": "d756dfa73e96520c340b907599b53604c91c088b275b5f98e07640c73747ba5a"
     },
     {
       "path": "00-START-HERE/START.md",
-      "sizeBytes": 7912,
-      "sha256": "9a94a84efdd3aee90a3ac47a62da745e4b0809331c4207e044027f1e5498d779"
+      "sizeBytes": 8187,
+      "sha256": "76169498604d6fb0ea8a93de9a784eefcd85c8bb196331fa99a9940a666a42f7"
     },
     {
       "path": "01-GAME-DESIGN/CORE_GAME.md",
@@ -87,8 +87,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
-      "sizeBytes": 5325,
-      "sha256": "7475a9023e0e34d3021690bbaa0b78407820e95f8a5241cdc45bc2fb3530a75f"
+      "sizeBytes": 5713,
+      "sha256": "717c02a3052521e99b4c1936b35bb3e8462b2fcefc5529bab45eb74363b6a22c"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",

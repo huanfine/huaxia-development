@@ -62,4 +62,4 @@ Agent 应按自己的正式任务交付**可编辑/可执行成果 + 资产或�
 
 公共组件逐页映射与候选逻辑尺寸：`04-UI-UX/UI_COMPONENT_CONTRACT.json`，检查 `08-QA/VALIDATE_UI_COMPONENTS.py`。不替代页面注册表、视觉验收及资产准入。
 
-专项研究与联测入口：六类历史行为研究线索集中于现有 `09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/README.md`；人物差异及跨局成长测试要求见 `08-QA/ACCEPTANCE.md`。均为候选，未替换正式合同、任务队列或运行资产白名单。
+专项研究与联测入口：历史行为研究线索集中于现有 `09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/README.md`；人物差异及跨局成长测试要求见 `08-QA/ACCEPTANCE.md`。均为候选，未替换正式合同、任务队列或运行资产白名单。内容制作指南负责输入与验收要求；局部合成覆盖及尚缺生产证据见 PRODUCTION_GAP_REGISTER.md；实际检查结果按 PACKAGE_INTEGRITY.md 对应提交记录核验。首轮范围只读 CURRENT_PRODUCTION_BASELINE.md，不将扩展候选当作首轮任务。
