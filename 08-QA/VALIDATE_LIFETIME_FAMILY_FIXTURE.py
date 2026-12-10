@@ -236,9 +236,9 @@ def verify_opportunities():
         'HS-03':dict(start=0,end=8,places=('A',),roles=('adult',)),
         'HS-06':dict(start=0,end=8,places=('A','B'),roles=('adult','worker')),
     }
-    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True, scopes=None, place='A', role='adult', later_offer=False, later_known=True, later_capacity=True, later_willing=True):
+    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True, scopes=None, place='A', role='adult', later_offer=False, later_known=True, later_capacity=True, later_willing=True, starting_stock=0, household_need=3, preference='learn'):
         active_scopes=default_scopes if scopes is None else scopes
-        r=deepcopy(saved) if saved is not None else dict(t=0,stock=0,need=3,known=False,asked=False,response=None,aid=0,npc_stock=capacity,skill=0,unmet=0,events=[],prompts=[],ended=False)
+        r=deepcopy(saved) if saved is not None else dict(t=0,stock=starting_stock,need=household_need,preference=preference,known=False,asked=False,response=None,aid=0,npc_stock=capacity,skill=0,unmet=0,events=[],prompts=[],ended=False)
         while r['t']<coverage and not r['ended']:
             t=r['t']; before=r['stock']; npc_before=r['npc_stock']; income=cost=transfer=0
             def legal(sid,conditions,stage='implementation'):
@@ -261,7 +261,23 @@ def verify_opportunities():
             if later_open and prior.get('assist_request',{}).get('response')=='accepted' and 'assist_perform' not in prior:
                 actions.append('assist_perform')
             # A material new opportunity is surfaced once; repeated ordinary labor is not a prompt.
-            if 'inquire' in actions and 'work' in actions and not any(x['id']=='contact' for x in r['prompts']):
+            goal=None; goal_reason=None
+            if policy=='autonomous':
+                # TEST_ONLY ordering, not a formal personality model. Only rank
+                # already-legal actions; scarcity may prevent all development.
+                if 'work' in actions and before<r['need']:
+                    action,goal,goal_reason='work','livelihood','known_household_shortfall'
+                elif 'assist_perform' in actions:
+                    action,goal,goal_reason='assist_perform','honor_commitment','accepted_and_currently_feasible'
+                elif r['preference']=='learn' and any(k in actions for k in ('study','receive','request','inquire','assist_request')):
+                    action=next(k for k in ('study','receive','request','inquire','assist_request') if k in actions)
+                    goal='cooperation' if action=='assist_request' else 'learning'
+                    goal_reason='known_opportunity_and_preference'
+                elif 'work' in actions:
+                    action,goal,goal_reason='work','livelihood','development_unavailable_or_not_preferred'
+                else:
+                    action,goal,goal_reason='rest','conserve','no_selected_feasible_development_or_work'
+            elif 'inquire' in actions and 'work' in actions and not any(x['id']=='contact' for x in r['prompts']):
                 r['prompts'].append(dict(id='contact',t=t,options=['work','inquire']))
                 action='inquire' if policy=='explore' else 'work'
             elif 'request' in actions: action='request'
@@ -291,7 +307,7 @@ def verify_opportunities():
             elif action=='study': r['aid']-=1;r['skill']+=1
             available=before+income+transfer-cost;used=min(available,r['need'])
             r['stock']=available-used;r['unmet']+=r['need']-used
-            r['events'].append(dict(eventId=len(r['events'])+1,causalRefs=refs,legalActions=actions,response=response,t=t,action=action,before=before,income=income,transfer=transfer,cost=cost,used=used,after=r['stock'],npc_before=npc_before,npc_after=r['npc_stock']))
+            r['events'].append(dict(eventId=len(r['events'])+1,causalRefs=refs,legalActions=actions,response=response,goal=goal,goalReason=goal_reason,t=t,action=action,before=before,income=income,transfer=transfer,cost=cost,used=used,after=r['stock'],npc_before=npc_before,npc_after=r['npc_stock']))
             r['t']+=1;r['ended']=r['t']==8
         return r
     a=simulate('explore');b=simulate('work')
@@ -379,6 +395,36 @@ def verify_opportunities():
     assert digest(continuous)==digest(simulate('explore',saved=json.loads(digest(offered)),later_offer=True))
     assert digest(learned)==digest(simulate('explore',coverage=4))
     print('PASS: committed learning vs unfulfilled/refused, later eligibility, independent response, actual cooperation, temporary loss/recovery and causal replay; TEST_ONLY')
+    # Same legal opportunities, different resources or persistent preferences.
+    rich=simulate('autonomous',starting_stock=12,household_need=1,later_offer=True)
+    provider=simulate('autonomous',starting_stock=12,household_need=1,later_offer=True,preference='provide')
+    scarce=simulate('autonomous',starting_stock=0,household_need=1,later_offer=True)
+    assert rich['events'][0]['legalActions']==provider['events'][0]['legalActions']==scarce['events'][0]['legalActions']
+    assert rich['events'][0]['action']=='inquire' and provider['events'][0]['action']=='work'
+    assert scarce['events'][0]['goalReason']=='known_household_shortfall'
+    assert scarce['events'][1]['goal']=='learning' and scarce['skill']==1
+    assert any(e['action']=='assist_perform' and e['goal']=='honor_commitment' for e in rich['events'])
+    assert provider['skill']==0 and all(e['goal']=='livelihood' for e in provider['events'])
+    poor=simulate('autonomous',starting_stock=0,household_need=3,later_offer=True)
+    assert poor['skill']==0 and all(e['action']=='work' for e in poor['events'])
+    rejection=simulate('autonomous',starting_stock=12,household_need=1,willing=False,later_offer=True)
+    assert rejection['response']=='refused' and rejection['skill']==0
+    assert rejection['events'][2]['goal']=='livelihood' and sum(e['action']=='request' for e in rejection['events'])==1
+    # A known accepted obligation can be temporarily unperformable. The
+    # commitment remains in the causal record; no breach policy is invented.
+    pledged=simulate('autonomous',starting_stock=12,household_need=1,later_offer=True,coverage=5)
+    assert pledged['events'][-1]['action']=='assist_request' and pledged['events'][-1]['response']=='accepted'
+    interrupted=simulate('autonomous',saved=pledged,later_offer=True,later_capacity=False,coverage=6)
+    assert interrupted['events'][-1]['goal']=='livelihood' and not any(e['action']=='assist_perform' for e in interrupted['events'])
+    recovered_goal=simulate('autonomous',saved=json.loads(digest(interrupted)),later_offer=True)
+    assert recovered_goal['events'][6]['goal']=='honor_commitment'
+    for r in (rich,provider,scarce,poor,rejection,recovered_goal):
+        assert all(e['action'] in e['legalActions'] and e['goalReason'] for e in r['events'])
+        assert all(e['before']+e['income']+e['transfer']-e['cost']-e['used']==e['after']>=0 for e in r['events'])
+    partial=simulate('autonomous',starting_stock=0,household_need=1,later_offer=True,coverage=3)
+    assert digest(scarce)==digest(simulate('autonomous',saved=json.loads(digest(partial)),later_offer=True))
+    assert digest(rich)==digest(simulate('autonomous',saved=json.loads(digest(pledged)),later_offer=True))
+    print('PASS: synthetic autonomous goal ranking, household pressure, preference contrast, refusal fallback, obligation recovery and deterministic resume; NOT_RUNTIME_APPROVAL')
     print('PASS: independent synthetic scope windows, place/role contrasts, expiry after acceptance, boundary replay; NOT_RUNTIME_APPROVAL')
     print('PASS: 12 opportunity trajectories plus accepted/unfulfilled, lost contact and restored delivery contrasts; TEST_ONLY')
     print('TEST_ONLY recovery contrast:',[(x['skill'],x['unmet'],len(x['prompts'])) for x in (a,b)])
