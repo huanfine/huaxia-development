@@ -281,12 +281,22 @@ def verify_opportunities():
     root=Path(__file__).resolve().parents[1]
     ns=runpy.run_path(str(root/'09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py'))
     samples={s['sampleId']:s for s in ns['samples']}; evaluate=ns['evaluate']
-    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True):
+    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True, transition=None):
         r=deepcopy(saved) if saved is not None else dict(t=0,stock=0,need=3,known=False,asked=False,response=None,aid=0,npc_stock=capacity,skill=0,unmet=0,events=[],prompts=[],ended=False)
         while r['t']<coverage and not r['ended']:
             t=r['t']; before=r['stock']; npc_before=r['npc_stock']; income=cost=transfer=0
+            # Optional frozen synthetic scope transition; no historical date claim.
+            if transition is not None:
+                if 'context' not in r:
+                    r['context']=dict(config=deepcopy(transition),scope=True,known_scope=True,changes=[])
+                ctx=r['context'];assert ctx['config']==transition
+                if t==transition['at']:
+                    ctx['scope']=transition['scope'];ctx['changes'].append(dict(t=t,kind='scope_changed'))
+                if t==transition['notice']:
+                    ctx['known_scope']=ctx['scope'];ctx['changes'].append(dict(t=t,kind='notice_received'))
             def legal(sid,conditions,stage='implementation'):
-                return evaluate(samples[sid],conditions,test_mode=True,scope_match=scope,stage=stage)=='TEST_OPPORTUNITY_ONLY'
+                effective=r['context']['scope'] if transition is not None and sid=='HS-03' else scope
+                return evaluate(samples[sid],conditions,test_mode=True,scope_match=effective,stage=stage)=='TEST_OPPORTUNITY_ONLY'
             # Discover a pre-existing contact; discovery never creates the contact or its resources.
             actions=['rest']
             if legal('HS-06',dict(work_opportunity=work,work_capacity=True,time_available=True)): actions.append('work')
@@ -315,6 +325,14 @@ def verify_opportunities():
             available=before+income+transfer-cost;used=min(available,r['need'])
             r['stock']=available-used;r['unmet']+=r['need']-used
             r['events'].append(dict(t=t,action=action,before=before,income=income,transfer=transfer,cost=cost,used=used,after=r['stock'],npc_before=npc_before,npc_after=r['npc_stock']))
+            if transition is not None:
+                ctx=r['context'];event=r['events'][-1]
+                event['objective_scope']=ctx['scope'];event['known_scope']=ctx['known_scope']
+                event['legal_actions']=actions[:]
+                # Diagnostic is private fixture evidence, not the player's projection.
+                event['transition_guard']='NONE'
+                if r['response']=='accepted' and r['skill']==0 and ctx['scope'] is not True:
+                    event['transition_guard']='BLOCKED_TRANSITION_POLICY'
             r['t']+=1;r['ended']=r['t']==8
         return r
     a=simulate('explore');b=simulate('work')
@@ -348,6 +366,27 @@ def verify_opportunities():
     assert digest(a)==digest(simulate('explore',saved=json.loads(digest(delivered))))
     print('PASS: 12 opportunity trajectories plus accepted/unfulfilled, lost contact and restored delivery contrasts; TEST_ONLY')
     print('TEST_ONLY recovery contrast:',[(x['skill'],x['unmet'],len(x['prompts'])) for x in (a,b)])
+    # Dynamic scope affects only the dependent opportunity; ordinary labor remains legal.
+    for changed in ('OUTSIDE',None):
+        cfg=dict(at=2,scope=changed,notice=4)
+        full=simulate('explore',transition=cfg)
+        partial=simulate('explore',coverage=2,transition=cfg)
+        assert partial['response']=='accepted' and partial['aid']==partial['skill']==0
+        resumed=simulate('explore',saved=json.loads(digest(partial)),transition=cfg)
+        assert digest(full)==digest(resumed)
+        assert full['events'][:2]==partial['events']
+        assert full['response']=='accepted' and full['skill']==0
+        assert full['npc_stock']==2 and not any(e['transfer'] for e in full['events'])
+        assert full['events'][2]['objective_scope']==changed
+        assert full['events'][2]['known_scope'] is True
+        assert full['events'][4]['known_scope']==changed
+        assert all('receive' not in e['legal_actions'] and 'work' in e['legal_actions'] for e in full['events'][2:])
+        assert all(e['transition_guard']=='BLOCKED_TRANSITION_POLICY' for e in full['events'][2:])
+        assert [x['kind'] for x in full['context']['changes']]==['scope_changed','notice_received']
+    same=simulate('explore',transition=dict(at=2,scope=True,notice=4))
+    assert same['skill']==a['skill']==1 and same['npc_stock']==a['npc_stock']
+    assert [e['action'] for e in same['events']]==[e['action'] for e in a['events']]
+    print('PASS: dynamic synthetic scope, delayed knowledge, accepted obligation retained, unrelated work, boundary replay; TEST_ONLY')
 
 if __name__=='__main__':
     main();verify_household();verify_integrated();verify_opportunities()

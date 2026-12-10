@@ -34,7 +34,8 @@ assert {s['sampleId'] for s in samples}=={f'HS-{i:02d}' for i in range(1,12)}
 checks=0
 def evaluate(sample,conditions,*,test_mode,scope_match,stage='implementation'):
  if not test_mode or sample['usage']!='TEST_ONLY': return 'NOT_ADMITTED'
- if not scope_match: return 'SCOPE_UNVERIFIED'
+ if scope_match=='OUTSIDE': return 'SCOPE_NOT_APPLICABLE'
+ if scope_match is not True: return 'SCOPE_UNVERIFIED'
  if stage not in ('request','implementation'): raise ValueError('unknown stage')
  required=sample['requestRequiredConditions'] if stage=='request' else sample['designRequiredConditions']
  missing=[c for c in required if conditions.get(c) is not True]
@@ -61,6 +62,8 @@ for s in samples:
  assert evaluate(s,c,test_mode=True,scope_match=True)=='TEST_OPPORTUNITY_ONLY';checks+=1
  assert evaluate(s,c,test_mode=False,scope_match=True)=='NOT_ADMITTED';checks+=1
  assert evaluate(s,c,test_mode=True,scope_match=False)=='SCOPE_UNVERIFIED';checks+=1
+ assert evaluate(s,c,test_mode=True,scope_match=None)=='SCOPE_UNVERIFIED';checks+=1
+ assert evaluate(s,c,test_mode=True,scope_match='OUTSIDE')=='SCOPE_NOT_APPLICABLE';checks+=1
  for k in c:
   assert evaluate(s,{**c,k:False},test_mode=True,scope_match=True)=='CONDITIONS_UNMET';checks+=1
   assert evaluate(s,{a:v for a,v in c.items() if a!=k},test_mode=True,scope_match=True)=='CONDITIONS_UNMET';checks+=1
