@@ -1,6 +1,11 @@
 {
   "files": [
     {
+      "path": ".github/workflows/package-integrity.yml",
+      "sha256": "32c8644c6e4d5f7a93d4066c3f5bd62dd21b04384d88dd7592e884cc71fd5a14",
+      "sizeBytes": 3048
+    },
+    {
       "path": "00-START-HERE/CODEX_KICKOFF.md",
       "sizeBytes": 7115,
       "sha256": "6b8b6e316511d890875cc790f8761b9648771c06f4aa803ee7d643833b90b6de"

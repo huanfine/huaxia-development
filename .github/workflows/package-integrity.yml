@@ -1,0 +1,62 @@
+name: Package integrity (static and synthetic only)
+on:
+  push:
+    branches:
+      - main
+      - 'review/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package-integrity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install QA dependencies
+        run: python -m pip install Pillow Shapely pyproj
+      - name: Execute authoritative 24-check list
+        shell: bash
+        run: |
+          python -B - <<'PY'
+          import json, os, pathlib, re, subprocess, sys
+          out = pathlib.Path(os.environ["RUNNER_TEMP"]) / "package-integrity"
+          out.mkdir(exist_ok=False)
+          def capture(args):
+              return subprocess.check_output(args, text=True).strip()
+          head = capture(["git", "rev-parse", "HEAD"])
+          if head != os.environ["GITHUB_SHA"]:
+              raise SystemExit("Checkout SHA mismatch")
+          source = pathlib.Path("08-QA/PACKAGE_INTEGRITY.md").read_text(encoding="utf-8")
+          scripts = re.findall(r"^python3 -B ([A-Za-z0-9_./-]+\.py)$", source, re.M)
+          if len(scripts) != 24 or len(set(scripts)) != 24:
+              raise SystemExit("Authoritative checklist must contain 24 distinct checks")
+          if any(not pathlib.Path(p).is_file() or not pathlib.Path(p).resolve().is_relative_to(pathlib.Path.cwd()) for p in scripts):
+              raise SystemExit("Invalid checklist path")
+          evidence = {"commit": head, "python": sys.version, "dependencies": capture([sys.executable, "-m", "pip", "freeze"]), "checks": []}
+          for i, script in enumerate(scripts, 1):
+              result = subprocess.run([sys.executable, "-B", script], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors="replace")
+              log = f"{i:02d}-{pathlib.Path(script).name}.log"
+              (out / log).write_text(result.stdout, encoding="utf-8")
+              evidence["checks"].append({"script": script, "exitCode": result.returncode, "log": log})
+              print(f"{i:02d} {script}: exit {result.returncode}", flush=True)
+              (out / "results.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
+          dirty = capture(["git", "status", "--porcelain", "--untracked-files=all"])
+          evidence["checkoutChanges"] = dirty
+          (out / "results.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
+          if dirty or any(x["exitCode"] != 0 for x in evidence["checks"]):
+              raise SystemExit("Package integrity failed; inspect evidence")
+          print("24/24 static/synthetic checks passed; no runtime or asset approval")
+          PY
+      - name: Upload execution evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: package-integrity-evidence
+          path: ${{ runner.temp }}/package-integrity
+          if-no-files-found: error
