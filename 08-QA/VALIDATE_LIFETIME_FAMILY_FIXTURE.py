@@ -1165,3 +1165,102 @@ def verify_office_continuity():
     print('PASS: synthetic recommendation, notice, response, explicit appointment, duty, expiry and 12 recovery contrasts; no historical appointment process')
 
 if __name__=='__main__': verify_office_continuity()
+
+# One continuous Run with all existing local test options enabled. The entry
+# adapter and settlement receipt are synthetic, not production transactions.
+def verify_whole_life_composition():
+    def start(f,rid,actor):
+        entry=enter(f,rid,actor,0)
+        r=integrated(stock=20,need=1,contact=True,age=3,limit=19)
+        r.update(id=entry['id'],actor=entry['actor'],anchor=entry['start'],
+                 frozenPerson=deepcopy(f['people'][actor]))
+        r['phase_commitment']=dict(id='CARE',kind='care',status='OPEN',due=6,cost=1,location='A')
+        r['production_test']=dict(raw=2,counter_food=4,counter_raw=0,land=True,
+            facility=True,contact=True,willing=True,delivery=True)
+        r['social_test']=dict(teacher_willing=True,instruction=True,knowledgeRef=None,
+            material=True,materialRef='DOC-TEST',understood=None,source_reachable=True,
+            source_willing=True,learner_reachable=True,learner_willing=True,
+            teaching_delivery=True,taught=False,learnerKnowledge=None,
+            recipient_reachable=True,recipient_willing=True,recipient_capacity=1,
+            message_delivery=True,heard={},asked=False,response=None)
+        r['migration_test']=dict(location='A',authorized=True,reachable=True,cost=2,arrivals=0,
+            places={'A':dict(name='old',template='SHARED',work=True,land=True,facility=True,teacher=True,old_contacts=True),
+                    'B':dict(name='new',template='SHARED',work=True,land=False,facility=False,teacher=False,old_contacts=False)})
+        r['office_test']=dict(scope=True,jurisdiction='B',authorized_recommender=True,
+            eligible=True,opportunity_open=True,recommender_willing=True,
+            recommendation=None,notice=None,response=None,appointment=None,
+            decline_allowed=True,duty_open=True,duty_done=None,title='display only')
+        return r
+    # Choices are explicit test commands, not a claim of emergent narrative.
+    path=['farm','process','exchange','inquire','study','interpret','fulfill','teach',
+          'inform','social_request','relocate','seek_recommendation','respond_notice','perform_duty','work','work']
+    ordinary=['farm','process','exchange','inquire','study','interpret','fulfill','teach',
+              'inform','social_request','work','work','work','work','work','work']
+    def advance(r,commands,stop=16,appointed=True):
+        while r['t']<stop:
+            i=r['t'];o=r['office_test']
+            # Explicit external facts only in the nominated synthetic test path.
+            if appointed and i==12: o['notice']=dict(id='NOTICE',source='AUTHORIZED-TEST')
+            if appointed and i==13: o['appointment']=dict(id='OFFICE',source='AUTHORIZED-TEST',expires=14)
+            result=integrated_step(r,20)
+            if result=='PENDING':
+                assert commands[i] in r['pending']['options'],(i,r['pending'])
+                assert integrated_step(r,20,dict(version=i,action=commands[i]))=='OK'
+            else:
+                assert result=='OK' and r['events'][-1]['action']==commands[i]
+        return r
+    f=family();base=digest(f)
+    full=advance(start(f,'WHOLE','A'),path)
+    local=advance(start(f,'LOCAL','A'),ordinary,appointed=False)
+    assert digest(f)==base
+    assert full['ended'] and local['ended'] and full['t']==local['t']==16
+    assert full['terminal_evidence']['eventCount']==16
+    assert full['phase_commitment']['status']==local['phase_commitment']['status']=='FULFILLED'
+    assert full['social_test']['knowledgeRef']==local['social_test']['knowledgeRef']=='E4'
+    assert full['social_test']['learnerKnowledge']['source']=='E4'
+    assert full['social_test']['heard']==local['social_test']['heard']
+    assert full['social_test']['response']==local['social_test']['response']=='ACCEPTED'
+    assert full['migration_test']['location']=='B' and local['migration_test']['location']=='A'
+    assert full['office_test']['duty_done']==dict(event='E13',appointment='OFFICE')
+    assert local['office_test']['duty_done'] is None
+    assert full['events'][13]['income']==0
+    assert full['production_test']['counter_raw']==local['production_test']['counter_raw']==1
+    assert full['production_test']['counter_food']==local['production_test']['counter_food']==2
+    for commands,appointed,rid in ((path,True,'WHOLE'),(ordinary,False,'LOCAL')):
+        expected=advance(start(f,rid,'A'),commands,appointed=appointed)
+        for boundary in range(1,16):
+            partial=advance(start(f,rid,'A'),commands,boundary,appointed=appointed)
+            assert digest(expected)==digest(advance(json.loads(digest(partial)),commands,appointed=appointed))
+        assert all(e['before']+e['income']-e['cost']-e['used']==e['after']>=0 for e in expected['events'])
+        assert all(e['raw_before']+e['raw_in']-e['raw_out']-e['raw_transfer']==e['raw_after']>=0 for e in expected['events'])
+    # Independent canonical progress while an old Run is still in flight.
+    active=advance(start(f,'WHOLE','A'),path,10)
+    before=digest(active)
+    assert sync(f,8,8)=='OK' and digest(active)==before
+    assert active['anchor']==0 and f['clock']==8
+    assert f['people']['A']['end']==5 and 'C' in f['people']
+    assert digest(full)==digest(advance(active,path))
+    # Explicitly adapt an actual completed care fact to the legacy synthetic
+    # cooperation receipt policy. This is not approval of a reward category.
+    # No reward derives from local inventory, office title or migration.
+    evidence=next(e for e in full['events'] if e['action']=='fulfill' and e['commitmentStatus']=='FULFILLED')
+    receipt=dict(id=full['id'],actor=full['actor'],ended=full['ended'],done=bool(evidence))
+    family_before=digest(f)
+    assert settle(f,receipt,False)=='BLOCKED_DECISION' and digest(f)==family_before
+    assert settle(f,dict(receipt,ended=False),True)=='BLOCKED_DECISION' and digest(f)==family_before
+    people_before=digest(f['people']);events_before=digest(f['events'])
+    assert settle(f,receipt,True)==[3,1]
+    confirmed=digest(f)
+    assert settle(f,receipt,True)==[3,1] and digest(f)==confirmed
+    assert settle(f,dict(receipt,id='REPEAT'),True)==[0,0]
+    assert f['clock']==8 and digest(f['people'])==people_before and digest(f['events'])==events_before
+    assert f['resource']==13 and f['fame']==3
+    next_run=start(f,'NEXT','C')
+    assert next_run['anchor']==8 and next_run['actor']=='C' and next_run['t']==0
+    assert next_run['skill']==0 and next_run['social_test']['heard']=={}
+    assert next_run['office_test']['appointment'] is None and next_run['migration_test']['location']=='A'
+    terminal=digest(full)
+    assert integrated_step(full,20)=='ENDED' and digest(full)==terminal
+    print('PASS: two composed 16-step synthetic lives, 30 recovery contrasts, independent family progression and receipt/next-entry adapters; not real gameplay or a production economy')
+
+if __name__=='__main__': verify_whole_life_composition()
