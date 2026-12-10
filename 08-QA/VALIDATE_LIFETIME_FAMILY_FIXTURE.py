@@ -236,7 +236,7 @@ def verify_opportunities():
         'HS-03':dict(start=0,end=8,places=('A',),roles=('adult',)),
         'HS-06':dict(start=0,end=8,places=('A','B'),roles=('adult','worker')),
     }
-    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True, scopes=None, place='A', role='adult'):
+    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True, scopes=None, place='A', role='adult', later_offer=False, later_known=True, later_capacity=True, later_willing=True):
         active_scopes=default_scopes if scopes is None else scopes
         r=deepcopy(saved) if saved is not None else dict(t=0,stock=0,need=3,known=False,asked=False,response=None,aid=0,npc_stock=capacity,skill=0,unmet=0,events=[],prompts=[],ended=False)
         while r['t']<coverage and not r['ended']:
@@ -252,6 +252,14 @@ def verify_opportunities():
             if r['known'] and not r['asked'] and legal('HS-03',dict(intermediary_reachable=contact,time_available=True),stage='request'): actions.append('request')
             if r['response']=='accepted' and r['aid']==0 and r['skill']==0 and deliver and r['npc_stock']>=2 and legal('HS-03',dict(intermediary_reachable=contact,intermediary_accepts=True,time_available=True)): actions.append('receive')
             if r['known'] and legal('HS-03',dict(intermediary_reachable=contact,intermediary_accepts=r['response']=='accepted',time_available=True)) and r['aid']>0: actions.append('study')
+            # A synthetic later opportunity, independent of HS historical admission.
+            # Its qualification derives from a committed study fact, not a display label.
+            prior={e['action']:e for e in r['events']}
+            later_open=later_offer and later_known and later_capacity and contact and not r['ended']
+            if later_open and 'study' in prior and 'assist_request' not in prior:
+                actions.append('assist_request')
+            if later_open and prior.get('assist_request',{}).get('response')=='accepted' and 'assist_perform' not in prior:
+                actions.append('assist_perform')
             # A material new opportunity is surfaced once; repeated ordinary labor is not a prompt.
             if 'inquire' in actions and 'work' in actions and not any(x['id']=='contact' for x in r['prompts']):
                 r['prompts'].append(dict(id='contact',t=t,options=['work','inquire']))
@@ -259,20 +267,31 @@ def verify_opportunities():
             elif 'request' in actions: action='request'
             elif 'receive' in actions: action='receive'
             elif 'study' in actions: action='study'
+            elif 'assist_request' in actions: action='assist_request'
+            elif 'assist_perform' in actions: action='assist_perform'
             elif 'work' in actions: action='work'
             else: action='rest'
+            response=None
+            parents={'request':['inquire'],'receive':['request'],'study':['receive'],
+                     'assist_request':['study'],'assist_perform':['assist_request','study']}
+            refs=[prior[k]['eventId'] for k in parents.get(action,[])]
             if action=='work': income=3
             elif action=='inquire': r['known']=True
             elif action=='request':
                 r['asked']=True
                 # Acceptance records a response, not a transfer or learning result.
                 r['response']='accepted' if willing and r['npc_stock']>=2 else 'refused'
+                response=r['response']
+            elif action=='assist_request':
+                response='accepted' if later_willing else 'refused'
+            # Actual assistance consumes one local time step, with no automatic grant.
+            elif action=='assist_perform': pass
             elif action=='receive':
                 transfer=2;r['npc_stock']-=transfer;r['aid']+=1
             elif action=='study': r['aid']-=1;r['skill']+=1
             available=before+income+transfer-cost;used=min(available,r['need'])
             r['stock']=available-used;r['unmet']+=r['need']-used
-            r['events'].append(dict(t=t,action=action,before=before,income=income,transfer=transfer,cost=cost,used=used,after=r['stock'],npc_before=npc_before,npc_after=r['npc_stock']))
+            r['events'].append(dict(eventId=len(r['events'])+1,causalRefs=refs,legalActions=actions,response=response,t=t,action=action,before=before,income=income,transfer=transfer,cost=cost,used=used,after=r['stock'],npc_before=npc_before,npc_after=r['npc_stock']))
             r['t']+=1;r['ended']=r['t']==8
         return r
     a=simulate('explore');b=simulate('work')
@@ -322,6 +341,44 @@ def verify_opportunities():
     assert any(e['income'] for e in after_boundary['events'] if e['t']>=2)
     assert after_boundary['events'][:len(before_boundary['events'])]==before_boundary['events']
     assert digest(after_boundary)==digest(simulate('explore',scopes=expiring))
+    # Same later opportunity at the same local time: actual study, acceptance
+    # without delivery, and refusal must produce different legal action sets.
+    learned=simulate('explore',coverage=4)
+    promised=simulate('explore',coverage=4,deliver=False)
+    refused=simulate('explore',coverage=4,willing=False)
+    assert learned['skill']==1 and promised['response']=='accepted' and refused['response']=='refused'
+    assert promised['skill']==refused['skill']==0
+    for start,can_request in [(learned,True),(promised,False),(refused,False)]:
+        end=simulate('explore',saved=json.loads(digest(start)),later_offer=True,deliver=False)
+        tail=end['events'][len(start['events']):]
+        assert ('assist_request' in tail[0]['legalActions'])==can_request
+        assert any(e['action']=='assist_perform' for e in tail)==can_request
+        assert end['events'][:len(start['events'])]==start['events']
+        assert all(e['before']+e['income']+e['transfer']-e['cost']-e['used']==e['after']>=0 for e in tail)
+    offered=simulate('explore',saved=learned,later_offer=True,coverage=5)
+    offer_event=offered['events'][-1]
+    assert offer_event['action']=='assist_request' and offer_event['response']=='accepted'
+    study=next(e for e in learned['events'] if e['action']=='study')
+    assert offer_event['causalRefs']==[study['eventId']]
+    assert not any(e['action']=='assist_perform' for e in offered['events'])
+    decline=simulate('explore',saved=learned,later_offer=True,later_willing=False)
+    assert any(e['action']=='assist_request' and e['response']=='refused' for e in decline['events'])
+    assert not any(e['action']=='assist_perform' for e in decline['events'])
+    for unavailable in [dict(later_known=False),dict(later_capacity=False),dict(contact=False)]:
+        paused=simulate('explore',saved=learned,later_offer=True,**unavailable)
+        assert not any(e['action']=='assist_request' for e in paused['events'])
+        assert paused['skill']==1 and study in paused['events']
+    lost=simulate('explore',saved=offered,later_offer=True,later_capacity=False,coverage=6)
+    assert 'assist_perform' not in lost['events'][-1]['legalActions'] and study in lost['events']
+    recovered=simulate('explore',saved=json.loads(digest(lost)),later_offer=True)
+    done=next(e for e in recovered['events'] if e['action']=='assist_perform')
+    assert done['causalRefs']==[offer_event['eventId'],study['eventId']]
+    assert recovered['skill']==1 and sum(e['action']=='assist_perform' for e in recovered['events'])==1
+    assert all(all(ref<e['eventId'] for ref in e['causalRefs']) for e in recovered['events'])
+    continuous=simulate('explore',saved=learned,later_offer=True)
+    assert digest(continuous)==digest(simulate('explore',saved=json.loads(digest(offered)),later_offer=True))
+    assert digest(learned)==digest(simulate('explore',coverage=4))
+    print('PASS: committed learning vs unfulfilled/refused, later eligibility, independent response, actual cooperation, temporary loss/recovery and causal replay; TEST_ONLY')
     print('PASS: independent synthetic scope windows, place/role contrasts, expiry after acceptance, boundary replay; NOT_RUNTIME_APPROVAL')
     print('PASS: 12 opportunity trajectories plus accepted/unfulfilled, lost contact and restored delivery contrasts; TEST_ONLY')
     print('TEST_ONLY recovery contrast:',[(x['skill'],x['unmet'],len(x['prompts'])) for x in (a,b)])
