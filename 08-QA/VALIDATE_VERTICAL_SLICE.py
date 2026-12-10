@@ -53,6 +53,11 @@ require(all(isinstance(c,dict) and all(isinstance(c.get(k),str) and c[k].strip()
 case_ids=[c['id'] for c in cases]
 require(len(case_ids)==len(set(case_ids)),'duplicate gameplay candidate IDs')
 require({'same_seed_replay','life_experience_changes_later_eligibility','ui_journal_scope_and_causality','life_stage_resume_and_open_obligation','historical_transition_pending_obligations','test_regional_context_action_difference','ui_observation_vs_preparation','ui_scene_identity_continuity','test_optional_location_overview','test_optional_action_feedback_navigation'}<=set(case_ids),'missing core gameplay regression coverage')
+# Candidate stage ordering and existing evidence references; not a runtime test.
+state=read('03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json')
+require(state['kind']=='IMPLEMENTATION_HANDOFF_CANDIDATE_NOT_APPROVED_RUNTIME_SCHEMA','simulation schema approval boundary drift')
+require(state['decisionStages']==["history_time_location_gate","actor_knowledge_projection","available_actions_gate","actor_goal_and_intent","npc_independent_intent","key_decision_interrupt_if_eligible","resolve_action_and_conflict","atomic_commit_causal_event_and_state_delta","update_knowledge_from_legal_information","revalidate_affected_intents_commitments_and_opportunities","project_visible_feedback"],'causal transaction and post-commit stage order drift')
+require({'life_experience_changes_later_eligibility','life_stage_resume_and_open_obligation','life_cross_role_reciprocity','life_eligibility_loss_and_recovery','ui_journal_scope_and_causality'}<=set(case_ids),'missing continuous causal evidence case definitions')
 if errors:
  print('FAIL:',len(errors));print('\n'.join(' - '+s for s in errors));sys.exit(1)
 print(f'PASS: {len(ids)} screen classes, {len(entry["routes"])} guarded transitions, {len(matrix["rows"])} acceptance scenarios')

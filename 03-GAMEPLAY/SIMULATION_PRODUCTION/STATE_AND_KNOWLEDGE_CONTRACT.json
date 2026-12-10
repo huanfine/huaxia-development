@@ -4,7 +4,9 @@
     "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
     "03-GAMEPLAY/RUN_ENTRY_AND_LIFECYCLE.md",
     "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
-    "06-DATA-CONTRACTS/STATE_BOUNDARIES.md"
+    "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
+    "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
+    "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md"
   ],
   "domains": {
     "CANONICAL_FAMILY": {
@@ -52,7 +54,9 @@
     "npc_independent_intent",
     "key_decision_interrupt_if_eligible",
     "resolve_action_and_conflict",
-    "append_causal_event",
+    "atomic_commit_causal_event_and_state_delta",
+    "update_knowledge_from_legal_information",
+    "revalidate_affected_intents_commitments_and_opportunities",
     "project_visible_feedback"
   ],
   "eventSemantics": {
@@ -74,7 +78,7 @@
       "unverifiedHistoryOverride",
       "canonicalFamilyDirectWrite"
     ],
-    "note": "causalRefs denotes causal references; parentEventIds in prose denotes direct parent-event references within that semantic category, not an additional independently maintained ledger. Final wire schema remains unapproved. Pending decisions are not committed facts; a decision triggered by prior committed facts must precede the action it authorizes. Stage labels describe candidate semantics, not new runtime interfaces."
+    "note": "causalRefs denotes causal references; parentEventIds in prose denotes direct parent-event references within that semantic category, not an additional independently maintained ledger. Final wire schema remains unapproved. Pending decisions are not committed facts; a decision triggered by prior committed facts must precede the action it authorizes. Stage labels describe candidate semantics, not new runtime interfaces. The causal event and corresponding authoritative state delta commit atomically. Knowledge changes require legally delivered information; any authoritative consequence of knowledge or obligation processing is committed through the same causal transaction mechanism, never by projection. Revalidation does not itself fulfill, cancel or amend a commitment, grant eligibility or consume resources. A newly eligible consequential intent returns to the decision gate before execution. No stage creates a separate persistence system."
   },
   "knowledgePolicy": {
     "separate": [

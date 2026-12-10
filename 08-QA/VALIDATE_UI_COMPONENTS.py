@@ -48,7 +48,13 @@ pc=d['productionControls']
 assert pc['status']=='PROPOSED_TEST_ONLY_REVIEW'
 assert pc['retryPolicy']['maxAttemptsWithUnchangedInputs']==1
 assert pc['retryPolicy']['maxRepeatedFailureBeforeStop']==2
-assert pc['referenceRecovery']['status']=='BLOCKED_EXACT_SOURCE'
+rr=pc['referenceRecovery']; target=lock['familyHomeVisualTarget']
+assert rr['status']=='REGISTERED_REFERENCE_ONLY'
+assert rr['referencePath']==target['path']
+ref=next(x for x in lock['referenceSources'] if x['path']==rr['referencePath'])
+assert rr['sha256']==ref['sha256'] and rr['scope']==ref['scope']=='FAMILY_HOME_VISUAL_TARGET_ONLY'
+assert paths[ref['path']]['approvalStatus']=='REFERENCE_ONLY' and paths[ref['path']]['readyForProduction'] is False
+assert rr['masterApproval']=='PENDING_USER_APPROVAL' and target['requireNewCompleteMaster'] is True
 assert pc['controlledFinalization']['status']=='PROPOSED_NOT_APPROVED'
 sp=pc['stageInputPolicy']; assert sp['status']=='PROPOSED_NOT_APPROVED'
 assert set(sp)=={'status','FIRST_MASTER_REVIEW','EXACT_REUSE_REVIEW','EXTRACTION','RUNTIME_ADMISSION','rule'}
