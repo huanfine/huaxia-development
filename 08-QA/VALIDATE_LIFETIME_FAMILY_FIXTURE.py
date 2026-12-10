@@ -281,7 +281,7 @@ def verify_opportunities():
     root=Path(__file__).resolve().parents[1]
     ns=runpy.run_path(str(root/'09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py'))
     samples={s['sampleId']:s for s in ns['samples']}; evaluate=ns['evaluate']
-    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True, transition=None):
+    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True, transition=None, institution=None):
         r=deepcopy(saved) if saved is not None else dict(t=0,stock=0,need=3,known=False,asked=False,response=None,aid=0,npc_stock=capacity,skill=0,unmet=0,events=[],prompts=[],ended=False)
         while r['t']<coverage and not r['ended']:
             t=r['t']; before=r['stock']; npc_before=r['npc_stock']; income=cost=transfer=0
@@ -297,6 +297,14 @@ def verify_opportunities():
             def legal(sid,conditions,stage='implementation'):
                 effective=r['context']['scope'] if transition is not None and sid=='HS-03' else scope
                 return evaluate(samples[sid],conditions,test_mode=True,scope_match=effective,stage=stage)=='TEST_OPPORTUNITY_ONLY'
+            # HS-08 is an isolated institutional alternative using the same action budget.
+            if institution is not None and 'institution' not in r:
+                r['institution']=dict(config=deepcopy(institution),application='NONE',performed=0)
+            if institution is not None:
+                inst=r['institution'];assert inst['config']==institution
+                cond=dict(program_active=institution['active'],jurisdiction_valid=institution['jurisdiction'],work_capacity=institution['capacity'],admission_confirmed=inst['application']=='ACCEPTED')
+                def institutional_gate(stage):
+                    return evaluate(samples['HS-08'],cond,test_mode=True,scope_match=institution['scope'],stage=stage)=='TEST_OPPORTUNITY_ONLY'
             # Discover a pre-existing contact; discovery never creates the contact or its resources.
             actions=['rest']
             if legal('HS-06',dict(work_opportunity=work,work_capacity=True,time_available=True)): actions.append('work')
@@ -304,8 +312,13 @@ def verify_opportunities():
             if r['known'] and not r['asked'] and legal('HS-03',dict(intermediary_reachable=contact,time_available=True),stage='request'): actions.append('request')
             if r['response']=='accepted' and r['aid']==0 and r['skill']==0 and deliver and r['npc_stock']>=2 and legal('HS-03',dict(intermediary_reachable=contact,intermediary_accepts=True,time_available=True)): actions.append('receive')
             if r['known'] and legal('HS-03',dict(intermediary_reachable=contact,intermediary_accepts=r['response']=='accepted',time_available=True)) and r['aid']>0: actions.append('study')
+            if institution is not None:
+                if inst['application']=='NONE' and institutional_gate('request'): actions.append('apply_institution')
+                if inst['application']=='ACCEPTED' and inst['performed']==0 and institutional_gate('implementation') and institution['delivery']: actions.append('perform_institution')
             # A material new opportunity is surfaced once; repeated ordinary labor is not a prompt.
-            if 'inquire' in actions and 'work' in actions and not any(x['id']=='contact' for x in r['prompts']):
+            if institution is not None and policy=='institution' and 'apply_institution' in actions: action='apply_institution'
+            elif institution is not None and policy=='institution' and 'perform_institution' in actions: action='perform_institution'
+            elif 'inquire' in actions and 'work' in actions and not any(x['id']=='contact' for x in r['prompts']):
                 r['prompts'].append(dict(id='contact',t=t,options=['work','inquire']))
                 action='inquire' if policy=='explore' else 'work'
             elif 'request' in actions: action='request'
@@ -314,6 +327,8 @@ def verify_opportunities():
             elif 'work' in actions: action='work'
             else: action='rest'
             if action=='work': income=3
+            elif action=='apply_institution': inst['application']='ACCEPTED' if institution['accepts'] else 'REFUSED'
+            elif action=='perform_institution': inst['performed']+=1
             elif action=='inquire': r['known']=True
             elif action=='request':
                 r['asked']=True
@@ -325,6 +340,10 @@ def verify_opportunities():
             available=before+income+transfer-cost;used=min(available,r['need'])
             r['stock']=available-used;r['unmet']+=r['need']-used
             r['events'].append(dict(t=t,action=action,before=before,income=income,transfer=transfer,cost=cost,used=used,after=r['stock'],npc_before=npc_before,npc_after=r['npc_stock']))
+            if institution is not None:
+                r['events'][-1]['institution_application']=inst['application']
+                r['events'][-1]['institution_performed']=inst['performed']
+                r['events'][-1]['institution_options']=[a for a in actions if a.endswith('_institution')]
             if transition is not None:
                 ctx=r['context'];event=r['events'][-1]
                 event['objective_scope']=ctx['scope'];event['known_scope']=ctx['known_scope']
@@ -387,6 +406,31 @@ def verify_opportunities():
     assert same['skill']==a['skill']==1 and same['npc_stock']==a['npc_stock']
     assert [e['action'] for e in same['events']]==[e['action'] for e in a['events']]
     print('PASS: dynamic synthetic scope, delayed knowledge, accepted obligation retained, unrelated work, boundary replay; TEST_ONLY')
+    # Explicit synthetic institution: no historical wages, rent or exit policy.
+    cfg=dict(active=True,jurisdiction=True,capacity=True,scope=True,accepts=True,delivery=True)
+    def institutional(config,**kw):
+        return simulate('institution',contact=False,institution=config,**kw)
+    success=institutional(cfg);pending=institutional(cfg,coverage=1)
+    assert pending['institution']['application']=='ACCEPTED' and pending['institution']['performed']==0
+    assert pending['events'][0]['income']==pending['events'][0]['transfer']==0
+    assert success['institution']['performed']==1
+    assert [e['action'] for e in success['events'][:2]]==['apply_institution','perform_institution']
+    assert success['events'][1]['income']==success['events'][1]['transfer']==0
+    assert digest(success)==digest(institutional(cfg,saved=json.loads(digest(pending))))
+    for change in (dict(active=False),dict(jurisdiction=False),dict(capacity=False),dict(scope='OUTSIDE'),dict(scope=None),dict(accepts=False),dict(delivery=False)):
+        altered={**cfg,**change};r=institutional(altered)
+        assert r['institution']['performed']==0
+        expected='REFUSED' if 'accepts' in change else 'ACCEPTED' if 'delivery' in change else 'NONE'
+        assert r['institution']['application']==expected
+        assert any(e['action']=='work' for e in r['events'])
+        assert all(e['before']+e['income']+e['transfer']-e['cost']-e['used']==e['after']>=0 for e in r['events'])
+        assert sum(e['action']=='apply_institution' for e in r['events'])<=1
+        cut=institutional(altered,coverage=1)
+        assert digest(r)==digest(institutional(altered,saved=json.loads(digest(cut))))
+    ordinary=simulate('work',contact=False,institution=cfg)
+    assert ordinary['institution']['application']=='NONE' and ordinary['institution']['performed']==0
+    assert ordinary['unmet']<success['unmet']
+    print('PASS: HS-08 synthetic institutional request, independent admission, performance, scope negatives, time competition and replay')
 
 if __name__=='__main__':
     main();verify_household();verify_integrated();verify_opportunities()

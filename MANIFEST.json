@@ -427,8 +427,8 @@
     },
     {
       "path": "08-QA/VALIDATE_LIFETIME_FAMILY_FIXTURE.py",
-      "sizeBytes": 42680,
-      "sha256": "ba029aa90e1468d5f3cfe65ea963a0a439fab87fb609261055ff94dfe1db799c"
+      "sizeBytes": 46576,
+      "sha256": "cffa7ccb5abdd4627a9e19a49bcd92b7cbe6ebf4954f1e5d821df1f2bb0dcc06"
     },
     {
       "path": "08-QA/VALIDATE_MINIMAL_LIFE_FIXTURE.py",
@@ -642,8 +642,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_BINDING_GUIDE.md",
-      "sizeBytes": 9847,
-      "sha256": "dfd070e723e6e9f0cf527ace8f8df567868e385a24f769decab4ad07f626dc9f"
+      "sizeBytes": 10349,
+      "sha256": "2d8e99ed2e6b034e5aa7da0bbcccbaa47368efc703624e99da042c6725ee655b"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_QA.json",
