@@ -236,12 +236,12 @@ def verify_opportunities():
         'HS-03':dict(start=0,end=8,places=('A',),roles=('adult',)),
         'HS-06':dict(start=0,end=8,places=('A','B'),roles=('adult','worker')),
     }
-    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True, scopes=None, place='A', role='adult', later_offer=False, later_known=True, later_capacity=True, later_willing=True, starting_stock=0, household_need=3, preference='learn', identity=None, assist_due=8):
+    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True, scopes=None, place='A', role='adult', later_offer=False, later_known=True, later_capacity=True, later_willing=True, starting_stock=0, household_need=3, preference='learn', identity=None, assist_due=8, employer_stock=100):
         active_scopes=default_scopes if scopes is None else scopes
         r=deepcopy(saved) if saved is not None else dict(t=0,stock=starting_stock,need=household_need,preference=preference,known=False,asked=False,response=None,aid=0,npc_stock=capacity,skill=0,unmet=0,events=[],prompts=[],ended=False,
-                    identity=deepcopy(identity),limit=identity['limit'] if identity else 8,assist_due=assist_due,terminal=None)
+                    identity=deepcopy(identity),limit=identity['limit'] if identity else 8,assist_due=assist_due,terminal=None,employer_stock=employer_stock)
         while r['t']<coverage and not r['ended']:
-            t=r['t']; before=r['stock']; npc_before=r['npc_stock']; income=cost=transfer=0
+            t=r['t']; before=r['stock']; npc_before=r['npc_stock']; employer_before=r['employer_stock']; income=cost=transfer=0
             def legal(sid,conditions,stage='implementation'):
                 window=active_scopes.get(sid)
                 # Missing research scope is not evidence of historical inapplicability.
@@ -249,7 +249,9 @@ def verify_opportunities():
                 return evaluate(samples[sid],conditions,test_mode=True,scope_match=matches,stage=stage)=='TEST_OPPORTUNITY_ONLY'
             # Discover a pre-existing contact; discovery never creates the contact or its resources.
             actions=['rest']
-            if legal('HS-06',dict(work_opportunity=work,work_capacity=True,time_available=True)): actions.append('work')
+            # This fixture models only immediately paid work, not all labor or credit contracts.
+            # Payment capacity is objective and synthetic; no general historical wage rule.
+            if employer_before>=3 and legal('HS-06',dict(work_opportunity=work,work_capacity=True,time_available=True)): actions.append('work')
             if contact and not r['known']: actions.append('inquire')
             if r['known'] and not r['asked'] and legal('HS-03',dict(intermediary_reachable=contact,time_available=True),stage='request'): actions.append('request')
             if r['response']=='accepted' and r['aid']==0 and r['skill']==0 and deliver and r['npc_stock']>=2 and legal('HS-03',dict(intermediary_reachable=contact,intermediary_accepts=True,time_available=True)): actions.append('receive')
@@ -293,7 +295,7 @@ def verify_opportunities():
             parents={'request':['inquire'],'receive':['request'],'study':['receive'],
                      'assist_request':['study'],'assist_perform':['assist_request','study']}
             refs=[prior[k]['eventId'] for k in parents.get(action,[])]
-            if action=='work': income=3
+            if action=='work': income=3;r['employer_stock']-=income
             elif action=='inquire': r['known']=True
             elif action=='request':
                 r['asked']=True
@@ -309,7 +311,9 @@ def verify_opportunities():
             elif action=='study': r['aid']-=1;r['skill']+=1
             available=before+income+transfer-cost;used=min(available,r['need'])
             r['stock']=available-used;r['unmet']+=r['need']-used
-            r['events'].append(dict(eventId=len(r['events'])+1,causalRefs=refs,legalActions=actions,response=response,goal=goal,goalReason=goal_reason,due=r['assist_due'] if action=='assist_request' and response=='accepted' else None,t=t,action=action,before=before,income=income,transfer=transfer,cost=cost,used=used,after=r['stock'],npc_before=npc_before,npc_after=r['npc_stock']))
+            r['events'].append(dict(eventId=len(r['events'])+1,causalRefs=refs,legalActions=actions,response=response,goal=goal,goalReason=goal_reason,due=r['assist_due'] if action=='assist_request' and response=='accepted' else None,t=t,action=action,before=before,income=income,transfer=transfer,cost=cost,used=used,after=r['stock'],npc_before=npc_before,npc_after=r['npc_stock'],employer_before=employer_before,employer_after=r['employer_stock']))
+            assert employer_before-income==r['employer_stock']>=0
+            assert before+npc_before+employer_before-cost-used==r['stock']+r['npc_stock']+r['employer_stock']
             r['t']+=1
             if r['t']==r['limit']:
                 r['ended']=True
@@ -348,6 +352,20 @@ def verify_opportunities():
     delivered=simulate('explore',coverage=3)
     assert delivered['aid']==1 and delivered['skill']==0
     assert digest(a)==digest(simulate('explore',saved=json.loads(digest(delivered))))
+    # Finite payer funds: work demand alone cannot mint a wage. This is the
+    # fixture's immediate-payment action, not a production rule for all labor.
+    exhausted=simulate('autonomous',contact=False,employer_stock=3)
+    assert sum(e['income'] for e in exhausted['events'])==3 and exhausted['employer_stock']==0
+    assert exhausted['events'][0]['action']=='work'
+    assert all('work' not in e['legalActions'] and e['income']==0 for e in exhausted['events'][1:])
+    no_funds=simulate('autonomous',contact=False,employer_stock=2)
+    assert no_funds['employer_stock']==2 and all(e['income']==0 for e in no_funds['events'])
+    paid_once=simulate('autonomous',contact=False,employer_stock=3,coverage=1)
+    assert digest(exhausted)==digest(simulate('autonomous',contact=False,saved=json.loads(digest(paid_once))))
+    # Missing payment capacity does not disable unrelated, otherwise valid learning.
+    no_wage_learning=simulate('explore',employer_stock=0)
+    assert no_wage_learning['skill']==1 and all(e['income']==0 for e in no_wage_learning['events'])
+    print('PASS: finite synthetic payer, balanced wage transfer, depletion, replay and unrelated learning; NOT_RUNTIME_APPROVAL')
     # Mixed applicability: a blocked study rule must not disable unrelated work.
     only_work=simulate('explore',place='B')
     assert only_work['skill']==0 and not any(e['action']=='request' for e in only_work['events'])
