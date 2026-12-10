@@ -32,8 +32,8 @@
     },
     {
       "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
-      "sizeBytes": 5545,
-      "sha256": "00048aae612ce8ca05415917adfa493a8698faa033896e8c12e11595471f1f77"
+      "sizeBytes": 5700,
+      "sha256": "efa7716a083a93ffb6efce373d452fbbe49199388addeec99a776e69103aa460"
     },
     {
       "path": "00-START-HERE/START.md",
@@ -427,8 +427,8 @@
     },
     {
       "path": "08-QA/VALIDATE_LIFETIME_FAMILY_FIXTURE.py",
-      "sizeBytes": 54238,
-      "sha256": "c3fa724a447ceb057d4d34cb4d767569e23e4872c6fb3fdcf0b8b8cd2aa26e7f"
+      "sizeBytes": 61129,
+      "sha256": "dd78126c7f729082bf0042d90a1dd93f9b2822e5036cf2b1c9e37c7fa70dc11d"
     },
     {
       "path": "08-QA/VALIDATE_MINIMAL_LIFE_FIXTURE.py",

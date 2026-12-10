@@ -197,6 +197,16 @@ def options(r):
         if p['land'] and p['raw']>=1 and 'work' in a: a.append('farm')
         if p['facility'] and p['raw']>=1 and 'work' in a: a.append('process')
         if p['contact'] and p['raw']>=1 and p['counter_food']>=2: a.append('exchange')
+    s=r.get('social_test')
+    if s:
+        if s['material'] and s['understood'] is None:
+            if s['knowledgeRef'] is not None: a.append('interpret')
+            if s['source_reachable']: a.append('consult')
+        if s['knowledgeRef'] is not None and s['learner_reachable'] and not s['taught']:
+            a.append('teach')
+        if c and c['status']=='FULFILLED' and s['recipient_reachable'] and c['id'] not in s['heard']:
+            a.append('inform')
+        if s['recipient_reachable'] and not s['asked']: a.append('social_request')
     return a
 
 def integrated_step(r, coverage, decision=None):
@@ -209,7 +219,10 @@ def integrated_step(r, coverage, decision=None):
     conflict=conflict or bool(c and 'fulfill' in a and len(a)>1)
     p=r.get('production_test')
     conflict=conflict or bool(p and any(k in a for k in ('farm','process','exchange')) and len(a)>1)
+    s=r.get('social_test')
+    conflict=conflict or bool(s and len(a)>1)
     if r['pending'] is None and conflict:
+        if s and decision is not None: return 'ILLEGAL'
         r['pending']={'version':r['t'],'options':a}; return 'PENDING'
     if r['pending'] is not None:
         if decision is None: return 'PENDING'
@@ -241,7 +254,36 @@ def integrated_step(r, coverage, decision=None):
     elif action=='fulfill':
         cost=c['cost'];c['status']='FULFILLED';c['resolvedAt']=r['t']
     elif action=='inquire': r['known']=True
-    elif action=='study': cost=2;r['skill']+=1
+    elif action=='study':
+        cost=2
+        if s:
+            # Actual instruction is distinct from consent or a learning opportunity.
+            accepted=s['teacher_willing']
+            if accepted and s['instruction']:
+                r['skill']+=1
+                if s['knowledgeRef'] is None: s['knowledgeRef']='E'+str(r['t'])
+        else: r['skill']+=1
+    elif action=='interpret':
+        s['understood']=dict(mode='self',source=s['knowledgeRef'])
+    elif action=='consult':
+        accepted=s['source_willing']
+        if accepted: s['understood']=dict(mode='consult',source=s['materialRef'])
+    elif action=='teach':
+        accepted=s['learner_willing']
+        if accepted and s['teaching_delivery']:
+            s['taught']=True
+            s['learnerKnowledge']=dict(source=s['knowledgeRef'],event='E'+str(r['t']))
+    elif action=='inform':
+        # This optional test channel delivers immediately on a committed action;
+        # original evidence is the fulfilled commitment, never the narration.
+        if s['message_delivery']:
+            s['heard'][c['id']]=dict(source=c['id'],event='E'+str(r['t']))
+    elif action=='social_request':
+        s['asked']=True
+        # Local deterministic policy substitute: credit changes consideration,
+        # but cannot override current capacity or the recipient's own willingness.
+        accepted=s['recipient_willing'] and s['recipient_capacity']>0 and bool(s['heard'])
+        s['response']='ACCEPTED' if accepted else 'REFUSED'
     elif action=='request':
         accepted=r['capacity']>0
         if accepted: r['capacity']-=1;r['supported']+=1;r['trust']+=1
@@ -253,6 +295,10 @@ def integrated_step(r, coverage, decision=None):
             raw_transfer=raw_transfer,raw_after=p['raw'],food_transfer=food_transfer,
             counter_food_before=counter_food_before,counter_food_after=p['counter_food'],
             counter_raw_before=counter_raw_before,counter_raw_after=p['counter_raw'])
+    if s:
+        r['events'][-1].update(eventId='E'+str(r['t']),knowledgeRef=s['knowledgeRef'],
+            understood=deepcopy(s['understood']),heard=deepcopy(s['heard']),
+            learnerKnowledge=deepcopy(s['learnerKnowledge']),socialResponse=s['response'])
     if c and c['status']=='OPEN' and r['t']==c['due']:
         c['status']='BREACHED';c['resolvedAt']=r['t']
     if c:
@@ -847,3 +893,72 @@ def verify_production_care_exchange():
     print('PASS: existing reducer production, bilateral delivery and care deadline; 8 recovery contrasts; isolated abstract units only')
 
 if __name__=='__main__': verify_production_care_exchange()
+
+# Local knowledge use and directional credit contrast in the same integrated reducer.
+# The recipient's deterministic policy is a test substitute, not a social simulator.
+def verify_knowledge_social_continuity():
+    def start(**changes):
+        r=integrated(stock=12,need=1,contact=True,age=3,limit=10)
+        r['phase_commitment']=dict(id='CARE',kind='care',status='OPEN',due=3,cost=1)
+        r['social_test']=dict(teacher_willing=True,instruction=True,knowledgeRef=None,
+            material=True,materialRef='DOC-TEST',understood=None,source_reachable=True,
+            source_willing=True,learner_reachable=True,learner_willing=True,
+            teaching_delivery=True,taught=False,learnerKnowledge=None,
+            recipient_reachable=True,recipient_willing=True,recipient_capacity=1,
+            message_delivery=True,heard={},asked=False,response=None)
+        r['social_test'].update(changes)
+        return r
+    def advance(r,commands,stop=None):
+        stop=len(commands) if stop is None else stop
+        while r['t']<stop:
+            i=r['t'];assert integrated_step(r,20)=='PENDING'
+            assert commands[i] in r['pending']['options'],(i,r['pending'])
+            assert integrated_step(r,20,dict(version=i,action=commands[i]))=='OK'
+        return r
+    path=['inquire','study','interpret','fulfill','teach','inform','social_request']
+    f=family();baseline=digest(f)
+    full=advance(start(),path);s=full['social_test']
+    assert full['ended'] and full['skill']==1
+    assert s['knowledgeRef']=='E1' and s['understood']==dict(mode='self',source='E1')
+    assert s['learnerKnowledge']==dict(source='E1',event='E4')
+    assert full['phase_commitment']['status']=='FULFILLED'
+    assert s['heard']=={'CARE':dict(source='CARE',event='E5')}
+    assert s['response']=='ACCEPTED' and s['recipient_capacity']==1
+    # Consent without actual instruction cannot enable interpretation or teaching.
+    for changes in (dict(instruction=False),dict(teacher_willing=False)):
+        r=advance(start(**changes),path,2)
+        assert r['skill']==0 and r['social_test']['knowledgeRef'] is None
+        assert 'interpret' not in options(r) and 'teach' not in options(r)
+        assert 'consult' in options(r)
+        before=digest(r)
+        assert integrated_step(r,20,dict(version=2,action='interpret'))=='ILLEGAL'
+        assert digest(r)==before
+        r=advance(r,['inquire','study','consult'],3)
+        assert r['social_test']['understood']==dict(mode='consult',source='DOC-TEST')
+        assert r['social_test']['knowledgeRef'] is None
+    for changes in (dict(learner_willing=False),dict(teaching_delivery=False)):
+        r=advance(start(**changes),path)
+        assert r['social_test']['learnerKnowledge'] is None and not r['social_test']['taught']
+    for changes in (dict(recipient_capacity=0),dict(recipient_willing=False),dict(message_delivery=False)):
+        r=advance(start(**changes),path)
+        assert r['social_test']['response']=='REFUSED'
+        assert bool(r['social_test']['heard'])==changes.get('message_delivery',True)
+    unknown=advance(start(),['inquire','study','interpret','fulfill','teach','work','social_request'])
+    assert unknown['social_test']['heard']=={} and unknown['social_test']['response']=='REFUSED'
+    assert unknown['phase_commitment']['status']=='FULFILLED'
+    not_done=advance(start(),['inquire','study','interpret','work'],4)
+    assert not_done['phase_commitment']['status']=='BREACHED' and 'inform' not in options(not_done)
+    cut=advance(start(),path,6)
+    assert 'inform' not in options(cut)
+    before=digest(cut);assert integrated_step(cut,20,dict(version=5,action='inform'))=='ILLEGAL' and digest(cut)==before
+    for commands in (path,['inquire','study','interpret','fulfill','teach','work','social_request']):
+        expected=advance(start(),commands)
+        for boundary in range(1,7):
+            partial=advance(start(),commands,boundary)
+            assert digest(expected)==digest(advance(json.loads(digest(partial)),commands))
+        assert all(e['before']+e['income']-e['cost']-e['used']==e['after']>=0 for e in expected['events'])
+    assert digest(f)==baseline
+    fresh=start();assert fresh['social_test']['knowledgeRef'] is None and fresh['social_test']['heard']=={}
+    print('PASS: existing reducer actual knowledge, application, teaching, fulfilled-credit delivery, independent refusal and 12 recovery contrasts; TEST_ONLY')
+
+if __name__=='__main__': verify_knowledge_social_continuity()
