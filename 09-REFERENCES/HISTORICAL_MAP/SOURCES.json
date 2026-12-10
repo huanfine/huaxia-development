@@ -627,6 +627,42 @@
       "evidenceScope": "馆方定年东汉，描述帻、右衽衣、挽袖及庖厨操作，称同类见于四川东汉墓；仅支持特定劳动情境的衣式与生活器物研究，不由此确认本件出土地、人物自由身份、普通家庭服饰、器物普及率或其他地域形制。",
       "licenseState": "IMAGE_PERMISSION_PENDING",
       "notes": "2026-12-10 核读故宫藏品说明及登记号；未逐件核验实际图像、考古报告或图像商用许可，未下载或分发图片；跪坐与具体操作仅属文物所示情境，不新增游戏动作。"
+    },
+    {
+      "sourceId": "DPM_EH_WATER_CARRIER_131503",
+      "title": "故宫博物院·陶提水女俑（新00131503）",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.dpm.org.cn/collection/sculpture/233371.html",
+      "evidenceScope": "馆方定为东汉，四川彭山地区，女性形象头巾、右衽衣、束腰、挽袖、双桶，供家庭取水情境与服式研究；不支持公共井权、固定性别分工、器具实际尺寸或中原服式普遍性。",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读官方藏品文字与登记号；未核读原始考古报告，未逐件审阅实际图像，未确认图片使用许可；不下载、不分发、不批准运行资产。"
+    },
+    {
+      "sourceId": "DPM_EH_MOTHER_131506",
+      "title": "故宫博物院·陶哺乳女俑（新00131506）",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.dpm.org.cn/collection/sculpture/233372.html",
+      "evidenceScope": "馆方定为东汉，母婴照护形象，成年女性梳髻、广袖长衣；不据此确定婴儿服装、出土地、所有成年女性身份或统一照护职责。",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读官方藏品文字与登记号；未核验实物图像、出土地及许可；仅用于人物情境研究，不增加姿势或动作系统。"
+    },
+    {
+      "sourceId": "JINING_EH_CONFUCIUS_CHILD_168",
+      "title": "济宁市博物馆·孔子见老子画像石（武宅山出土）",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.jiningmuseum.com/list/article_details.do?articleId=6982",
+      "evidenceScope": "馆方展览文字将首件画像石定为约168年、山东嘉祥武宅山村北出土，表现手推小车的儿童，可能是项橐；为东汉历史故事中的儿童形象研究，非日常服装调查或春秋人物写生。",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读2022-04-12馆方发布的展览说明中首件画像石，其他同题材作品不合并为同一文物；未核验实际拓片、儿童衣式细节及图像许可。"
+    },
+    {
+      "sourceId": "LUOYANG_EH_YONGKANG_TOMB_167",
+      "title": "洛阳古墓博物馆·东汉永康元年墓",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.gumumuseum.com/relic/192",
+      "evidenceScope": "馆方记载1970年洛阳唐寺门村发现的家族合葬墓，瓦有永康元年纪年（167年），随葬模型包括井灶仓及畜禽设施；提供中原同一墓葬器物共现研究线索，不等同生前住宅布局、家产规模或各户标准配置。",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读2022-07-05馆方说明；未核对原始发掘简报、器物图像、墓葬各阶段及许可；墓葬信息不作为游戏寿命、家庭人数、死亡率或设施普及率参数。"
     }
   ]
 }
