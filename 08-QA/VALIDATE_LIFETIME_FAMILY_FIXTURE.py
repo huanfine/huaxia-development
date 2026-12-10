@@ -207,6 +207,21 @@ def options(r):
         if c and c['status']=='FULFILLED' and s['recipient_reachable'] and c['id'] not in s['heard']:
             a.append('inform')
         if s['recipient_reachable'] and not s['asked']: a.append('social_request')
+    m=r.get('migration_test')
+    if m:
+        local=m['places'][m['location']]
+        # Filter actual locality, not the shared scene template or displayed name.
+        denied=set()
+        if not local['work']: denied.update(('work','farm','process'))
+        if not local['land']: denied.add('farm')
+        if not local['facility']: denied.add('process')
+        if not local['teacher']: denied.update(('inquire','study','request'))
+        if not local['old_contacts']: denied.update(('consult','teach','inform','social_request','exchange'))
+        if c and c.get('location')!=m['location']: denied.add('fulfill')
+        a=[k for k in a if k not in denied]
+        if 'work' not in a and 'rest' not in a: a.insert(0,'rest')
+        if m['location']=='A' and m['authorized'] and m['reachable'] and r['stock']>=m['cost']:
+            a.append('relocate')
     return a
 
 def integrated_step(r, coverage, decision=None):
@@ -221,8 +236,10 @@ def integrated_step(r, coverage, decision=None):
     conflict=conflict or bool(p and any(k in a for k in ('farm','process','exchange')) and len(a)>1)
     s=r.get('social_test')
     conflict=conflict or bool(s and len(a)>1)
+    m=r.get('migration_test')
+    conflict=conflict or bool(m and len(a)>1)
     if r['pending'] is None and conflict:
-        if s and decision is not None: return 'ILLEGAL'
+        if (s or m) and decision is not None: return 'ILLEGAL'
         r['pending']={'version':r['t'],'options':a}; return 'PENDING'
     if r['pending'] is not None:
         if decision is None: return 'PENDING'
@@ -239,7 +256,11 @@ def integrated_step(r, coverage, decision=None):
     raw_in=raw_out=raw_transfer=food_transfer=0
     if p:
         raw_before=p['raw'];counter_food_before=p['counter_food'];counter_raw_before=p['counter_raw']
-    if action=='work': income=3
+    location_before=m['location'] if m else None
+    if action=='relocate':
+        # One explicitly authorized synthetic arrival, not a historical travel engine.
+        cost=m['cost'];m['location']='B';m['arrivals']+=1
+    elif action=='work': income=3
     elif action=='farm':
         raw_out=1;raw_in=3;p['raw']+=raw_in-raw_out
     elif action=='process':
@@ -299,6 +320,8 @@ def integrated_step(r, coverage, decision=None):
         r['events'][-1].update(eventId='E'+str(r['t']),knowledgeRef=s['knowledgeRef'],
             understood=deepcopy(s['understood']),heard=deepcopy(s['heard']),
             learnerKnowledge=deepcopy(s['learnerKnowledge']),socialResponse=s['response'])
+    if m:
+        r['events'][-1].update(locationBefore=location_before,locationAfter=m['location'])
     if c and c['status']=='OPEN' and r['t']==c['due']:
         c['status']='BREACHED';c['resolvedAt']=r['t']
     if c:
@@ -962,3 +985,80 @@ def verify_knowledge_social_continuity():
     print('PASS: existing reducer actual knowledge, application, teaching, fulfilled-credit delivery, independent refusal and 12 recovery contrasts; TEST_ONLY')
 
 if __name__=='__main__': verify_knowledge_social_continuity()
+
+# Locality contrast on the same integrated reducer. Both places are synthetic;
+# the atomic arrival and portable inventory are explicit test assumptions.
+def verify_migration_continuity():
+    def start(**changes):
+        r=integrated(stock=18,need=1,contact=True,age=3,limit=10)
+        r['phase_commitment']=dict(id='CARE',kind='care',status='OPEN',due=5,cost=1,location='A')
+        r['production_test']=dict(raw=2,counter_food=4,counter_raw=0,land=True,
+            facility=True,contact=True,willing=True,delivery=True)
+        r['social_test']=dict(teacher_willing=True,instruction=True,knowledgeRef=None,
+            material=True,materialRef='DOC-TEST',understood=None,source_reachable=True,
+            source_willing=True,learner_reachable=True,learner_willing=True,
+            teaching_delivery=True,taught=False,learnerKnowledge=None,
+            recipient_reachable=True,recipient_willing=True,recipient_capacity=1,
+            message_delivery=True,heard={},asked=False,response=None)
+        r['migration_test']=dict(location='A',authorized=True,reachable=True,cost=2,arrivals=0,
+            places={'A':dict(name='old',template='SHARED',work=True,land=True,facility=True,teacher=True,old_contacts=True),
+                    'B':dict(name='new',template='SHARED',work=True,land=False,facility=False,teacher=False,old_contacts=False)})
+        r['migration_test'].update(changes)
+        return r
+    def advance(r,commands,stop=None):
+        stop=len(commands) if stop is None else stop
+        while r['t']<stop:
+            i=r['t'];result=integrated_step(r,20)
+            if result=='PENDING':
+                assert commands[i] in r['pending']['options'],(i,r['pending'])
+                assert integrated_step(r,20,dict(version=i,action=commands[i]))=='OK'
+            else:
+                assert result=='OK' and r['events'][-1]['action']==commands[i]
+        return r
+    path=['inquire','study','relocate','interpret','work','work','work']
+    stay=['inquire','study','farm','interpret','fulfill','inform','social_request']
+    f=family();base=digest(f)
+    cut=advance(start(),path,2)
+    assert {'farm','process','exchange','study','fulfill','teach','relocate'}<=set(options(cut))
+    arrived=advance(json.loads(digest(cut)),path,3)
+    assert arrived['migration_test']['location']=='B' and arrived['migration_test']['arrivals']==1
+    assert arrived['skill']==cut['skill']==1
+    assert arrived['social_test']['knowledgeRef']==cut['social_test']['knowledgeRef']=='E1'
+    assert arrived['phase_commitment']==cut['phase_commitment']
+    assert arrived['production_test']==cut['production_test']
+    assert arrived['stock']==cut['stock']-3 # travel cost and normal consumption
+    assert not {'farm','process','exchange','study','request','fulfill','teach','inform','social_request','relocate'}&set(options(arrived))
+    assert {'interpret','work'}<=set(options(arrived))
+    before=digest(arrived)
+    assert integrated_step(arrived,20,dict(version=2,action='relocate'))=='ILLEGAL' and digest(arrived)==before
+    full=advance(start(),path);local=advance(start(),stay)
+    assert full['ended'] and local['ended']
+    assert full['phase_commitment']['status']=='BREACHED' and full['phase_commitment']['resolvedAt']==5
+    assert local['phase_commitment']['status']=='FULFILLED'
+    assert full['social_test']['understood']==dict(mode='self',source='E1')
+    assert local['social_test']['response']=='ACCEPTED'
+    assert full['social_test']['heard']=={} and full['social_test']['response'] is None
+    assert full['production_test']['counter_food']==4 and full['production_test']['raw']==2
+    for changes in (dict(authorized=False),dict(reachable=False),dict(cost=100)):
+        r=start(**changes);assert 'relocate' not in options(r)
+        assert integrated_step(r,20)=='PENDING'
+        before=digest(r)
+        assert integrated_step(r,20,dict(version=0,action='relocate'))=='ILLEGAL' and digest(r)==before
+    no_work=json.loads(digest(arrived))
+    no_work['migration_test']['places']['B']['work']=False
+    assert 'work' not in options(no_work) and 'rest' in options(no_work)
+    assert advance(no_work,['inquire','study','relocate','interpret','rest','rest','rest'])['events'][4]['income']==0
+    renamed=json.loads(digest(arrived))
+    renamed['migration_test']['places']['B']['name']='different display name'
+    assert options(renamed)==options(arrived)
+    for commands in (path,stay):
+        expected=advance(start(),commands)
+        for boundary in range(1,7):
+            partial=advance(start(),commands,boundary)
+            assert digest(expected)==digest(advance(json.loads(digest(partial)),commands))
+        assert all(e['before']+e['income']-e['cost']-e['used']==e['after']>=0 for e in expected['events'])
+        assert sum(e['locationBefore']!=e['locationAfter'] for e in expected['events'])==expected['migration_test']['arrivals']
+    assert digest(f)==base
+    print('PASS: synthetic authorized arrival, locality gates, retained knowledge and obligations, 12 recovery contrasts; no historical travel or population policy')
+
+if __name__=='__main__': verify_migration_continuity()
