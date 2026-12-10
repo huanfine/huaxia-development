@@ -427,8 +427,8 @@
     },
     {
       "path": "08-QA/VALIDATE_LIFETIME_FAMILY_FIXTURE.py",
-      "sizeBytes": 48522,
-      "sha256": "9c61fadff51949f7ba40a176fd4607b8a14525f543eea28f17719df0d22cdbfb"
+      "sizeBytes": 48640,
+      "sha256": "6d61f6d6f8c2f04b76a6c412735dfc910e26e9289f366efd7211d650266c5e4b"
     },
     {
       "path": "08-QA/VALIDATE_MINIMAL_LIFE_FIXTURE.py",
