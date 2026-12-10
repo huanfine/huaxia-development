@@ -198,7 +198,7 @@ def integrated_step(r, coverage, decision=None):
     if r['t']>=coverage: return 'BLOCKED_HISTORY'
     a=options(r)
     # Opportunity cost arises from competing legal actions, not a fixed date.
-    conflict='study' in a and r['stock']<r['need']+3
+    conflict=('study' in a and r['stock']<r['need']+3) or bool(r.get('support_contrast') and 'inquire' in a and 'work' in a)
     c=r.get('phase_commitment')
     conflict=conflict or bool(c and 'fulfill' in a and len(a)>1)
     if r['pending'] is None and conflict:
@@ -562,3 +562,87 @@ def verify_multigeneration():
     print('TEST_ONLY: explicit external candidate schedule, abstract age and high initial stock; no population equilibrium or historical admission')
 
 if __name__=='__main__': verify_multigeneration()
+
+
+# TEST_ONLY: local transaction/causal-consumption contrast. Not a production
+# entry implementation, public score system or economy/balance trial.
+def verify_cross_run_support():
+    # Use the unified prototype reward values; the support price is a local
+    # test input only, not an approved production or cross-module price.
+    import random
+    f=family()
+    f.update(revision=0,entry_receipts={},score=0)
+    def grant(rid,r,actor,allowed):
+        if not r['ended'] or not allowed: return 'BLOCKED_DECISION'
+        if rid in f['receipts']: return f['receipts'][rid]
+        # Actual committed study result, not request acceptance or stock.
+        achieved=any(e['action']=='study' and e['cost']==2 for e in r['events'])
+        key=actor+':synthetic:study'
+        delta=[2,1] if achieved and key not in f['used'] else [0,0]
+        if delta!=[0,0]:
+            f['used'].append(key);f['resource']+=2;f['fame']+=1;f['score']+=1
+        f['receipts'][rid]=delta;f['revision']+=1
+        return delta
+    # Initial life uses the existing reducer and real study actions.
+    first=integrated_play(integrated(stock=8,limit=10),'study')
+    assert first['ended'] and first['skill']>0
+    before=digest(f)
+    assert grant('FIRST',first,'A',False)=='BLOCKED_DECISION' and digest(f)==before
+    assert grant('FIRST',first,'A',True)==[2,1]
+    assert f['resource']==12 and f['score']==1
+    def entry(rid,actor,revision,support,approved=True,contact=True):
+        fingerprint=[actor,revision,support,contact]
+        if rid in f['entry_receipts']:
+            receipt=f['entry_receipts'][rid]
+            return deepcopy(receipt['run']) if receipt['fingerprint']==fingerprint else 'CONFLICT'
+        if revision!=f['revision']: return 'STALE'
+        pool=sorted(k for k,v in f['people'].items() if v['born']<=f['clock']<v['end'])
+        candidates=random.Random(17).sample(pool,min(3,len(pool)))
+        if actor not in candidates: return 'INELIGIBLE'
+        cost=2 if support else 0
+        if support and (not approved or not contact): return 'BLOCKED_SUPPORT'
+        if f['resource']<cost: return 'INSUFFICIENT'
+        # Single in-memory commit, including frozen entry and consumption.
+        # No earlier Run or family score is altered.
+        run=integrated(stock=1+cost,need=1,contact=contact,capacity=0,limit=10)
+        run.update(entry_id=rid,actor=actor,anchor=f['clock'],support_cost=cost,support_contrast=True)
+        f['resource']-=cost;f['revision']+=1
+        f['entry_receipts'][rid]=dict(fingerprint=fingerprint,run=deepcopy(run))
+        return run
+    before=digest(f)
+    assert entry('BAD','X',1,True)=='INELIGIBLE' and digest(f)==before
+    assert entry('BAD','A',0,True)=='STALE' and digest(f)==before
+    assert entry('BAD','A',1,True,False)=='BLOCKED_SUPPORT' and digest(f)==before
+    assert entry('BAD','A',1,True,True,False)=='BLOCKED_SUPPORT' and digest(f)==before
+    low=deepcopy(f);f['resource']=1;before=digest(f)
+    assert entry('BAD','A',1,True)=='INSUFFICIENT' and digest(f)==before
+    f=low
+    a=entry('NO-SUPPORT','A',1,False)
+    b=entry('SUPPORTED','A',2,True)
+    assert a['stock']==1 and b['stock']==3
+    assert a['anchor']==b['anchor'] and a['actor']==b['actor']
+    assert not a['known'] and not b['known'] and a['skill']==b['skill']==0
+    assert f['resource']==10 and f['score']==1 and f['fame']==3
+    before=digest(f);frozen=digest(b)
+    assert digest(entry('SUPPORTED','A',2,True))==frozen and digest(f)==before
+    assert entry('SUPPORTED','A',2,False)=='CONFLICT' and digest(f)==before
+    # Same inquiry command/knowledge, only support changes available stock.
+    # Set knowledge by the same committed action, not by injected reward.
+    for r in (a,b):
+        assert integrated_step(r,20)=='PENDING'
+        assert integrated_step(r,20,dict(version=0,action='inquire'))=='OK'
+    assert a['known'] and b['known']
+    assert 'study' not in options(a) and 'study' in options(b)
+    assert b['skill']==0 and b['trust']==0
+    for r in (a,b):
+        integrated_play(r,'study')
+        assert r['ended'] and r['supported']==0
+        assert all(e['before']+e['income']-e['cost']-e['used']==e['after']>=0 for e in r['events'])
+    assert digest(f)==before
+    assert digest(entry('SUPPORTED','A',2,True))==frozen
+    assert grant('SUPPORTED',b,'A',True)==[0,0]
+    assert f['resource']==10 and f['score']==1 and f['fame']==3
+    print('PASS: local cross-run support changes study eligibility, not success; atomic rejection, frozen retry, no repeat grant or score consumption')
+    print('TEST_ONLY: local support cost and receipt adapter; no concurrent database, historical eligibility, real entry service or economy balance proved')
+
+if __name__=='__main__': verify_cross_run_support()
