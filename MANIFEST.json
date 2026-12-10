@@ -262,8 +262,8 @@
     },
     {
       "path": "04-UI-UX/UI_COMPONENT_CONTRACT.json",
-      "sizeBytes": 97068,
-      "sha256": "290c62f231bee1f3eb67cb06628c3a925c62ebf479d33d9ab2d9abfacd6694c3"
+      "sizeBytes": 99016,
+      "sha256": "12451c77b82f93faec3af676984e75328a75169aaecb6bc36d86ad1d709b1006"
     },
     {
       "path": "05-ART-ASSETS/ASSET_CATALOG.json",
@@ -442,8 +442,8 @@
     },
     {
       "path": "08-QA/VALIDATE_UI_COMPONENTS.py",
-      "sizeBytes": 10148,
-      "sha256": "c6fd26b35e9908f5718e63c0e6b92ee7364b549827829c71effef7f6e585da93"
+      "sizeBytes": 11274,
+      "sha256": "56961cdccb2fbf7e251da26b19f11a802e21f57023d3f86aa9eb84614acd4f3c"
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",

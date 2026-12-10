@@ -114,6 +114,23 @@ for s in screens:
     assert ch is None or ch<=rect[3], (sid,rid,cid,'component height')
    if rid=='actions':assert rect[3]>=sa['minimumTouchDp']
 home=lc['layouts']['FAMILY_HOME']
+# Identity group capacity, not just isolated component bounds.
+identity=next(z for z in home['regions'] if z['id']=='identity')
+iw,ih=identity['rectDp'][2:]
+inner=identity['internalLayoutCandidate']
+assert inner['status']=='TEST_ONLY_LAYOUT_CANDIDATE'
+rows=inner['rows']; assert [z['id'] for z in rows]==['name','clock','summary']
+for z in rows:
+ x,y,w,h=z['rectDp']; assert x>=0 and y>=0 and w>0 and h>0 and x+w<=iw and y+h<=ih
+assert all(a['rectDp'][1]+a['rectDp'][3]<=b['rectDp'][1] for a,b in zip(rows,rows[1:]))
+assert rows[0]['rectDp'][3]>=d['tokens']['titleFontDp']
+assert rows[1]['rectDp'][3]>=c['HUD_WORLD_CLOCK']['designSizeDp'][1]
+summary=rows[2]; assert summary['rectDp'][3]>=d['tokens']['captionFontDp']+d['tokens']['bodyLineHeightDp']
+assert summary['fields']==['member overview','family resource overview','family reputation overview']
+cols=summary['columnsDp']; assert len(cols)==3
+assert all(x>=0 and w>0 and x+w<=summary['rectDp'][2] for x,w in cols)
+assert all(x+w<=a for (x,w),(a,b) in zip(cols,cols[1:]))
+assert summary['labelRole']=='caption' and summary['valueRole']=='body' and inner['overflowPolicy']
 empty=home['variants']['recentEmpty']
 assert not empty['hiddenRegions']
 assert set(empty['regionOverrides'])=={'scene','recent'}
