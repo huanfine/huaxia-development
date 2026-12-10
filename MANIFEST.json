@@ -32,8 +32,8 @@
     },
     {
       "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
-      "sizeBytes": 5428,
-      "sha256": "f8df6af9a3e9989f2970bf85a038d6a18b61154ff16ab683e6f0fed065820e23"
+      "sizeBytes": 5578,
+      "sha256": "bab6636ba46aa9cac383c3eaeeaeede23998e38973f22abcfae61fea6af4f412"
     },
     {
       "path": "00-START-HERE/START.md",
@@ -102,8 +102,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
-      "sizeBytes": 19273,
-      "sha256": "f0b72b0285786d1363fbcfe710c25c2b962ad682728e678d113eece88b14c51b"
+      "sizeBytes": 19944,
+      "sha256": "b54a4201e8fc6892896ca613bf8795ec0b6486609d2750f5cdd8748dbd44c399"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
@@ -427,8 +427,8 @@
     },
     {
       "path": "08-QA/VALIDATE_LIFETIME_FAMILY_FIXTURE.py",
-      "sizeBytes": 47459,
-      "sha256": "c9e7ac469d5a6cf9c183beb67cab8df387dab73e5f960f8499ca6309ef44d508"
+      "sizeBytes": 52955,
+      "sha256": "2a1acfa73ce772ba6cf86cc073d441f1caabc39072f0e755ec99b9a0f7514ae7"
     },
     {
       "path": "08-QA/VALIDATE_MINIMAL_LIFE_FIXTURE.py",
