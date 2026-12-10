@@ -307,8 +307,8 @@
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
-      "sizeBytes": 12414,
-      "sha256": "6605b1c60c88bb0d243484bd90aa6028f771951c7237e9888db2051157169640"
+      "sizeBytes": 13327,
+      "sha256": "4782a925ca4faa7a212f41fcf90312d7a4d02e1f799b67bda59d491fdc3235a5"
     },
     {
       "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",
@@ -457,8 +457,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
-      "sizeBytes": 11029,
-      "sha256": "a028d39ca1acc60804063084e6aa5868592665518f3694baf56d64c33862ce19"
+      "sizeBytes": 12104,
+      "sha256": "6feb8e171436298e59c08d17a55edec8a965a57625bc27efaa82bad96c02b5a7"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
@@ -577,8 +577,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/SOURCES.json",
-      "sizeBytes": 43960,
-      "sha256": "c49fe114e35f7d6565e737babd13ccaaf511c03a0810f1fb179365f286a3780e"
+      "sizeBytes": 46480,
+      "sha256": "b71a73f8f009c8037e594c541ee28a624fe5c513872eacc6f1c5fc9a1e6c61e9"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_FIVE_CITY_CONNECTIVITY.py",

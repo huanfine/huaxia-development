@@ -663,6 +663,33 @@
       "evidenceScope": "馆方记载1970年洛阳唐寺门村发现的家族合葬墓，瓦有永康元年纪年（167年），随葬模型包括井灶仓及畜禽设施；提供中原同一墓葬器物共现研究线索，不等同生前住宅布局、家产规模或各户标准配置。",
       "licenseState": "IMAGE_PERMISSION_PENDING",
       "notes": "2026-12-10 核读2022-07-05馆方说明；未核对原始发掘简报、器物图像、墓葬各阶段及许可；墓葬信息不作为游戏寿命、家庭人数、死亡率或设施普及率参数。"
+    },
+    {
+      "sourceId": "SANYANGZHUANG_SETTLEMENT_FU_2019",
+      "title": "符奎《三杨庄遗址汉代聚落的形态》，《中国农史》2019年第5期",
+      "sourceType": "ACADEMIC_RESEARCH_REPRINT",
+      "url": "https://m.fx361.com/news/2019/1128/23908265.html",
+      "evidenceScope": "河南内黄三杨庄宅院间距不一、较分散，存在干道与通往宅院的小道；仅作西汉晚期至新莽前后聚落比较线索，不直接作为东汉末或曹魏乡里复原依据。",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读公开节选及所列发掘简报书目；全文受限，未核读原始图纸或发掘报告；不采用论文图像、原址比例或道路尺寸。"
+    },
+    {
+      "sourceId": "HAIZI_HAN_SETTLEMENT_SDWLT_2019",
+      "title": "文旅山东·2018年度山东省五大考古新发现（枣庄海子遗址），2019-05-13",
+      "sourceType": "ARCHAEOLOGY_PUBLIC_REPORT",
+      "url": "https://sdxw.iqilu.com/share/YS0yMS01NTgyNzg1.html",
+      "evidenceScope": "2017—2018年发掘报道区分汉、唐、清遗迹；汉代聚落有房址、水井、道路、灶等，部分石砌半地穴形制特殊；不把发掘数量当完整聚落数量，不推定井权、房屋完整立面或全地域布局。",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读山东省文化和旅游厅账号转载的山东商报文字；未审查原始发掘图、年代分期细节及图片许可，不下载、不分发。"
+    },
+    {
+      "sourceId": "HAIZI_EH_ARCHAEOBOTANY_2023",
+      "title": "蒋宇超等《山东枣庄海子遗址汉代基层聚落的植物考古研究》，《海岱考古》2023年第1期187—196页",
+      "sourceType": "ACADEMIC_RESEARCH_ABSTRACT",
+      "url": "https://adkg.cbpt.cnki.net/portal/journal/portal/client/paper/3706c2c12cb65dac8d79130dbfd96902",
+      "evidenceScope": "公开摘要定性为东汉基层聚落，记有石质房址、院落、围墙等；浮选农作物包括粟、小麦、大麦、大豆、黍，组合存在地方差异；不推断单户食谱、种植比例、库存、收益、固定播种月份或其他地区种植结构。",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读期刊公开摘要及书目信息，未核读全文、样本表或图版。与2019年报道是同一遗址的不同研究用途，不作为两个独立考古遗址。"
     }
   ]
 }
