@@ -150,7 +150,8 @@ def integrated(stock=2, need=1, trait='careful', contact=True, capacity=2, age=3
                 trust=0, supported=0, unmet=0, events=[], pending=None, ended=False)
 
 def options(r):
-    a=['work']
+    # Optional synthetic capacity boundary, not a production age policy.
+    a=['rest'] if r.get('phase_test') and r['age']>=6 else ['work']
     if r['contact'] and not r['known']: a.append('inquire')
     if r['known'] and r['stock']>=2: a.append('study')
     if r['skill']>=2 and r['known']: a.append('request')
@@ -170,7 +171,7 @@ def integrated_step(r, coverage, decision=None):
         action=decision['action'];r['pending']=None
     elif decision is not None: return 'ILLEGAL'
     else:
-        weights={'work': 5 if r['stock']<r['need']+2 else 0,
+        weights={'rest':-2,'work': 5 if r['stock']<r['need']+2 else 0,
                  'inquire':4,'study':3 if r['trait']=='careful' else 2,
                  'request':5 if r['supported']==0 else -1}
         action=max(a,key=lambda k:(weights[k],-a.index(k)))
@@ -345,3 +346,34 @@ def verify_diverse_results_and_entry():
     print('TEST_ONLY paths (skill, unmet, fulfilled):',[(x['skill'],x['unmet'],x['fulfilled']) for x in (a,b,c,d)])
 
 if __name__=='__main__': verify_diverse_results_and_entry()
+
+
+# Exercise the same integrated reducer at a synthetic life boundary.
+def verify_phase_continuity():
+    r=integrated(stock=5, age=5, limit=8)
+    r.update(phase_test=True, known=True, skill=2, trust=1, need=2)
+    f=family(); frozen_family=digest(f)
+    assert 'work' in options(r) and 'study' in options(r)
+    assert integrated_step(r,20)=='OK'
+    assert r['age']==6 and r['t']==1 and not r['ended']
+    assert 'work' not in options(r) and r['known'] and r['skill']==2
+    assert r['need']==2 and r['trust']==2 and r['supported']==1
+    control=deepcopy(r); control['phase_test']=False
+    assert 'work' in options(control)
+    saved=json.loads(digest(r))
+    assert integrated_step(saved,1)=='BLOCKED_HISTORY' and digest(saved)==digest(r)
+    assert integrated_step(r,20)==integrated_step(saved,20)=='PENDING'
+    before=digest(saved)
+    assert integrated_step(saved,20,dict(version=0,action='work'))=='ILLEGAL'
+    assert integrated_step(saved,20,dict(version=1,action='work'))=='ILLEGAL'
+    assert digest(saved)==before
+    saved=json.loads(digest(saved))
+    assert digest(integrated_play(r,'study'))==digest(integrated_play(saved,'study'))
+    assert r['ended'] and r['age']==8
+    assert all(e['action']!='work' for e in r['events'] if e['t']>=1)
+    before=digest(r)
+    assert integrated_step(r,20)=='ENDED' and digest(r)==before
+    assert digest(f)==frozen_family
+    print('PASS: synthetic capacity boundary, knowledge and needs continuity, stale and illegal action rejection, pending resume, terminal immutability')
+
+if __name__=='__main__': verify_phase_continuity()
