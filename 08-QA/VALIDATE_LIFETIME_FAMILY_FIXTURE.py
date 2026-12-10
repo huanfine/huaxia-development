@@ -431,6 +431,30 @@ def verify_opportunities():
     assert ordinary['institution']['application']=='NONE' and ordinary['institution']['performed']==0
     assert ordinary['unmet']<success['unmet']
     print('PASS: HS-08 synthetic institutional request, independent admission, performance, scope negatives, time competition and replay')
+    # Combined existing paths, not a new executor: institutional participation,
+    # learning request, ordinary livelihood, and a delayed scope notice compete
+    # for the same eight synthetic time slots.
+    combined_cfg=dict(at=4,scope='OUTSIDE',notice=6)
+    combined=simulate('institution',institution=cfg,transition=combined_cfg)
+    assert [e['action'] for e in combined['events'][:4]]==['apply_institution','perform_institution','inquire','request']
+    assert combined['institution']['performed']==1 and combined['response']=='accepted'
+    assert combined['skill']==0 and combined['npc_stock']==2
+    assert all(e['action']=='work' for e in combined['events'][4:])
+    assert combined['events'][4]['known_scope'] is True and combined['events'][6]['known_scope']=='OUTSIDE'
+    assert all(e['transition_guard']=='BLOCKED_TRANSITION_POLICY' for e in combined['events'][4:])
+    unchanged=simulate('institution',institution=cfg,transition=dict(at=4,scope=True,notice=6))
+    assert unchanged['skill']==1 and unchanged['institution']['performed']==1
+    assert sum(e['transfer'] for e in unchanged['events'])==2
+    assert len(combined['events'])==len(unchanged['events'])==8
+    for scope in ('OUTSIDE',None,True):
+        config=dict(at=4,scope=scope,notice=6)
+        full=simulate('institution',institution=cfg,transition=config)
+        assert all(e['before']+e['income']+e['transfer']-e['cost']-e['used']==e['after']>=0 and e['npc_before']-e['transfer']==e['npc_after']>=0 for e in full['events'])
+        for boundary in range(1,8):
+            partial=simulate('institution',institution=cfg,transition=config,coverage=boundary)
+            assert digest(full)==digest(simulate('institution',institution=cfg,transition=config,saved=json.loads(digest(partial))))
+    print('PASS: combined synthetic institution, learning, livelihood and delayed scope boundary; 21 recovery contrasts; no actual appointment or historical admission')
+
 
 if __name__=='__main__':
     main();verify_household();verify_integrated();verify_opportunities()
