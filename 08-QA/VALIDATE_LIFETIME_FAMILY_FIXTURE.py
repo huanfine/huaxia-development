@@ -222,6 +222,17 @@ def options(r):
         if 'work' not in a and 'rest' not in a: a.insert(0,'rest')
         if m['location']=='A' and m['authorized'] and m['reachable'] and r['stock']>=m['cost']:
             a.append('relocate')
+    o=r.get('office_test')
+    if o:
+        local_ok=not m or m['location']==o['jurisdiction']
+        applicable=o['scope'] is True and local_ok
+        if applicable and o['authorized_recommender'] and o['eligible'] and o['opportunity_open'] and o['recommendation'] is None:
+            a.append('seek_recommendation')
+        if applicable and o['notice'] is not None and o['response'] is None:
+            a.append('respond_notice')
+            if o['decline_allowed']: a.append('decline_notice')
+        if applicable and o['appointment'] is not None and r['t']<o['appointment']['expires'] and o['duty_open'] and not o['duty_done']:
+            a.append('perform_duty')
     return a
 
 def integrated_step(r, coverage, decision=None):
@@ -238,8 +249,10 @@ def integrated_step(r, coverage, decision=None):
     conflict=conflict or bool(s and len(a)>1)
     m=r.get('migration_test')
     conflict=conflict or bool(m and len(a)>1)
+    o=r.get('office_test')
+    conflict=conflict or bool(o and len(a)>1)
     if r['pending'] is None and conflict:
-        if (s or m) and decision is not None: return 'ILLEGAL'
+        if (s or m or o) and decision is not None: return 'ILLEGAL'
         r['pending']={'version':r['t'],'options':a}; return 'PENDING'
     if r['pending'] is not None:
         if decision is None: return 'PENDING'
@@ -257,7 +270,14 @@ def integrated_step(r, coverage, decision=None):
     if p:
         raw_before=p['raw'];counter_food_before=p['counter_food'];counter_raw_before=p['counter_raw']
     location_before=m['location'] if m else None
-    if action=='relocate':
+    if action=='seek_recommendation':
+        accepted=o['recommender_willing']
+        o['recommendation']=dict(event='E'+str(r['t']),accepted=accepted)
+    elif action in ('respond_notice','decline_notice'):
+        o['response']=dict(event='E'+str(r['t']),notice=o['notice']['id'],accepted=action=='respond_notice')
+    elif action=='perform_duty':
+        o['duty_done']=dict(event='E'+str(r['t']),appointment=o['appointment']['id'])
+    elif action=='relocate':
         # One explicitly authorized synthetic arrival, not a historical travel engine.
         cost=m['cost'];m['location']='B';m['arrivals']+=1
     elif action=='work': income=3
@@ -322,6 +342,10 @@ def integrated_step(r, coverage, decision=None):
             learnerKnowledge=deepcopy(s['learnerKnowledge']),socialResponse=s['response'])
     if m:
         r['events'][-1].update(locationBefore=location_before,locationAfter=m['location'])
+    if o:
+        r['events'][-1].update(recommendation=deepcopy(o['recommendation']),
+            notice=deepcopy(o['notice']),officeResponse=deepcopy(o['response']),
+            appointment=deepcopy(o['appointment']),dutyDone=deepcopy(o['duty_done']))
     if c and c['status']=='OPEN' and r['t']==c['due']:
         c['status']='BREACHED';c['resolvedAt']=r['t']
     if c:
@@ -1062,3 +1086,82 @@ def verify_migration_continuity():
     print('PASS: synthetic authorized arrival, locality gates, retained knowledge and obligations, 12 recovery contrasts; no historical travel or population policy')
 
 if __name__=='__main__': verify_migration_continuity()
+
+# Office lifecycle eligibility contrast, not a historical appointment generator.
+# Externally authorized synthetic notice and appointment facts are explicitly
+# injected by the fixture between committed steps. They are not earned by a title,
+# recommendation, response or skill score, and they grant no income or reward.
+def verify_office_continuity():
+    def start(**changes):
+        r=integrated(stock=12,need=1,contact=False,age=3,limit=10)
+        r['phase_commitment']=dict(id='CARE',kind='care',status='OPEN',due=4,cost=1)
+        r['office_test']=dict(scope=True,jurisdiction='A',authorized_recommender=True,
+            eligible=True,opportunity_open=True,recommender_willing=True,
+            recommendation=None,notice=None,response=None,appointment=None,
+            decline_allowed=True,duty_open=True,duty_done=None,title='display only')
+        r['office_test'].update(changes)
+        return r
+    def act(r,action):
+        i=r['t'];result=integrated_step(r,20)
+        if result=='PENDING':
+            assert action in r['pending']['options'],(i,r['pending'])
+            assert integrated_step(r,20,dict(version=i,action=action))=='OK'
+        else:
+            assert result=='OK' and r['events'][-1]['action']==action
+    def advance(r,commands,stop=None,notice=True,appointment=True):
+        stop=len(commands) if stop is None else stop
+        while r['t']<stop:
+            i=r['t'];o=r['office_test']
+            # These are fixed exogenous test inputs, not inferred appointments.
+            if i==1 and notice: o['notice']=dict(id='NOTICE',source='AUTHORIZED-TEST')
+            if i==3 and appointment: o['appointment']=dict(id='OFFICE',source='AUTHORIZED-TEST',expires=5)
+            act(r,commands[i])
+        return r
+    path=['seek_recommendation','respond_notice','work','perform_duty','fulfill','work','work']
+    no_office=['seek_recommendation','respond_notice','work','work','fulfill','work','work']
+    f=family();base=digest(f)
+    recommended=advance(start(),path,1)
+    assert recommended['office_test']['recommendation']['accepted']
+    assert not {'respond_notice','perform_duty'}&set(options(recommended))
+    responded=advance(start(),path,2)
+    assert responded['office_test']['response']['accepted']
+    assert responded['office_test']['appointment'] is None and 'perform_duty' not in options(responded)
+    full=advance(start(),path);ordinary=advance(start(),no_office,appointment=False)
+    assert full['ended'] and ordinary['ended']
+    assert full['office_test']['duty_done']==dict(event='E3',appointment='OFFICE')
+    assert ordinary['office_test']['duty_done'] is None
+    assert full['events'][3]['income']==full['events'][3]['cost']==0
+    assert full['phase_commitment']['status']==ordinary['phase_commitment']['status']=='FULFILLED'
+    expired=advance(start(),['seek_recommendation','respond_notice','work','work','fulfill'],5)
+    assert expired['office_test']['appointment'] is not None
+    assert expired['office_test']['duty_done'] is None and 'perform_duty' not in options(expired)
+    for changes in (dict(scope=None),dict(scope=False),dict(authorized_recommender=False),
+                    dict(eligible=False),dict(opportunity_open=False)):
+        r=start(**changes);assert 'seek_recommendation' not in options(r)
+        before=digest(r);assert integrated_step(r,20,dict(version=0,action='seek_recommendation'))=='ILLEGAL'
+        assert digest(r)==before
+    refused=start(recommender_willing=False);act(refused,'seek_recommendation')
+    assert refused['office_test']['recommendation']['accepted'] is False
+    assert 'perform_duty' not in options(refused)
+    no_notice=advance(start(),['seek_recommendation','work'],2,notice=False,appointment=False)
+    assert no_notice['office_test']['response'] is None and 'respond_notice' not in options(no_notice)
+    declined=advance(start(),['seek_recommendation','decline_notice','work'],3,appointment=False)
+    assert declined['office_test']['response']['accepted'] is False
+    assert 'perform_duty' not in options(declined)
+    restricted=start(decline_allowed=False);restricted['office_test']['notice']=dict(id='NOTICE',source='AUTHORIZED-TEST')
+    assert 'respond_notice' in options(restricted) and 'decline_notice' not in options(restricted)
+    renamed=start(title='high title');assert options(renamed)==options(start())
+    for change in (dict(scope=None),dict(scope=False),dict(duty_open=False)):
+        r=advance(start(),path,3);r['office_test'].update(change)
+        r['office_test']['appointment']=dict(id='OFFICE',source='AUTHORIZED-TEST',expires=5)
+        assert 'perform_duty' not in options(r)
+    for commands,appointment in ((path,True),(no_office,False)):
+        expected=advance(start(),commands,appointment=appointment)
+        for boundary in range(1,7):
+            partial=advance(start(),commands,boundary,appointment=appointment)
+            assert digest(expected)==digest(advance(json.loads(digest(partial)),commands,appointment=appointment))
+        assert all(e['before']+e['income']-e['cost']-e['used']==e['after']>=0 for e in expected['events'])
+    assert digest(f)==base
+    print('PASS: synthetic recommendation, notice, response, explicit appointment, duty, expiry and 12 recovery contrasts; no historical appointment process')
+
+if __name__=='__main__': verify_office_continuity()
