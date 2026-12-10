@@ -82,8 +82,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
-      "sizeBytes": 4265,
-      "sha256": "b789d0d735880915aa5d21c36e1833ed7b9f51d2a68332bf3191fb9817fe20c2"
+      "sizeBytes": 5325,
+      "sha256": "7475a9023e0e34d3021690bbaa0b78407820e95f8a5241cdc45bc2fb3530a75f"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
@@ -102,8 +102,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
-      "sizeBytes": 3758,
-      "sha256": "b3abfb0c5c0855947e364ff8d4d64b89a272dc7f832715f34013dc5f9f752289"
+      "sizeBytes": 4538,
+      "sha256": "e4c3e027da6d294b9bce7fb528f473ede2ebc00462328e9811b37b3b2c690bd4"
     },
     {
       "path": "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
@@ -442,8 +442,8 @@
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",
-      "sizeBytes": 5419,
-      "sha256": "f7eb41309e4d0508f50a3770dcf9815bb608dff7d24b329757a27b1c652aa616"
+      "sizeBytes": 6441,
+      "sha256": "669b30b6251904506f36b03ef8e653766834e838b946cd17b62d3b70a5122264"
     },
     {
       "path": "08-QA/VERIFY_RESOURCE_SYNC.py",

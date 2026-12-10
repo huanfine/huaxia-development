@@ -31,5 +31,8 @@
 ## 专项消费与交接（TEST_ONLY）
 历史行为线索统一读取 `09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/README.md`，按已有 SOC 语义验证，不增加平行知识或规则系统。人物差异、生命周期和跨局成长分别按 `RUN_ENTRY_AND_LIFECYCLE.md`、`RUN_STATE_AND_SETTLEMENT.md`、`02-GAME-WORLD/WORLD_AND_FAMILY.md` 执行。交付以同条件对照的合法动作、NPC 意愿与拒绝、可见信息、因果轨迹、资源守恒、版本及跨域事务证据为主；连续两局应提交实际体验及首页反馈记录。既有合成测试只作回归，新增专项尚待真实实现，禁止伪造签收。人物及 UI 同源复用，现有任务队列及审批不变。
 
+## 连续因果证据（TEST_ONLY，尚未联测）
+沿 SIMULATION_PIPELINE.md 与 STATE_AND_KNOWLEDGE_CONTRACT.json.decisionStages，在同一合成 Run 中记录一次真实行动提交及后续共同处境：实际学习或协作、仅获承诺、请求被拒三路，固定无关条件。每路报告初始事实与冻结版本、合法行动及实际代价、独立 NPC 回应、承诺与履约分别对应的事实、原子状态变化、合法知情范围、后续行动集合及其前因引用；对照无余量、资格失效与阶段边界保存恢复。复用 EMERGENT_QA_CASES.json 中 life_experience_changes_later_eligibility、life_stage_resume_and_open_obligation、life_cross_role_reciprocity、life_eligibility_loss_and_recovery、ui_journal_scope_and_causality；不要求单独开发这些机制或新增场景。自然终章及跨域结算按既有独立合同验证，显式测试终章不得代替自然终章证据。各项分别记录 PASS/FAIL/NOT_TESTED；孤立功能测试或静态定义覆盖不能宣称连续体验已通过。
+
 ## 实现复杂度约束
 上述九项名称为逻辑职责，不要求九个类、服务、数据库、任务或独立系统。初期在一个可测试的纯规则核心内复用现有状态、事务与事件记录即可。玩家与NPC使用同源合法性检查及状态提交；成长、情感回顾、并行事务和历史适用性仅消费已有事实及获批状态，不因候选机制新建平行引擎或生产字段。只有最小因果切片暴露实际不能复用的职责且通过变更审批，才拆分实现。
