@@ -284,6 +284,10 @@ def verify_opportunities():
             elif 'inquire' in actions and 'work' in actions and not any(x['id']=='contact' for x in r['prompts']):
                 r['prompts'].append(dict(id='contact',t=t,options=['work','inquire']))
                 action='inquire' if policy=='explore' else 'work'
+            elif policy=='explore' and 'inquire' in actions and 'work' not in actions:
+                # No work-versus-inquiry conflict: follow the synthetic exploration policy
+                # without manufacturing a choice prompt or requiring an unrelated wage.
+                action='inquire'
             elif 'request' in actions: action='request'
             elif 'receive' in actions: action='receive'
             elif 'study' in actions: action='study'
@@ -330,7 +334,9 @@ def verify_opportunities():
             r=simulate(policy,**kwargs)
             assert r['ended'] and len(r['prompts'])<=1 and sum(e['action']=='request' for e in r['events'])<=1
             assert all(e['before']+e['income']+e['transfer']-e['cost']-e['used']==e['after']>=0 and e['npc_before']-e['transfer']==e['npc_after']>=0 for e in r['events'])
-            if kwargs: assert r['skill']==0
+            if kwargs==dict(work=False) and policy=='explore':
+                assert r['skill']==1 and not r['prompts']
+            elif kwargs: assert r['skill']==0
             if not kwargs.get('scope',True): assert not any(e['action']=='request' for e in r['events'])
             if not kwargs.get('willing',True) and policy=='explore':
                 assert any(e['action']=='request' for e in r['events']) and not any(e['transfer'] for e in r['events'])
@@ -364,7 +370,10 @@ def verify_opportunities():
     assert digest(exhausted)==digest(simulate('autonomous',contact=False,saved=json.loads(digest(paid_once))))
     # Missing payment capacity does not disable unrelated, otherwise valid learning.
     no_wage_learning=simulate('explore',employer_stock=0)
-    assert no_wage_learning['skill']==1 and all(e['income']==0 for e in no_wage_learning['events'])
+    assert no_wage_learning['skill']==1 and not no_wage_learning['prompts']
+    assert no_wage_learning['events'][0]['action']=='inquire' and all(e['income']==0 for e in no_wage_learning['events'])
+    no_wage_partial=simulate('explore',employer_stock=0,coverage=2)
+    assert digest(no_wage_learning)==digest(simulate('explore',saved=json.loads(digest(no_wage_partial))))
     print('PASS: finite synthetic payer, balanced wage transfer, depletion, replay and unrelated learning; NOT_RUNTIME_APPROVAL')
     # Mixed applicability: a blocked study rule must not disable unrelated work.
     only_work=simulate('explore',place='B')
@@ -373,7 +382,7 @@ def verify_opportunities():
     worker=simulate('explore',role='worker')
     assert worker['skill']==0 and any(e['income'] for e in worker['events'])
     no_work=simulate('explore',scopes={'HS-03':default_scopes['HS-03']})
-    assert not any(e['income'] for e in no_work['events'])
+    assert no_work['skill']==1 and not no_work['prompts'] and not any(e['income'] for e in no_work['events'])
     # Window expires after a request is accepted, before actual delivery.
     expiring={**default_scopes,'HS-03':{**default_scopes['HS-03'],'end':2}}
     before_boundary=simulate('explore',scopes=expiring,coverage=2)
