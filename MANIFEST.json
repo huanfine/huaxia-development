@@ -32,8 +32,8 @@
     },
     {
       "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
-      "sizeBytes": 5209,
-      "sha256": "12af2fdaa9eab4dc98399a5228079aee7173951dfe16430752d355648c5b8bc0"
+      "sizeBytes": 5312,
+      "sha256": "2faf2385c970fa3f62f50205d73dfab7eda338ec4a224cd12c46586c1b822d83"
     },
     {
       "path": "00-START-HERE/START.md",
@@ -67,8 +67,8 @@
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
-      "sizeBytes": 8396,
-      "sha256": "cc54de87f93555eadb65855e5d61f706a331b06a7f607567b4cb9d979f732fca"
+      "sizeBytes": 9163,
+      "sha256": "82f03e1875eb98788263d0ebe9f0ea8924ae6f3e1964fe57dd8f0d9c52c9c285"
     },
     {
       "path": "03-GAMEPLAY/OFFLINE_AND_AUTH.md",
@@ -427,8 +427,8 @@
     },
     {
       "path": "08-QA/VALIDATE_LIFETIME_FAMILY_FIXTURE.py",
-      "sizeBytes": 40549,
-      "sha256": "c87c6af74b8c22a8face0a1c2eee2918c492cb859894e55b282f34a27501ad14"
+      "sizeBytes": 47459,
+      "sha256": "c9e7ac469d5a6cf9c183beb67cab8df387dab73e5f960f8499ca6309ef44d508"
     },
     {
       "path": "08-QA/VALIDATE_MINIMAL_LIFE_FIXTURE.py",

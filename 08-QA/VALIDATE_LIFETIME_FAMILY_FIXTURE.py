@@ -584,3 +584,112 @@ def verify_parallel_deadlines():
     print('PASS: shared time/material, two obligations, accepted/refused amendment, exact/late deadline, intermediate NPC event, segmented resume; TEST_ONLY')
 
 if __name__=='__main__': verify_parallel_deadlines()
+
+# Third-party capacity and directional knowledge; synthetic finite labor only.
+def verify_social_causality():
+    def initial(capacity=1, demand=True):
+        return dict(t=0,initialCapacity=capacity,remaining=capacity,commitments={},events=[],
+                    known={k:[] for k in ('A','B','C','D')},messages=[],needs={'A':True,'C':demand})
+    def fact(r,kind,actors,refs=(),**data):
+        eid=len(r['events'])+1
+        r['events'].append(dict(eventId=eid,t=r['t'],kind=kind,actors=actors,causalRefs=list(refs),**data))
+        for actor in actors: r['known'][actor].append(eid)
+        return eid
+    def get(r,eid): return r['events'][eid-1]
+    def free(r): return r['remaining']-sum(o['state']=='OPEN' for o in r['commitments'].values())
+    def request(r,actor,willing=True):
+        # C can ask without knowing B's private capacity; demand is not a promise.
+        if not r['needs'][actor] or actor in r['commitments']: return 'ILLEGAL'
+        asked=fact(r,'request',[actor,'B'],requester=actor)
+        accepted=free(r)>0 and willing
+        # Public response contains no hidden allocation causes.
+        eid=fact(r,'accepted' if accepted else 'refused',[actor,'B'],[asked],requester=actor)
+        if accepted: r['commitments'][actor]=dict(state='OPEN',source=eid)
+        return 'accepted' if accepted else 'refused'
+    def fulfill(r,actor):
+        o=r['commitments'].get(actor)
+        if not o or o['state']!='OPEN' or r['remaining']<1: return 'ILLEGAL'
+        r['remaining']-=1;r['needs'][actor]=False
+        eid=fact(r,'fulfilled',[actor,'B'],[o['source']],requester=actor,provider='B')
+        o.update(state='FULFILLED',result=eid)
+        return eid
+    def observe(r,actor,eid,witness):
+        if not witness or get(r,eid)['kind']!='fulfilled': return 'ILLEGAL'
+        if eid in r['known'][actor]: return 'ALREADY_KNOWN'
+        fact(r,'observed',[actor],[eid],original=eid)
+        r['known'][actor].append(eid)
+        return 'OK'
+    def send(r,sender,recipient,eid,arrives,channel=True):
+        if not channel or eid not in r['known'][sender] or arrives<=r['t']: return 'ILLEGAL'
+        if get(r,eid)['kind']!='fulfilled': return 'ILLEGAL'
+        sent=fact(r,'sent',[sender],[eid],original=eid,recipient=recipient,arrives=arrives)
+        r['messages'].append(dict(sender=sender,recipient=recipient,original=eid,source=sent,arrives=arrives,delivered=False))
+        return 'OK'
+    def advance(r,target):
+        assert target>=r['t']
+        for t in range(r['t']+1,target+1):
+            r['t']=t
+            for msg in r['messages']:
+                if not msg['delivered'] and msg['arrives']==t:
+                    k=msg['recipient']; eid=msg['original']
+                    fact(r,'received',[k],[msg['source'],eid],original=eid,sender=msg['sender'])
+                    if eid not in r['known'][k]: r['known'][k].append(eid)
+                    msg['delivered']=True
+    def reliability(r,observer,subject):
+        # Evidence is directional and deduplicated by the original fact.
+        if observer==subject:return []
+        return sorted({eid for eid in r['known'][observer]
+                       if get(r,eid)['kind']=='fulfilled' and get(r,eid)['provider']==subject})
+    def visible(r,actor):
+        # Filter before projection: hidden events and references do not leak.
+        allowed=set(r['known'][actor])
+        return [dict(e,causalRefs=[ref for ref in e['causalRefs'] if ref in allowed])
+                for e in r['events'] if e['eventId'] in allowed]
+    open_only=initial();assert request(open_only,'A')=='accepted'
+    assert free(open_only)==0 and open_only['remaining']==1 and open_only['needs']['A']
+    assert reliability(open_only,'A','B')==reliability(open_only,'C','B')==[]
+    assert request(open_only,'C')=='refused'
+    assert len(open_only['commitments'])==1
+    base=initial();assert request(base,'A')=='accepted';source=fulfill(base,'A')
+    assert base['remaining']==free(base)==0 and not base['needs']['A'] and base['needs']['C']
+    assert reliability(base,'A','B')==[source] and reliability(base,'B','A')==[]
+    seen,delayed,unaware=[deepcopy(base) for _ in range(3)]
+    assert observe(seen,'C',source,True)=='OK'
+    assert send(delayed,'A','C',source,2)=='OK'
+    prior=digest(unaware)
+    assert observe(unaware,'C',source,False)==send(unaware,'C','D',source,2)=='ILLEGAL'
+    assert digest(unaware)==prior
+    for r in (seen,delayed,unaware):
+        assert request(r,'C')=='refused'  # same actual capacity, independent of knowledge
+        assert len(r['commitments'])==1 and r['needs']['C']
+    assert reliability(seen,'C','B')==[source] and reliability(delayed,'C','B')==reliability(unaware,'C','B')==[]
+    assert source not in [e['eventId'] for e in visible(delayed,'C')]
+    assert all(source not in e['causalRefs'] for e in visible(unaware,'C'))
+    # Delay and retransmission retain one original item of evidence.
+    assert send(delayed,'B','C',source,3)=='OK'
+    advance(delayed,1);saved=json.loads(digest(delayed))
+    assert reliability(delayed,'C','B')==[]
+    advance(delayed,2);assert reliability(delayed,'C','B')==[source]
+    advance(delayed,3);advance(saved,3);assert digest(delayed)==digest(saved)
+    assert reliability(delayed,'C','B')==[source] and reliability(delayed,'D','B')==[]
+    assert sum(e['kind']=='received' for e in visible(delayed,'C'))==2
+    # With actual surplus, a subsequent request may succeed, not automatically.
+    spare=initial(2);assert request(spare,'A')=='accepted';fulfill(spare,'A')
+    assert 'C' not in spare['commitments'] and request(spare,'C')=='accepted'
+    assert spare['needs']['C'] and spare['remaining']==1 and free(spare)==0
+    fulfill(spare,'C');assert not spare['needs']['C'] and spare['remaining']==0
+    unwilling=initial(2);assert request(unwilling,'A')=='accepted';fulfill(unwilling,'A')
+    assert request(unwilling,'C',False)=='refused' and unwilling['remaining']==1
+    first_refused=initial();assert request(first_refused,'A',False)=='refused'
+    assert request(first_refused,'C')=='accepted';fulfill(first_refused,'C')
+    no_need=initial(2,False);assert request(no_need,'A')=='accepted';fulfill(no_need,'A')
+    before=digest(no_need);assert request(no_need,'C')=='ILLEGAL' and digest(no_need)==before
+    for r in (open_only,seen,delayed,unaware,spare,unwilling,first_refused,no_need):
+        assert r['remaining']==r['initialCapacity']-sum(e['kind']=='fulfilled' for e in r['events'])
+        assert free(r)>=0
+        assert all(all(x<e['eventId'] for x in e['causalRefs']) for e in r['events'])
+        for actor in r['known']:
+            assert all(all(x in r['known'][actor] for x in e['causalRefs']) for e in visible(r,actor))
+    print('PASS: third-party capacity vs knowledge, directional memory, delayed/duplicate evidence, independent later request and resume; TEST_ONLY')
+
+if __name__=='__main__': verify_social_causality()
