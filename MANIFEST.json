@@ -17,13 +17,13 @@
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
-      "sizeBytes": 4116,
-      "sha256": "1428e6daea310521a0e484274c6c7cb9c05c265543f562824f5d5132955d1d3b"
+      "sizeBytes": 5522,
+      "sha256": "d24479d1d79e004fa4a87e3b0c522bd4192286017b76771c946c62db280b4524"
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
-      "sizeBytes": 6515,
-      "sha256": "2d4097777cb059f8c4b491a7fbde9122b81dd900ca667ed2fb15444c5e1b7229"
+      "sizeBytes": 6572,
+      "sha256": "d1322a1d7fb87e74c312a18e37291b0c684460789d2a139063995811bdb8a84d"
     },
     {
       "path": "00-START-HERE/GAME_PRODUCTION_BRIEF.md",
@@ -32,8 +32,8 @@
     },
     {
       "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
-      "sizeBytes": 5578,
-      "sha256": "bab6636ba46aa9cac383c3eaeeaeede23998e38973f22abcfae61fea6af4f412"
+      "sizeBytes": 4453,
+      "sha256": "9c3c6b0f0c820ed49be48220d5598a6e2a31701f1f38196f5828ffbdaf921edf"
     },
     {
       "path": "00-START-HERE/START.md",
@@ -357,8 +357,8 @@
     },
     {
       "path": "06-DATA-CONTRACTS/ENTRY_VERTICAL_SLICE.json",
-      "sizeBytes": 5218,
-      "sha256": "0df544b255047a778ea4fd54123209588fac1f850355e423f83237a6b8d9a30f"
+      "sizeBytes": 5723,
+      "sha256": "c8e5624c429ab172bbb6310d4fe4e23a2035ffa0336f5a22f08476b8b9b3f4a1"
     },
     {
       "path": "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
@@ -402,8 +402,8 @@
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
-      "sizeBytes": 7903,
-      "sha256": "eb347e188b9af1a2c6429b618e9cecb88421001263046670ff5835db619281eb"
+      "sizeBytes": 8225,
+      "sha256": "0fcb215fea1ed0dbf735a55ea420acd7a49593b4c205112c834897586be3f11f"
     },
     {
       "path": "08-QA/PACKAGE_INTEGRITY.md",
@@ -447,8 +447,8 @@
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",
-      "sizeBytes": 6441,
-      "sha256": "669b30b6251904506f36b03ef8e653766834e838b946cd17b62d3b70a5122264"
+      "sizeBytes": 7512,
+      "sha256": "5770079c8d1840f34ee3fc9669038db5836dbb7510b95510f60fc826543a9012"
     },
     {
       "path": "08-QA/VERIFY_RESOURCE_SYNC.py",
