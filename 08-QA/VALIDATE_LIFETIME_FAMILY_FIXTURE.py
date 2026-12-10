@@ -476,3 +476,111 @@ def verify_diverse_results_and_entry():
     print('TEST_ONLY paths (skill, unmet, fulfilled):',[(x['skill'],x['unmet'],x['fulfilled']) for x in (a,b,c,d)])
 
 if __name__=='__main__': verify_diverse_results_and_entry()
+
+# Shared time and material competition; isolated TEST_ONLY deadline policy.
+def verify_parallel_deadlines():
+    def event(r, kind, refs=(), **data):
+        eid=len(r['events'])+1
+        r['events'].append(dict(eventId=eid,t=r['t'],kind=kind,causalRefs=list(refs),**data))
+        return eid
+    def initial(stock=2, deadline=3, boundary='inclusive_finish_first'):
+        r=dict(t=0,stock=stock,initialStock=stock,busy=None,events=[],obligations={},boundary=boundary,npcStock=1)
+        for ident,recipient in [('care','B'),('repair','C')]:
+            eid=event(r,'initial_accepted_commitment',task=ident,actor='A',recipient=recipient,due=deadline)
+            r['obligations'][ident]=dict(due=deadline,state='OPEN',source=eid,recipient=recipient)
+        return r
+    def options(r):
+        if r['busy'] or r['boundary']!='inclusive_finish_first': return []
+        return sorted(k for k,o in r['obligations'].items()
+                      if o['state']=='OPEN' and r['t']+2<=o['due'] and r['stock']>=1)
+    def start(r, task, *, accepted=None):
+        if r['boundary']!='inclusive_finish_first': return 'BLOCKED_POLICY'
+        if r['busy']: return 'ILLEGAL'
+        if task=='prepare':
+            duration=4; cost=0; refs=[]
+        elif task=='amend_repair':
+            o=r['obligations']['repair']
+            if o['state']!='OPEN' or r['t']+1>o['due'] or accepted is None: return 'ILLEGAL'
+            duration=1; cost=0; refs=[o['source']]
+        elif task in options(r):
+            duration=2; cost=1; refs=[r['obligations'][task]['source']]
+        else: return 'ILLEGAL'
+        r['stock']-=cost
+        eid=event(r,'start',refs,task=task,cost=cost,ends=r['t']+duration)
+        r['busy']=dict(task=task,end=r['t']+duration,source=eid,accepted=accepted)
+        return 'OK'
+    def advance(r,target):
+        if r['boundary']!='inclusive_finish_first': return 'BLOCKED_POLICY'
+        assert target>=r['t']
+        while r['t']<target:
+            r['t']+=1
+            # Independent NPC action occurs even while A is preparing/working.
+            if r['t']==1 and r['npcStock']:
+                r['npcStock']-=1
+                event(r,'npc_own_action',actor='D',cost=1)
+            b=r['busy']
+            if b and b['end']==r['t']:
+                task=b['task']
+                if task=='amend_repair':
+                    o=r['obligations']['repair']
+                    if b['accepted'] and o['state']=='OPEN':
+                        eid=event(r,'amend_accepted',[b['source'],o['source']],task='repair',oldDue=o['due'],newDue=5)
+                        o.update(due=5,source=eid)
+                    else: event(r,'amend_refused',[b['source'],o['source']],task='repair')
+                elif task in r['obligations']:
+                    o=r['obligations'][task]
+                    assert o['state']=='OPEN' and r['t']<=o['due']
+                    o.update(state='FULFILLED',result=event(r,'fulfilled',[b['source'],o['source']],task=task))
+                else: event(r,'prepared',[b['source']],task=task)
+                r['busy']=None
+            # Frozen synthetic boundary: completion at due time precedes expiry.
+            for task,o in sorted(r['obligations'].items()):
+                if o['state']=='OPEN' and r['t']>=o['due']:
+                    o.update(state='EXPIRED_UNFULFILLED',result=event(r,'expired',[o['source']],task=task))
+        return 'OK'
+    def outcome(r): return {k:o['state'] for k,o in r['obligations'].items()}
+    def schedule(first=None, stock=2, deadline=3):
+        r=initial(stock,deadline)
+        assert start(r,first or options(r)[0])=='OK'
+        before=digest(r);assert start(r,'repair')=='ILLEGAL' and digest(r)==before
+        advance(r,2)
+        if options(r): assert start(r,options(r)[0])=='OK'
+        advance(r,5)
+        return r
+    a=schedule('care');b=schedule('repair')
+    assert outcome(a)==dict(care='FULFILLED',repair='EXPIRED_UNFULFILLED')
+    assert outcome(b)==dict(care='EXPIRED_UNFULFILLED',repair='FULFILLED')
+    assert digest(a)==digest(schedule())  # no player input: stable test order
+    both=schedule('care',deadline=5)
+    assert set(outcome(both).values())=={'FULFILLED'} and both['stock']==0
+    scarce=schedule('care',stock=1,deadline=5)
+    assert outcome(scarce)==outcome(a) and scarce['stock']==0
+    amended=initial();assert start(amended,'amend_repair',accepted=True)=='OK';advance(amended,1)
+    assert amended['obligations']['repair']['due']==5
+    assert start(amended,'care')=='OK';advance(amended,3)
+    assert amended['obligations']['care']['state']=='FULFILLED'  # exact boundary
+    assert start(amended,'repair')=='OK';advance(amended,5)
+    assert set(outcome(amended).values())=={'FULFILLED'}
+    rejected=initial();assert start(rejected,'amend_repair',accepted=False)=='OK';advance(rejected,1)
+    assert rejected['obligations']['repair']['due']==3
+    assert start(rejected,'care')=='OK';advance(rejected,3);advance(rejected,5)
+    assert outcome(rejected)==outcome(a)
+    prep=initial();assert start(prep,'prepare')=='OK'
+    frozen=digest(prep);assert start(prep,'care')=='ILLEGAL' and digest(prep)==frozen
+    advance(prep,2);mid=json.loads(digest(prep));advance(prep,5)
+    advance(mid,3);assert mid['busy'] and set(outcome(mid).values())=={'EXPIRED_UNFULFILLED'}
+    advance(mid,5);assert digest(mid)==digest(prep)
+    assert any(e['kind']=='npc_own_action' and e['t']==1 for e in prep['events'])
+    assert any(e['kind']=='prepared' and e['t']==4 for e in prep['events'])
+    late=initial();advance(late,2);before=digest(late)
+    assert start(late,'care')=='ILLEGAL' and digest(late)==before
+    missing=initial(boundary=None);before=digest(missing)
+    assert start(missing,'care')==advance(missing,2)=='BLOCKED_POLICY' and digest(missing)==before
+    for r in (a,b,both,scarce,amended,rejected,prep):
+        assert r['stock']==r['initialStock']-sum(e.get('cost',0) for e in r['events'] if e['kind']=='start')>=0
+        assert all(all(x<e['eventId'] for x in e['causalRefs']) for e in r['events'])
+        starts=[e for e in r['events'] if e['kind']=='start']
+        assert all(x['ends']<=y['t'] for x,y in zip(starts,starts[1:]))
+    print('PASS: shared time/material, two obligations, accepted/refused amendment, exact/late deadline, intermediate NPC event, segmented resume; TEST_ONLY')
+
+if __name__=='__main__': verify_parallel_deadlines()
