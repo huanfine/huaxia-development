@@ -52,8 +52,8 @@
     },
     {
       "path": "02-GAME-WORLD/WORLD_AND_FAMILY.md",
-      "sizeBytes": 18174,
-      "sha256": "95bf3705278fc4602fc6fd1b51ca3193170124d33ea4ea3592c755d28bba68ea"
+      "sizeBytes": 18573,
+      "sha256": "ddd7fe6631101ba88f8f7d5e49c0730affe7c2873355a5879b1edbf5eb7c9aa8"
     },
     {
       "path": "02-GAME-WORLD/WORLD_FACTS_AND_LOCATION.md",
@@ -427,8 +427,8 @@
     },
     {
       "path": "08-QA/VALIDATE_LIFETIME_FAMILY_FIXTURE.py",
-      "sizeBytes": 30844,
-      "sha256": "909a92351e36dfdcad51a63bed40a7f0867b8b77e488fee4d8856f2f25ef10a3"
+      "sizeBytes": 34991,
+      "sha256": "aadcd49934983b582ef83c5cf3ec0f4743bec3536326f43295b1d1da7f839ace"
     },
     {
       "path": "08-QA/VALIDATE_MINIMAL_LIFE_FIXTURE.py",
