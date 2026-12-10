@@ -10,7 +10,7 @@
 | D-ENTRY-01 | 合格存活成员池、候选数量、抽取权重、重抽、指定卡来源/成本/补偿、入局成本及首页快捷路由 | 入局合同；无免费任意选人，当前走RUN_ENTRY_CHOICE |
 | D-FAMILY-01 | 初始人口、亲属生成、重名、婚育寿命与支系规则；资源/名望字段与来源、支持消耗、评价、奖惩白名单、重复成果资格、地区归属、排行公式和展示入口 | WORLD_AND_FAMILY、RUN_STATE_AND_SETTLEMENT；禁止复制局内事实，未获批不发放 |
 | D-SIM-01 | 自主行动权重、介入门槛、自然终章、动态叙事和抉择具体参数 | SIMULATION_PIPELINE、CAUSE_AND_CHARACTER_AGENCY、NPC_INTERACTION_AND_COMMITMENTS；显式TEST_ONLY验证，不默认生产参数 |
-| D-HISTORY-COVERAGE | 氏族推荐排序/证据等级、有效时代覆盖、制度及地名/地理几何、来源许可和地点准入 | HISTORICAL_CONTEXT_BINDING_GUIDE、ADMISSION_RULES；19条来源仍为研究，禁止虚构史实或祖源 |
+| D-HISTORY-COVERAGE | 氏族推荐排序/证据等级、有效时代覆盖、制度及地名/地理几何、来源许可和地点准入 | HISTORICAL_CONTEXT_BINDING_GUIDE、ADMISSION_RULES；来源登记与当前范围以 SOURCES.json 为准，研究不等于准入；禁止虚构史实或祖源 |
 | D-PRIVACY-01 | 当代线索留存、删除、告知 | 数据最小化、不得公开个人线索 |
 | D-PLATFORM-01 | 最终双平台验收范围、引擎/Node/ORM版本、设备性能预算、包体及平台兼容性 | 微信先验证；未批准不取消已有抖音验收；按发布时平台规范核实 |
 | D-VISUAL-01 | CameraProfile具体数值、PPU、尺度、UI组件尺寸/空态/恢复、正式资产批准 | 现阶段预绘制2D、高机位斜俯视方向按 SCENE_ASSEMBLY_CONTRACT；具体角度、尺度、设备成本及 UI_COMPONENT_CONTRACT 候选布局待审 |

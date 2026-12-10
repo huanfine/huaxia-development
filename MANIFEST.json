@@ -22,8 +22,8 @@
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
-      "sizeBytes": 6515,
-      "sha256": "2d4097777cb059f8c4b491a7fbde9122b81dd900ca667ed2fb15444c5e1b7229"
+      "sizeBytes": 6566,
+      "sha256": "085d2d61a5e4e8b85e74c0a12e309a77ef13ef21330c4bf4ef405132fc310f1f"
     },
     {
       "path": "00-START-HERE/GAME_PRODUCTION_BRIEF.md",
@@ -32,8 +32,8 @@
     },
     {
       "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
-      "sizeBytes": 6566,
-      "sha256": "d756dfa73e96520c340b907599b53604c91c088b275b5f98e07640c73747ba5a"
+      "sizeBytes": 6927,
+      "sha256": "1c9d7e929bffb29c05559ad2038c5c7e7013f1c01fe50c668fda658cb76fd050"
     },
     {
       "path": "00-START-HERE/START.md",
@@ -457,8 +457,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
-      "sizeBytes": 7790,
-      "sha256": "da543ec5b2788898644a7ddf0d0a83e914c37c9db6a427e3e4efb29813347f8f"
+      "sizeBytes": 10387,
+      "sha256": "ac24a5d5aab5ac8dff8f35ee90d3cd40616074457abf7bd03ae4d5b88a37bfd4"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
