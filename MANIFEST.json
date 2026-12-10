@@ -657,8 +657,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/SOCIAL_CONSTRAINTS.json",
-      "sizeBytes": 27453,
-      "sha256": "b74a22a7d31a6fe35fa576bc9d640c26c8ccf17a28e51fd4f291e63861f57f23"
+      "sizeBytes": 27556,
+      "sha256": "3ad8ec7f239d5657df76c0d573bfb8366b77907ef8738de57c4fd9a1fe52fcca"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_HISTORICAL_BINDINGS.py",
@@ -667,8 +667,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py",
-      "sizeBytes": 3278,
-      "sha256": "7090fd70bbe9d743201b2a54c9625af0daa7c57ee60ce394f23879d642923322"
+      "sizeBytes": 4661,
+      "sha256": "f1fecc62669ed5b310a0993c1337d3f0b25711a12e445991729ec0becceea03e"
     },
     {
       "path": "10-AGENT-OPERATIONS/ACCEPTANCE_RECORD_TEMPLATE.json",

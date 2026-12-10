@@ -7,14 +7,6 @@
     "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
     "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md"
   ],
-  "evaluationOrder": [
-    "VERIFY_TIME_REGION_AND_HISTORY",
-    "VERIFY_ACTOR_KNOWLEDGE",
-    "VERIFY_IDENTITY_AND_RESOURCES",
-    "VERIFY_ACTOR_AND_NPC_INTENTS",
-    "RESOLVE_AND_APPEND_CAUSAL_EVENT",
-    "PROJECT_ALLOWED_NARRATION"
-  ],
   "entries": [
     {
       "constraintId": "SOC-001",
@@ -259,7 +251,7 @@
       "appliesTo": [
         "actorCapabilities"
       ],
-      "eligibilityRule": "工作与学习等行动须满足角色处境和可得机会，能力只能影响合法候选之间的倾向。",
+      "eligibilityRule": "工作与学习须满足角色处境、实际机会和规则要求的必要能力；必要能力属于硬条件，性格和其余能力差异只影响合法候选的排序及经批准的结果判定。",
       "forbidden": "不得以性格或能力值绕过硬性制度约束。",
       "sourceRefs": [
         "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
@@ -358,7 +350,7 @@
       "appliesTo": [
         "runClock"
       ],
-      "eligibilityRule": "所有局内行为只推进 RunClock；世界时间和真实家族不因人生模拟而推进。",
+      "eligibilityRule": "合法提交且按规则耗时的局内行为只推进 RunClock；只读观察、预览、非法或陈旧命令、已提交命令的幂等重试不额外推进时间或消耗资源。WorldClock 和真实家族不因 Run 推进而推进。",
       "forbidden": "Run 事件不得直接写 CANONICAL_FAMILY。",
       "sourceRefs": [
         "03-GAMEPLAY/CAUSE_AND_CHARACTER_AGENCY.md",
@@ -764,5 +756,6 @@
       "scopeApprovalRequired": true,
       "productionEffects": []
     }
-  ]
+  ],
+  "evaluationOrderRef": "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json#/decisionStages"
 }
