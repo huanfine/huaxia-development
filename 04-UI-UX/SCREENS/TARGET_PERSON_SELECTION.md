@@ -1,7 +1,7 @@
 # TARGET_PERSON_SELECTION · 指定族人
 
 **数据域：** `PRE_RUN`  
-**进入条件：** RUN_ENTRY_CHOICE 的已核验指定权益路径  
+**进入条件：** RUN_ENTRY_CHOICE 的已核验指定权益路径，或 TARGET_PERSON_PREVIEW 的合法返回；均重验当前可用授权与资格  
 **设计状态：** `CURRENT_SPEC`；**美术审批：** `NOT_VERIFIED`
 
 ## 页面职责与绑定

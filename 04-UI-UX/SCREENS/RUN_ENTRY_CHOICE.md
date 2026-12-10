@@ -1,7 +1,7 @@
 # RUN_ENTRY_CHOICE · 选择入局方式
 
 **数据域：** `PRE_RUN`  
-**进入条件：** FAMILY_HOME  
+**进入条件：** FAMILY_HOME 的合法入局导航，或 RANDOM_PERSON_PREVIEW、TARGET_PERSON_SELECTION 的合法返回；返回不重抽、不消耗权益  
 **设计状态：** `CURRENT_SPEC`；**美术审批：** `NOT_VERIFIED`
 
 ## 页面职责与绑定

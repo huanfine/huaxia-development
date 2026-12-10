@@ -137,8 +137,8 @@
     },
     {
       "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
-      "sizeBytes": 6444,
-      "sha256": "9f21b9d314005ffb648f1d967fb739543fd25fb74c471b0357832c53fb5178d1"
+      "sizeBytes": 6838,
+      "sha256": "115a18f601af299a8f9bf868b3d6f0e99d26f5082163f240499fac79cffa0eef"
     },
     {
       "path": "04-UI-UX/SCREENS/ACTION_RESULT.md",
@@ -177,8 +177,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_HOME.md",
-      "sizeBytes": 2918,
-      "sha256": "aff8234028e8f895bf1074868381b41672cf1023dc87b84e0fe43ce3823b3a29"
+      "sizeBytes": 3031,
+      "sha256": "9fcdf9ee62025e2b2e000eba31fe9adabdfc4a447547868fe19fdd60ec78be03"
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_NAMING.md",
@@ -227,8 +227,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_ENTRY_CHOICE.md",
-      "sizeBytes": 1101,
-      "sha256": "51a215d839e8e73c8efa8ebff0003555e67dc0943a0da293f205205b03a90269"
+      "sizeBytes": 1229,
+      "sha256": "b8724986bfb8fcd7d24edb299ba7ac54edf206809e6eef17ef7b3bfa4cb980a0"
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_JOURNAL.md",
@@ -237,8 +237,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/SITUATION_2D.md",
-      "sizeBytes": 1858,
-      "sha256": "d832623a025f5a086387d87b554a179459e7a0dde50698baf9f019d9a280431f"
+      "sizeBytes": 1930,
+      "sha256": "4ab506d8102c6b0b21ed4ac65d91718119b4ce247cd3480e3e32bfa73fc7d1a4"
     },
     {
       "path": "04-UI-UX/SCREENS/SPLASH.md",
@@ -252,8 +252,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/TARGET_PERSON_SELECTION.md",
-      "sizeBytes": 1118,
-      "sha256": "c08bcc19f0032b2ea710508fc8dcfca8c037758e2db055c8663545d23d29079c"
+      "sizeBytes": 1201,
+      "sha256": "8a01ba93d4631f536e496c282e282112cf862c796f5e00321fbdac9ed90367c8"
     },
     {
       "path": "04-UI-UX/SCREENS/WORLD_MAP.md",

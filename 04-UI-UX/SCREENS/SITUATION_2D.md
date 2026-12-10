@@ -8,7 +8,7 @@
 RunState中的当前场景、NPC、物件、可行行动。
 
 ## 合法交互与出口
-OBSERVE 查看可见处境；ACT 提交合法行动后进入 ACTION_RESULT；TALK 打开合法 DIALOGUE_2D。其他导航按 PAGE_REGISTRY.json。合法终章由 Run 状态触发，不由 UI 路由决定。
+OBSERVE 查看可见处境；ACT 仅提交合法行动；普通行动在原场景反馈，重要已提交结果按合法需要进入 ACTION_RESULT；TALK 打开合法 DIALOGUE_2D。其他导航按 PAGE_REGISTRY.json。合法终章由 Run 状态触发，不由 UI 路由决定。
 
 ## 异常及未就绪状态
 无目标或动作不合法给可解释反馈。
