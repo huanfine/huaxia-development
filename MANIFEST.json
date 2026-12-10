@@ -82,8 +82,8 @@
     },
     {
       "path": "03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md",
-      "sizeBytes": 9426,
-      "sha256": "da1bf59c82cda8d83859400a679043f9e923200ae00bb8f53e40339e100b026d"
+      "sizeBytes": 9988,
+      "sha256": "bca72b138dc57c099eea06390fcdbbeeb2c3fc291f69e487f0bc0973c4269613"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
@@ -427,8 +427,8 @@
     },
     {
       "path": "08-QA/VALIDATE_LIFETIME_FAMILY_FIXTURE.py",
-      "sizeBytes": 27905,
-      "sha256": "cfa62606f1d507aae77d68a361b5aad79032ebf1a545217a13e13649b2c3bceb"
+      "sizeBytes": 30844,
+      "sha256": "909a92351e36dfdcad51a63bed40a7f0867b8b77e488fee4d8856f2f25ef10a3"
     },
     {
       "path": "08-QA/VALIDATE_MINIMAL_LIFE_FIXTURE.py",

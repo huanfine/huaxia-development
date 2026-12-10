@@ -199,7 +199,12 @@ def integrated_step(r, coverage, decision=None):
         r['events'][-1]['commitmentRef']=c['id']
         r['events'][-1]['commitmentStatus']=c['status']
     r['t']+=1;r['age']+=1
-    if r['age']>=r['limit']: r['ended']=True
+    if r['age']>=r['limit']:
+        r['ended']=True
+        if r.get('phase_commitment'):
+            # Freeze the actual status; do not invent fulfillment or overdue breach.
+            r['terminal_evidence']=dict(t=r['t'],age=r['age'],reason='synthetic_lifespan',
+                commitment=deepcopy(c),eventCount=len(r['events']))
     return 'OK'
 
 def integrated_play(r, policy, coverage=20):
@@ -433,3 +438,58 @@ def verify_phase_commitment():
     print('PASS: synthetic cross-phase obligation retention, feasible fulfillment vs capacity loss, deadline and replay, no duplicate fulfillment')
 
 if __name__=='__main__': verify_phase_commitment()
+
+
+# TEST_ONLY: bind terminal and settlement evidence to the same integrated trajectory.
+def verify_terminal_feedback():
+    def start(due):
+        r=integrated(stock=8,age=5,limit=7)
+        r.update(phase_test=True,need=2,phase_commitment=dict(
+            id='C1',kind='care',due=due,cost=1,status='OPEN'))
+        return r
+    def advance(r,action):
+        assert integrated_step(r,20)=='PENDING'
+        assert integrated_step(r,20,dict(version=r['t'],action=action))=='OK'
+    def evidence(rid,r):
+        # Local fixture adapter, not a trusted verification service or schema.
+        terminal=r.get('terminal_evidence')
+        if not r['ended'] or not terminal: return None
+        assert terminal['eventCount']==len(r['events'])
+        c=terminal['commitment']
+        achieved=any(e['action']=='fulfill' and e['commitmentRef']==c['id']
+                     and e['commitmentStatus']=='FULFILLED' and e['cost']==c['cost']
+                     for e in r['events'])
+        assert achieved==(c['status']=='FULFILLED')
+        return dict(id=rid,actor='A',ended=True,done=achieved)
+    f=family();initial=digest(f)
+    a=start(1);b=start(1);c=start(5)
+    for r in (a,b,c):
+        advance(r,'work')
+        assert evidence('PRE',r) is None
+        assert digest(f)==initial
+    frozen=digest(a)
+    assert integrated_step(a,1)=='BLOCKED_HISTORY' and digest(a)==frozen
+    saved=json.loads(frozen)
+    advance(a,'fulfill');advance(saved,'fulfill')
+    advance(b,'rest');advance(c,'rest')
+    assert digest(saved)==digest(a)
+    assert [r['terminal_evidence']['commitment']['status'] for r in (a,b,c)]==['FULFILLED','BREACHED','OPEN']
+    # World evolves independently before the old run is settled.
+    assert sync(f,8,8)=='OK';family_facts=digest([f['clock'],f['people'],f['events']])
+    base=digest(f)
+    grant=evidence('TERMINAL-A',a)
+    assert settle(f,grant,False)=='BLOCKED_DECISION' and digest(f)==base
+    assert settle(f,grant,True)==[3,1]
+    assert settle(f,evidence('TERMINAL-A',saved),True)==[3,1]
+    assert settle(f,evidence('TERMINAL-B',b),True)==[0,0]
+    assert settle(f,evidence('TERMINAL-C',c),True)==[0,0]
+    assert settle(f,evidence('REPEAT-A',a),True)==[0,0]
+    assert f['resource']==13 and f['fame']==3
+    assert digest([f['clock'],f['people'],f['events']])==family_facts
+    for r in (a,b,c):
+        before=digest(r)
+        assert integrated_step(r,20)=='ENDED' and digest(r)==before
+    assert enter(f,'NEXT','C',0)['start']==8
+    print('PASS: terminal evidence with fulfilled, overdue and open obligations; isolated settlement, retry and next entry')
+
+if __name__=='__main__': verify_terminal_feedback()
