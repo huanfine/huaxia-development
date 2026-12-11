@@ -1449,6 +1449,37 @@
         "output": "APPROVED_ONLY_IF_EXISTING_GATES_PASS"
       },
       "rule": "Missing new sources are not a prerequisite for creating those first sources. Missing previously selected or required existing sources remain blocked; this does not waive exact-source recovery, authorization, layout review, or runtime admission."
+    },
+    "visualExecutionEvidence": {
+      "status": "PROPOSED_NOT_APPROVED",
+      "scope": "FAMILY_HOME_FIRST_MASTER_REVIEW",
+      "authorityRefs": [
+        "05-ART-ASSETS/VISUAL_SYSTEM.md",
+        "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
+        "10-AGENT-OPERATIONS/ART_COMMISSION_AND_ACCEPTANCE.md"
+      ],
+      "preflightEvidence": [
+        "actual reference bytes and hashes",
+        "scoped annotated camera reference and candidate composition comparison",
+        "authorized layout and coherent state",
+        "actual submitted generation input and attached reference identities"
+      ],
+      "regionVisualIntent": {
+        "header": "compact readable brand and back; no decorative spacer or oversized calligraphy",
+        "identity": "clear hierarchy of name, clock and three dynamic overview slots; restrained material contrast",
+        "scene": "primary finely painted game space; camera-reference projection rather than diamond isometric or scenic perspective",
+        "recent": "compact honest fact area; release empty space only for verified empty facts",
+        "navigation": "four readable consistent icons/labels; no new routes",
+        "actions": "one authorized primary action; disabled when trusted time unavailable"
+      },
+      "postflightEvidence": [
+        "actual output dimensions and region overlay",
+        "same-landmark camera comparison",
+        "side-by-side material/detail/typography and HUD-scene review",
+        "legal visible fields and action/state comparison",
+        "artifact hash and review decision"
+      ],
+      "rule": "Actual reference attachment and generation input must be evidenced, not merely listed. If tool cannot carry the reference or changed control, stop rather than claim it can. Review methods do not authorize geometry, assets, routes or runtime admission; candidate evidence is not visual approval."
     }
   },
   "layoutCandidates": {
@@ -2167,7 +2198,7 @@
               16,
               118,
               343,
-              62
+              112
             ],
             "components": [
               "UI_FAMILY_SUMMARY",
@@ -2181,15 +2212,70 @@
               "family resource overview: approved facts only",
               "family reputation overview: approved facts only"
             ],
-            "mode": "flow"
+            "mode": "flow",
+            "internalLayoutCandidate": {
+              "status": "TEST_ONLY_LAYOUT_CANDIDATE",
+              "coordinateSpace": "identity-local dp",
+              "rows": [
+                {
+                  "id": "name",
+                  "rectDp": [
+                    0,
+                    0,
+                    343,
+                    32
+                  ]
+                },
+                {
+                  "id": "clock",
+                  "rectDp": [
+                    0,
+                    36,
+                    343,
+                    32
+                  ]
+                },
+                {
+                  "id": "summary",
+                  "rectDp": [
+                    0,
+                    72,
+                    343,
+                    40
+                  ],
+                  "fields": [
+                    "member overview",
+                    "family resource overview",
+                    "family reputation overview"
+                  ],
+                  "columnsDp": [
+                    [
+                      0,
+                      109
+                    ],
+                    [
+                      117,
+                      109
+                    ],
+                    [
+                      234,
+                      109
+                    ]
+                  ],
+                  "labelRole": "caption",
+                  "valueRole": "body"
+                }
+              ],
+              "overflowPolicy": "Measure actual name, clock and overview text at shared typography; wrap and grow identity first, reduce scene height or use permitted vertical scrolling. No invented zero, truncation of meaning or new route. These slots do not approve statistics, fonts or fixed line heights."
+            }
           },
           {
             "id": "scene",
             "rectDp": [
               0,
-              188,
+              238,
               375,
-              318
+              268
             ],
             "components": [
               "UI_NPC_MARKER"
@@ -2252,7 +2338,7 @@
           "OBSERVE",
           "ENTER_LIFE"
         ],
-        "notes": "Scene is main visual; reserve distinct readable slots for member, resource and reputation overview within UI_FAMILY_SUMMARY; exact field schemas and values remain D-FAMILY-01, unknown/unapproved values are not zero or invented numbers. Review geometry against actual master; identity expansion reduces scene height, not text size. No estate or unauthorized quick entry; map access through RESIDENCES remains the registered route; direct shortcut requires approval.",
+        "notes": "Scene is main visual; reserve distinct readable slots for member, resource and reputation overview within UI_FAMILY_SUMMARY; exact field schemas and values remain D-FAMILY-01, unknown/unapproved values are not zero or invented numbers. Review geometry against actual master; identity expansion reduces scene height, not text size. No estate or unauthorized quick entry; map access through RESIDENCES remains the registered route; direct shortcut requires approval. Identity rows separate family name, world time/status and three overview slots. 112dp is a candidate, not a universal maximum. Empty recent facts still release 80dp to scene.",
         "statePolicyRef": "sharedStatePolicy",
         "variants": {
           "recentEmpty": {
@@ -2260,9 +2346,9 @@
             "regionOverrides": {
               "scene": [
                 0,
-                188,
+                238,
                 375,
-                398
+                348
               ],
               "recent": [
                 16,
