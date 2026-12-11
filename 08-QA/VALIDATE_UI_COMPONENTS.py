@@ -61,6 +61,13 @@ assert set(sp)=={'status','FIRST_MASTER_REVIEW','EXACT_REUSE_REVIEW','EXTRACTION
 assert not {'componentSourceBindings','sourceApprovalRefs'} & set(pc['requiredInputFields'])
 assert 'actual existing componentSourceBindings' in sp['EXACT_REUSE_REVIEW']['required']
 assert 'approved full-page or full-scene master' in sp['EXTRACTION']['required']
+ve=pc['visualExecutionEvidence']
+assert ve['status']=='PROPOSED_NOT_APPROVED' and ve['scope']=='FAMILY_HOME_FIRST_MASTER_REVIEW'
+assert all((r/p).is_file() for p in ve['authorityRefs'])
+assert set(ve['regionVisualIntent'])=={'header','identity','scene','recent','navigation','actions'}
+assert all(ve['regionVisualIntent'].values())
+assert len(ve['preflightEvidence'])==4 and len(ve['postflightEvidence'])==5 and ve['rule']
+print('PASS: proposed visual execution evidence fields; no actual image, visual or device approval')
 classes=load('05-ART-ASSETS/SCENE_RUNTIME_BINDING.json')['screenClasses']
 class_by_id={sid:k for k,ids in classes.items() for sid in ids}
 assert sum(map(len,classes.values()))==len(m)==len(class_by_id)
