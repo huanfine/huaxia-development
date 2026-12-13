@@ -137,8 +137,8 @@
     },
     {
       "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
-      "sizeBytes": 6444,
-      "sha256": "9f21b9d314005ffb648f1d967fb739543fd25fb74c471b0357832c53fb5178d1"
+      "sizeBytes": 7361,
+      "sha256": "cbd4f8ec6cb8cc74e19db56cb6c71524604eaefad9cd04bf8caaa0512a6634ba"
     },
     {
       "path": "04-UI-UX/SCREENS/ACTION_RESULT.md",
@@ -222,8 +222,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_END.md",
-      "sizeBytes": 2153,
-      "sha256": "09632b5670b749751783fac12f2be2e3a7b37706750488d58b77d5672841d02b"
+      "sizeBytes": 3557,
+      "sha256": "1cf7bbd242b4970a2144de8f44cdd69988de00e243606ab73b3982abdb2a72f2"
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_ENTRY_CHOICE.md",
@@ -397,8 +397,8 @@
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
-      "sizeBytes": 19163,
-      "sha256": "2e1141fa36c69211d23d1860e030bcefde1ab353e9b338febb3b6c119d02db0b"
+      "sizeBytes": 20327,
+      "sha256": "b6e4d447e5acb0accf2733bb4cfcb24fef3620c655e5692765fbf2c220d3e36f"
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",

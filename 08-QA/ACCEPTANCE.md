@@ -118,3 +118,6 @@
 在既有首轮切片与技术验证范围内记录真实微信及目标抖音设备、系统/运行时/构建版本、网络及冷/热缓存；对照首开、场景切换、地图缩放、反复进出交谈、长跨度补算、前后台中断、存档恢复与资源缓存驱逐。记录构建主包/分包/远程资源体积、帧耗时分位数、峰值/稳定内存、加载与模拟耗时，检查切片接缝、热点坐标、字体缺字、母版还原及内存持续增长。固定快照、种子和输入，改变推进批次及中断位置，最终事实、期限、资源与结算应等价。模拟器、静态检查及理论纹理内存不代替真机测量；未批准性能阈值仅记录基线，不虚报通过。公共验证未批准不得发布排行榜成绩。无新增正式任务。
 
 阶段、场景及反馈反证（TEST_ONLY，尚未执行）：显式测试终章的事务验证与规则驱动自然终章分别记录；前者不能代替后者。复用 life_stage_resume_and_open_obligation、life_experience_changes_later_eligibility、ui_scene_identity_continuity、ui_observation_vs_preparation、test_optional_location_overview、test_optional_action_feedback_navigation、test_regional_context_action_difference 的对照；逐次结果页确认不是普通行动前置条件。阶段切换不重置承诺或结算，历史缺证停止，连续与中断恢复等价；可见物件与可提交行动分别验证，记录实际因果与 PASS/FAIL/NOT_TESTED，不批准新规则。
+
+### V3 终章返回与家族反馈联测（TEST_ONLY，尚未执行）
+沿已批准 V3-TEST-LIFECYCLE-COOP-01、RUN_END 与 ROUTE_AND_STATE_CONTRACT 的同名验收，使用真实持久 Run、现有结算事务与当前家族投影。复用 settlement_block、growth_retry、growth_repeat_qualification、family_run_snapshot_isolation、family_next_entry_support_counterfactual；不新增 QA case ID。对照合法终章待确认、无批准策略/缺证阻断、写后响应丢失、首次合格成果及合法零增量结算；分别执行 RETURN、重复查看、恢复与再次入局确认，记录实际生命周期、占用/释放、收据身份、家族版本及真实余额/近事、下一冻结快照与操作结果。未结算返回不得释放当前 Run 或显示收益，已提交重试不得重复到账，零增量成功与阻断不得混同；仅以合法释放及现行资格创建第二 Run。模拟死亡不写真实族谱，公共成绩不写入。无真实客户端执行时页面反馈记 NOT_TESTED，不以 reducer/结算协议测试代替客户端或真机证据；不批准新增路由、正式文案、美术、生产策略或任务。
