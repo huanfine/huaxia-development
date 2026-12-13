@@ -22,8 +22,8 @@
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
-      "sizeBytes": 6984,
-      "sha256": "c2c4fa7aed20809f762a86d6dbc3d448fd57998db91295fdb8521daedd5fcead"
+      "sizeBytes": 10944,
+      "sha256": "3fd0db0c63a66b7ce7c46337a2a689bac878baa60a9c211a05dcf245a196fa86"
     },
     {
       "path": "00-START-HERE/GAME_PRODUCTION_BRIEF.md",
@@ -87,8 +87,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
-      "sizeBytes": 9125,
-      "sha256": "fcc032a430bf7e9377e37fd9311a5f7a22c8e2d34612a83bed9e1adf29c173df"
+      "sizeBytes": 9443,
+      "sha256": "9b0cce67b31530452af87adf6419a4f63b888e1a68e62422e8530e0d66cdb68e"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
