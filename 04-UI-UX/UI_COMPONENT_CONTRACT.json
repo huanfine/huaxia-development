@@ -2167,7 +2167,7 @@
               16,
               118,
               343,
-              112
+              80
             ],
             "components": [
               "UI_FAMILY_SUMMARY",
@@ -2186,6 +2186,57 @@
               "status": "TEST_ONLY_LAYOUT_CANDIDATE",
               "coordinateSpace": "identity-local dp",
               "rows": [
+                {
+                  "id": "name",
+                  "rectDp": [
+                    0,
+                    0,
+                    171,
+                    32
+                  ]
+                },
+                {
+                  "id": "clock",
+                  "rectDp": [
+                    179,
+                    0,
+                    164,
+                    32
+                  ]
+                },
+                {
+                  "id": "summary",
+                  "rectDp": [
+                    0,
+                    40,
+                    343,
+                    40
+                  ],
+                  "fields": [
+                    "member overview",
+                    "family resource overview",
+                    "family reputation overview"
+                  ],
+                  "columnsDp": [
+                    [
+                      0,
+                      109
+                    ],
+                    [
+                      117,
+                      109
+                    ],
+                    [
+                      234,
+                      109
+                    ]
+                  ],
+                  "labelRole": "caption",
+                  "valueRole": "body"
+                }
+              ],
+              "overflowPolicy": "Measure actual complete name, clock/status and three overview texts at shared typography before selecting layout. Compact only if both name and clock fit their own slots without clipping, overlap or shrinking. Otherwise choose stackedIdentity or stackedIdentityRecentEmpty; if the stacked rows or overview still overflow, grow identity/rows and reduce scene height or use permitted vertical scrolling. Never truncate meaning, invent zero or add a route. No fixed font or line height approval.",
+              "stackedFallbackRows": [
                 {
                   "id": "name",
                   "rectDp": [
@@ -2234,17 +2285,16 @@
                   "labelRole": "caption",
                   "valueRole": "body"
                 }
-              ],
-              "overflowPolicy": "Measure actual name, clock and overview text at shared typography; wrap and grow identity first, reduce scene height or use permitted vertical scrolling. No invented zero, truncation of meaning or new route. These slots do not approve statistics, fonts or fixed line heights."
+              ]
             }
           },
           {
             "id": "scene",
             "rectDp": [
               0,
-              238,
+              202,
               375,
-              268
+              370
             ],
             "components": [
               "UI_NPC_MARKER"
@@ -2258,9 +2308,9 @@
             "id": "recent",
             "rectDp": [
               16,
-              518,
+              576,
               343,
-              126
+              72
             ],
             "components": [
               "UI_FACT_ROW"
@@ -2307,7 +2357,7 @@
           "OBSERVE",
           "ENTER_LIFE"
         ],
-        "notes": "Scene is main visual; reserve distinct readable slots for member, resource and reputation overview within UI_FAMILY_SUMMARY; exact field schemas and values remain D-FAMILY-01, unknown/unapproved values are not zero or invented numbers. Review geometry against actual master; identity expansion reduces scene height, not text size. No estate or unauthorized quick entry; map access through RESIDENCES remains the registered route; direct shortcut requires approval. Identity rows separate family name, world time/status and three overview slots. 112dp is a candidate, not a universal maximum. Empty recent facts still release 80dp to scene.",
+        "notes": "Scene is the visual subject. Review geometry against actual visual references and master; these coordinates remain TEST_ONLY. Name and clock may share a row only after actual fit measurement; preserve three distinct overview slots and stacked fallback. Exact statistics remain D-FAMILY-01. Recent facts occupy a compact scroll region; only verified empty releases 26dp. No invented zero or values, estate or unauthorized shortcut; map via RESIDENCES. Grow identity or scroll rather than shrink type or touch targets. No new approval.",
         "statePolicyRef": "sharedStatePolicy",
         "variants": {
           "recentEmpty": {
@@ -2315,19 +2365,63 @@
             "regionOverrides": {
               "scene": [
                 0,
-                238,
+                202,
                 375,
-                348
+                396
               ],
               "recent": [
                 16,
-                598,
+                602,
                 343,
                 46
               ]
             },
             "stateCondition": "canonical recent facts verified empty; not loading, unknown or failed",
-            "notes": "Single concise empty message; release 80dp to scene; navigation and actions unchanged. Candidate only."
+            "notes": "Verified empty only; release 26dp to scene; navigation and actions unchanged. Candidate only."
+          },
+          "stackedIdentity": {
+            "hiddenRegions": [],
+            "regionOverrides": {
+              "identity": [
+                16,
+                118,
+                343,
+                112
+              ],
+              "scene": [
+                0,
+                234,
+                375,
+                338
+              ]
+            },
+            "stateCondition": "Name or clock/status fails measured compact fit; recent facts not verified empty",
+            "identityRowsRef": "stackedFallbackRows"
+          },
+          "stackedIdentityRecentEmpty": {
+            "hiddenRegions": [],
+            "regionOverrides": {
+              "identity": [
+                16,
+                118,
+                343,
+                112
+              ],
+              "scene": [
+                0,
+                234,
+                375,
+                364
+              ],
+              "recent": [
+                16,
+                602,
+                343,
+                46
+              ]
+            },
+            "stateCondition": "Name or clock/status fails measured compact fit AND canonical recent facts verified empty; not loading, unknown or failed",
+            "identityRowsRef": "stackedFallbackRows"
           }
         },
         "navigationTargets": [

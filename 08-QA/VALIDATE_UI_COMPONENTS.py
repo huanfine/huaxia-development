@@ -119,24 +119,47 @@ identity=next(z for z in home['regions'] if z['id']=='identity')
 iw,ih=identity['rectDp'][2:]
 inner=identity['internalLayoutCandidate']
 assert inner['status']=='TEST_ONLY_LAYOUT_CANDIDATE'
-rows=inner['rows']; assert [z['id'] for z in rows]==['name','clock','summary']
-for z in rows:
- x,y,w,h=z['rectDp']; assert x>=0 and y>=0 and w>0 and h>0 and x+w<=iw and y+h<=ih
-assert all(a['rectDp'][1]+a['rectDp'][3]<=b['rectDp'][1] for a,b in zip(rows,rows[1:]))
-assert rows[0]['rectDp'][3]>=d['tokens']['titleFontDp']
-assert rows[1]['rectDp'][3]>=c['HUD_WORLD_CLOCK']['designSizeDp'][1]
-summary=rows[2]; assert summary['rectDp'][3]>=d['tokens']['captionFontDp']+d['tokens']['bodyLineHeightDp']
-assert summary['fields']==['member overview','family resource overview','family reputation overview']
-cols=summary['columnsDp']; assert len(cols)==3
-assert all(x>=0 and w>0 and x+w<=summary['rectDp'][2] for x,w in cols)
-assert all(x+w<=a for (x,w),(a,b) in zip(cols,cols[1:]))
-assert summary['labelRole']=='caption' and summary['valueRole']=='body' and inner['overflowPolicy']
-empty=home['variants']['recentEmpty']
-assert not empty['hiddenRegions']
-assert set(empty['regionOverrides'])=={'scene','recent'}
-assert 'not loading, unknown or failed' in empty['stateCondition']
-assert empty['regionOverrides']['scene'][3]>next(z['rectDp'][3] for z in home['regions'] if z['id']=='scene')
-assert empty['regionOverrides']['recent'][3]<next(z['rectDp'][3] for z in home['regions'] if z['id']=='recent')
+def check_identity_rows(rows, width, height, compact):
+ assert [z['id'] for z in rows]==['name','clock','summary']
+ for z in rows:
+  x,y,w,h=z['rectDp']; assert x>=0 and y>=0 and w>0 and h>0 and x+w<=width and y+h<=height
+ for i,z in enumerate(rows):
+  x,y,w,h=z['rectDp']
+  for other in rows[i+1:]:
+   a,b,cw,ch=other['rectDp']; assert not (x<a+cw and a<x+w and y<b+ch and b<y+h)
+ assert rows[0]['rectDp'][3]>=d['tokens']['titleFontDp']
+ assert rows[1]['rectDp'][3]>=c['HUD_WORLD_CLOCK']['designSizeDp'][1]
+ if compact:
+  assert rows[0]['rectDp'][1]==rows[1]['rectDp'][1]
+ else:
+  assert rows[0]['rectDp'][1]+rows[0]['rectDp'][3]<=rows[1]['rectDp'][1]
+ assert max(z['rectDp'][1]+z['rectDp'][3] for z in rows[:2])<=rows[2]['rectDp'][1]
+ summary=rows[2]; assert summary['rectDp'][3]>=d['tokens']['captionFontDp']+d['tokens']['bodyLineHeightDp']
+ assert summary['fields']==['member overview','family resource overview','family reputation overview']
+ cols=summary['columnsDp']; assert len(cols)==3
+ assert all(x>=0 and w>0 and x+w<=summary['rectDp'][2] for x,w in cols)
+ assert all(x+w<=a for (x,w),(a,b) in zip(cols,cols[1:]))
+ assert summary['labelRole']=='caption' and summary['valueRole']=='body'
+assert inner['overflowPolicy']
+check_identity_rows(inner['rows'],iw,ih,True)
+variants=home['variants']
+assert set(variants)=={'recentEmpty','stackedIdentity','stackedIdentityRecentEmpty'}
+regions={z['id']:z['rectDp'] for z in home['regions']}
+for name,v in variants.items():
+ assert not v['hiddenRegions']
+ assert set(v['regionOverrides'])==({'scene','recent'} if name=='recentEmpty' else {'identity','scene'} if name=='stackedIdentity' else {'identity','scene','recent'})
+ if name.startswith('stackedIdentity'):
+  assert v['identityRowsRef']=='stackedFallbackRows'
+  check_identity_rows(inner[v['identityRowsRef']],*v['regionOverrides']['identity'][2:],False)
+ if name in ('recentEmpty','stackedIdentityRecentEmpty'):
+  assert 'not loading, unknown or failed' in v['stateCondition']
+for normal,empty in ((regions,{**regions,**variants['recentEmpty']['regionOverrides']}),({**regions,**variants['stackedIdentity']['regionOverrides']},{**regions,**variants['stackedIdentityRecentEmpty']['regionOverrides']})):
+ assert empty['scene'][3]-normal['scene'][3]==normal['recent'][3]-empty['recent'][3]>0
+ assert normal['navigation']==empty['navigation']==regions['navigation']
+ assert normal['actions']==empty['actions']==regions['actions']
+ assert normal['navigation'][3]>=sa['minimumTouchDp']
+ assert normal['actions'][3]>=sa['minimumTouchDp']
+print('PASS: FAMILY_HOME compact/stacked identity x verified empty/non-empty geometry; text fit and devices not tested')
 assert lc['layouts']['FAMILY_HOME']['navigationTargets']==['GENEALOGY','BRANCHES','RESIDENCES','CHRONICLE']
 assert 'UI_PERSON_ROW' in m['RANDOM_PERSON_PREVIEW']['components']
 assert 'decision' in lc['layouts']['DIALOGUE_2D']['variants']['ordinary']['hiddenRegions']
