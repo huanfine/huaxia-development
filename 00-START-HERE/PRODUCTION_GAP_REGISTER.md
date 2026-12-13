@@ -26,3 +26,11 @@
 - 工程：按现有任务依赖签发；可并行做隔离技术原型，正式发布需要相应签收。任务状态以 TASK_QUEUE.json 为准。
 
 - 入局与评价：随机多候选方向已同步入局合同、事务及页面；三名无放回抽取仅为测试。新增四条合成机会成本路径及分类成果去重测试；尚缺真实历史机会生成、正式数值、全链路事务和多人社会调度验证。
+
+## 2026-12-13 隔离工程反馈（提交者报告，尚未独立复核）
+- V2 共享履约：原90项报告暴露实际交付仍逾期的缺陷；后续99项及107项报告修复并验证新 Run 无预置承诺的 SOCIAL_ACTION 请求、独立接受/拒绝、义务建立、实际交付与后续因果；匹配核验包括对象、受益人、数量、期限及唯一引用，原生 OPEN_REQUEST 仍 fail-closed。当前保留已有回归，核对其职责与测试覆盖，不为命令名增设执行器。A/B 完整状态、事件流、重放、检查点及水粮守恒报告一致；部分履约、同刻期限等生产策略仍待决。最新报告参见 https://github.com/huanfine/huaxia-game/issues/17#issuecomment-7676968427；隔离本地提交 1f03d4d39aacb8147bc5684536889fbda78aada4，证据包 SHA256 4c310664bf2786f1a8fda60c53fbd1ac1ae7b8fb14803cabd3f5156bbb4e3dac；未推送，原始证据未独立取得，不记完整签收。
+- P0 V1 空间：报告 Creator 3.8.8 无法从启动提示恢复可操作窗口，B 重开黑屏尚无引擎内分层替换根因、缺真实截图/录屏、脚点与遮挡证据。先验证干净空项目与现有隔离工程的实际运行环境，恢复后按 SCENE_RUNTIME_BINDING 验证最小场景/配置替换。CLI --help 134/SIGABRT 为独立环境问题，不能代替预览或真机证据。V4 依赖真实稳定空间输入，未满足不启动正式替代路径。
+- P0 V3 人生闭环：报告已复用 readiness/replay、未新增终章命令；READY 不结束 Run。按 AGENT_IMPLEMENTATION_HANDOFF 的 V3 最小连续联测顺序验证两位族人/两条路径、历史条件、实际合法入局、终章、隔离测试结算和再次入局；真实内核与客户端证据分别报告。正式终章和收益策略仍待批；不以预置终态代替实际执行。
+- 基线：报告正式 synced=b364341362bcecfbf77bb88cf1e8d155ed3741bb，implemented/accepted 未核验；候选 5caa5f9fa33aa678bf4fb8570a54f3adefaf4939 未登记为正式基线，正式工程工作树399项改动未触碰。不变更正式队列、资产白名单及审批。
+
+- V3 接口后续报告（尚未取得原始源码独立复核）：隔离提交 `c00d199801d6df524c12a6a0719cdc6c7ba96070` 复用 TEST_ONLY 建族/冻结 store 与共享 reducer，客户端定向14/14、内核107/107；冻结返回仍为 runCreated:false，仅生成内存候选，人物描述事实尚未映射 SimState。当前仅单 founder、revision=1，CURRENT_RUN_EXISTS 防护保留；两位合法成员、耐久 Run 创建及失败恢复、自然终章、结算与再次入局仍未证明。CJS/ESM 通过，client DTS 因 setTimeout/clearTimeout 类型声明缺失失败。证据包 SHA256 41800bf802c9cddffd65f3fc227808aed128e2bf0c99b509a336c2cd49768bc3；报告 https://github.com/huanfine/huaxia-game/issues/17#issuecomment-7677482385 。不改变正式签收状态。

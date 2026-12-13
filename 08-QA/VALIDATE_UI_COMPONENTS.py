@@ -61,6 +61,11 @@ assert set(sp)=={'status','FIRST_MASTER_REVIEW','EXACT_REUSE_REVIEW','EXTRACTION
 assert not {'componentSourceBindings','sourceApprovalRefs'} & set(pc['requiredInputFields'])
 assert 'actual existing componentSourceBindings' in sp['EXACT_REUSE_REVIEW']['required']
 assert 'approved full-page or full-scene master' in sp['EXTRACTION']['required']
+iso=pc['isolatedAssemblyReview']
+assert iso['status']=='TEST_ONLY_NOT_APPROVED' and iso['scope']=='V4_ISOLATED_CANDIDATES_ONLY'
+assert iso['formalProductionInputUnchanged'] is True and iso['fullMasterExtractionApprovalUnchanged'] is True and iso['runtimeAdmissionAllowed'] is False
+assert len(iso['requires'])==4 and iso['authority']=='05-ART-ASSETS/SCENE_RUNTIME_BINDING.json#/controlledSceneRequirements/testOnlyHandoff'
+assert load('05-ART-ASSETS/SCENE_RUNTIME_BINDING.json')['controlledSceneRequirements']['testOnlyHandoff']['status']=='TEST_ONLY_NOT_APPROVED'
 classes=load('05-ART-ASSETS/SCENE_RUNTIME_BINDING.json')['screenClasses']
 class_by_id={sid:k for k,ids in classes.items() for sid in ids}
 assert sum(map(len,classes.values()))==len(m)==len(class_by_id)

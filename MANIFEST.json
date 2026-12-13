@@ -7,8 +7,8 @@
     },
     {
       "path": "00-START-HERE/CODEX_KICKOFF.md",
-      "sizeBytes": 7115,
-      "sha256": "6b8b6e316511d890875cc790f8761b9648771c06f4aa803ee7d643833b90b6de"
+      "sizeBytes": 7552,
+      "sha256": "541bad7ff32abc1f8e5de5c2387da06ed98347799f0dfbd78e77394a537ae00e"
     },
     {
       "path": "00-START-HERE/CONTENT_AND_ART_DELIVERY_GUIDE.md",
@@ -17,13 +17,13 @@
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
-      "sizeBytes": 5522,
-      "sha256": "d24479d1d79e004fa4a87e3b0c522bd4192286017b76771c946c62db280b4524"
+      "sizeBytes": 8232,
+      "sha256": "80ce7213c9055b484bf976adc6f8b6f30a190bba0944019d83d4556728442c16"
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
-      "sizeBytes": 6572,
-      "sha256": "d1322a1d7fb87e74c312a18e37291b0c684460789d2a139063995811bdb8a84d"
+      "sizeBytes": 11001,
+      "sha256": "416d2e875c3cde3f5f7a985745210dd949a8d9e69f85af4515d9254f02f92bdc"
     },
     {
       "path": "00-START-HERE/GAME_PRODUCTION_BRIEF.md",
@@ -32,13 +32,13 @@
     },
     {
       "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
-      "sizeBytes": 4453,
-      "sha256": "9c3c6b0f0c820ed49be48220d5598a6e2a31701f1f38196f5828ffbdaf921edf"
+      "sizeBytes": 7350,
+      "sha256": "1583119a8aac06f9966771a6356dc0495e9842b7199623656b1dd0746ffce435"
     },
     {
       "path": "00-START-HERE/START.md",
-      "sizeBytes": 7912,
-      "sha256": "9a94a84efdd3aee90a3ac47a62da745e4b0809331c4207e044027f1e5498d779"
+      "sizeBytes": 8004,
+      "sha256": "000ccf89d176f094f34f4911a2ea9d0f074c569ad0a229b6ef0e3849953e8327"
     },
     {
       "path": "01-GAME-DESIGN/CORE_GAME.md",
@@ -67,8 +67,8 @@
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
-      "sizeBytes": 9163,
-      "sha256": "82f03e1875eb98788263d0ebe9f0ea8924ae6f3e1964fe57dd8f0d9c52c9c285"
+      "sizeBytes": 11671,
+      "sha256": "3703ceec09840e32339a533318bad58038df5cb38585006f27a30cf318beeabb"
     },
     {
       "path": "03-GAMEPLAY/OFFLINE_AND_AUTH.md",
@@ -87,13 +87,13 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
-      "sizeBytes": 7691,
-      "sha256": "19f363f5999f0f40d0915eaf4a14e9c7d32eef287fd8ae446950f0db56195ce6"
+      "sizeBytes": 12380,
+      "sha256": "0b4b12115022b6896b5288a36e71011f308286d184dbf2fd3799c574fde839fe"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
-      "sizeBytes": 26254,
-      "sha256": "731d7e4b5a939aa4dcd582ca1e97b79d0ed64f1e0d9bfb78643100e4b9183304"
+      "sizeBytes": 28311,
+      "sha256": "260a52769842c88aca20313f8aef8ca2b0dd0d4c2b796837f342c9f41bae185d"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/README.md",
@@ -102,13 +102,13 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
-      "sizeBytes": 19944,
-      "sha256": "b54a4201e8fc6892896ca613bf8795ec0b6486609d2750f5cdd8748dbd44c399"
+      "sizeBytes": 20473,
+      "sha256": "9758da3e3683895c89768766f662931181c4179ac470b2909519dcc653e8e50f"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
-      "sizeBytes": 4538,
-      "sha256": "e4c3e027da6d294b9bce7fb528f473ede2ebc00462328e9811b37b3b2c690bd4"
+      "sizeBytes": 5968,
+      "sha256": "4bfff938747ad66964c661bdb493f3ff6159cefc24e7fb77b68ba6a8387e19a7"
     },
     {
       "path": "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
@@ -262,8 +262,8 @@
     },
     {
       "path": "04-UI-UX/UI_COMPONENT_CONTRACT.json",
-      "sizeBytes": 101688,
-      "sha256": "47bcb520f20919367567d30851ea65807e42b076920fcae23a5393ba7b0697d0"
+      "sizeBytes": 102503,
+      "sha256": "0d8d4272f3eee7c8f1b89b14989992429280bfe6a29c5da5153d408d601a3e43"
     },
     {
       "path": "05-ART-ASSETS/ASSET_CATALOG.json",
@@ -307,13 +307,13 @@
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
-      "sizeBytes": 13542,
-      "sha256": "d1742436ccb8ea1954c1b4c868f53a9bbf4e3b741b12661078bc5f4f3cbea4db"
+      "sizeBytes": 15707,
+      "sha256": "96d640b9907617fbd26218f6d4d7d2de184675acab1a54fb2e1516b4099601d5"
     },
     {
       "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",
-      "sizeBytes": 5378,
-      "sha256": "a2e30931b64bf4bad1cdde62f13bb50c089e7868220d5afd10d2092e78cfed40"
+      "sizeBytes": 6340,
+      "sha256": "2836ee90b698a0d4aa078cf721cc7941ea0e468768be5d059b58c99f52c5806e"
     },
     {
       "path": "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
@@ -322,8 +322,8 @@
     },
     {
       "path": "05-ART-ASSETS/VISUAL_SYSTEM.md",
-      "sizeBytes": 3804,
-      "sha256": "fcbc6a91abbf9e4bc9c25c6cae719b233877d3eacd662f0cb77858eb5c13a3d0"
+      "sizeBytes": 4779,
+      "sha256": "7b2b914666e35a7ee767621e7155e9fbe2053136740003e041e787e1f04200a7"
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_ART_HANDOFF.md",
@@ -382,8 +382,8 @@
     },
     {
       "path": "07-ENGINEERING/TECHNICAL_ARCHITECTURE.md",
-      "sizeBytes": 9566,
-      "sha256": "805d0685330b90259407d57fe826bb3ec6a4ad00e642beecb02fbc1572cfa0dd"
+      "sizeBytes": 10207,
+      "sha256": "5eeb98d9e45ebc47a1548233ede3f7e36e92f8588c9b338c060c865301e01952"
     },
     {
       "path": "07-ENGINEERING/VALIDATION_AND_MILESTONES.md",
@@ -397,8 +397,8 @@
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
-      "sizeBytes": 17054,
-      "sha256": "135dec89ccbc4a59811d1f31d0da6ea4cfca039e383980dfcacccbb9b4975f1d"
+      "sizeBytes": 19163,
+      "sha256": "2e1141fa36c69211d23d1860e030bcefde1ab353e9b338febb3b6c119d02db0b"
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
@@ -442,13 +442,13 @@
     },
     {
       "path": "08-QA/VALIDATE_UI_COMPONENTS.py",
-      "sizeBytes": 12639,
-      "sha256": "56edb0f7c0e28875ab8b4b39ec96a870523e6797b3083f059ef4ab18d6410086"
+      "sizeBytes": 13204,
+      "sha256": "aca4fa97cf35982287d21ae0e9ca78be37eacd1924644c7aa7a2941495666994"
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",
-      "sizeBytes": 7512,
-      "sha256": "5770079c8d1840f34ee3fc9669038db5836dbb7510b95510f60fc826543a9012"
+      "sizeBytes": 8979,
+      "sha256": "f64c6af5bae374c901bb0cfd730327ce9a759fee0430af56536a1e957e181f04"
     },
     {
       "path": "08-QA/VERIFY_RESOURCE_SYNC.py",
@@ -687,8 +687,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/ART_COMMISSION_AND_ACCEPTANCE.md",
-      "sizeBytes": 5358,
-      "sha256": "3675a82281661ead481367103aee5b233914d752088cce297a59206f74db80bc"
+      "sizeBytes": 5943,
+      "sha256": "36ba19ff3c7a5c39fc1570d13d5054641ddec67550ed904ef5c0488518e2f6c4"
     },
     {
       "path": "10-AGENT-OPERATIONS/CHANGE_CONTROL.md",
@@ -892,8 +892,8 @@
     },
     {
       "path": "README.md",
-      "sizeBytes": 1591,
-      "sha256": "50bf15b4d120b96f26f8492c2a7798a62bcdcd1a119557268795509e60ff4c38"
+      "sizeBytes": 1664,
+      "sha256": "f6a5c234c636742c556ad032b59270f5fe76ed8f039ebb0cef04cf65206a6005"
     }
   ]
 }

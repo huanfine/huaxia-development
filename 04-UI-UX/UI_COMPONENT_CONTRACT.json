@@ -1408,6 +1408,22 @@
       "run": "UI_STATUS: RunClock; optional distinct authorized world anchor/status only when required; never reuse live WorldTime as RunClock.",
       "noNewActions": true
     },
+    "isolatedAssemblyReview": {
+      "status": "TEST_ONLY_NOT_APPROVED",
+      "scope": "V4_ISOLATED_CANDIDATES_ONLY",
+      "authority": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json#/controlledSceneRequirements/testOnlyHandoff",
+      "requires": [
+        "V1 actual stable engine preview and complete handoff evidence",
+        "actual scoped reference images inspected and hashes verified",
+        "legal scene and visible field/action bindings",
+        "isolated candidate layout and component geometry"
+      ],
+      "output": "ISOLATED_CANDIDATE_ASSETS_AND_COMPOSITION_REVIEW",
+      "formalProductionInputUnchanged": true,
+      "fullMasterExtractionApprovalUnchanged": true,
+      "runtimeAdmissionAllowed": false,
+      "missingInput": "BLOCKED_INPUT_OR_NOT_TESTED; stop dependent candidate work"
+    },
     "stageInputPolicy": {
       "status": "PROPOSED_NOT_APPROVED",
       "FIRST_MASTER_REVIEW": {
