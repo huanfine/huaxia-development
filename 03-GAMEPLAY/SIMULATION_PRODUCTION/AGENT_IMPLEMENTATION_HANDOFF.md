@@ -35,7 +35,7 @@
 沿 SIMULATION_PIPELINE.md 与 STATE_AND_KNOWLEDGE_CONTRACT.json.decisionStages，在同一合成 Run 中记录一次真实行动提交及后续共同处境：实际学习或协作、仅获承诺、请求被拒三路，固定无关条件。每路报告初始事实与冻结版本、合法行动及实际代价、独立 NPC 回应、承诺与履约分别对应的事实、原子状态变化、合法知情范围、后续行动集合及其前因引用；对照无余量、资格失效与阶段边界保存恢复。复用 EMERGENT_QA_CASES.json 中 life_experience_changes_later_eligibility、life_stage_resume_and_open_obligation、life_cross_role_reciprocity、life_eligibility_loss_and_recovery、ui_journal_scope_and_causality；不要求单独开发这些机制或新增场景。自然终章及跨域结算按既有独立合同验证，显式测试终章不得代替自然终章证据。各项分别记录 PASS/FAIL/NOT_TESTED；孤立功能测试或静态定义覆盖不能宣称连续体验已通过。
 
 ## V3 最小连续联测顺序（TEST_ONLY，复用既有规格）
-现有设计已定义人物差异、历史适用、生命周期与结算，不新增执行器、剧情、页面、正式任务或生产数值。先核对实际工程既有建族、入局、readiness、replay、checkpoint 与结算接口；缺失或被批准策略阻断时如实记录，不用单独 Python 夹具或直接拼装状态冒充贯通。统一跨模块测试配置只取 DECISIONS_PENDING 的建议原型配置并记录版本；不得混用局部结算夹具数值。终章来源、成果资格及家族账务对照的最小候选统一引用该文件 V3 终章与家族反馈节，不另造默认寿命、终章命令、类别优先级或奖励数值。该候选待审，未获合法测试入口或相应策略时按既有边界阻断，不将 README/设计候选当作生产批准。
+现有设计已定义人物差异、历史适用、生命周期与结算，不新增执行器、剧情、页面、正式任务或生产数值。先核对实际工程既有建族、入局、readiness、replay、checkpoint 与结算接口；缺失或被批准策略阻断时如实记录，不用单独 Python 夹具或直接拼装状态冒充贯通。统一跨模块测试配置只取 DECISIONS_PENDING 的建议原型配置并记录版本；不得混用局部结算夹具数值。终章来源、成果资格及家族账务对照的最小候选统一引用该文件 V3 终章与家族反馈节，不另造默认寿命、终章命令、类别优先级或奖励数值。该候选待审，未获合法测试入口或相应策略时按既有边界阻断，不将 README/设计候选当作生产批准。V3-TEST-LIFECYCLE-COOP-01 是当前唯一精确待批的隔离生命周期与合作结算输入；经明确批准后在新测试存档/新 Run 冻结该策略，不追改 f2d615 中 active Run。其年龄、合作资格和合成测试赛季语义以 DECISIONS_PENDING 同名节为准，不从其他局部夹具取值或另造默认。
 | 顺序 | 最小输入及执行 | 现有用例与判据 |
 |---|---|---|
 | 1 人物与内容 | 同一合成乡里，复用 CONTENT_AND_ART_DELIVERY_GUIDE 的甲乙起点及已验证的请求/履约/准备语义。固定无关条件，比较两位族人；同一族人对照合法筹备与自主推进；仅换姓名立绘为负例。另以第二同类事务实例证明配置复用，不复制执行器。 | different_person_same_region、life_multirun_meaningful_difference、life_experience_changes_later_eligibility；记录合法动作、实际选择、独立回应、时间资源、后续因果；不得预定不同结局。 |
