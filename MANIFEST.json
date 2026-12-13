@@ -7,8 +7,8 @@
     },
     {
       "path": "00-START-HERE/CODEX_KICKOFF.md",
-      "sizeBytes": 7115,
-      "sha256": "6b8b6e316511d890875cc790f8761b9648771c06f4aa803ee7d643833b90b6de"
+      "sizeBytes": 7552,
+      "sha256": "541bad7ff32abc1f8e5de5c2387da06ed98347799f0dfbd78e77394a537ae00e"
     },
     {
       "path": "00-START-HERE/CONTENT_AND_ART_DELIVERY_GUIDE.md",
@@ -17,13 +17,13 @@
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
-      "sizeBytes": 4116,
-      "sha256": "1428e6daea310521a0e484274c6c7cb9c05c265543f562824f5d5132955d1d3b"
+      "sizeBytes": 6045,
+      "sha256": "b0813b721ddbc4a468bfe54f28bc1d60535f890c22b32405aec3b922f61eddb8"
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
-      "sizeBytes": 6515,
-      "sha256": "2d4097777cb059f8c4b491a7fbde9122b81dd900ca667ed2fb15444c5e1b7229"
+      "sizeBytes": 6984,
+      "sha256": "c2c4fa7aed20809f762a86d6dbc3d448fd57998db91295fdb8521daedd5fcead"
     },
     {
       "path": "00-START-HERE/GAME_PRODUCTION_BRIEF.md",
@@ -37,8 +37,8 @@
     },
     {
       "path": "00-START-HERE/START.md",
-      "sizeBytes": 7912,
-      "sha256": "9a94a84efdd3aee90a3ac47a62da745e4b0809331c4207e044027f1e5498d779"
+      "sizeBytes": 8004,
+      "sha256": "000ccf89d176f094f34f4911a2ea9d0f074c569ad0a229b6ef0e3849953e8327"
     },
     {
       "path": "01-GAME-DESIGN/CORE_GAME.md",
@@ -307,8 +307,8 @@
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
-      "sizeBytes": 12414,
-      "sha256": "6605b1c60c88bb0d243484bd90aa6028f771951c7237e9888db2051157169640"
+      "sizeBytes": 13474,
+      "sha256": "27ec96d7235f01ab86c7551250e793c9ca4105a9c7ed9cb0f3ed9f8b5b3ea49a"
     },
     {
       "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",
@@ -322,8 +322,8 @@
     },
     {
       "path": "05-ART-ASSETS/VISUAL_SYSTEM.md",
-      "sizeBytes": 3356,
-      "sha256": "92441375d9005158456813468113eae33305c2c2054f3c6636748f83728b94f5"
+      "sizeBytes": 3960,
+      "sha256": "4c8a518ba32a5b6e341a2fd5e846810b8b370593e393aa1a66e921ba1dfa9d1e"
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_ART_HANDOFF.md",
@@ -382,8 +382,8 @@
     },
     {
       "path": "07-ENGINEERING/TECHNICAL_ARCHITECTURE.md",
-      "sizeBytes": 9566,
-      "sha256": "805d0685330b90259407d57fe826bb3ec6a4ad00e642beecb02fbc1572cfa0dd"
+      "sizeBytes": 10089,
+      "sha256": "09b6e2566c3c76717808f1f02c060005d0eaf6271fe5d21f230439f22629293b"
     },
     {
       "path": "07-ENGINEERING/VALIDATION_AND_MILESTONES.md",
@@ -397,8 +397,8 @@
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
-      "sizeBytes": 17054,
-      "sha256": "135dec89ccbc4a59811d1f31d0da6ea4cfca039e383980dfcacccbb9b4975f1d"
+      "sizeBytes": 17806,
+      "sha256": "5045a4d61dbded8643ddc14cc3b838e493ff4e74c43f760bfbd89269d9179643"
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
@@ -687,8 +687,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/ART_COMMISSION_AND_ACCEPTANCE.md",
-      "sizeBytes": 3872,
-      "sha256": "422460ea62a5b0da8e5985eb96df360221ba797846e4de063883ca3a022d5fdc"
+      "sizeBytes": 4457,
+      "sha256": "9ea5de604a16753c971b5b59f6fba8f39392babf3f578e5ed3bca84ca97dd853"
     },
     {
       "path": "10-AGENT-OPERATIONS/CHANGE_CONTROL.md",
@@ -892,8 +892,8 @@
     },
     {
       "path": "README.md",
-      "sizeBytes": 1591,
-      "sha256": "50bf15b4d120b96f26f8492c2a7798a62bcdcd1a119557268795509e60ff4c38"
+      "sizeBytes": 1664,
+      "sha256": "f6a5c234c636742c556ad032b59270f5fe76ed8f039ebb0cef04cf65206a6005"
     }
   ]
 }
