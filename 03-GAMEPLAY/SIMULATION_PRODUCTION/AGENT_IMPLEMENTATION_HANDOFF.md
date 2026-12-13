@@ -34,5 +34,16 @@
 ## 连续因果证据（TEST_ONLY，尚未联测）
 沿 SIMULATION_PIPELINE.md 与 STATE_AND_KNOWLEDGE_CONTRACT.json.decisionStages，在同一合成 Run 中记录一次真实行动提交及后续共同处境：实际学习或协作、仅获承诺、请求被拒三路，固定无关条件。每路报告初始事实与冻结版本、合法行动及实际代价、独立 NPC 回应、承诺与履约分别对应的事实、原子状态变化、合法知情范围、后续行动集合及其前因引用；对照无余量、资格失效与阶段边界保存恢复。复用 EMERGENT_QA_CASES.json 中 life_experience_changes_later_eligibility、life_stage_resume_and_open_obligation、life_cross_role_reciprocity、life_eligibility_loss_and_recovery、ui_journal_scope_and_causality；不要求单独开发这些机制或新增场景。自然终章及跨域结算按既有独立合同验证，显式测试终章不得代替自然终章证据。各项分别记录 PASS/FAIL/NOT_TESTED；孤立功能测试或静态定义覆盖不能宣称连续体验已通过。
 
+## V3 最小连续联测顺序（TEST_ONLY，复用既有规格）
+现有设计已定义人物差异、历史适用、生命周期与结算，不新增执行器、剧情、页面、正式任务或生产数值。先核对实际工程既有建族、入局、readiness、replay、checkpoint 与结算接口；缺失或被批准策略阻断时如实记录，不用单独 Python 夹具或直接拼装状态冒充贯通。统一跨模块测试配置只取 DECISIONS_PENDING 的建议原型配置并记录版本；不得混用局部结算夹具数值。
+| 顺序 | 最小输入及执行 | 现有用例与判据 |
+|---|---|---|
+| 1 人物与内容 | 同一合成乡里，复用 CONTENT_AND_ART_DELIVERY_GUIDE 的甲乙起点及已验证的请求/履约/准备语义。固定无关条件，比较两位族人；同一族人对照合法筹备与自主推进；仅换姓名立绘为负例。另以第二同类事务实例证明配置复用，不复制执行器。 | different_person_same_region、life_multirun_meaningful_difference、life_experience_changes_later_eligibility；记录合法动作、实际选择、独立回应、时间资源、后续因果；不得预定不同结局。 |
+| 2 历史条件 | 复用 HS-02/03、HS-06/07 中与实际测试行为相关的一组已有合成适用条件。固定人物、规则、种子，分别比较适用、不适用、必要覆盖缺失；只改称谓为负例。按 HISTORICAL_CONTEXT_BINDING_GUIDE 分离研究来源、测试规则及角色知情。 | test_regional_context_action_difference、historical_admission_gate；合法行动或机会成本产生真实差异；未知与不适用分别处理；所有历史样本保持未准入，不强制实现新职业或历史制度。 |
+| 3 合法连续入局 | 在隔离模拟家族替身内通过已有建族事务、候选名单绑定及合法入局冻结真实起点；至少两个 Run 的起点来自合法入局链而非直接构造已入局成功态。 | 既有 ENTRY_STATE_ACCEPTANCE_MATRIX 的版本、名单、幂等、资格及 RUN_ENTRY_AND_LIFECYCLE；记录 FamilyRevision、worldAnchor、entryTxnId、runId 与实际冻结输入。缺接口记 NOT_TESTED，缺审批记阻塞。 |
+| 4 人生延续与终章 | 使用同一 Run 的事实链执行事务、自主推进与阶段条件变化，保存恢复；保持历史事实、义务和时钟连续。自然终章须按获准规则与合法事实，readiness READY 不是终章；显式测试终章仅在既有合法隔离测试入口和冻结策略具备时执行。 | life_stage_resume_and_open_obligation、resume_integrity、same_seed_replay；自然终章和测试终章分别报告；未有合法终章路径不得直接设置 ended、注入成功结算或借达到步数冒充自然终章。 |
+| 5 家族反馈与再次入局 | 仅合法测试终章进入既有本地结算路径。固定测试成果事实，核验批准测试白名单、幂等与当前家族版本；对照白名单未批准、重复提交/资格与当前宗族已推进。返回同一家族，从当前合法名单开启第二 Run，测试支持仅在已有明确策略及真实消费接口存在时对照。 | settlement_block、growth_retry、growth_repeat_qualification、family_run_snapshot_isolation、family_next_entry_support_counterfactual；不回写模拟未来，不写公共榜单；第二局观察实际可行条件，不保证奖励或成功。 |
+不要求一次执行全部78个候选用例；按上述真实路径提交逐项证据映射。规则内核连续闭环、客户端连续体验、真机/公共事务、自然终章及正式结算分别评价，不能以某一层 PASS 覆盖其他层。V1 引擎阻塞不妨碍无依赖的共享内核或隔离事务验证；没有实际客户端记录不得宣称玩家体验闭环或 V4 空间输入完成。
+
 ## 实现复杂度约束
 上述九项名称为逻辑职责，不要求九个类、服务、数据库、任务或独立系统。初期在一个可测试的纯规则核心内复用现有状态、事务与事件记录即可。玩家与NPC使用同源合法性检查及状态提交；成长、情感回顾、并行事务和历史适用性仅消费已有事实及获批状态，不因候选机制新建平行引擎或生产字段。只有最小因果切片暴露实际不能复用的职责且通过变更审批，才拆分实现。

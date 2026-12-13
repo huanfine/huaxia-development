@@ -17,8 +17,8 @@
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
-      "sizeBytes": 6497,
-      "sha256": "f14c6e16173449444063d0b91cb587833cb83f62242f43dbada4366a7ea8fc35"
+      "sizeBytes": 6765,
+      "sha256": "63ee2dbee3d0b56f7e09965367d97336bbe12b617f6cfd58ef043345a3c34f6c"
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
@@ -32,8 +32,8 @@
     },
     {
       "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
-      "sizeBytes": 5832,
-      "sha256": "487bd91dd8e1dabf94b90e0eb76e687696ba6df01c32529b0c9caf78505c54a6"
+      "sizeBytes": 6854,
+      "sha256": "32a010e2ae922ba2b4a154ffdae9c41e8757ec44d3fdce468357dbcf4a881124"
     },
     {
       "path": "00-START-HERE/START.md",
@@ -87,8 +87,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
-      "sizeBytes": 5325,
-      "sha256": "7475a9023e0e34d3021690bbaa0b78407820e95f8a5241cdc45bc2fb3530a75f"
+      "sizeBytes": 9125,
+      "sha256": "fcc032a430bf7e9377e37fd9311a5f7a22c8e2d34612a83bed9e1adf29c173df"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
