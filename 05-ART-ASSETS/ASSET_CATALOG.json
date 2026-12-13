@@ -34,7 +34,7 @@
       "category": "VISUAL_REFERENCE",
       "approvalStatus": "REFERENCE_ONLY",
       "readyForProduction": false,
-      "role": "用户指定色彩与整体美术语言参考",
+      "role": "用户指定色彩与材质参考（STYLE_COLOR_ONLY；适用范围见 UI_COMPONENT_CONTRACT.json.visualMasterLock.referenceSources）",
       "caution": "仅作明确范围内的审美/机位参考，不批准整页、史实、版权或运行资源；不得替代新完整母版。"
     },
     {

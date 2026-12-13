@@ -267,8 +267,8 @@
     },
     {
       "path": "05-ART-ASSETS/ASSET_CATALOG.json",
-      "sizeBytes": 3281,
-      "sha256": "fddd5851556eb96f1aeddb97a2f777754695431b72567648f6ee1aa0451f47d4"
+      "sizeBytes": 3370,
+      "sha256": "ba77e4e0fd7c3ea1c1a1a8a023f99db4a4114c9461779630acd6c53122d2f295"
     },
     {
       "path": "05-ART-ASSETS/ASSET_REVIEW_EXTERNAL.json",
@@ -307,8 +307,8 @@
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
-      "sizeBytes": 13327,
-      "sha256": "4782a925ca4faa7a212f41fcf90312d7a4d02e1f799b67bda59d491fdc3235a5"
+      "sizeBytes": 13542,
+      "sha256": "d1742436ccb8ea1954c1b4c868f53a9bbf4e3b741b12661078bc5f4f3cbea4db"
     },
     {
       "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",
