@@ -322,8 +322,8 @@
     },
     {
       "path": "05-ART-ASSETS/VISUAL_SYSTEM.md",
-      "sizeBytes": 3356,
-      "sha256": "92441375d9005158456813468113eae33305c2c2054f3c6636748f83728b94f5"
+      "sizeBytes": 3804,
+      "sha256": "fcbc6a91abbf9e4bc9c25c6cae719b233877d3eacd662f0cb77858eb5c13a3d0"
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_ART_HANDOFF.md",
@@ -687,8 +687,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/ART_COMMISSION_AND_ACCEPTANCE.md",
-      "sizeBytes": 4191,
-      "sha256": "9e3106b1fb74936a7bc64885944496057c078addec7602443087aac92c3f76ba"
+      "sizeBytes": 5358,
+      "sha256": "3675a82281661ead481367103aee5b233914d752088cce297a59206f74db80bc"
     },
     {
       "path": "10-AGENT-OPERATIONS/CHANGE_CONTROL.md",
