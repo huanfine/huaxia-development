@@ -173,6 +173,27 @@
       "VisualPresentation"
     ],
     "runtimeAdmissionApproved": false,
-    "presentationConstraint": "PRE_RENDERED_2D_ONLY"
+    "presentationConstraint": "PRE_RENDERED_2D_ONLY",
+    "testOnlyHandoff": {
+      "status": "TEST_ONLY_NOT_APPROVED",
+      "authority": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
+      "requiredSemanticInputs": [
+        "templateAndCompositionVersion",
+        "sourceArtifactAndSha256",
+        "sourcePixelDimensions",
+        "coordinateOriginAxesAndUnit",
+        "viewportAndAllowedCrop",
+        "cameraProfileCandidate",
+        "semanticSlotDefinitions",
+        "actorFootContactAndReferenceHeight",
+        "occlusionGeometryAndLayerOrder",
+        "hotspotGeometryAndAuthorizedTargetRule",
+        "sameSourceDialogueTransform",
+        "actualEngineCaptureAndReopenResult"
+      ],
+      "missingInput": "BLOCKED_INPUT_OR_NOT_TESTED; do not infer actual values from reference or candidate art",
+      "scope": "V1/V4 isolated validation only; not new production schema; existing formal master, asset admission and renderer approval unchanged",
+      "caseId": "scene_layout_swap_and_reopen"
+    }
   }
 }

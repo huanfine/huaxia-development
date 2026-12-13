@@ -17,8 +17,8 @@
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
-      "sizeBytes": 6045,
-      "sha256": "b0813b721ddbc4a468bfe54f28bc1d60535f890c22b32405aec3b922f61eddb8"
+      "sizeBytes": 6497,
+      "sha256": "f14c6e16173449444063d0b91cb587833cb83f62242f43dbada4366a7ea8fc35"
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
@@ -32,8 +32,8 @@
     },
     {
       "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
-      "sizeBytes": 4741,
-      "sha256": "8c5fdb9673bc3455ee6e408337de32a358dc2bcf41cb87aba91aed5b3b469e22"
+      "sizeBytes": 5832,
+      "sha256": "487bd91dd8e1dabf94b90e0eb76e687696ba6df01c32529b0c9caf78505c54a6"
     },
     {
       "path": "00-START-HERE/START.md",
@@ -67,8 +67,8 @@
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
-      "sizeBytes": 8396,
-      "sha256": "cc54de87f93555eadb65855e5d61f706a331b06a7f607567b4cb9d979f732fca"
+      "sizeBytes": 10904,
+      "sha256": "228a6c96b16e1d0bb54c5e7cd0523c4bf668af77e0614cc837601af47b0e1d15"
     },
     {
       "path": "03-GAMEPLAY/OFFLINE_AND_AUTH.md",
@@ -92,8 +92,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
-      "sizeBytes": 26254,
-      "sha256": "731d7e4b5a939aa4dcd582ca1e97b79d0ed64f1e0d9bfb78643100e4b9183304"
+      "sizeBytes": 28311,
+      "sha256": "260a52769842c88aca20313f8aef8ca2b0dd0d4c2b796837f342c9f41bae185d"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/README.md",
@@ -102,13 +102,13 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
-      "sizeBytes": 17979,
-      "sha256": "8401d2663649dd15bc8929bcbb067898dfca8909892b0864d183645f4b85f4db"
+      "sizeBytes": 18508,
+      "sha256": "d3815a08157ad418ebfe360b74cfee2197bc6a658fed5ea2ed2dc27dabea9c22"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
-      "sizeBytes": 4538,
-      "sha256": "e4c3e027da6d294b9bce7fb528f473ede2ebc00462328e9811b37b3b2c690bd4"
+      "sizeBytes": 5968,
+      "sha256": "4bfff938747ad66964c661bdb493f3ff6159cefc24e7fb77b68ba6a8387e19a7"
     },
     {
       "path": "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
@@ -307,13 +307,13 @@
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
-      "sizeBytes": 13474,
-      "sha256": "27ec96d7235f01ab86c7551250e793c9ca4105a9c7ed9cb0f3ed9f8b5b3ea49a"
+      "sizeBytes": 14579,
+      "sha256": "baacd84f9595504f955495f751181b3a0ca99b642ddc9cf64bdbbdd26fb32bb8"
     },
     {
       "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",
-      "sizeBytes": 5378,
-      "sha256": "a2e30931b64bf4bad1cdde62f13bb50c089e7868220d5afd10d2092e78cfed40"
+      "sizeBytes": 6340,
+      "sha256": "2836ee90b698a0d4aa078cf721cc7941ea0e468768be5d059b58c99f52c5806e"
     },
     {
       "path": "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
@@ -322,8 +322,8 @@
     },
     {
       "path": "05-ART-ASSETS/VISUAL_SYSTEM.md",
-      "sizeBytes": 3960,
-      "sha256": "4c8a518ba32a5b6e341a2fd5e846810b8b370593e393aa1a66e921ba1dfa9d1e"
+      "sizeBytes": 4331,
+      "sha256": "967f2130743f302cfb97906c4efb29a87f9e1f9f7bcb133d61d64f8c709378ea"
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_ART_HANDOFF.md",
@@ -382,8 +382,8 @@
     },
     {
       "path": "07-ENGINEERING/TECHNICAL_ARCHITECTURE.md",
-      "sizeBytes": 10089,
-      "sha256": "09b6e2566c3c76717808f1f02c060005d0eaf6271fe5d21f230439f22629293b"
+      "sizeBytes": 10207,
+      "sha256": "5eeb98d9e45ebc47a1548233ede3f7e36e92f8588c9b338c060c865301e01952"
     },
     {
       "path": "07-ENGINEERING/VALIDATION_AND_MILESTONES.md",
@@ -397,8 +397,8 @@
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
-      "sizeBytes": 17806,
-      "sha256": "5045a4d61dbded8643ddc14cc3b838e493ff4e74c43f760bfbd89269d9179643"
+      "sizeBytes": 19163,
+      "sha256": "2e1141fa36c69211d23d1860e030bcefde1ab353e9b338febb3b6c119d02db0b"
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
@@ -447,8 +447,8 @@
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",
-      "sizeBytes": 6441,
-      "sha256": "669b30b6251904506f36b03ef8e653766834e838b946cd17b62d3b70a5122264"
+      "sizeBytes": 7908,
+      "sha256": "03480cd24fb47bd0f0121d4c6982ce1a1ebdc37d9025a70696c19238d06b3d5f"
     },
     {
       "path": "08-QA/VERIFY_RESOURCE_SYNC.py",

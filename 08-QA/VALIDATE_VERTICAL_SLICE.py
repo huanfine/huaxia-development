@@ -58,6 +58,17 @@ state=read('03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json'
 require(state['kind']=='IMPLEMENTATION_HANDOFF_CANDIDATE_NOT_APPROVED_RUNTIME_SCHEMA','simulation schema approval boundary drift')
 require(state['decisionStages']==["history_time_location_gate","actor_knowledge_projection","available_actions_gate","actor_goal_and_intent","npc_independent_intent","key_decision_interrupt_if_eligible","resolve_action_and_conflict","atomic_commit_causal_event_and_state_delta","update_knowledge_from_legal_information","revalidate_affected_intents_commitments_and_opportunities","project_visible_feedback"],'causal transaction and post-commit stage order drift')
 require({'life_experience_changes_later_eligibility','life_stage_resume_and_open_obligation','life_cross_role_reciprocity','life_eligibility_loss_and_recovery','ui_journal_scope_and_causality'}<=set(case_ids),'missing continuous causal evidence case definitions')
+# Check candidate semantic coverage, never execute or approve runtime.
+lc=state.get('commitmentLifecycleCandidate',{})
+require(lc.get('status')=='TEST_ONLY_NOT_APPROVED_RUNTIME_SCHEMA','commitment candidate scope drift')
+require(set(lc.get('states',[]))=={'OPEN','FULFILLED','BREACHED'},'commitment candidate states missing')
+require({'FULL_MATCHING_LEGAL_DELIVERY_AND_FULFILLMENT_COMMIT_ATOMICALLY','FULFILLED_NOT_LATER_BREACHED_BY_EXPIRY','LEGAL_REFUSAL_DISTINCT_FROM_INVALID_COMMAND'}<=set(lc.get('invariants',[])),'missing commitment lifecycle invariants')
+require({'partialFulfillment','amendmentOrRelease','deadlineBoundaryOrdering','lateRemedy'}<=set(lc.get('unapprovedPolicies',[])),'unapproved commitment policy drift')
+require({'commitment_delivery_lifecycle','request_refusal_vs_invalid_command','commitment_capacity','parallel_deadline_boundary_and_replan'}<=set(lc.get('caseIds',[]))<=set(case_ids),'missing commitment case references')
+h=c.get('testOnlyHandoff',{})
+require(h.get('status')=='TEST_ONLY_NOT_APPROVED','scene handoff candidate scope drift')
+require({'sourceArtifactAndSha256','coordinateOriginAxesAndUnit','actorFootContactAndReferenceHeight','occlusionGeometryAndLayerOrder','sameSourceDialogueTransform','actualEngineCaptureAndReopenResult'}<=set(h.get('requiredSemanticInputs',[])),'missing scene handoff inputs')
+require(h.get('caseId')=='scene_layout_swap_and_reopen' and h.get('caseId') in case_ids,'missing scene layout test case')
 if errors:
  print('FAIL:',len(errors));print('\n'.join(' - '+s for s in errors));sys.exit(1)
 print(f'PASS: {len(ids)} screen classes, {len(entry["routes"])} guarded transitions, {len(matrix["rows"])} acceptance scenarios')
