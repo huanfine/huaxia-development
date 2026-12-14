@@ -121,3 +121,5 @@
 
 ### V3 终章返回与家族反馈联测（TEST_ONLY，尚未执行）
 沿已批准 V3-TEST-LIFECYCLE-COOP-01、RUN_END 与 ROUTE_AND_STATE_CONTRACT 的同名验收，使用真实持久 Run、现有结算事务与当前家族投影。复用 settlement_block、growth_retry、growth_repeat_qualification、family_run_snapshot_isolation、family_next_entry_support_counterfactual；不新增 QA case ID。对照合法终章待确认、无批准策略/缺证阻断、写后响应丢失、首次合格成果及合法零增量结算；分别执行 RETURN、重复查看、恢复与再次入局确认，记录实际生命周期、占用/释放、收据身份、家族版本及真实余额/近事、下一冻结快照与操作结果。未结算返回不得释放当前 Run 或显示收益，已提交重试不得重复到账，零增量成功与阻断不得混同；仅以合法释放及现行资格创建第二 Run。模拟死亡不写真实族谱，公共成绩不写入。无真实客户端执行时页面反馈记 NOT_TESTED，不以 reducer/结算协议测试代替客户端或真机证据；不批准新增路由、正式文案、美术、生产策略或任务。
+
+合作资格按 DECISIONS_PENDING 的 V3-TEST-LIFECYCLE-COOP-01 已批准关联口径核验：同一合法约定、双方各自独立义务、双方真实履约，逐项比对共享提交事件、约定关联、实际交付或责任完成及重放结果；单方履约、口头承诺、两笔不相关帮助为不合格对照，不得发放合作成果。合法无成果零收益与已产生合格成果但资格已兑现的重复资格零收益分别记录；缺合法执行入口记 BLOCKED/NOT_TESTED，不能用预置事件、独立协议夹具或测试通过代替实际合作及持久结算证据。仅为既有隔离验收判据，不新增 QA case ID 或正式规则。
