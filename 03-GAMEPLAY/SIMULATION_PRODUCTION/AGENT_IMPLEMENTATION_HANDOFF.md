@@ -42,7 +42,7 @@
 | 2 历史条件 | 复用 HS-02/03、HS-06/07 中与实际测试行为相关的一组已有合成适用条件。固定人物、规则、种子，分别比较适用、不适用、必要覆盖缺失；只改称谓为负例。按 HISTORICAL_CONTEXT_BINDING_GUIDE 分离研究来源、测试规则及角色知情。 | test_regional_context_action_difference、historical_admission_gate；合法行动或机会成本产生真实差异；未知与不适用分别处理；所有历史样本保持未准入，不强制实现新职业或历史制度。 |
 | 3 合法连续入局 | 在隔离模拟家族替身内通过已有建族事务、候选名单绑定及合法入局冻结真实起点；至少两个 Run 的起点来自合法入局链而非直接构造已入局成功态。 | 既有 ENTRY_STATE_ACCEPTANCE_MATRIX 的版本、名单、幂等、资格及 RUN_ENTRY_AND_LIFECYCLE；记录 FamilyRevision、worldAnchor、entryTxnId、runId 与实际冻结输入。缺接口记 NOT_TESTED，缺审批记阻塞。 |
 | 4 人生延续与终章 | 使用同一 Run 的事实链执行事务、自主推进与阶段条件变化，保存恢复；保持历史事实、义务和时钟连续。自然终章须按获准规则与合法事实，readiness READY 不是终章；显式测试终章仅在既有合法隔离测试入口和冻结策略具备时执行。 | life_stage_resume_and_open_obligation、resume_integrity、same_seed_replay；自然终章和测试终章分别报告；未有合法终章路径不得直接设置 ended、注入成功结算或借达到步数冒充自然终章。 |
-| 5 家族反馈与再次入局 | 仅合法测试终章进入既有本地结算路径。固定测试成果事实，核验批准测试白名单、幂等与当前家族版本；对照白名单未批准、重复提交/资格与当前宗族已推进。返回同一家族，从当前合法名单开启第二 Run，测试支持仅在已有明确策略及真实消费接口存在时对照。 | settlement_block、growth_retry、growth_repeat_qualification、family_run_snapshot_isolation、family_next_entry_support_counterfactual；不回写模拟未来，不写公共榜单；第二局观察实际可行条件，不保证奖励或成功。 |
+| 5 家族反馈与再次入局 | 仅合法测试终章进入既有本地结算路径。固定测试成果事实，核验批准测试白名单、幂等与当前家族版本；对照白名单未批准、重复提交/资格与当前宗族已推进。按 growth_retry 销毁原服务及存储适配器、只从实际隔离持久存储恢复；分别记录提交前失败、写后响应丢失、冷重建后原收据、当前家族版本/余额/资格及 Run 占用状态。不得用原 Map、内存对象或 fixture 重新注入已提交结果冒充耐久恢复。返回同一家族，从当前合法名单开启第二 Run，测试支持仅在已有明确策略及真实消费接口存在时对照。 | settlement_block、growth_retry、growth_repeat_qualification、family_run_snapshot_isolation、family_next_entry_support_counterfactual；不回写模拟未来，不写公共榜单；第二局观察实际可行条件，不保证奖励或成功。 |
 不要求一次执行全部78个候选用例；按上述真实路径提交逐项证据映射。规则内核连续闭环、客户端连续体验、真机/公共事务、自然终章及正式结算分别评价，不能以某一层 PASS 覆盖其他层。V1 引擎阻塞不妨碍无依赖的共享内核或隔离事务验证；没有实际客户端记录不得宣称玩家体验闭环或 V4 空间输入完成。
 
 ## 实现复杂度约束
