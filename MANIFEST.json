@@ -802,8 +802,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_EVENT_SCHEMA.json",
-      "sizeBytes": 1573,
-      "sha256": "59638c720ee7c0331b8165ffa0678ed1ec17ab563b6fb9ec4c3f842857d03ba9"
+      "sizeBytes": 1644,
+      "sha256": "eca34114479f602675e4a325a5b83eae7d30a3959643074125cf1f0580574581"
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_HANDOFF_MATRIX.md",
@@ -847,8 +847,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/VERIFY_EXTERNAL_TASK_EVENTS.py",
-      "sizeBytes": 19855,
-      "sha256": "b4ed250faf7cb3b5cb7da9e8d00d9e0877bfedf60d341cd7700ac5e163f7b332"
+      "sizeBytes": 20466,
+      "sha256": "62821b6b516d471d1db347568d7a4b40dbc2e2f1e2a4a1a982f560f395fc0479"
     },
     {
       "path": "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",

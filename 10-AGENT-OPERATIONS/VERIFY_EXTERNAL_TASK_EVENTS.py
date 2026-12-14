@@ -117,6 +117,8 @@ def validate(payload, expected_sha, evidence_index=None, evidence_root=None):
    if not e.get('dispatchRecordId') or not refs:bad(p+' requires dispatch record evidence')
    if allowed and role=='coordinator' and e.get('dispatchRecordId') and refs and all(dep in accepted for dep in TASKS[tid].get('dependsOn',[])):
     dispatched.add(tid)
+  if kind=='STARTED' and role!=TASKS[tid]['ownerRole']:
+   bad(p+' start role mismatch')
   if kind=='SUBMITTED':
    # A new submission starts a fresh review; preserve old events, not old verdicts.
    submitted_evidence[tid]=set(refs)
@@ -190,6 +192,8 @@ def examples(sha):
    index['evidence'].append({'evidenceId':f'evidence-{i}','taskId':'UX-001','kind':'ux_contract' if i==2 else 'state_coverage' if i==4 else 'independent_ux_review','path':filename,'sha256':hashlib.sha256(content).hexdigest(),'reviewerRole':'qa-agent'})
   good=validate({'events':base},sha,index,root)
   tests=[('valid-accepted',good,True),('missing-register',validate({'events':base},sha),False),('missing-qa',validate({'events':[e for e in base if e['eventType']!='QA_RECORDED']},sha,index,root),False),('missing-approval',validate({'events':[e for e in base if e['eventType']!='APPROVAL_RECORDED']},sha,index,root),False),('invalid-test',validate({'events':[dict(e,criteriaResults={k:('NOT_TESTED' if j==0 else 'PASS') for j,k in enumerate(acceptance)}) if e['eventType']=='QA_RECORDED' else e for e in base]},sha,index,root),False),('false-downstream-unlock',validate({'events':[event(0,'CLIENT-001','DISPATCHED','coordinator',dispatchRecordId='d-client')]},sha,index,root),False),('duplicate-events',validate({'events':base+[base[-1]]},sha,index,root),False),('wrong-role',validate({'events':[dict(base[0],actorRole='ux-agent')]+base[1:]},sha,index,root),False),('wrong-baseline',validate({'events':[dict(base[0],commandPackageSha256='0'*64)]+base[1:]},sha,index,root),False)]
+  tests.append(('start-wrong-owner',validate({'events':[dict(e,actorRole='qa-agent') if e['eventType']=='STARTED' else e for e in base]},sha,index,root),False))
+  tests.append(('dispatch-empty-evidence',validate({'events':[dict(e,evidenceRefs=[]) if e['eventType']=='DISPATCHED' else e for e in base]},sha,index,root),False))
   tampered={'evidence':[dict(e) for e in index['evidence']]};tampered['evidence'][0]['sha256']='0'*64
   tests.append(('tampered-evidence',validate({'events':base},sha,tampered,root),False))
   missingkind={'evidence':[dict(e) for e in index['evidence']]}
@@ -215,6 +219,7 @@ def examples(sha):
   signed=again(14,'ACCEPTED','coordinator','evidence-6',acceptanceRecordId='acceptance-2')
   rework=base[:6]+[again(7,'CHANGES_REQUESTED','qa-agent','evidence-4')]+resubmitted
   tests.append(('rework-fresh-review',validate({'events':rework+[fresh_qa,fresh_approval,signed]},sha,index,root),True))
+  tests.append(('rework-start-wrong-owner',validate({'events':[dict(e,actorRole='qa-agent') if e['eventId']=='e9' else e for e in rework]+[fresh_qa,fresh_approval,signed]},sha,index,root),False))
   resumed=base[:6]+[again(7,'BLOCKED_EVIDENCE','coordinator','evidence-4'),again(8,'UNBLOCKED','coordinator','evidence-5')]+resubmitted
   tests.append(('resubmission-rejects-stale-review-and-approval',validate({'events':resumed+[signed]},sha,index,root),False))
   tests.append(('resubmission-rejects-stale-approval',validate({'events':resumed+[fresh_qa,signed]},sha,index,root),False))
