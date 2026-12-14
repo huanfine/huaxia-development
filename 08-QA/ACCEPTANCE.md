@@ -72,6 +72,13 @@
 ## 外部签收的可验证证据
 静态指挥包检查 PASS 不足以签收 Agent 交付。对外部任务事件中的 `ACCEPTED`，必须同时提供实际证据文件、证据登记表、SHA256、任务范围与独立审核记录，覆盖 `TASK_QUEUE.json.requiredEvidenceKinds`；签收门禁脚本见 `10-AGENT-OPERATIONS/VERIFY_EXTERNAL_TASK_EVENTS.py`。该脚本只验证导出的文件和记录，无法单独鉴定录屏真伪或实际运行效果，必须附相应专业人工/独立 Agent 审查。
 
+## 生产路线隔离验收（V1–V4，尚未执行）
+按 CURRENT_PRODUCTION_BASELINE 逐项记录真实工程提交、规则/配置/资源版本、命令与结果。V1 固定快照和命令比较不同布局的合法选项、业务事件及最终状态；触控失效、遮挡、缩放与同源对话另验。V2 验证三事务在同一 Run 的真实因果引用与承诺实际履行，第二实例不复制执行器。V3 通过合法入局、保存恢复、终章、幂等测试结算和第二次入局；测试成绩不得写公共榜单。V4 比较资源/配置/源码差异、实际制作成本、运行截图及用户视觉审查。任何缺证据项为 NOT_TESTED；隔离验证不等于正式 ART/CLIENT/QA 签收，不解除资产审批。
+
+### 实际工程用例映射（TEST_ONLY；不得以包级检查替代）
+沿既有 DELIVERY_PROTOCOL 的 evidenceIndex / acceptanceCoverage 提交逐候选用例记录，包含 EMERGENT_QA_CASES 的 caseId、正式 synced 设计 SHA、实际使用的候选 SHA（如有）、工程 SHA、规则/历史/配置版本、种子、命令、初始快照及哈希、预期、实际终态及事件引用、证据路径/哈希、PASS/FAIL/NOT_TESTED 与缺口。用例可复用一次执行的共同证据，但不能凭通过测试总数推定全部设计不变量通过。已知反例即使被测试准确记录，也不能算业务不变量 PASS。未执行、未取得原始制品、实际失败及审批待决分别标明。
+本轮优先回归 commitment_delivery_lifecycle、request_refusal_vs_invalid_command、commitment_capacity、parallel_deadline_boundary_and_replan、scene_layout_swap_and_reopen；实际 TS reducer 处理义务、资源、请求及重放，实际 Creator 记录空间/重开，独立浏览器录屏仅证明自身路径。Creator CLI 单独启动故障与工程项目构建错误分开记录。脚点、遮挡、相机、缩放及安全区无实际证据不得标通过。V1/V2 仅局部成立时不得升级为完整 V1/V2 签收，synced/implemented/accepted 不自动联动。无新增正式任务、签收事件或生产参数。
+
 ## 完整母版与场景受控还原门禁
 - GPT先交一张完整UI或场景母版；核对对应页面职责、构图、历史地域、色彩、镜头、安全区及动态字段位置，用户确认前禁止拆件进入正式生产。
 - 母版确认后仅拆必要动态物件、人物、前景遮挡、交互层及公共UI；固定背景可保留静态房屋和道路。逐项核对母版、alpha边缘、相机、锚点、层级、适用条件、许可和哈希；不能用旧模块自由拼装或手写UI替代母版。
@@ -111,3 +118,8 @@
 在既有首轮切片与技术验证范围内记录真实微信及目标抖音设备、系统/运行时/构建版本、网络及冷/热缓存；对照首开、场景切换、地图缩放、反复进出交谈、长跨度补算、前后台中断、存档恢复与资源缓存驱逐。记录构建主包/分包/远程资源体积、帧耗时分位数、峰值/稳定内存、加载与模拟耗时，检查切片接缝、热点坐标、字体缺字、母版还原及内存持续增长。固定快照、种子和输入，改变推进批次及中断位置，最终事实、期限、资源与结算应等价。模拟器、静态检查及理论纹理内存不代替真机测量；未批准性能阈值仅记录基线，不虚报通过。公共验证未批准不得发布排行榜成绩。无新增正式任务。
 
 阶段、场景及反馈反证（TEST_ONLY，尚未执行）：显式测试终章的事务验证与规则驱动自然终章分别记录；前者不能代替后者。复用 life_stage_resume_and_open_obligation、life_experience_changes_later_eligibility、ui_scene_identity_continuity、ui_observation_vs_preparation、test_optional_location_overview、test_optional_action_feedback_navigation、test_regional_context_action_difference 的对照；逐次结果页确认不是普通行动前置条件。阶段切换不重置承诺或结算，历史缺证停止，连续与中断恢复等价；可见物件与可提交行动分别验证，记录实际因果与 PASS/FAIL/NOT_TESTED，不批准新规则。
+
+### V3 终章返回与家族反馈联测（TEST_ONLY，尚未执行）
+沿已批准 V3-TEST-LIFECYCLE-COOP-01、RUN_END 与 ROUTE_AND_STATE_CONTRACT 的同名验收，使用真实持久 Run、现有结算事务与当前家族投影。复用 settlement_block、growth_retry、growth_repeat_qualification、family_run_snapshot_isolation、family_next_entry_support_counterfactual；不新增 QA case ID。对照合法终章待确认、无批准策略/缺证阻断、提交前失败、写后响应丢失、首次合格成果及合法零增量结算；按既有 growth_retry 另核验销毁原服务和存储适配器实例后，仅从实际隔离持久存储恢复原收据、资格、家族版本/余额及 Run 生命周期/占用；进程内重试不替代冷恢复证据，无实际耐久恢复路径则该项 BLOCKED/NOT_TESTED；分别执行 RETURN、重复查看、恢复与再次入局确认，记录实际生命周期、占用/释放、收据身份、家族版本及真实余额/近事、下一冻结快照与操作结果。未结算返回不得释放当前 Run 或显示收益，已提交重试不得重复到账，零增量成功与阻断不得混同；仅以合法释放及现行资格创建第二 Run。沿 growth_retry 在第二 Run 已 active 并存在 checkpoint 后，重试、冷恢复或接收第一 Run 迟到的原结算结果；核验原收据不变，当前家族版本及余额不回退，第二 Run 的身份、占用、冻结快照、已提交事实与 checkpoint 不变，第三次新入局仍受 CURRENT_RUN_EXISTS 或等价限制。无实际第二局或恢复路径则该对照记 NOT_TESTED/BLOCKED，不以直接清空占用或合成 fixture 代替。模拟死亡不写真实族谱，公共成绩不写入。无真实客户端执行时页面反馈记 NOT_TESTED，不以 reducer/结算协议测试代替客户端或真机证据；不批准新增路由、正式文案、美术、生产策略或任务。
+
+合作资格按 DECISIONS_PENDING 的 V3-TEST-LIFECYCLE-COOP-01 已批准关联口径核验：同一合法约定、双方各自独立义务、双方真实履约，逐项比对共享提交事件、约定关联、实际交付或责任完成及重放结果；单方履约、口头承诺、两笔不相关帮助为不合格对照，不得发放合作成果。合法无成果零收益与已产生合格成果但资格已兑现的重复资格零收益分别记录；缺合法执行入口记 BLOCKED/NOT_TESTED，不能用预置事件、独立协议夹具或测试通过代替实际合作及持久结算证据。仅为既有隔离验收判据，不新增 QA case ID 或正式规则。

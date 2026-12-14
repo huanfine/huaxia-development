@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from pathlib import Path
-import json,sys
+import json,sys,subprocess
 root=Path(__file__).resolve().parents[1];ops=root/'10-AGENT-OPERATIONS';errors=[]
 def ck(ok,msg):
  if not ok:errors.append(msg)
@@ -18,4 +18,7 @@ ck(not list(root.rglob('*events.json')),'live events must not ship')
 for fn in ['DISPATCH_DECISION_PLAYBOOK.md','COMMAND_INTEGRATION_CHECKLIST.md','SKILL_ROUTING_POLICY.md','DOMAIN_QA_HANDOFF.md']:
  ck((ops/fn).exists(),'missing '+fn)
 if errors:print('FAIL:',*errors,sep='\n');sys.exit(1)
+# Synthetic event-gate regression only; not actual task acceptance.
+result=subprocess.run([sys.executable,'-B',str(ops/'VERIFY_EXTERNAL_TASK_EVENTS.py'),'--self-test','--package-sha256','a'*64])
+if result.returncode:sys.exit(result.returncode)
 print('PASS: dispatch phase separation, 17 tasks, candidate skill permissions and no live events')

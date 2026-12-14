@@ -14,22 +14,24 @@
     {
       "id": "T02",
       "screen": "RUN_ENTRY_CHOICE",
-      "condition": "eligibleCandidateExists=false",
+      "condition": "random eligible candidate pool empty; target path guards also fail",
       "expectedState": "empty",
       "enabledActions": [],
       "requiredError": "NO_ELIGIBLE_PERSON",
       "runCreated": false,
-      "note": "Other paths can only be enabled if their own guards independently pass"
+      "note": "Both actions disabled in this fixture only; independently evaluate TARGET_CARD guards."
     },
     {
       "id": "T03",
       "screen": "RUN_ENTRY_CHOICE",
-      "condition": "entitlementVerified=false",
-      "expectedState": "invalid",
-      "enabledActions": [],
-      "requiredError": "ENTITLEMENT_UNVERIFIED",
+      "condition": "entitlementVerified=false; all RANDOM guards pass and random eligible candidates exist",
+      "expectedState": "success",
+      "enabledActions": [
+        "RANDOM"
+      ],
+      "requiredError": null,
       "runCreated": false,
-      "note": "Disables TARGET_CARD only; RANDOM governed independently"
+      "note": "TARGET_CARD disabled with path-scoped ENTITLEMENT_UNVERIFIED; RANDOM remains enabled. Do not treat the entire screen as invalid."
     },
     {
       "id": "T04",
@@ -64,8 +66,9 @@
       "condition": "snapshot not loaded",
       "expectedState": "loading",
       "enabledActions": [],
-      "requiredError": "SNAPSHOT_UNAVAILABLE",
-      "runCreated": false
+      "requiredError": null,
+      "runCreated": false,
+      "note": "Pending snapshot is normal loading; only an actual unavailable response or failure raises a user-visible error."
     },
     {
       "id": "T08",
@@ -141,9 +144,9 @@
       "condition": "switch A to B; B snapshot pending; old A snapshot arrives",
       "expectedState": "loading",
       "enabledActions": [],
-      "requiredError": "SNAPSHOT_IDENTITY_MISMATCH",
+      "requiredError": null,
       "runCreated": false,
-      "note": "Discard stale A response; wait for B; no mixed A/B fields or portrait; if B has already become valid, discard A without changing B."
+      "note": "Discard stale A response internally; wait for B without user-visible identity error. If B is already valid, preserve B. Current-context identity mismatch remains invalid (T06)."
     },
     {
       "id": "T16",

@@ -8,7 +8,7 @@
 显示同一 personId/visualId 的真实快照和已核验权益状态；与随机预览共用 HUD_PERSON_SNAPSHOT。
 
 ## 合法交互与出口
-VIEW_PERSON 查看合法资料，CONTINUE 查看入局条件并进入 ENTRY_CONFIRM；按注册表查看人物档案或返回指定名册。
+VIEW_PERSON 查看合法资料；CONTINUE 为明确提交入局并进入 ENTRY_CONFIRM 的操作，按钮语义及提交前条件按 PERSON_SELECTION_AND_SNAPSHOT.md，不以只读查看文案触发入局。按注册表查看人物档案或返回指定名册。
 
 ## 异常及未就绪状态
 快照或权益失效停止确认，依合法恢复方式返回；失败不显示已入局。

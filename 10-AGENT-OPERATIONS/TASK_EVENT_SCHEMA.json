@@ -28,7 +28,7 @@
     "eventId": "全局唯一、不可覆写",
     "taskId": "必须存在于 TASK_QUEUE",
     "at": "带时区 ISO 8601",
-    "evidenceRefs": "已存储的真实证据 ID 列表，可在签发时为空",
+    "evidenceRefs": "已存储的真实证据 ID 列表；DISPATCHED 必须非空并引用有效签发记录证据，签发附件不计入交付成果",
     "commandPackageSha256": "指挥包发布件 SHA256，关联当前规则基线",
     "appendOnly": true,
     "acceptance": "只有协调 Agent 在所需专业/QA 审批均具备可验事实后记录 ACCEPTED"

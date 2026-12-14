@@ -591,6 +591,105 @@
       "evidenceScope": "讨论三国人口统计缺漏及民户、兵、吏统计口径的辨析；为人口数据可比性研究线索，不作为确定人口总量。",
       "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
       "notes": "在线转载，原刊版本及引用链待核；不直接采用作者估算、增长率或死亡率，不复制论文。"
+    },
+    {
+      "sourceId": "CUI_SHI_SIMIN_YUELING_RECONSTRUCTED",
+      "title": "崔寔《四民月令》辑佚本·三月、五月",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh-hans/四民月令",
+      "evidenceScope": "三月条记农事间隙修沟、墙屋及门户，并述青黄不接时量力赡助；五月条述备粮薪以应雨季道路受阻。仅证明传世辑佚文本中的建议，不证明所有家户实际遵行、精确气候日期、普遍产权、固定工时或物资定额。",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "2026-12-10 核读维基文库辑佚文本三月、五月及其所列辑校说明；原书亡佚，尚未逐条核对引书原卷、版本异文与具体地区。家庭类型解释有争议，参见 SIMIN_YUELING_LI_1994_ABSTRACT；不作为正式历史时间表、行为权限或资源配置。"
+    },
+    {
+      "sourceId": "SIMIN_YUELING_LI_1994_ABSTRACT",
+      "title": "李成贵《四民月令》探讨（1994年第2期，71—74页）",
+      "sourceType": "ACADEMIC_RESEARCH_ABSTRACT",
+      "url": "https://ccj.pku.edu.cn/Article/info?aid=286660116",
+      "evidenceScope": "摘要说明原书亡佚及后世引录，并呈现庄园经济解释与更广泛农村生活解释的争议；不独立证明具体农事或家庭资产。",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读北京大学期刊平台公开摘要，未核读全文或解决学术争议；不得以该摘要断定所有普通家庭适用或复制论文。"
+    },
+    {
+      "sourceId": "DEYANG_EH_SI_WORKER_FIGURE",
+      "title": "德阳市博物馆·东汉灰陶执耜俑",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://deyangmuseum.cn/fuwu/489.html",
+      "evidenceScope": "馆方定年东汉，文字描述立姿、平巾帻、圆领窄袖短衣、短裤及耜、罐；支持一种劳动人物组合的形制研究，不推断确切出土地、身份法律地位、面貌、颜色、织物或全地域通行服式。",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读馆藏页面文字；页面未明确出土地和更细年代，未完成原图审阅及图像商用许可核验，未下载或分发图片。"
+    },
+    {
+      "sourceId": "DPM_EH_COOK_109121",
+      "title": "故宫博物院·陶庖厨男俑（新00109121）",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.dpm.org.cn/collection/sculpture/233370.html",
+      "evidenceScope": "馆方定年东汉，描述帻、右衽衣、挽袖及庖厨操作，称同类见于四川东汉墓；仅支持特定劳动情境的衣式与生活器物研究，不由此确认本件出土地、人物自由身份、普通家庭服饰、器物普及率或其他地域形制。",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读故宫藏品说明及登记号；未逐件核验实际图像、考古报告或图像商用许可，未下载或分发图片；跪坐与具体操作仅属文物所示情境，不新增游戏动作。"
+    },
+    {
+      "sourceId": "DPM_EH_WATER_CARRIER_131503",
+      "title": "故宫博物院·陶提水女俑（新00131503）",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.dpm.org.cn/collection/sculpture/233371.html",
+      "evidenceScope": "馆方定为东汉，四川彭山地区，女性形象头巾、右衽衣、束腰、挽袖、双桶，供家庭取水情境与服式研究；不支持公共井权、固定性别分工、器具实际尺寸或中原服式普遍性。",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读官方藏品文字与登记号；未核读原始考古报告，未逐件审阅实际图像，未确认图片使用许可；不下载、不分发、不批准运行资产。"
+    },
+    {
+      "sourceId": "DPM_EH_MOTHER_131506",
+      "title": "故宫博物院·陶哺乳女俑（新00131506）",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.dpm.org.cn/collection/sculpture/233372.html",
+      "evidenceScope": "馆方定为东汉，母婴照护形象，成年女性梳髻、广袖长衣；不据此确定婴儿服装、出土地、所有成年女性身份或统一照护职责。",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读官方藏品文字与登记号；未核验实物图像、出土地及许可；仅用于人物情境研究，不增加姿势或动作系统。"
+    },
+    {
+      "sourceId": "JINING_EH_CONFUCIUS_CHILD_168",
+      "title": "济宁市博物馆·孔子见老子画像石（武宅山出土）",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.jiningmuseum.com/list/article_details.do?articleId=6982",
+      "evidenceScope": "馆方展览文字将首件画像石定为约168年、山东嘉祥武宅山村北出土，表现手推小车的儿童，可能是项橐；为东汉历史故事中的儿童形象研究，非日常服装调查或春秋人物写生。",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读2022-04-12馆方发布的展览说明中首件画像石，其他同题材作品不合并为同一文物；未核验实际拓片、儿童衣式细节及图像许可。"
+    },
+    {
+      "sourceId": "LUOYANG_EH_YONGKANG_TOMB_167",
+      "title": "洛阳古墓博物馆·东汉永康元年墓",
+      "sourceType": "MUSEUM_COLLECTION_RECORD",
+      "url": "https://www.gumumuseum.com/relic/192",
+      "evidenceScope": "馆方记载1970年洛阳唐寺门村发现的家族合葬墓，瓦有永康元年纪年（167年），随葬模型包括井灶仓及畜禽设施；提供中原同一墓葬器物共现研究线索，不等同生前住宅布局、家产规模或各户标准配置。",
+      "licenseState": "IMAGE_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读2022-07-05馆方说明；未核对原始发掘简报、器物图像、墓葬各阶段及许可；墓葬信息不作为游戏寿命、家庭人数、死亡率或设施普及率参数。"
+    },
+    {
+      "sourceId": "SANYANGZHUANG_SETTLEMENT_FU_2019",
+      "title": "符奎《三杨庄遗址汉代聚落的形态》，《中国农史》2019年第5期",
+      "sourceType": "ACADEMIC_RESEARCH_REPRINT",
+      "url": "https://m.fx361.com/news/2019/1128/23908265.html",
+      "evidenceScope": "河南内黄三杨庄宅院间距不一、较分散，存在干道与通往宅院的小道；仅作西汉晚期至新莽前后聚落比较线索，不直接作为东汉末或曹魏乡里复原依据。",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读公开节选及所列发掘简报书目；全文受限，未核读原始图纸或发掘报告；不采用论文图像、原址比例或道路尺寸。"
+    },
+    {
+      "sourceId": "HAIZI_HAN_SETTLEMENT_SDWLT_2019",
+      "title": "文旅山东·2018年度山东省五大考古新发现（枣庄海子遗址），2019-05-13",
+      "sourceType": "ARCHAEOLOGY_PUBLIC_REPORT",
+      "url": "https://sdxw.iqilu.com/share/YS0yMS01NTgyNzg1.html",
+      "evidenceScope": "2017—2018年发掘报道区分汉、唐、清遗迹；汉代聚落有房址、水井、道路、灶等，部分石砌半地穴形制特殊；不把发掘数量当完整聚落数量，不推定井权、房屋完整立面或全地域布局。",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读山东省文化和旅游厅账号转载的山东商报文字；未审查原始发掘图、年代分期细节及图片许可，不下载、不分发。"
+    },
+    {
+      "sourceId": "HAIZI_EH_ARCHAEOBOTANY_2023",
+      "title": "蒋宇超等《山东枣庄海子遗址汉代基层聚落的植物考古研究》，《海岱考古》2023年第1期187—196页",
+      "sourceType": "ACADEMIC_RESEARCH_ABSTRACT",
+      "url": "https://adkg.cbpt.cnki.net/portal/journal/portal/client/paper/3706c2c12cb65dac8d79130dbfd96902",
+      "evidenceScope": "公开摘要定性为东汉基层聚落，记有石质房址、院落、围墙等；浮选农作物包括粟、小麦、大麦、大豆、黍，组合存在地方差异；不推断单户食谱、种植比例、库存、收益、固定播种月份或其他地区种植结构。",
+      "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
+      "notes": "2026-12-10 核读期刊公开摘要及书目信息，未核读全文、样本表或图版。与2019年报道是同一遗址的不同研究用途，不作为两个独立考古遗址。"
     }
   ]
 }

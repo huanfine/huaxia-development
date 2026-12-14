@@ -35,4 +35,4 @@ python3 -B 09-REFERENCES/HISTORICAL_MAP/VALIDATE_TOP_LEVEL_INDEX.py
 python3 -B 09-REFERENCES/HISTORICAL_MAP/GEO_PROTOTYPE_ROUND10/validate_map_prototype.py
 ```
 
-`VERIFY_EXTERNAL_TASK_EVENTS.py` 需实际外部事件及制品证据，不能用空记录模拟签收。`REBUILD_MANIFEST.py` 及地图构建工具会写文件，不属于只读验收；接包先核验实际 Git 提交或适用发布归档哈希及原清单；受控修改后按 README 的 `--allow-change` 逐一声明实际变更路径。重建与只读校验采用同一文件范围；重建先执行既有资源同步校验，不自动刷新资源索引哈希，全部检查成功后原子替换清单。未声明变更或资源校验失败时停止并保留原清单；路径声明不代表审批，不得用重建掩盖输入损坏或未授权资产。历史研究校验不代替史实及许可审查；静态/合成校验不代替业务、真机和真人测试。
+`VERIFY_EXTERNAL_TASK_EVENTS.py` 的正式事件核验需实际外部事件及制品证据，不能用空记录模拟签收。现有 `VALIDATE_DISPATCH_INTEGRATION.py` 内含该验证器的 `--self-test` 合成回归（临时文件及虚构哈希，仅验证门禁逻辑，非真实任务事件、签收或运行验收），仍为原24项中的一项。`REBUILD_MANIFEST.py` 及地图构建工具会写文件，不属于只读验收；接包先核验实际 Git 提交或适用发布归档哈希及原清单；受控修改后按 README 的 `--allow-change` 逐一声明实际变更路径。重建与只读校验采用同一文件范围；重建先执行既有资源同步校验，不自动刷新资源索引哈希，全部检查成功后原子替换清单。未声明变更或资源校验失败时停止并保留原清单；路径声明不代表审批，不得用重建掩盖输入损坏或未授权资产。历史研究校验不代替史实及许可审查；静态/合成校验不代替业务、真机和真人测试。

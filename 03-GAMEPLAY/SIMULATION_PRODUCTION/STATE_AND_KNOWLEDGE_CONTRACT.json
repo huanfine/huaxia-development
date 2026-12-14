@@ -128,5 +128,46 @@
     "contentProvider": "audited history constraints with sources/time/region/uncertainty",
     "ruleEngine": "authority for facts and permitted state transitions",
     "narration": "projection only; no authoritative side effects"
+  },
+  "commitmentLifecycleCandidate": {
+    "status": "TEST_ONLY_NOT_APPROVED_RUNTIME_SCHEMA",
+    "authority": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
+    "semanticReferences": [
+      "runIdentity",
+      "commitmentIdentity",
+      "obligor",
+      "beneficiaryOrAuthorizedTarget",
+      "agreedObligation",
+      "applicableDeadline",
+      "requestAndAcceptanceFacts",
+      "actualDeliveryFacts"
+    ],
+    "states": [
+      "OPEN",
+      "FULFILLED",
+      "BREACHED"
+    ],
+    "invariants": [
+      "ACCEPTANCE_IS_NOT_DELIVERY",
+      "FULL_MATCHING_LEGAL_DELIVERY_AND_FULFILLMENT_COMMIT_ATOMICALLY",
+      "FULFILLED_NOT_LATER_BREACHED_BY_EXPIRY",
+      "NONMATCHING_OR_INCOMPLETE_DELIVERY_DOES_NOT_PROVE_FULL_FULFILLMENT",
+      "NO_DUPLICATE_RESOURCE_TRANSFER_OR_OBLIGATION_CREDIT",
+      "LEGAL_REFUSAL_DISTINCT_FROM_INVALID_COMMAND",
+      "REVALIDATION_AND_PROJECTION_READ_ONLY"
+    ],
+    "unapprovedPolicies": [
+      "partialFulfillment",
+      "amendmentOrRelease",
+      "deadlineBoundaryOrdering",
+      "lateRemedy"
+    ],
+    "caseIds": [
+      "commitment_delivery_lifecycle",
+      "request_refusal_vs_invalid_command",
+      "commitment_capacity",
+      "parallel_deadline_boundary_and_replan"
+    ],
+    "note": "Semantic mapping to existing reducer; not new mandatory persistence fields or approved policy. Missing necessary policy blocks dependent case; do not invent production defaults."
   }
 }

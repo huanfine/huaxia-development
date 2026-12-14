@@ -230,41 +230,102 @@ def verify_opportunities():
     root=Path(__file__).resolve().parents[1]
     ns=runpy.run_path(str(root/'09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py'))
     samples={s['sampleId']:s for s in ns['samples']}; evaluate=ns['evaluate']
-    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True):
-        r=deepcopy(saved) if saved is not None else dict(t=0,stock=0,need=3,known=False,asked=False,response=None,aid=0,npc_stock=capacity,skill=0,unmet=0,events=[],prompts=[],ended=False)
+    # Synthetic intervals and identifiers, never actual Han/Wei chronology.
+    # Scope is independently resolved per rule at the current local time.
+    default_scopes={
+        'HS-03':dict(start=0,end=8,places=('A',),roles=('adult',)),
+        'HS-06':dict(start=0,end=8,places=('A','B'),roles=('adult','worker')),
+    }
+    def simulate(policy, *, contact=True, willing=True, scope=True, capacity=2, work=True, coverage=12, saved=None, deliver=True, scopes=None, place='A', role='adult', later_offer=False, later_known=True, later_capacity=True, later_willing=True, starting_stock=0, household_need=3, preference='learn', identity=None, assist_due=8, employer_stock=100):
+        active_scopes=default_scopes if scopes is None else scopes
+        r=deepcopy(saved) if saved is not None else dict(t=0,stock=starting_stock,need=household_need,preference=preference,known=False,asked=False,response=None,aid=0,npc_stock=capacity,skill=0,unmet=0,events=[],prompts=[],ended=False,
+                    identity=deepcopy(identity),limit=identity['limit'] if identity else 8,assist_due=assist_due,terminal=None,employer_stock=employer_stock)
         while r['t']<coverage and not r['ended']:
-            t=r['t']; before=r['stock']; npc_before=r['npc_stock']; income=cost=transfer=0
+            t=r['t']; before=r['stock']; npc_before=r['npc_stock']; employer_before=r['employer_stock']; income=cost=transfer=0
             def legal(sid,conditions,stage='implementation'):
-                return evaluate(samples[sid],conditions,test_mode=True,scope_match=scope,stage=stage)=='TEST_OPPORTUNITY_ONLY'
+                window=active_scopes.get(sid)
+                # Missing research scope is not evidence of historical inapplicability.
+                matches=None if not scope or window is None else (window['start']<=t<window['end'] and place in window['places'] and role in window['roles'])
+                return evaluate(samples[sid],conditions,test_mode=True,scope_match=matches,stage=stage)=='TEST_OPPORTUNITY_ONLY'
             # Discover a pre-existing contact; discovery never creates the contact or its resources.
             actions=['rest']
-            if legal('HS-06',dict(work_opportunity=work,work_capacity=True,time_available=True)): actions.append('work')
+            # This fixture models only immediately paid work, not all labor or credit contracts.
+            # Payment capacity is objective and synthetic; no general historical wage rule.
+            if employer_before>=3 and legal('HS-06',dict(work_opportunity=work,work_capacity=True,time_available=True)): actions.append('work')
             if contact and not r['known']: actions.append('inquire')
             if r['known'] and not r['asked'] and legal('HS-03',dict(intermediary_reachable=contact,time_available=True),stage='request'): actions.append('request')
             if r['response']=='accepted' and r['aid']==0 and r['skill']==0 and deliver and r['npc_stock']>=2 and legal('HS-03',dict(intermediary_reachable=contact,intermediary_accepts=True,time_available=True)): actions.append('receive')
             if r['known'] and legal('HS-03',dict(intermediary_reachable=contact,intermediary_accepts=r['response']=='accepted',time_available=True)) and r['aid']>0: actions.append('study')
+            # A synthetic later opportunity, independent of HS historical admission.
+            # Its qualification derives from a committed study fact, not a display label.
+            prior={e['action']:e for e in r['events']}
+            later_open=later_offer and later_known and later_capacity and contact and not r['ended']
+            if later_open and t+2<=r['assist_due'] and 'study' in prior and 'assist_request' not in prior:
+                actions.append('assist_request')
+            if later_open and t+1<=r['assist_due'] and prior.get('assist_request',{}).get('response')=='accepted' and 'assist_perform' not in prior:
+                actions.append('assist_perform')
             # A material new opportunity is surfaced once; repeated ordinary labor is not a prompt.
-            if 'inquire' in actions and 'work' in actions and not any(x['id']=='contact' for x in r['prompts']):
+            goal=None; goal_reason=None
+            if policy=='autonomous':
+                # TEST_ONLY ordering, not a formal personality model. Only rank
+                # already-legal actions; scarcity may prevent all development.
+                if 'work' in actions and before<r['need']:
+                    action,goal,goal_reason='work','livelihood','known_household_shortfall'
+                elif 'assist_perform' in actions:
+                    action,goal,goal_reason='assist_perform','honor_commitment','accepted_and_currently_feasible'
+                elif r['preference']=='learn' and any(k in actions for k in ('study','receive','request','inquire','assist_request')):
+                    action=next(k for k in ('study','receive','request','inquire','assist_request') if k in actions)
+                    goal='cooperation' if action=='assist_request' else 'learning'
+                    goal_reason='known_opportunity_and_preference'
+                elif 'work' in actions:
+                    action,goal,goal_reason='work','livelihood','development_unavailable_or_not_preferred'
+                else:
+                    action,goal,goal_reason='rest','conserve','no_selected_feasible_development_or_work'
+            elif 'inquire' in actions and 'work' in actions and not any(x['id']=='contact' for x in r['prompts']):
                 r['prompts'].append(dict(id='contact',t=t,options=['work','inquire']))
                 action='inquire' if policy=='explore' else 'work'
+            elif policy=='explore' and 'inquire' in actions and 'work' not in actions:
+                # No work-versus-inquiry conflict: follow the synthetic exploration policy
+                # without manufacturing a choice prompt or requiring an unrelated wage.
+                action='inquire'
             elif 'request' in actions: action='request'
             elif 'receive' in actions: action='receive'
             elif 'study' in actions: action='study'
+            elif 'assist_request' in actions: action='assist_request'
+            elif 'assist_perform' in actions: action='assist_perform'
             elif 'work' in actions: action='work'
             else: action='rest'
-            if action=='work': income=3
+            response=None
+            parents={'request':['inquire'],'receive':['request'],'study':['receive'],
+                     'assist_request':['study'],'assist_perform':['assist_request','study']}
+            refs=[prior[k]['eventId'] for k in parents.get(action,[])]
+            if action=='work': income=3;r['employer_stock']-=income
             elif action=='inquire': r['known']=True
             elif action=='request':
                 r['asked']=True
                 # Acceptance records a response, not a transfer or learning result.
                 r['response']='accepted' if willing and r['npc_stock']>=2 else 'refused'
+                response=r['response']
+            elif action=='assist_request':
+                response='accepted' if later_willing else 'refused'
+            # Actual assistance consumes one local time step, with no automatic grant.
+            elif action=='assist_perform': pass
             elif action=='receive':
                 transfer=2;r['npc_stock']-=transfer;r['aid']+=1
             elif action=='study': r['aid']-=1;r['skill']+=1
             available=before+income+transfer-cost;used=min(available,r['need'])
             r['stock']=available-used;r['unmet']+=r['need']-used
-            r['events'].append(dict(t=t,action=action,before=before,income=income,transfer=transfer,cost=cost,used=used,after=r['stock'],npc_before=npc_before,npc_after=r['npc_stock']))
-            r['t']+=1;r['ended']=r['t']==8
+            r['events'].append(dict(eventId=len(r['events'])+1,causalRefs=refs,legalActions=actions,response=response,goal=goal,goalReason=goal_reason,due=r['assist_due'] if action=='assist_request' and response=='accepted' else None,t=t,action=action,before=before,income=income,transfer=transfer,cost=cost,used=used,after=r['stock'],npc_before=npc_before,npc_after=r['npc_stock'],employer_before=employer_before,employer_after=r['employer_stock']))
+            assert employer_before-income==r['employer_stock']>=0
+            assert before+npc_before+employer_before-cost-used==r['stock']+r['npc_stock']+r['employer_stock']
+            r['t']+=1
+            if r['t']==r['limit']:
+                r['ended']=True
+                # Same ledger: the last committed interval carries the synthetic
+                # lifecycle boundary evidence; never infer death from coverage.
+                terminal=dict(reason='synthetic_lifespan',at=r['t'],source=r['events'][-1]['eventId'])
+                r['events'][-1]['terminal']=terminal
+                r['terminal']=deepcopy(terminal)
         return r
     a=simulate('explore');b=simulate('work')
     assert a['ended'] and b['ended'] and a['skill']==1 and b['skill']==0 and a['unmet']>b['unmet']
@@ -273,7 +334,9 @@ def verify_opportunities():
             r=simulate(policy,**kwargs)
             assert r['ended'] and len(r['prompts'])<=1 and sum(e['action']=='request' for e in r['events'])<=1
             assert all(e['before']+e['income']+e['transfer']-e['cost']-e['used']==e['after']>=0 and e['npc_before']-e['transfer']==e['npc_after']>=0 for e in r['events'])
-            if kwargs: assert r['skill']==0
+            if kwargs==dict(work=False) and policy=='explore':
+                assert r['skill']==1 and not r['prompts']
+            elif kwargs: assert r['skill']==0
             if not kwargs.get('scope',True): assert not any(e['action']=='request' for e in r['events'])
             if not kwargs.get('willing',True) and policy=='explore':
                 assert any(e['action']=='request' for e in r['events']) and not any(e['transfer'] for e in r['events'])
@@ -295,6 +358,169 @@ def verify_opportunities():
     delivered=simulate('explore',coverage=3)
     assert delivered['aid']==1 and delivered['skill']==0
     assert digest(a)==digest(simulate('explore',saved=json.loads(digest(delivered))))
+    # Finite payer funds: work demand alone cannot mint a wage. This is the
+    # fixture's immediate-payment action, not a production rule for all labor.
+    exhausted=simulate('autonomous',contact=False,employer_stock=3)
+    assert sum(e['income'] for e in exhausted['events'])==3 and exhausted['employer_stock']==0
+    assert exhausted['events'][0]['action']=='work'
+    assert all('work' not in e['legalActions'] and e['income']==0 for e in exhausted['events'][1:])
+    no_funds=simulate('autonomous',contact=False,employer_stock=2)
+    assert no_funds['employer_stock']==2 and all(e['income']==0 for e in no_funds['events'])
+    paid_once=simulate('autonomous',contact=False,employer_stock=3,coverage=1)
+    assert digest(exhausted)==digest(simulate('autonomous',contact=False,saved=json.loads(digest(paid_once))))
+    # Missing payment capacity does not disable unrelated, otherwise valid learning.
+    no_wage_learning=simulate('explore',employer_stock=0)
+    assert no_wage_learning['skill']==1 and not no_wage_learning['prompts']
+    assert no_wage_learning['events'][0]['action']=='inquire' and all(e['income']==0 for e in no_wage_learning['events'])
+    no_wage_partial=simulate('explore',employer_stock=0,coverage=2)
+    assert digest(no_wage_learning)==digest(simulate('explore',saved=json.loads(digest(no_wage_partial))))
+    print('PASS: finite synthetic payer, balanced wage transfer, depletion, replay and unrelated learning; NOT_RUNTIME_APPROVAL')
+    # Mixed applicability: a blocked study rule must not disable unrelated work.
+    only_work=simulate('explore',place='B')
+    assert only_work['skill']==0 and not any(e['action']=='request' for e in only_work['events'])
+    assert any(e['action']=='work' for e in only_work['events'])
+    worker=simulate('explore',role='worker')
+    assert worker['skill']==0 and any(e['income'] for e in worker['events'])
+    no_work=simulate('explore',scopes={'HS-03':default_scopes['HS-03']})
+    assert no_work['skill']==1 and not no_work['prompts'] and not any(e['income'] for e in no_work['events'])
+    # Window expires after a request is accepted, before actual delivery.
+    expiring={**default_scopes,'HS-03':{**default_scopes['HS-03'],'end':2}}
+    before_boundary=simulate('explore',scopes=expiring,coverage=2)
+    assert before_boundary['response']=='accepted' and before_boundary['skill']==0
+    after_boundary=simulate('explore',scopes=expiring,saved=json.loads(digest(before_boundary)))
+    assert after_boundary['response']=='accepted' and after_boundary['skill']==0
+    assert not any(e['transfer'] for e in after_boundary['events'])
+    assert any(e['income'] for e in after_boundary['events'] if e['t']>=2)
+    assert after_boundary['events'][:len(before_boundary['events'])]==before_boundary['events']
+    assert digest(after_boundary)==digest(simulate('explore',scopes=expiring))
+    # Same later opportunity at the same local time: actual study, acceptance
+    # without delivery, and refusal must produce different legal action sets.
+    learned=simulate('explore',coverage=4)
+    promised=simulate('explore',coverage=4,deliver=False)
+    refused=simulate('explore',coverage=4,willing=False)
+    assert learned['skill']==1 and promised['response']=='accepted' and refused['response']=='refused'
+    assert promised['skill']==refused['skill']==0
+    for start,can_request in [(learned,True),(promised,False),(refused,False)]:
+        end=simulate('explore',saved=json.loads(digest(start)),later_offer=True,deliver=False)
+        tail=end['events'][len(start['events']):]
+        assert ('assist_request' in tail[0]['legalActions'])==can_request
+        assert any(e['action']=='assist_perform' for e in tail)==can_request
+        assert end['events'][:len(start['events'])]==start['events']
+        assert all(e['before']+e['income']+e['transfer']-e['cost']-e['used']==e['after']>=0 for e in tail)
+    offered=simulate('explore',saved=learned,later_offer=True,coverage=5)
+    offer_event=offered['events'][-1]
+    assert offer_event['action']=='assist_request' and offer_event['response']=='accepted'
+    study=next(e for e in learned['events'] if e['action']=='study')
+    assert offer_event['causalRefs']==[study['eventId']]
+    assert not any(e['action']=='assist_perform' for e in offered['events'])
+    decline=simulate('explore',saved=learned,later_offer=True,later_willing=False)
+    assert any(e['action']=='assist_request' and e['response']=='refused' for e in decline['events'])
+    assert not any(e['action']=='assist_perform' for e in decline['events'])
+    for unavailable in [dict(later_known=False),dict(later_capacity=False),dict(contact=False)]:
+        paused=simulate('explore',saved=learned,later_offer=True,**unavailable)
+        assert not any(e['action']=='assist_request' for e in paused['events'])
+        assert paused['skill']==1 and study in paused['events']
+    lost=simulate('explore',saved=offered,later_offer=True,later_capacity=False,coverage=6)
+    assert 'assist_perform' not in lost['events'][-1]['legalActions'] and study in lost['events']
+    recovered=simulate('explore',saved=json.loads(digest(lost)),later_offer=True)
+    done=next(e for e in recovered['events'] if e['action']=='assist_perform')
+    assert done['causalRefs']==[offer_event['eventId'],study['eventId']]
+    assert recovered['skill']==1 and sum(e['action']=='assist_perform' for e in recovered['events'])==1
+    assert all(all(ref<e['eventId'] for ref in e['causalRefs']) for e in recovered['events'])
+    continuous=simulate('explore',saved=learned,later_offer=True)
+    assert digest(continuous)==digest(simulate('explore',saved=json.loads(digest(offered)),later_offer=True))
+    assert digest(learned)==digest(simulate('explore',coverage=4))
+    print('PASS: committed learning vs unfulfilled/refused, later eligibility, independent response, actual cooperation, temporary loss/recovery and causal replay; TEST_ONLY')
+    # Same legal opportunities, different resources or persistent preferences.
+    rich=simulate('autonomous',starting_stock=12,household_need=1,later_offer=True)
+    provider=simulate('autonomous',starting_stock=12,household_need=1,later_offer=True,preference='provide')
+    scarce=simulate('autonomous',starting_stock=0,household_need=1,later_offer=True)
+    assert rich['events'][0]['legalActions']==provider['events'][0]['legalActions']==scarce['events'][0]['legalActions']
+    assert rich['events'][0]['action']=='inquire' and provider['events'][0]['action']=='work'
+    assert scarce['events'][0]['goalReason']=='known_household_shortfall'
+    assert scarce['events'][1]['goal']=='learning' and scarce['skill']==1
+    assert any(e['action']=='assist_perform' and e['goal']=='honor_commitment' for e in rich['events'])
+    assert provider['skill']==0 and all(e['goal']=='livelihood' for e in provider['events'])
+    poor=simulate('autonomous',starting_stock=0,household_need=3,later_offer=True)
+    assert poor['skill']==0 and all(e['action']=='work' for e in poor['events'])
+    rejection=simulate('autonomous',starting_stock=12,household_need=1,willing=False,later_offer=True)
+    assert rejection['response']=='refused' and rejection['skill']==0
+    assert rejection['events'][2]['goal']=='livelihood' and sum(e['action']=='request' for e in rejection['events'])==1
+    # A known accepted obligation can be temporarily unperformable. The
+    # commitment remains in the causal record; no breach policy is invented.
+    pledged=simulate('autonomous',starting_stock=12,household_need=1,later_offer=True,coverage=5)
+    assert pledged['events'][-1]['action']=='assist_request' and pledged['events'][-1]['response']=='accepted'
+    interrupted=simulate('autonomous',saved=pledged,later_offer=True,later_capacity=False,coverage=6)
+    assert interrupted['events'][-1]['goal']=='livelihood' and not any(e['action']=='assist_perform' for e in interrupted['events'])
+    recovered_goal=simulate('autonomous',saved=json.loads(digest(interrupted)),later_offer=True)
+    assert recovered_goal['events'][6]['goal']=='honor_commitment'
+    for r in (rich,provider,scarce,poor,rejection,recovered_goal):
+        assert all(e['action'] in e['legalActions'] and e['goalReason'] for e in r['events'])
+        assert all(e['before']+e['income']+e['transfer']-e['cost']-e['used']==e['after']>=0 for e in r['events'])
+    partial=simulate('autonomous',starting_stock=0,household_need=1,later_offer=True,coverage=3)
+    assert digest(scarce)==digest(simulate('autonomous',saved=json.loads(digest(partial)),later_offer=True))
+    assert digest(rich)==digest(simulate('autonomous',saved=json.loads(digest(pledged)),later_offer=True))
+    print('PASS: synthetic autonomous goal ranking, household pressure, preference contrast, refusal fallback, obligation recovery and deterministic resume; NOT_RUNTIME_APPROVAL')
+    # One continuous trajectory from frozen entry through stage transitions,
+    # an open obligation, synthetic natural terminal and current-family grant.
+    def stage_view(r):
+        events={e['action']:e for e in r['events']}
+        pledge=events.get('assist_request',{})
+        state=None
+        if pledge.get('response')=='accepted':
+            state='FULFILLED' if 'assist_perform' in events else ('EXPIRED_UNFULFILLED' if r['t']>=pledge['due'] else 'OPEN')
+        stage='cooperation' if state else ('development' if 'study' in events else 'livelihood')
+        return dict(stage=stage,obligation=state,due=pledge.get('due'),runId=r['identity']['id'],time=r['t'])
+    canon=family();before_family=digest(canon)
+    frozen=enter(canon,'CONTINUOUS','A',0)
+    identity={k:frozen[k] for k in ('id','actor','start','limit','trait')}
+    args=dict(starting_stock=12,household_need=1,later_offer=True,identity=identity,assist_due=7)
+    first=simulate('autonomous',coverage=4,**args)
+    before=digest(first);assert stage_view(first)['stage']=='development' and digest(first)==before
+    pledge=simulate('autonomous',saved=json.loads(digest(first)),later_offer=True,coverage=5)
+    before=digest(pledge);assert stage_view(pledge)==dict(stage='cooperation',obligation='OPEN',due=7,runId='CONTINUOUS',time=5)
+    assert digest(pledge)==before and digest(canon)==before_family
+    assert pledge['identity']==identity and pledge['events'][:len(first['events'])]==first['events']
+    assert settle(canon,dict(id=identity['id'],actor=identity['actor'],ended=False,done=True),True)=='BLOCKED_DECISION'
+    assert digest(canon)==before_family
+    # A temporary lack of capacity crosses the stage boundary without changing
+    # the original commitment or giving a new life identity.
+    delayed=simulate('autonomous',saved=pledge,later_offer=True,later_capacity=False,coverage=6)
+    assert stage_view(delayed)['obligation']=='OPEN' and delayed['terminal'] is None
+    assert delayed['identity']==identity and delayed['assist_due']==7 and delayed['skill']==1
+    paused=deepcopy(delayed)
+    assert digest(simulate('autonomous',saved=paused,later_offer=True,coverage=6))==digest(delayed)
+    # Canonical family advances independently while the local run is paused.
+    assert sync(canon,8,8)=='OK'
+    current_family=digest(canon);assert digest(delayed)==digest(paused)
+    finish=simulate('autonomous',saved=json.loads(digest(delayed)),later_offer=True)
+    same=simulate('autonomous',saved=delayed,later_offer=True)
+    assert digest(finish)==digest(same)
+    assert finish['identity']==identity and finish['ended'] and stage_view(finish)['obligation']=='FULFILLED'
+    assert finish['terminal']['at']==identity['limit'] and finish['events'][-1]['terminal']==finish['terminal']
+    assert finish['events'][:len(delayed['events'])]==delayed['events']
+    performed=next(e for e in finish['events'] if e['action']=='assist_perform')
+    accepted=next(e for e in finish['events'] if e['action']=='assist_request')
+    assert performed['t']+1==accepted['due'] and accepted['eventId'] in performed['causalRefs']
+    assert digest(canon)==current_family
+    # Expiry does not erase the learned fact or grant a success at terminal.
+    expired=simulate('autonomous',saved=pledge,later_offer=True,later_capacity=False)
+    assert expired['ended'] and stage_view(expired)['obligation']=='EXPIRED_UNFULFILLED'
+    assert expired['skill']==1 and not any(e['action']=='assist_perform' for e in expired['events'])
+    # Existing isolated settlement policy, only from actual completed cooperation.
+    receipt=dict(id=identity['id'],actor=identity['actor'],ended=bool(finish['terminal']),done=any(e['action']=='assist_perform' for e in finish['events']))
+    assert settle(canon,receipt,False)=='BLOCKED_DECISION' and digest(canon)==current_family
+    assert settle(canon,receipt,True)==[3,1] and settle(canon,receipt,True)==[3,1]
+    assert canon['clock']==8 and canon['people']==json.loads(current_family)['people'] and canon['events']==json.loads(current_family)['events']
+    assert canon['resource']==13 and canon['fame']==3
+    next_run=enter(canon,'NEXT-CONTINUOUS','C',0)
+    assert next_run['actor']=='C' and next_run['start']==8 and next_run['skill']==0 and not next_run['events']
+    # Same entry parameters and legal commands, uninterrupted vs serialized.
+    continuous=simulate('autonomous',**args)
+    assert digest(continuous)==digest(simulate('autonomous',saved=json.loads(digest(pledge)),later_offer=True))
+    assert digest(finish)==digest(simulate('autonomous',saved=json.loads(digest(delayed)),later_offer=True))
+    print('PASS: continuous entry, study, stage projection, open obligation, expiry/recovery, synthetic lifespan, current-family settlement and next generation; TEST_ONLY')
+    print('PASS: independent synthetic scope windows, place/role contrasts, expiry after acceptance, boundary replay; NOT_RUNTIME_APPROVAL')
     print('PASS: 12 opportunity trajectories plus accepted/unfulfilled, lost contact and restored delivery contrasts; TEST_ONLY')
     print('TEST_ONLY recovery contrast:',[(x['skill'],x['unmet'],len(x['prompts'])) for x in (a,b)])
 
@@ -345,3 +571,220 @@ def verify_diverse_results_and_entry():
     print('TEST_ONLY paths (skill, unmet, fulfilled):',[(x['skill'],x['unmet'],x['fulfilled']) for x in (a,b,c,d)])
 
 if __name__=='__main__': verify_diverse_results_and_entry()
+
+# Shared time and material competition; isolated TEST_ONLY deadline policy.
+def verify_parallel_deadlines():
+    def event(r, kind, refs=(), **data):
+        eid=len(r['events'])+1
+        r['events'].append(dict(eventId=eid,t=r['t'],kind=kind,causalRefs=list(refs),**data))
+        return eid
+    def initial(stock=2, deadline=3, boundary='inclusive_finish_first'):
+        r=dict(t=0,stock=stock,initialStock=stock,busy=None,events=[],obligations={},boundary=boundary,npcStock=1)
+        for ident,recipient in [('care','B'),('repair','C')]:
+            eid=event(r,'initial_accepted_commitment',task=ident,actor='A',recipient=recipient,due=deadline)
+            r['obligations'][ident]=dict(due=deadline,state='OPEN',source=eid,recipient=recipient)
+        return r
+    def options(r):
+        if r['busy'] or r['boundary']!='inclusive_finish_first': return []
+        return sorted(k for k,o in r['obligations'].items()
+                      if o['state']=='OPEN' and r['t']+2<=o['due'] and r['stock']>=1)
+    def start(r, task, *, accepted=None):
+        if r['boundary']!='inclusive_finish_first': return 'BLOCKED_POLICY'
+        if r['busy']: return 'ILLEGAL'
+        if task=='prepare':
+            duration=4; cost=0; refs=[]
+        elif task=='amend_repair':
+            o=r['obligations']['repair']
+            if o['state']!='OPEN' or r['t']+1>o['due'] or accepted is None: return 'ILLEGAL'
+            duration=1; cost=0; refs=[o['source']]
+        elif task in options(r):
+            duration=2; cost=1; refs=[r['obligations'][task]['source']]
+        else: return 'ILLEGAL'
+        r['stock']-=cost
+        eid=event(r,'start',refs,task=task,cost=cost,ends=r['t']+duration)
+        r['busy']=dict(task=task,end=r['t']+duration,source=eid,accepted=accepted)
+        return 'OK'
+    def advance(r,target):
+        if r['boundary']!='inclusive_finish_first': return 'BLOCKED_POLICY'
+        assert target>=r['t']
+        while r['t']<target:
+            r['t']+=1
+            # Independent NPC action occurs even while A is preparing/working.
+            if r['t']==1 and r['npcStock']:
+                r['npcStock']-=1
+                event(r,'npc_own_action',actor='D',cost=1)
+            b=r['busy']
+            if b and b['end']==r['t']:
+                task=b['task']
+                if task=='amend_repair':
+                    o=r['obligations']['repair']
+                    if b['accepted'] and o['state']=='OPEN':
+                        eid=event(r,'amend_accepted',[b['source'],o['source']],task='repair',oldDue=o['due'],newDue=5)
+                        o.update(due=5,source=eid)
+                    else: event(r,'amend_refused',[b['source'],o['source']],task='repair')
+                elif task in r['obligations']:
+                    o=r['obligations'][task]
+                    assert o['state']=='OPEN' and r['t']<=o['due']
+                    o.update(state='FULFILLED',result=event(r,'fulfilled',[b['source'],o['source']],task=task))
+                else: event(r,'prepared',[b['source']],task=task)
+                r['busy']=None
+            # Frozen synthetic boundary: completion at due time precedes expiry.
+            for task,o in sorted(r['obligations'].items()):
+                if o['state']=='OPEN' and r['t']>=o['due']:
+                    o.update(state='EXPIRED_UNFULFILLED',result=event(r,'expired',[o['source']],task=task))
+        return 'OK'
+    def outcome(r): return {k:o['state'] for k,o in r['obligations'].items()}
+    def schedule(first=None, stock=2, deadline=3):
+        r=initial(stock,deadline)
+        assert start(r,first or options(r)[0])=='OK'
+        before=digest(r);assert start(r,'repair')=='ILLEGAL' and digest(r)==before
+        advance(r,2)
+        if options(r): assert start(r,options(r)[0])=='OK'
+        advance(r,5)
+        return r
+    a=schedule('care');b=schedule('repair')
+    assert outcome(a)==dict(care='FULFILLED',repair='EXPIRED_UNFULFILLED')
+    assert outcome(b)==dict(care='EXPIRED_UNFULFILLED',repair='FULFILLED')
+    assert digest(a)==digest(schedule())  # no player input: stable test order
+    both=schedule('care',deadline=5)
+    assert set(outcome(both).values())=={'FULFILLED'} and both['stock']==0
+    scarce=schedule('care',stock=1,deadline=5)
+    assert outcome(scarce)==outcome(a) and scarce['stock']==0
+    amended=initial();assert start(amended,'amend_repair',accepted=True)=='OK';advance(amended,1)
+    assert amended['obligations']['repair']['due']==5
+    assert start(amended,'care')=='OK';advance(amended,3)
+    assert amended['obligations']['care']['state']=='FULFILLED'  # exact boundary
+    assert start(amended,'repair')=='OK';advance(amended,5)
+    assert set(outcome(amended).values())=={'FULFILLED'}
+    rejected=initial();assert start(rejected,'amend_repair',accepted=False)=='OK';advance(rejected,1)
+    assert rejected['obligations']['repair']['due']==3
+    assert start(rejected,'care')=='OK';advance(rejected,3);advance(rejected,5)
+    assert outcome(rejected)==outcome(a)
+    prep=initial();assert start(prep,'prepare')=='OK'
+    frozen=digest(prep);assert start(prep,'care')=='ILLEGAL' and digest(prep)==frozen
+    advance(prep,2);mid=json.loads(digest(prep));advance(prep,5)
+    advance(mid,3);assert mid['busy'] and set(outcome(mid).values())=={'EXPIRED_UNFULFILLED'}
+    advance(mid,5);assert digest(mid)==digest(prep)
+    assert any(e['kind']=='npc_own_action' and e['t']==1 for e in prep['events'])
+    assert any(e['kind']=='prepared' and e['t']==4 for e in prep['events'])
+    late=initial();advance(late,2);before=digest(late)
+    assert start(late,'care')=='ILLEGAL' and digest(late)==before
+    missing=initial(boundary=None);before=digest(missing)
+    assert start(missing,'care')==advance(missing,2)=='BLOCKED_POLICY' and digest(missing)==before
+    for r in (a,b,both,scarce,amended,rejected,prep):
+        assert r['stock']==r['initialStock']-sum(e.get('cost',0) for e in r['events'] if e['kind']=='start')>=0
+        assert all(all(x<e['eventId'] for x in e['causalRefs']) for e in r['events'])
+        starts=[e for e in r['events'] if e['kind']=='start']
+        assert all(x['ends']<=y['t'] for x,y in zip(starts,starts[1:]))
+    print('PASS: shared time/material, two obligations, accepted/refused amendment, exact/late deadline, intermediate NPC event, segmented resume; TEST_ONLY')
+
+if __name__=='__main__': verify_parallel_deadlines()
+
+# Third-party capacity and directional knowledge; synthetic finite labor only.
+def verify_social_causality():
+    def initial(capacity=1, demand=True):
+        return dict(t=0,initialCapacity=capacity,remaining=capacity,commitments={},events=[],
+                    known={k:[] for k in ('A','B','C','D')},messages=[],needs={'A':True,'C':demand})
+    def fact(r,kind,actors,refs=(),**data):
+        eid=len(r['events'])+1
+        r['events'].append(dict(eventId=eid,t=r['t'],kind=kind,actors=actors,causalRefs=list(refs),**data))
+        for actor in actors: r['known'][actor].append(eid)
+        return eid
+    def get(r,eid): return r['events'][eid-1]
+    def free(r): return r['remaining']-sum(o['state']=='OPEN' for o in r['commitments'].values())
+    def request(r,actor,willing=True):
+        # C can ask without knowing B's private capacity; demand is not a promise.
+        if not r['needs'][actor] or actor in r['commitments']: return 'ILLEGAL'
+        asked=fact(r,'request',[actor,'B'],requester=actor)
+        accepted=free(r)>0 and willing
+        # Public response contains no hidden allocation causes.
+        eid=fact(r,'accepted' if accepted else 'refused',[actor,'B'],[asked],requester=actor)
+        if accepted: r['commitments'][actor]=dict(state='OPEN',source=eid)
+        return 'accepted' if accepted else 'refused'
+    def fulfill(r,actor):
+        o=r['commitments'].get(actor)
+        if not o or o['state']!='OPEN' or r['remaining']<1: return 'ILLEGAL'
+        r['remaining']-=1;r['needs'][actor]=False
+        eid=fact(r,'fulfilled',[actor,'B'],[o['source']],requester=actor,provider='B')
+        o.update(state='FULFILLED',result=eid)
+        return eid
+    def observe(r,actor,eid,witness):
+        if not witness or get(r,eid)['kind']!='fulfilled': return 'ILLEGAL'
+        if eid in r['known'][actor]: return 'ALREADY_KNOWN'
+        fact(r,'observed',[actor],[eid],original=eid)
+        r['known'][actor].append(eid)
+        return 'OK'
+    def send(r,sender,recipient,eid,arrives,channel=True):
+        if not channel or eid not in r['known'][sender] or arrives<=r['t']: return 'ILLEGAL'
+        if get(r,eid)['kind']!='fulfilled': return 'ILLEGAL'
+        sent=fact(r,'sent',[sender],[eid],original=eid,recipient=recipient,arrives=arrives)
+        r['messages'].append(dict(sender=sender,recipient=recipient,original=eid,source=sent,arrives=arrives,delivered=False))
+        return 'OK'
+    def advance(r,target):
+        assert target>=r['t']
+        for t in range(r['t']+1,target+1):
+            r['t']=t
+            for msg in r['messages']:
+                if not msg['delivered'] and msg['arrives']==t:
+                    k=msg['recipient']; eid=msg['original']
+                    fact(r,'received',[k],[msg['source'],eid],original=eid,sender=msg['sender'])
+                    if eid not in r['known'][k]: r['known'][k].append(eid)
+                    msg['delivered']=True
+    def reliability(r,observer,subject):
+        # Evidence is directional and deduplicated by the original fact.
+        if observer==subject:return []
+        return sorted({eid for eid in r['known'][observer]
+                       if get(r,eid)['kind']=='fulfilled' and get(r,eid)['provider']==subject})
+    def visible(r,actor):
+        # Filter before projection: hidden events and references do not leak.
+        allowed=set(r['known'][actor])
+        return [dict(e,causalRefs=[ref for ref in e['causalRefs'] if ref in allowed])
+                for e in r['events'] if e['eventId'] in allowed]
+    open_only=initial();assert request(open_only,'A')=='accepted'
+    assert free(open_only)==0 and open_only['remaining']==1 and open_only['needs']['A']
+    assert reliability(open_only,'A','B')==reliability(open_only,'C','B')==[]
+    assert request(open_only,'C')=='refused'
+    assert len(open_only['commitments'])==1
+    base=initial();assert request(base,'A')=='accepted';source=fulfill(base,'A')
+    assert base['remaining']==free(base)==0 and not base['needs']['A'] and base['needs']['C']
+    assert reliability(base,'A','B')==[source] and reliability(base,'B','A')==[]
+    seen,delayed,unaware=[deepcopy(base) for _ in range(3)]
+    assert observe(seen,'C',source,True)=='OK'
+    assert send(delayed,'A','C',source,2)=='OK'
+    prior=digest(unaware)
+    assert observe(unaware,'C',source,False)==send(unaware,'C','D',source,2)=='ILLEGAL'
+    assert digest(unaware)==prior
+    for r in (seen,delayed,unaware):
+        assert request(r,'C')=='refused'  # same actual capacity, independent of knowledge
+        assert len(r['commitments'])==1 and r['needs']['C']
+    assert reliability(seen,'C','B')==[source] and reliability(delayed,'C','B')==reliability(unaware,'C','B')==[]
+    assert source not in [e['eventId'] for e in visible(delayed,'C')]
+    assert all(source not in e['causalRefs'] for e in visible(unaware,'C'))
+    # Delay and retransmission retain one original item of evidence.
+    assert send(delayed,'B','C',source,3)=='OK'
+    advance(delayed,1);saved=json.loads(digest(delayed))
+    assert reliability(delayed,'C','B')==[]
+    advance(delayed,2);assert reliability(delayed,'C','B')==[source]
+    advance(delayed,3);advance(saved,3);assert digest(delayed)==digest(saved)
+    assert reliability(delayed,'C','B')==[source] and reliability(delayed,'D','B')==[]
+    assert sum(e['kind']=='received' for e in visible(delayed,'C'))==2
+    # With actual surplus, a subsequent request may succeed, not automatically.
+    spare=initial(2);assert request(spare,'A')=='accepted';fulfill(spare,'A')
+    assert 'C' not in spare['commitments'] and request(spare,'C')=='accepted'
+    assert spare['needs']['C'] and spare['remaining']==1 and free(spare)==0
+    fulfill(spare,'C');assert not spare['needs']['C'] and spare['remaining']==0
+    unwilling=initial(2);assert request(unwilling,'A')=='accepted';fulfill(unwilling,'A')
+    assert request(unwilling,'C',False)=='refused' and unwilling['remaining']==1
+    first_refused=initial();assert request(first_refused,'A',False)=='refused'
+    assert request(first_refused,'C')=='accepted';fulfill(first_refused,'C')
+    no_need=initial(2,False);assert request(no_need,'A')=='accepted';fulfill(no_need,'A')
+    before=digest(no_need);assert request(no_need,'C')=='ILLEGAL' and digest(no_need)==before
+    for r in (open_only,seen,delayed,unaware,spare,unwilling,first_refused,no_need):
+        assert r['remaining']==r['initialCapacity']-sum(e['kind']=='fulfilled' for e in r['events'])
+        assert free(r)>=0
+        assert all(all(x<e['eventId'] for x in e['causalRefs']) for e in r['events'])
+        for actor in r['known']:
+            assert all(all(x in r['known'][actor] for x in e['causalRefs']) for e in visible(r,actor))
+    print('PASS: third-party capacity vs knowledge, directional memory, delayed/duplicate evidence, independent later request and resume; TEST_ONLY')
+
+if __name__=='__main__': verify_social_causality()

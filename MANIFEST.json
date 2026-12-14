@@ -7,38 +7,38 @@
     },
     {
       "path": "00-START-HERE/CODEX_KICKOFF.md",
-      "sizeBytes": 7115,
-      "sha256": "6b8b6e316511d890875cc790f8761b9648771c06f4aa803ee7d643833b90b6de"
+      "sizeBytes": 7552,
+      "sha256": "541bad7ff32abc1f8e5de5c2387da06ed98347799f0dfbd78e77394a537ae00e"
     },
     {
       "path": "00-START-HERE/CONTENT_AND_ART_DELIVERY_GUIDE.md",
-      "sizeBytes": 18705,
-      "sha256": "7a683af886e399535fccc9881816b1a21506b157d37007ba17a5c0b5d742e64e"
+      "sizeBytes": 19572,
+      "sha256": "ff7790fe86ff3c7e1ad5061caf9137cc69df2778383b41fbfa2492ed5d3678ed"
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
-      "sizeBytes": 4116,
-      "sha256": "1428e6daea310521a0e484274c6c7cb9c05c265543f562824f5d5132955d1d3b"
+      "sizeBytes": 8419,
+      "sha256": "c5a24d33276059efcce85fe5895f2336fc04e4c08c1b524a24d8812d108dcbbb"
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
-      "sizeBytes": 6515,
-      "sha256": "2d4097777cb059f8c4b491a7fbde9122b81dd900ca667ed2fb15444c5e1b7229"
+      "sizeBytes": 17191,
+      "sha256": "6bdb6ffdcbb80aac81e7a4994be91c8f6c1de0de35a13edc70a59fcda98a3996"
     },
     {
       "path": "00-START-HERE/GAME_PRODUCTION_BRIEF.md",
-      "sizeBytes": 2985,
-      "sha256": "7a216fe3d460b7621a892a0c4052f906cddf0c8f0db888c44c94520ee754bd1d"
+      "sizeBytes": 3253,
+      "sha256": "33ff77ab412d2c8c08ca43eae4aad393ce2a428d351efdef9d33bf9cf56664da"
     },
     {
       "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
-      "sizeBytes": 4741,
-      "sha256": "8c5fdb9673bc3455ee6e408337de32a358dc2bcf41cb87aba91aed5b3b469e22"
+      "sizeBytes": 11455,
+      "sha256": "3d814409ebf67fbb1ca002e12fb807db578362b8813cd7db065fc78322119522"
     },
     {
       "path": "00-START-HERE/START.md",
-      "sizeBytes": 7912,
-      "sha256": "9a94a84efdd3aee90a3ac47a62da745e4b0809331c4207e044027f1e5498d779"
+      "sizeBytes": 8004,
+      "sha256": "000ccf89d176f094f34f4911a2ea9d0f074c569ad0a229b6ef0e3849953e8327"
     },
     {
       "path": "01-GAME-DESIGN/CORE_GAME.md",
@@ -67,8 +67,8 @@
     },
     {
       "path": "03-GAMEPLAY/NPC_INTERACTION_AND_COMMITMENTS.md",
-      "sizeBytes": 8396,
-      "sha256": "cc54de87f93555eadb65855e5d61f706a331b06a7f607567b4cb9d979f732fca"
+      "sizeBytes": 11671,
+      "sha256": "3703ceec09840e32339a533318bad58038df5cb38585006f27a30cf318beeabb"
     },
     {
       "path": "03-GAMEPLAY/OFFLINE_AND_AUTH.md",
@@ -87,13 +87,13 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
-      "sizeBytes": 5325,
-      "sha256": "7475a9023e0e34d3021690bbaa0b78407820e95f8a5241cdc45bc2fb3530a75f"
+      "sizeBytes": 13104,
+      "sha256": "fa63654b456df0211eec5b411d1a20731e78c40448e1a998d8e0a0782fc0cddf"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
-      "sizeBytes": 26254,
-      "sha256": "731d7e4b5a939aa4dcd582ca1e97b79d0ed64f1e0d9bfb78643100e4b9183304"
+      "sizeBytes": 30035,
+      "sha256": "cc01a313625b600ec42867cd046ff499fab2c4ead3dac358467346c1f51000a4"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/README.md",
@@ -102,13 +102,13 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
-      "sizeBytes": 17979,
-      "sha256": "8401d2663649dd15bc8929bcbb067898dfca8909892b0864d183645f4b85f4db"
+      "sizeBytes": 20473,
+      "sha256": "9758da3e3683895c89768766f662931181c4179ac470b2909519dcc653e8e50f"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
-      "sizeBytes": 4538,
-      "sha256": "e4c3e027da6d294b9bce7fb528f473ede2ebc00462328e9811b37b3b2c690bd4"
+      "sizeBytes": 5968,
+      "sha256": "4bfff938747ad66964c661bdb493f3ff6159cefc24e7fb77b68ba6a8387e19a7"
     },
     {
       "path": "04-UI-UX/INTERACTION_AND_COMPONENTS.md",
@@ -132,13 +132,13 @@
     },
     {
       "path": "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
-      "sizeBytes": 5459,
-      "sha256": "741fb3b9defff14c3e89b7efb268fd3e250a0d27aa167f22a681d55ced9f1463"
+      "sizeBytes": 5931,
+      "sha256": "178160509790b72f41932d1c9150cd63101fb32e05643d8dee3c6805ec4f41a1"
     },
     {
       "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
-      "sizeBytes": 6444,
-      "sha256": "9f21b9d314005ffb648f1d967fb739543fd25fb74c471b0357832c53fb5178d1"
+      "sizeBytes": 7361,
+      "sha256": "cbd4f8ec6cb8cc74e19db56cb6c71524604eaefad9cd04bf8caaa0512a6634ba"
     },
     {
       "path": "04-UI-UX/SCREENS/ACTION_RESULT.md",
@@ -212,8 +212,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/RANDOM_PERSON_PREVIEW.md",
-      "sizeBytes": 1289,
-      "sha256": "ae5b89a5bc3b613df3e4de9b737aabc8fc5aa174cfda7bd7dc403d6578ac0bbf"
+      "sizeBytes": 1410,
+      "sha256": "ee2df2eeb53bc009e29d4135acd928e85c855fe90c5f2ed9cb2294681fafbbec"
     },
     {
       "path": "04-UI-UX/SCREENS/RESIDENCES.md",
@@ -222,8 +222,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_END.md",
-      "sizeBytes": 2153,
-      "sha256": "09632b5670b749751783fac12f2be2e3a7b37706750488d58b77d5672841d02b"
+      "sizeBytes": 3557,
+      "sha256": "1cf7bbd242b4970a2144de8f44cdd69988de00e243606ab73b3982abdb2a72f2"
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_ENTRY_CHOICE.md",
@@ -247,8 +247,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
-      "sizeBytes": 1081,
-      "sha256": "cb08baae73082653758afd123fafc49df6df3647a5a6a19f95d1d1d940c7b028"
+      "sizeBytes": 1202,
+      "sha256": "b519d08401a35229815825424ba0a245a344bacb368befbab785de71fcd73332"
     },
     {
       "path": "04-UI-UX/SCREENS/TARGET_PERSON_SELECTION.md",
@@ -262,13 +262,13 @@
     },
     {
       "path": "04-UI-UX/UI_COMPONENT_CONTRACT.json",
-      "sizeBytes": 97068,
-      "sha256": "290c62f231bee1f3eb67cb06628c3a925c62ebf479d33d9ab2d9abfacd6694c3"
+      "sizeBytes": 102503,
+      "sha256": "0d8d4272f3eee7c8f1b89b14989992429280bfe6a29c5da5153d408d601a3e43"
     },
     {
       "path": "05-ART-ASSETS/ASSET_CATALOG.json",
-      "sizeBytes": 3281,
-      "sha256": "fddd5851556eb96f1aeddb97a2f777754695431b72567648f6ee1aa0451f47d4"
+      "sizeBytes": 3370,
+      "sha256": "ba77e4e0fd7c3ea1c1a1a8a023f99db4a4114c9461779630acd6c53122d2f295"
     },
     {
       "path": "05-ART-ASSETS/ASSET_REVIEW_EXTERNAL.json",
@@ -307,13 +307,13 @@
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
-      "sizeBytes": 12414,
-      "sha256": "6605b1c60c88bb0d243484bd90aa6028f771951c7237e9888db2051157169640"
+      "sizeBytes": 15707,
+      "sha256": "96d640b9907617fbd26218f6d4d7d2de184675acab1a54fb2e1516b4099601d5"
     },
     {
       "path": "05-ART-ASSETS/SCENE_RUNTIME_BINDING.json",
-      "sizeBytes": 5378,
-      "sha256": "a2e30931b64bf4bad1cdde62f13bb50c089e7868220d5afd10d2092e78cfed40"
+      "sizeBytes": 6340,
+      "sha256": "2836ee90b698a0d4aa078cf721cc7941ea0e468768be5d059b58c99f52c5806e"
     },
     {
       "path": "05-ART-ASSETS/SCREEN_VS_SCENE_CONTRACT.md",
@@ -322,8 +322,8 @@
     },
     {
       "path": "05-ART-ASSETS/VISUAL_SYSTEM.md",
-      "sizeBytes": 3356,
-      "sha256": "92441375d9005158456813468113eae33305c2c2054f3c6636748f83728b94f5"
+      "sizeBytes": 4779,
+      "sha256": "7b2b914666e35a7ee767621e7155e9fbe2053136740003e041e787e1f04200a7"
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_ART_HANDOFF.md",
@@ -357,8 +357,8 @@
     },
     {
       "path": "06-DATA-CONTRACTS/ENTRY_VERTICAL_SLICE.json",
-      "sizeBytes": 5218,
-      "sha256": "0df544b255047a778ea4fd54123209588fac1f850355e423f83237a6b8d9a30f"
+      "sizeBytes": 5723,
+      "sha256": "c8e5624c429ab172bbb6310d4fe4e23a2035ffa0336f5a22f08476b8b9b3f4a1"
     },
     {
       "path": "06-DATA-CONTRACTS/STATE_BOUNDARIES.md",
@@ -382,8 +382,8 @@
     },
     {
       "path": "07-ENGINEERING/TECHNICAL_ARCHITECTURE.md",
-      "sizeBytes": 9566,
-      "sha256": "805d0685330b90259407d57fe826bb3ec6a4ad00e642beecb02fbc1572cfa0dd"
+      "sizeBytes": 10207,
+      "sha256": "5eeb98d9e45ebc47a1548233ede3f7e36e92f8588c9b338c060c865301e01952"
     },
     {
       "path": "07-ENGINEERING/VALIDATION_AND_MILESTONES.md",
@@ -397,18 +397,18 @@
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
-      "sizeBytes": 17054,
-      "sha256": "135dec89ccbc4a59811d1f31d0da6ea4cfca039e383980dfcacccbb9b4975f1d"
+      "sizeBytes": 21773,
+      "sha256": "0146ae1b935508d1072e752cc8e1ab4626cb2398d9766ce6e129774c22b60adb"
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
-      "sizeBytes": 7903,
-      "sha256": "eb347e188b9af1a2c6429b618e9cecb88421001263046670ff5835db619281eb"
+      "sizeBytes": 8225,
+      "sha256": "0fcb215fea1ed0dbf735a55ea420acd7a49593b4c205112c834897586be3f11f"
     },
     {
       "path": "08-QA/PACKAGE_INTEGRITY.md",
-      "sizeBytes": 3811,
-      "sha256": "f8bcf40d98d52ec5f55e1caf2309e132495d13c88b5fcb77af746c6b2f85ed0e"
+      "sizeBytes": 4059,
+      "sha256": "fa50e26dab2aa48d801c7c6f02d317690f5470a22edd823e068f06a7999654ab"
     },
     {
       "path": "08-QA/REBUILD_MANIFEST.py",
@@ -427,13 +427,13 @@
     },
     {
       "path": "08-QA/VALIDATE_LIFETIME_FAMILY_FIXTURE.py",
-      "sizeBytes": 23260,
-      "sha256": "d835ec329e05bc7bfca77bb165182508bc2c5117d6b7aa81a12c307329255956"
+      "sizeBytes": 55568,
+      "sha256": "8317fd461d7830e367d0f068261089f72a89622779089121773d474b3cf5c73b"
     },
     {
       "path": "08-QA/VALIDATE_MINIMAL_LIFE_FIXTURE.py",
-      "sizeBytes": 4947,
-      "sha256": "26954c096ab87635fdf410f579d8c58f472f8281b229a337a771a26c98da2ed7"
+      "sizeBytes": 11528,
+      "sha256": "320133cdc4c3d2e5df8591988ebacfb8004fb6af477c729dfa1f9a4ba476df9c"
     },
     {
       "path": "08-QA/VALIDATE_PACKAGE.py",
@@ -442,13 +442,13 @@
     },
     {
       "path": "08-QA/VALIDATE_UI_COMPONENTS.py",
-      "sizeBytes": 10148,
-      "sha256": "c6fd26b35e9908f5718e63c0e6b92ee7364b549827829c71effef7f6e585da93"
+      "sizeBytes": 13204,
+      "sha256": "aca4fa97cf35982287d21ae0e9ca78be37eacd1924644c7aa7a2941495666994"
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",
-      "sizeBytes": 6441,
-      "sha256": "669b30b6251904506f36b03ef8e653766834e838b946cd17b62d3b70a5122264"
+      "sizeBytes": 8979,
+      "sha256": "f64c6af5bae374c901bb0cfd730327ce9a759fee0430af56536a1e957e181f04"
     },
     {
       "path": "08-QA/VERIFY_RESOURCE_SYNC.py",
@@ -457,8 +457,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
-      "sizeBytes": 7790,
-      "sha256": "da543ec5b2788898644a7ddf0d0a83e914c37c9db6a427e3e4efb29813347f8f"
+      "sizeBytes": 12104,
+      "sha256": "6feb8e171436298e59c08d17a55edec8a965a57625bc27efaa82bad96c02b5a7"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_EVIDENCE_SCHEMA.md",
@@ -577,8 +577,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/SOURCES.json",
-      "sizeBytes": 37793,
-      "sha256": "ffada78a0f8cb2cf861ba5dcee6334176f690f55c94349fbc4052cf9b5ad087f"
+      "sizeBytes": 46480,
+      "sha256": "b71a73f8f009c8037e594c541ee28a624fe5c513872eacc6f1c5fc9a1e6c61e9"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_FIVE_CITY_CONNECTIVITY.py",
@@ -592,8 +592,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_GEO_FOUNDATION.py",
-      "sizeBytes": 2202,
-      "sha256": "462395aee301e646ca831f6b4345c933c44e02c25f6f2aa927196dcf72a39d3a"
+      "sizeBytes": 5042,
+      "sha256": "27f91c8900d79778c31952fc8714645458c58b9f206d451b6fde91a39ee63b56"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_HISTORICAL_SAMPLE.py",
@@ -672,8 +672,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py",
-      "sizeBytes": 4661,
-      "sha256": "f1fecc62669ed5b310a0993c1337d3f0b25711a12e445991729ec0becceea03e"
+      "sizeBytes": 5681,
+      "sha256": "4d64aed06549193c0c5963bcc545fb76486aa7e6326d4ee69a5e56e87b4f4b5f"
     },
     {
       "path": "10-AGENT-OPERATIONS/ACCEPTANCE_RECORD_TEMPLATE.json",
@@ -687,8 +687,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/ART_COMMISSION_AND_ACCEPTANCE.md",
-      "sizeBytes": 3872,
-      "sha256": "422460ea62a5b0da8e5985eb96df360221ba797846e4de063883ca3a022d5fdc"
+      "sizeBytes": 5943,
+      "sha256": "36ba19ff3c7a5c39fc1570d13d5054641ddec67550ed904ef5c0488518e2f6c4"
     },
     {
       "path": "10-AGENT-OPERATIONS/CHANGE_CONTROL.md",
@@ -802,8 +802,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_EVENT_SCHEMA.json",
-      "sizeBytes": 1573,
-      "sha256": "59638c720ee7c0331b8165ffa0678ed1ec17ab563b6fb9ec4c3f842857d03ba9"
+      "sizeBytes": 1644,
+      "sha256": "eca34114479f602675e4a325a5b83eae7d30a3959643074125cf1f0580574581"
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_HANDOFF_MATRIX.md",
@@ -832,8 +832,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/VALIDATE_DISPATCH_INTEGRATION.py",
-      "sizeBytes": 1923,
-      "sha256": "2af796ece8ac44177a41935502ad83f8817510b74206c30a0752dff8965bbf08"
+      "sizeBytes": 2178,
+      "sha256": "a7b9cd0eac4c4a73196c30d1b500d370495d147d1f9874b42b900d0398f41747"
     },
     {
       "path": "10-AGENT-OPERATIONS/VALIDATE_OPS_PREFLIGHT.py",
@@ -847,8 +847,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/VERIFY_EXTERNAL_TASK_EVENTS.py",
-      "sizeBytes": 15129,
-      "sha256": "4351b7a82c92c02350cbe67fb89349e52c409c6b9a36c7647e55205d4358af2c"
+      "sizeBytes": 20466,
+      "sha256": "62821b6b516d471d1db347568d7a4b40dbc2e2f1e2a4a1a982f560f395fc0479"
     },
     {
       "path": "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",
@@ -892,8 +892,8 @@
     },
     {
       "path": "README.md",
-      "sizeBytes": 1591,
-      "sha256": "50bf15b4d120b96f26f8492c2a7798a62bcdcd1a119557268795509e60ff4c38"
+      "sizeBytes": 1664,
+      "sha256": "f6a5c234c636742c556ad032b59270f5fe76ed8f039ebb0cef04cf65206a6005"
     }
   ]
 }
