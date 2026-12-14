@@ -57,6 +57,11 @@ for s in samples:
  assert set(s['requestRequiredConditions']+s['postResponseRequiredConditions'])==set(s['designRequiredConditions'])
  request={k:True for k in s['requestRequiredConditions']}
  assert evaluate(s,request,test_mode=True,scope_match=True,stage='request')=='TEST_OPPORTUNITY_ONLY';checks+=1
+ # Reject missing or false request-stage prerequisites independently of response conditions.
+ assert evaluate(s,request,test_mode=False,scope_match=True,stage='request')=='NOT_ADMITTED';checks+=1
+ for k in request:
+  assert evaluate(s,{**request,k:False},test_mode=True,scope_match=True,stage='request')=='CONDITIONS_UNMET';checks+=1
+  assert evaluate(s,{a:v for a,v in request.items() if a!=k},test_mode=True,scope_match=True,stage='request')=='CONDITIONS_UNMET';checks+=1
  for k in s['postResponseRequiredConditions']:
   assert evaluate(s,{**request,k:False},test_mode=True,scope_match=True,stage='request')=='TEST_OPPORTUNITY_ONLY';checks+=1
   assert evaluate(s,{**request,k:False},test_mode=True,scope_match=True)=='CONDITIONS_UNMET';checks+=1

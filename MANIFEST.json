@@ -672,8 +672,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/VALIDATE_SOCIAL_CONSTRAINTS.py",
-      "sizeBytes": 5207,
-      "sha256": "259b9f6bec6be20cf5f5b9404f3fba4e8269a9057c507496a938110050f6c83e"
+      "sizeBytes": 5681,
+      "sha256": "4d64aed06549193c0c5963bcc545fb76486aa7e6326d4ee69a5e56e87b4f4b5f"
     },
     {
       "path": "10-AGENT-OPERATIONS/ACCEPTANCE_RECORD_TEMPLATE.json",
