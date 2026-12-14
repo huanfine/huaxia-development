@@ -132,8 +132,8 @@
     },
     {
       "path": "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
-      "sizeBytes": 5459,
-      "sha256": "741fb3b9defff14c3e89b7efb268fd3e250a0d27aa167f22a681d55ced9f1463"
+      "sizeBytes": 5931,
+      "sha256": "178160509790b72f41932d1c9150cd63101fb32e05643d8dee3c6805ec4f41a1"
     },
     {
       "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
@@ -212,8 +212,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/RANDOM_PERSON_PREVIEW.md",
-      "sizeBytes": 1289,
-      "sha256": "ae5b89a5bc3b613df3e4de9b737aabc8fc5aa174cfda7bd7dc403d6578ac0bbf"
+      "sizeBytes": 1410,
+      "sha256": "ee2df2eeb53bc009e29d4135acd928e85c855fe90c5f2ed9cb2294681fafbbec"
     },
     {
       "path": "04-UI-UX/SCREENS/RESIDENCES.md",
@@ -247,8 +247,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
-      "sizeBytes": 1081,
-      "sha256": "cb08baae73082653758afd123fafc49df6df3647a5a6a19f95d1d1d940c7b028"
+      "sizeBytes": 1202,
+      "sha256": "b519d08401a35229815825424ba0a245a344bacb368befbab785de71fcd73332"
     },
     {
       "path": "04-UI-UX/SCREENS/TARGET_PERSON_SELECTION.md",
