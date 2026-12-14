@@ -57,7 +57,7 @@ def validate(payload, expected_sha, evidence_index=None, evidence_root=None):
  if not isinstance(payload,dict): return ['records must be an object']
  events=payload.get('events')
  if not isinstance(events,list): return ['events must be an array']
- states={}; seen=set(); accepted=set(); last_time={}; reviewers={}; approvals={}; submitted_evidence={}; review_evidence={}
+ states={}; seen=set(); accepted=set(); dispatched=set(); last_time={}; reviewers={}; approvals={}; submitted_evidence={}; review_evidence={}
  evidence_by_id={}; evidence_seen={}
  if evidence_index is not None:
   if evidence_root is None:bad('evidence root missing')
@@ -115,6 +115,8 @@ def validate(payload, expected_sha, evidence_index=None, evidence_root=None):
    for dep in TASKS[tid].get('dependsOn',[]):
     if dep not in accepted:bad(p+' dependency '+dep+' lacks accepted evidence')
    if not e.get('dispatchRecordId') or not refs:bad(p+' requires dispatch record evidence')
+   if allowed and role=='coordinator' and e.get('dispatchRecordId') and refs and all(dep in accepted for dep in TASKS[tid].get('dependsOn',[])):
+    dispatched.add(tid)
   if kind=='SUBMITTED':
    # A new submission starts a fresh review; preserve old events, not old verdicts.
    submitted_evidence[tid]=set(refs)
@@ -168,6 +170,7 @@ def validate(payload, expected_sha, evidence_index=None, evidence_root=None):
    reviewers.pop(tid,None);approvals.pop(tid,None);accepted.discard(tid)
   if kind=='UNBLOCKED':
    if role!='coordinator' or not refs:bad(p+' unblocked requires coordinator evidence')
+   if tid not in dispatched:bad(p+' unblocked cannot substitute for prior valid dispatch')
   states[tid]=after
  for tid in list(accepted):
   if any(dep not in accepted for dep in TASKS[tid].get('dependsOn',[])):
@@ -218,6 +221,35 @@ def examples(sha):
   tests.append(('resubmission-fresh-review-and-approval',validate({'events':resumed+[fresh_qa,fresh_approval,signed]},sha,index,root),True))
   changed_submission=resumed[:-2]+[again(10,'SUBMITTED','ux-agent','evidence-5',artifactIndexRef='artifact-3'),resumed[-1]]
   tests.append(('resubmission-rejects-unreferenced-old-artifact',validate({'events':changed_submission+[fresh_qa,fresh_approval,signed]},sha,index,root),False))
+  never_dispatched=[again(7,'BLOCKED_EVIDENCE','coordinator','evidence-4'),again(8,'UNBLOCKED','coordinator','evidence-5')]+resubmitted+[fresh_qa,fresh_approval,signed]
+  tests.append(('unblock-without-dispatch-rejected',validate({'events':never_dispatched},sha,index,root),False))
+  # Real task dependency graph, entirely synthetic external evidence.
+  def chain_ref(tid,kind,n):
+   eid=f'chain-{tid}-{n}';filename=eid+'.txt';content=eid.encode()
+   (root/filename).write_bytes(content)
+   independent='coordinator' if TASKS[tid]['ownerRole']=='qa-agent' else 'qa-agent'
+   index['evidence'].append(dict(evidenceId=eid,taskId=tid,kind=kind,path=filename,sha256=hashlib.sha256(content).hexdigest(),reviewerRole=independent))
+   return eid
+  chain=[]
+  for tid in ('UX-001','ART-001','QA-PLAN-001','DATA-001','VISUAL-BASELINE-001','CLIENT-001'):
+   task=TASKS[tid];owner=task['ownerRole'];reviewer='coordinator' if owner=='qa-agent' else 'qa-agent'
+   refs=[chain_ref(tid,k,n) for n,k in enumerate(task['requiredEvidenceKinds'])]
+   def append_chain(kind,role,**kw):
+    chain.append(dict(event(15+len(chain),tid,kind,role,**kw),evidenceRefs=refs))
+   append_chain('DISPATCHED','coordinator',dispatchRecordId='dispatch-'+tid)
+   append_chain('STARTED',owner)
+   append_chain('SUBMITTED',owner,artifactIndexRef='artifact-'+tid)
+   append_chain('REVIEW_STARTED',reviewer)
+   append_chain('QA_RECORDED',reviewer,criteriaResults={k:'PASS' for k in task['acceptance']},criteriaEvidenceRefs={k:refs for k in task['acceptance']})
+   append_chain('APPROVAL_RECORDED',reviewer,approvalId='approval-'+tid)
+   append_chain('ACCEPTED','coordinator',acceptanceRecordId='acceptance-'+tid)
+  qa_dispatch=dict(event(58,'QA-001','DISPATCHED','coordinator',dispatchRecordId='dispatch-qa'),evidenceRefs=[chain_ref('QA-001','dispatch_attachment',0)])
+  reopened=dict(event(57,'UX-001','DEFECT_REOPENED','qa-agent'),evidenceRefs=[chain_ref('UX-001','defect_review',99)])
+  unrelated=dict(event(58,'HISTORY-001','DISPATCHED','coordinator',dispatchRecordId='dispatch-history'),evidenceRefs=[chain_ref('HISTORY-001','dispatch_attachment',0)])
+  tests.append(('accepted-chain-permits-next-dispatch',validate({'events':chain+[qa_dispatch]},sha,index,root),True))
+  tests.append(('upstream-reopen-valid-event',validate({'events':chain+[reopened]},sha,index,root),True))
+  tests.append(('upstream-reopen-blocks-transitive-dispatch',validate({'events':chain+[reopened,qa_dispatch]},sha,index,root),False))
+  tests.append(('upstream-reopen-keeps-unrelated-dispatch',validate({'events':chain+[reopened,unrelated]},sha,index,root),True))
   tests.append(('no-events',validate({'events':[]},sha),True))
   failures=[]
   for label,problems,shouldpass in tests:
