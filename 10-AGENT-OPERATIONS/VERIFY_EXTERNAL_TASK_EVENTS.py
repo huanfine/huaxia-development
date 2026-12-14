@@ -10,7 +10,7 @@ EVENT_TYPES = set(json.loads((OPERATIONS/'TASK_EVENT_SCHEMA.json').read_text())[
 SHA = re.compile(r'^[a-fA-F0-9]{64}$')
 TRANSITIONS = {
  'DISPATCHED': (None, 'ASSIGNED'),
- 'STARTED': ('ASSIGNED', 'IN_PROGRESS'),
+ 'STARTED': ('ASSIGNED|CHANGES_REQUESTED', 'IN_PROGRESS'),
  'SUBMITTED': ('IN_PROGRESS', 'SUBMITTED'),
  'REVIEW_STARTED': ('SUBMITTED','IN_REVIEW'),
  'QA_RECORDED': ('IN_REVIEW','IN_REVIEW'),
@@ -116,7 +116,9 @@ def validate(payload, expected_sha, evidence_index=None, evidence_root=None):
     if dep not in accepted:bad(p+' dependency '+dep+' lacks accepted evidence')
    if not e.get('dispatchRecordId') or not refs:bad(p+' requires dispatch record evidence')
   if kind=='SUBMITTED':
-   submitted_evidence.setdefault(tid,set()).update(refs)
+   # A new submission starts a fresh review; preserve old events, not old verdicts.
+   submitted_evidence[tid]=set(refs)
+   review_evidence.pop(tid,None);reviewers.pop(tid,None);approvals.pop(tid,None)
    if role!=TASKS[tid]['ownerRole']:bad(p+' submission role mismatch')
    if not e.get('artifactIndexRef') or not refs:bad(p+' missing artifact index and evidence')
   if kind=='REVIEW_STARTED':
@@ -201,6 +203,21 @@ def examples(sha):
    if x['evidenceId']=='evidence-2':x['kind']='independent_ux_review'
    if x['evidenceId']=='evidence-0':x['kind']='ux_contract'
   tests.append(('dispatch-evidence-not-delivery',validate({'events':base},sha,only_dispatch,root),False))
+  # Synthetic evidence must be explicitly referenced again for a new review.
+  def again(i,kind,role,ref,**kw):
+   return dict(event(i,'UX-001',kind,role,**kw),evidenceRefs=[ref])
+  resubmitted=[again(9,'STARTED','ux-agent','evidence-1'),again(10,'SUBMITTED','ux-agent','evidence-2',artifactIndexRef='artifact-2'),again(11,'REVIEW_STARTED','qa-agent','evidence-3')]
+  fresh_qa=again(12,'QA_RECORDED','qa-agent','evidence-4',criteriaResults=qa,criteriaEvidenceRefs=qa_refs)
+  fresh_approval=again(13,'APPROVAL_RECORDED','coordinator','evidence-5',approvalId='approval-2')
+  signed=again(14,'ACCEPTED','coordinator','evidence-6',acceptanceRecordId='acceptance-2')
+  rework=base[:6]+[again(7,'CHANGES_REQUESTED','qa-agent','evidence-4')]+resubmitted
+  tests.append(('rework-fresh-review',validate({'events':rework+[fresh_qa,fresh_approval,signed]},sha,index,root),True))
+  resumed=base[:6]+[again(7,'BLOCKED_EVIDENCE','coordinator','evidence-4'),again(8,'UNBLOCKED','coordinator','evidence-5')]+resubmitted
+  tests.append(('resubmission-rejects-stale-review-and-approval',validate({'events':resumed+[signed]},sha,index,root),False))
+  tests.append(('resubmission-rejects-stale-approval',validate({'events':resumed+[fresh_qa,signed]},sha,index,root),False))
+  tests.append(('resubmission-fresh-review-and-approval',validate({'events':resumed+[fresh_qa,fresh_approval,signed]},sha,index,root),True))
+  changed_submission=resumed[:-2]+[again(10,'SUBMITTED','ux-agent','evidence-5',artifactIndexRef='artifact-3'),resumed[-1]]
+  tests.append(('resubmission-rejects-unreferenced-old-artifact',validate({'events':changed_submission+[fresh_qa,fresh_approval,signed]},sha,index,root),False))
   tests.append(('no-events',validate({'events':[]},sha),True))
   failures=[]
   for label,problems,shouldpass in tests:

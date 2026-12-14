@@ -407,8 +407,8 @@
     },
     {
       "path": "08-QA/PACKAGE_INTEGRITY.md",
-      "sizeBytes": 3811,
-      "sha256": "f8bcf40d98d52ec5f55e1caf2309e132495d13c88b5fcb77af746c6b2f85ed0e"
+      "sizeBytes": 4059,
+      "sha256": "fa50e26dab2aa48d801c7c6f02d317690f5470a22edd823e068f06a7999654ab"
     },
     {
       "path": "08-QA/REBUILD_MANIFEST.py",
@@ -832,8 +832,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/VALIDATE_DISPATCH_INTEGRATION.py",
-      "sizeBytes": 1923,
-      "sha256": "2af796ece8ac44177a41935502ad83f8817510b74206c30a0752dff8965bbf08"
+      "sizeBytes": 2178,
+      "sha256": "a7b9cd0eac4c4a73196c30d1b500d370495d147d1f9874b42b900d0398f41747"
     },
     {
       "path": "10-AGENT-OPERATIONS/VALIDATE_OPS_PREFLIGHT.py",
@@ -847,8 +847,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/VERIFY_EXTERNAL_TASK_EVENTS.py",
-      "sizeBytes": 15129,
-      "sha256": "4351b7a82c92c02350cbe67fb89349e52c409c6b9a36c7647e55205d4358af2c"
+      "sizeBytes": 16972,
+      "sha256": "bc98502b1eb01eea89ed694918451993416fb17ede0f0d9f4004af03ad393c63"
     },
     {
       "path": "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",
