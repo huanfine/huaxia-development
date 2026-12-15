@@ -8,6 +8,12 @@ OPERATIONS = Path(__file__).resolve().parent
 TASKS = {t['taskId']:t for t in json.loads((OPERATIONS/'TASK_QUEUE.json').read_text())['tasks']}
 EVENT_TYPES = set(json.loads((OPERATIONS/'TASK_EVENT_SCHEMA.json').read_text())['eventTypes'])
 SHA = re.compile(r'^[a-fA-F0-9]{64}$')
+PRODUCT_APPROVAL_TASKS = {'ART-001','VISUAL-BASELINE-001'}
+def dispatch_role(tid):
+ return 'product-owner' if TASKS[tid]['ownerRole']=='coordinator' else 'coordinator'
+def acceptance_role(tid):
+ return 'qa-agent' if TASKS[tid]['ownerRole']=='coordinator' else 'coordinator'
+
 TRANSITIONS = {
  'DISPATCHED': (None, 'ASSIGNED'),
  'STARTED': ('ASSIGNED|CHANGES_REQUESTED', 'IN_PROGRESS'),
@@ -111,11 +117,11 @@ def validate(payload, expected_sha, evidence_index=None, evidence_root=None):
   allowed=previous=='*' or (current in previous.split('|') if isinstance(previous,str) else current==previous)
   if not allowed:bad(p+f' illegal transition {current}->{kind}')
   if kind=='DISPATCHED':
-   if role!='coordinator':bad(p+' dispatch must be coordinator')
+   if role!=dispatch_role(tid):bad(p+' dispatch role mismatch')
    for dep in TASKS[tid].get('dependsOn',[]):
     if dep not in accepted:bad(p+' dependency '+dep+' lacks accepted evidence')
    if not e.get('dispatchRecordId') or not refs:bad(p+' requires dispatch record evidence')
-   if allowed and role=='coordinator' and e.get('dispatchRecordId') and refs and all(dep in accepted for dep in TASKS[tid].get('dependsOn',[])):
+   if allowed and role==dispatch_role(tid) and e.get('dispatchRecordId') and refs and all(dep in accepted for dep in TASKS[tid].get('dependsOn',[])):
     dispatched.add(tid)
   if kind=='STARTED' and role!=TASKS[tid]['ownerRole']:
    bad(p+' start role mismatch')
@@ -126,7 +132,7 @@ def validate(payload, expected_sha, evidence_index=None, evidence_root=None):
    if role!=TASKS[tid]['ownerRole']:bad(p+' submission role mismatch')
    if not e.get('artifactIndexRef') or not refs:bad(p+' missing artifact index and evidence')
   if kind=='REVIEW_STARTED':
-   if role not in ('coordinator','qa-agent'):bad(p+' review must be coordinator or QA')
+   if role not in ('coordinator','qa-agent') or role==TASKS[tid]['ownerRole']:bad(p+' review must be independent coordinator or QA')
   if kind=='QA_RECORDED':
    review_evidence.setdefault(tid,set()).update(refs)
    if role not in ('qa-agent','coordinator') or role==TASKS[tid]['ownerRole']:bad(p+' QA review not independent of executing role')
@@ -148,11 +154,14 @@ def validate(payload, expected_sha, evidence_index=None, evidence_root=None):
    if not refs:bad(p+' missing QA evidence refs')
   if kind=='APPROVAL_RECORDED':
    review_evidence.setdefault(tid,set()).update(refs)
-   if role==TASKS[tid]['ownerRole'] or role not in ('coordinator','qa-agent','art-agent','research-agent','planning-agent'):bad(p+' approval not independent')
+   permitted=role!=TASKS[tid]['ownerRole'] and role in ('product-owner','coordinator','qa-agent','art-agent','research-agent','planning-agent')
+   if tid in PRODUCT_APPROVAL_TASKS:
+    permitted=role=='product-owner' and any(evidence_by_id.get(ref,{}).get('taskId')==tid and evidence_by_id.get(ref,{}).get('kind')=='product_owner_approval' for ref in refs)
+   if not permitted:bad(p+' approval authority or product-owner evidence missing')
    if not refs or not e.get('approvalId'):bad(p+' approval lacks evidence/id')
-   approvals[tid]=bool(refs and e.get('approvalId'))
+   approvals[tid]=bool(permitted and refs and e.get('approvalId'))
   if kind=='ACCEPTED':
-   if role!='coordinator':bad(p+' only coordinator signs off')
+   if role!=acceptance_role(tid):bad(p+' acceptance role mismatch')
    if evidence_index is None:bad(p+' missing externally verified evidence register')
    else:
     eligible_refs=submitted_evidence.get(tid,set()) | review_evidence.get(tid,set())
@@ -164,14 +173,14 @@ def validate(payload, expected_sha, evidence_index=None, evidence_root=None):
    verdict=reviewers.get(tid)
    if verdict is None or any(v!='PASS' for v in verdict.values()):bad(p+' lacks all-PASS QA review')
    if TASKS[tid].get('approvalRequired') and not approvals.get(tid):bad(p+' missing approval evidence')
-   if allowed and evidence_index is not None and not missing and all(dep in accepted for dep in TASKS[tid].get('dependsOn',[])) and verdict and all(v=='PASS' for v in verdict.values()) and (not TASKS[tid].get('approvalRequired') or approvals.get(tid)) and role=='coordinator' and refs and e.get('acceptanceRecordId'):
+   if allowed and evidence_index is not None and not missing and all(dep in accepted for dep in TASKS[tid].get('dependsOn',[])) and verdict and all(v=='PASS' for v in verdict.values()) and (not TASKS[tid].get('approvalRequired') or approvals.get(tid)) and role==acceptance_role(tid) and refs and e.get('acceptanceRecordId'):
     accepted.add(tid)
   if kind=='CHANGES_REQUESTED':
    submitted_evidence.pop(tid,None);review_evidence.pop(tid,None)
    if role not in ('coordinator','qa-agent'):bad(p+' changes requested role mismatch')
    reviewers.pop(tid,None);approvals.pop(tid,None);accepted.discard(tid)
   if kind=='UNBLOCKED':
-   if role!='coordinator' or not refs:bad(p+' unblocked requires coordinator evidence')
+   if role!=dispatch_role(tid) or not refs:bad(p+' unblocked requires authorized dispatch role evidence')
    if tid not in dispatched:bad(p+' unblocked cannot substitute for prior valid dispatch')
   states[tid]=after
  for tid in list(accepted):
@@ -241,13 +250,14 @@ def examples(sha):
    refs=[chain_ref(tid,k,n) for n,k in enumerate(task['requiredEvidenceKinds'])]
    def append_chain(kind,role,**kw):
     chain.append(dict(event(15+len(chain),tid,kind,role,**kw),evidenceRefs=refs))
-   append_chain('DISPATCHED','coordinator',dispatchRecordId='dispatch-'+tid)
+   if tid in PRODUCT_APPROVAL_TASKS:refs.append(chain_ref(tid,'product_owner_approval',len(refs)))
+   append_chain('DISPATCHED',dispatch_role(tid),dispatchRecordId='dispatch-'+tid)
    append_chain('STARTED',owner)
    append_chain('SUBMITTED',owner,artifactIndexRef='artifact-'+tid)
    append_chain('REVIEW_STARTED',reviewer)
    append_chain('QA_RECORDED',reviewer,criteriaResults={k:'PASS' for k in task['acceptance']},criteriaEvidenceRefs={k:refs for k in task['acceptance']})
-   append_chain('APPROVAL_RECORDED',reviewer,approvalId='approval-'+tid)
-   append_chain('ACCEPTED','coordinator',acceptanceRecordId='acceptance-'+tid)
+   append_chain('APPROVAL_RECORDED','product-owner' if tid in PRODUCT_APPROVAL_TASKS else reviewer,approvalId='approval-'+tid)
+   append_chain('ACCEPTED',acceptance_role(tid),acceptanceRecordId='acceptance-'+tid)
   qa_dispatch=dict(event(58,'QA-001','DISPATCHED','coordinator',dispatchRecordId='dispatch-qa'),evidenceRefs=[chain_ref('QA-001','dispatch_attachment',0)])
   reopened=dict(event(57,'UX-001','DEFECT_REOPENED','qa-agent'),evidenceRefs=[chain_ref('UX-001','defect_review',99)])
   unrelated=dict(event(58,'HISTORY-001','DISPATCHED','coordinator',dispatchRecordId='dispatch-history'),evidenceRefs=[chain_ref('HISTORY-001','dispatch_attachment',0)])
@@ -255,6 +265,11 @@ def examples(sha):
   tests.append(('upstream-reopen-valid-event',validate({'events':chain+[reopened]},sha,index,root),True))
   tests.append(('upstream-reopen-blocks-transitive-dispatch',validate({'events':chain+[reopened,qa_dispatch]},sha,index,root),False))
   tests.append(('upstream-reopen-keeps-unrelated-dispatch',validate({'events':chain+[reopened,unrelated]},sha,index,root),True))
+  for tid in sorted(PRODUCT_APPROVAL_TASKS):
+   tests.append((tid+'-agent-not-product-owner',validate({'events':[dict(e,actorRole='research-agent') if e['taskId']==tid and e['eventType']=='APPROVAL_RECORDED' else e for e in chain]},sha,index,root),False))
+   tests.append((tid+'-missing-product-evidence',validate({'events':[dict(e,evidenceRefs=[ref for ref in e['evidenceRefs'] if not any(x['evidenceId']==ref and x['kind']=='product_owner_approval' for x in index['evidence'])]) if e['taskId']==tid and e['eventType']=='APPROVAL_RECORDED' else e for e in chain]},sha,index,root),False))
+  for kind in ('DISPATCHED','REVIEW_STARTED','ACCEPTED'):
+   tests.append(('coordinator-self-'+kind,validate({'events':[dict(e,actorRole='coordinator') if e['taskId']=='VISUAL-BASELINE-001' and e['eventType']==kind else e for e in chain]},sha,index,root),False))
   tests.append(('no-events',validate({'events':[]},sha),True))
   failures=[]
   for label,problems,shouldpass in tests:

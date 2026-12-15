@@ -732,8 +732,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/EXTERNAL_EVENT_GATE.md",
-      "sizeBytes": 3982,
-      "sha256": "ee70130b2925b1bae02438e145b240a4d10c8718f5533de92e70d18ff8ba139e"
+      "sizeBytes": 4335,
+      "sha256": "59094bd6c4211b2492fa5244ac0ac7e24f17cef6a740d89904191b21c8f06c33"
     },
     {
       "path": "10-AGENT-OPERATIONS/FOUR_DOMAIN_STAGE_VIEW.md",
@@ -752,8 +752,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/OPS_FIRST_WAVE_LAUNCH.md",
-      "sizeBytes": 5675,
-      "sha256": "cf56dead780edbd19a06f4979e7ae3746553be82e3ee80f97d2916194880ffb7"
+      "sizeBytes": 5689,
+      "sha256": "51d761940278b1a8b10acb0297db78493b817286da657d9daeb0b3a3297f5927"
     },
     {
       "path": "10-AGENT-OPERATIONS/OPS_READINESS_TEMPLATE.json",
@@ -787,8 +787,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/ROLE_CHARTER.md",
-      "sizeBytes": 1577,
-      "sha256": "65241c9892364c84c4cf6061d0d8e39e4064bc42b868550388a6466ea8af238e"
+      "sizeBytes": 2034,
+      "sha256": "031553e4cb7ca5e90e45fdc7bd7bcd4937132d95dbdc50a851ceccc1087386e0"
     },
     {
       "path": "10-AGENT-OPERATIONS/SKILL_ROUTING_POLICY.md",
@@ -802,8 +802,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_EVENT_SCHEMA.json",
-      "sizeBytes": 1644,
-      "sha256": "eca34114479f602675e4a325a5b83eae7d30a3959643074125cf1f0580574581"
+      "sizeBytes": 1804,
+      "sha256": "36a64352864655389c44aabc615dcb64cbf3a5233a535d719e8ea76d73a566a0"
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_HANDOFF_MATRIX.md",
@@ -817,8 +817,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_STATE_MACHINE.md",
-      "sizeBytes": 3026,
-      "sha256": "12f7d7011b62413fa3d774524d16668f090e5822f3e458fcbb704eeabd81b295"
+      "sizeBytes": 3136,
+      "sha256": "386d0c913d173610ea18f8556d446f09a9dd966dbbe9fd36a5015238064fdd4d"
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_TEMPLATE.md",
@@ -847,8 +847,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/VERIFY_EXTERNAL_TASK_EVENTS.py",
-      "sizeBytes": 20466,
-      "sha256": "62821b6b516d471d1db347568d7a4b40dbc2e2f1e2a4a1a982f560f395fc0479"
+      "sizeBytes": 22132,
+      "sha256": "6e15e28a554d76d245a8222ef1df5f6193c7c65d4c3de2a0f97cb57b9da59129"
     },
     {
       "path": "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",

@@ -11,11 +11,11 @@
 
 ## 事件的附加字段
 除 `TASK_EVENT_SCHEMA.json` 的通用字段外：
-- `DISPATCHED`：`dispatchRecordId`，以及真实 `evidenceRefs`；执行者由签发单指定。
+- `DISPATCHED`：`dispatchRecordId`，以及真实 `evidenceRefs`；执行者由签发单指定。协调 Agent 自身负责的任务由 product-owner 签发及解阻。
 - `SUBMITTED`：`artifactIndexRef`、交付证据引用。
 - `QA_RECORDED`：`criteriaResults`，键是任务定义中**完整原文**的验收条目，值为 `PASS` / `FAIL` / `NOT_TESTED`；`criteriaEvidenceRefs` 对每条验收要求绑定非空证据 ID 数组，证据须在同任务的 `SUBMITTED` 或本次 QA 事件中出现。
-- `APPROVAL_RECORDED`：`approvalId`、审批证据；指挥包不得替代真正的业务/专业审批。
-- `ACCEPTED`：`acceptanceRecordId`、签收证据；必须先具备全项 `PASS` 和相应审批，再由协调 Agent 签收。
+- `APPROVAL_RECORDED`：`approvalId`、审批证据；ART-001 与 VISUAL-BASELINE-001 必须由 product-owner 记录并引用同任务 `product_owner_approval` 类型的实际证据，明确批准对象和版本；外部系统核验真实身份与权限。指挥包不得替代真正的业务/专业审批。
+- `ACCEPTED`：`acceptanceRecordId`、签收证据；必须先具备全项 `PASS` 和相应审批，再由有权角色签收（一般任务为协调 Agent；协调 Agent 自身负责的任务为独立 QA）。
 
 ## 内置模拟演练
 执行：`python3 10-AGENT-OPERATIONS/VERIFY_EXTERNAL_TASK_EVENTS.py --self-test --package-sha256 ` 后接任意用于测试的 64 位十六进制字符串。
