@@ -645,5 +645,70 @@
         "effect": "BLOCK_RECOVERY"
       }
     ]
+  },
+  "p0InteractionTest": {
+    "id": "P0-INTERACTION-TEST-01",
+    "status": "APPROVED_TEST_ONLY",
+    "runtimeAcceptance": "NOT_TESTED",
+    "scope": "NEW_ISOLATED_RUNS_ONLY",
+    "productionEnabled": false,
+    "baseRouteCandidate": "SINGLE_CURRENT_RUN",
+    "screenActionOverlay": {
+      "SITUATION_2D": [
+        "ADVANCE"
+      ],
+      "FAMILY_HOME": [
+        "ABANDON_RUN"
+      ]
+    },
+    "navigationOverlay": {
+      "SITUATION_2D": [
+        "FAMILY_HOME"
+      ]
+    },
+    "entryGateOverlay": {
+      "nodeId": "ENTRY_CONFIRM",
+      "requiredChecks": [
+        "approvedApplicableLifecyclePolicy",
+        "approvedApplicableSettlementPolicy",
+        "approvedApplicableSeasonAttributionPolicy",
+        "requiredCoverage"
+      ],
+      "beforeNewRunOrEntitlementConsumption": true,
+      "restoreExistingCommittedRequestFirst": true
+    },
+    "rules": {
+      "explicitAdvance": true,
+      "automaticAdvanceOnRestore": false,
+      "automaticContinuousAdvance": false,
+      "advanceUsesSharedScheduler": true,
+      "observationReadOnly": true,
+      "abandonAllowedStates": [
+        "active",
+        "paused"
+      ],
+      "abandonRewards": false,
+      "abandonAdditionalPenalty": false,
+      "abandonRefund": false,
+      "abandonCreatesSettlement": false,
+      "abandonReleaseAtomicOrRecoverable": true,
+      "entryRequiresAuthoritativeRelease": true,
+      "abandonAllowsFreeReroll": false,
+      "navigationMutatesBusinessState": false,
+      "manualNaturalEndAllowed": false
+    },
+    "layout": {
+      "screenId": "SITUATION_2D",
+      "observationVariantRequiresAdvanceControl": true,
+      "geometryStatus": "NOT_APPROVED"
+    },
+    "caseIds": [
+      "p0_explicit_advance_boundary",
+      "p0_navigation_resume",
+      "p0_abandon_atomic_release",
+      "p0_abandon_no_free_reroll",
+      "p0_blocked_progress_exit",
+      "p0_entry_settlement_preflight"
+    ]
   }
 }

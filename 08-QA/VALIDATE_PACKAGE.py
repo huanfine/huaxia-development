@@ -121,6 +121,20 @@ if release_path.is_file():
   for task in w.get('designTasks',[]):require(task in taskids,'production readiness has invalid task '+task)
  for g in release.get('screenGates',[]):
   for sid in g.get('screenIds',[]):require(sid in ids,'production gate missing screen '+sid)
+# P0 isolated overlay: structural checks only, not runtime acceptance.
+p0=reg.get('p0InteractionTest',{})
+qa=json.loads((ROOT/'03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json').read_text(encoding='utf8'))
+ev=qa.get('p0InteractionEvidence',{})
+require(p0.get('id')=='P0-INTERACTION-TEST-01' and p0.get('status')=='APPROVED_TEST_ONLY' and p0.get('scope')=='NEW_ISOLATED_RUNS_ONLY' and p0.get('productionEnabled') is False and p0.get('runtimeAcceptance')=='NOT_TESTED','P0 isolation scope')
+require('ADVANCE' not in by_id(reg,'SITUATION_2D')['actions'] and 'FAMILY_HOME' not in by_id(reg,'SITUATION_2D')['navigationTargets'] and 'ABANDON_RUN' not in by_id(reg,'FAMILY_HOME')['actions'],'P0 formal controls unchanged')
+require(reg['lifecycleRouteCandidate']['rules']['abandonCommandEnabled'] is False,'original lifecycle candidate unchanged')
+require(p0.get('screenActionOverlay')=={'SITUATION_2D':['ADVANCE'],'FAMILY_HOME':['ABANDON_RUN']} and p0.get('navigationOverlay')=={'SITUATION_2D':['FAMILY_HOME']},'P0 isolated controls')
+rules=p0.get('rules',{})
+require(rules.get('abandonAllowedStates')==['active','paused'] and all(rules.get(x) is False for x in ['automaticAdvanceOnRestore','automaticContinuousAdvance','abandonRewards','abandonAdditionalPenalty','abandonRefund','abandonCreatesSettlement','abandonAllowsFreeReroll','navigationMutatesBusinessState','manualNaturalEndAllowed']) and all(rules.get(x) is True for x in ['explicitAdvance','advanceUsesSharedScheduler','observationReadOnly','abandonReleaseAtomicOrRecoverable','entryRequiresAuthoritativeRelease']),'P0 rules')
+gate=p0.get('entryGateOverlay',{})
+require(gate.get('nodeId')=='ENTRY_CONFIRM' and set(gate.get('requiredChecks',[]))=={'approvedApplicableLifecyclePolicy','approvedApplicableSettlementPolicy','approvedApplicableSeasonAttributionPolicy','requiredCoverage'} and gate.get('beforeNewRunOrEntitlementConsumption') is True and gate.get('restoreExistingCommittedRequestFirst') is True,'P0 preflight ordering')
+caseids=[x['id'] for x in qa['scenarios']]
+require(len(caseids)==len(set(caseids)) and len(p0.get('caseIds',[]))==6 and set(p0['caseIds'])<=set(caseids) and p0['caseIds']==ev.get('caseIds') and ev.get('policy')==p0.get('id') and ev.get('productionEnabled') is False and ev.get('actualRuntimeEvidenceRequired') is True and qa['firstPlayableEvidenceFocus']['executionRules']['existingCaseIdsOnly'] is True,'P0 isolated QA scope')
 if errors:
  print('FAIL:',len(errors));print('\n'.join(' - '+e for e in errors));sys.exit(1)
 print(f'PASS: {len(ids)} screens, {len(flows)} flow node, {len(asset["assets"])} reference/candidate catalog assets, {len(actual)} manifest files')
