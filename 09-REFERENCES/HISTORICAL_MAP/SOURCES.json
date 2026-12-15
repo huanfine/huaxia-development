@@ -711,17 +711,18 @@
       "sourceId": "HHS_XIANDI_JI_PRIMARY",
       "title": "《后汉书》卷九·孝献帝纪",
       "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
-      "url": "https://zh.wikisource.org/zh-hans/後漢書_(維基文庫點校本)/卷9",
+      "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
       "evidenceScope": "兴平元年分凉州四郡为雍州及建安元年迁都许；仅制度与政治中心记载",
       "licenseState": "TEXT_USE_REVIEW_REQUIRED"
     },
     {
-      "sourceId": "ZZTJ_66_JIAO_JINSHU_NOTE",
-      "title": "《资治通鉴》卷六十六注引《晋书·地理志》交州建置",
-      "sourceType": "HISTORICAL_TEXT_QUOTED_IN_COMMENTARY",
-      "url": "https://ctext.org/wiki.pl?chapter=796973&if=en",
+      "sourceId": "JINSHU_DILIZHI_JIAOZHOU_PRIMARY",
+      "title": "《晋书》卷十五·地理志下·交州",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7015",
       "evidenceScope": "建安八年张津、士燮表立为州及交州牧记载，须与其他史源校勘，不确定为首次刺史设置",
-      "licenseState": "TEXT_USE_REVIEW_REQUIRED"
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "原文交州条载建安八年张津、士燮表立为州；与其他史源的年代及建制沿革差异仍待校勘。"
     }
   ]
 }

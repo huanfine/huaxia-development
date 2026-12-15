@@ -113,12 +113,12 @@
       "fromSystem": "JIAOZHI_INSPECTORATE_ACCOUNT",
       "toSystem": "JIAOZHOU_GOVERNOR_ACCOUNT",
       "sourceIds": [
-        "ZZTJ_66_JIAO_JINSHU_NOTE"
+        "JINSHU_DILIZHI_JIAOZHOU_PRIMARY"
       ],
       "evidenceStatus": "TEXT_RECORDED_IMPLEMENTATION_UNVERIFIED",
       "requiresFurtherReview": true,
       "worldMapEffect": "NO_AUTOMATIC_MAP_MUTATION",
-      "reviewNotes": "通鉴注引晋书地理志载张津士燮表立为州及交州牧；不等于此前无刺史部，首次置州的不同史源记法与有效地域待校勘。"
+      "reviewNotes": "晋书地理志交州条载张津士燮表立为州及交州牧；不等于此前无刺史部，首次置州的不同史源记法与有效地域待校勘。"
     }
   ]
 }

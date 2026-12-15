@@ -572,13 +572,13 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/NAME_EVENTS.json",
-      "sizeBytes": 5022,
-      "sha256": "724ecb65a5dc1c6d2465ff40cb106ae46b787ba2e44698658316ec3144bea116"
+      "sizeBytes": 5026,
+      "sha256": "d04c5d3a569dd57cf627578c66e1dc2c0c21360288c1611caa62f99efb70d124"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/SOURCES.json",
-      "sizeBytes": 48266,
-      "sha256": "a6a898771e5e6d6be430902e9de00b5418c1f01833ab690937588ad8d78953c3"
+      "sizeBytes": 48388,
+      "sha256": "3fc10ab5a11594c30f44f78b37d745e4180bd60a657a12e7a821f0c1b8b9fab6"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_FIVE_CITY_CONNECTIVITY.py",
@@ -637,8 +637,8 @@
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_BINDINGS.json",
-      "sizeBytes": 23444,
-      "sha256": "f3795b3746d6e7f5b4250371ab4e0050ee43a44ba899e151318362136614ec35"
+      "sizeBytes": 23448,
+      "sha256": "42a3e9144895bf6fefc7a2765261150242a8bc4565d37b50c443e62b4370844b"
     },
     {
       "path": "09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/HISTORICAL_CONTEXT_BINDING_GUIDE.md",
@@ -847,8 +847,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/VERIFY_EXTERNAL_TASK_EVENTS.py",
-      "sizeBytes": 22132,
-      "sha256": "6e15e28a554d76d245a8222ef1df5f6193c7c65d4c3de2a0f97cb57b9da59129"
+      "sizeBytes": 23688,
+      "sha256": "a206e0f05f6af05477e60f5297b67678a9962555836e415221f868d3a9705527"
     },
     {
       "path": "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",

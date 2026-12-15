@@ -100,7 +100,7 @@ def validate(payload, expected_sha, evidence_index=None, evidence_root=None):
   current=states.get(tid)
   previous,after=TRANSITIONS[kind]
   if kind=='DEFECT_REOPENED':
-   if role not in ('coordinator','qa-agent') or not refs:bad(p+' defect reopening needs independent review evidence')
+   if role not in ('coordinator','qa-agent') or role==TASKS[tid]['ownerRole'] or not refs:bad(p+' defect reopening needs independent review evidence')
    if current!='ACCEPTED':bad(p+' defect reopen requires prior ACCEPTED')
    states[tid]='AT_RISK';accepted.discard(tid)
    # Invalidate accepted downstream tasks and prevent new dispatch based on stale parents.
@@ -258,6 +258,22 @@ def examples(sha):
    append_chain('QA_RECORDED',reviewer,criteriaResults={k:'PASS' for k in task['acceptance']},criteriaEvidenceRefs={k:refs for k in task['acceptance']})
    append_chain('APPROVAL_RECORDED','product-owner' if tid in PRODUCT_APPROVAL_TASKS else reviewer,approvalId='approval-'+tid)
    append_chain('ACCEPTED',acceptance_role(tid),acceptanceRecordId='acceptance-'+tid)
+  # Exercise OPS itself, independent of the visual-baseline dependency chain.
+  tid='OPS-001';task=TASKS[tid]
+  ops_refs=[chain_ref(tid,k,n) for n,k in enumerate(task['requiredEvidenceKinds'])]
+  def ops_event(i,kind,role,**kw):
+   return dict(event(i,tid,kind,role,**kw),evidenceRefs=ops_refs)
+  ops_chain=[
+   ops_event(0,'DISPATCHED','product-owner',dispatchRecordId='dispatch-ops'),
+   ops_event(1,'STARTED','coordinator'),
+   ops_event(2,'SUBMITTED','coordinator',artifactIndexRef='artifact-ops'),
+   ops_event(3,'REVIEW_STARTED','qa-agent'),
+   ops_event(4,'QA_RECORDED','qa-agent',criteriaResults={k:'PASS' for k in task['acceptance']},criteriaEvidenceRefs={k:ops_refs for k in task['acceptance']}),
+   ops_event(5,'APPROVAL_RECORDED','qa-agent',approvalId='approval-ops'),
+   ops_event(6,'ACCEPTED','qa-agent',acceptanceRecordId='acceptance-ops')]
+  tests.append(('ops-independent-dispatch-and-acceptance',validate({'events':ops_chain},sha,index,root),True))
+  for kind in ('DISPATCHED','REVIEW_STARTED','QA_RECORDED','APPROVAL_RECORDED','ACCEPTED'):
+   tests.append(('ops-self-'+kind,validate({'events':[dict(e,actorRole='coordinator') if e['eventType']==kind else e for e in ops_chain]},sha,index,root),False))
   qa_dispatch=dict(event(58,'QA-001','DISPATCHED','coordinator',dispatchRecordId='dispatch-qa'),evidenceRefs=[chain_ref('QA-001','dispatch_attachment',0)])
   reopened=dict(event(57,'UX-001','DEFECT_REOPENED','qa-agent'),evidenceRefs=[chain_ref('UX-001','defect_review',99)])
   unrelated=dict(event(58,'HISTORY-001','DISPATCHED','coordinator',dispatchRecordId='dispatch-history'),evidenceRefs=[chain_ref('HISTORY-001','dispatch_attachment',0)])
@@ -270,6 +286,9 @@ def examples(sha):
    tests.append((tid+'-missing-product-evidence',validate({'events':[dict(e,evidenceRefs=[ref for ref in e['evidenceRefs'] if not any(x['evidenceId']==ref and x['kind']=='product_owner_approval' for x in index['evidence'])]) if e['taskId']==tid and e['eventType']=='APPROVAL_RECORDED' else e for e in chain]},sha,index,root),False))
   for kind in ('DISPATCHED','REVIEW_STARTED','ACCEPTED'):
    tests.append(('coordinator-self-'+kind,validate({'events':[dict(e,actorRole='coordinator') if e['taskId']=='VISUAL-BASELINE-001' and e['eventType']==kind else e for e in chain]},sha,index,root),False))
+  ops_reopen=ops_event(7,'DEFECT_REOPENED','qa-agent')
+  tests.append(('ops-independent-reopen',validate({'events':ops_chain+[ops_reopen]},sha,index,root),True))
+  tests.append(('ops-self-reopen-rejected',validate({'events':ops_chain+[dict(ops_reopen,actorRole='coordinator')]},sha,index,root),False))
   tests.append(('no-events',validate({'events':[]},sha),True))
   failures=[]
   for label,problems,shouldpass in tests:
