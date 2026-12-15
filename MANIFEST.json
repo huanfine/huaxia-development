@@ -17,8 +17,8 @@
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
-      "sizeBytes": 8419,
-      "sha256": "c5a24d33276059efcce85fe5895f2336fc04e4c08c1b524a24d8812d108dcbbb"
+      "sizeBytes": 8781,
+      "sha256": "f8c9012b145aa8de31d0afca9f28b0a1d7c8f04de839c6840982a6be5edebb6b"
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
@@ -87,13 +87,13 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
-      "sizeBytes": 13104,
-      "sha256": "fa63654b456df0211eec5b411d1a20731e78c40448e1a998d8e0a0782fc0cddf"
+      "sizeBytes": 14938,
+      "sha256": "8d105fee04207b37028668dd7ee80f5bdfc386c93d25fd20fa6dd313a3749b6e"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
-      "sizeBytes": 30035,
-      "sha256": "cc01a313625b600ec42867cd046ff499fab2c4ead3dac358467346c1f51000a4"
+      "sizeBytes": 33577,
+      "sha256": "3406902319fea2b659f44f81685cada0fadd607893ce949a1923cd1cebac3472"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/README.md",
@@ -447,8 +447,8 @@
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",
-      "sizeBytes": 11978,
-      "sha256": "a460ddb3201ee67e1c2c6b09ca45d5905ead832ea84658fb69bc34839be3eb55"
+      "sizeBytes": 13289,
+      "sha256": "1d28540f0c06b9a3b4058c5003ca3e9b29fde8eade450a2ce1376f5400c3b88f"
     },
     {
       "path": "08-QA/VERIFY_RESOURCE_SYNC.py",

@@ -112,8 +112,17 @@ require({x['caseId']:(x['target'],x['effect']) for x in route_cases}==expected_l
 require(all(x['target'] in ids for x in route_cases),'lifecycle target not registered')
 require(next(x for x in registry['screens'] if x['screenId']=='SPLASH')['next']==['ERA_INTRO'],'candidate must not replace formal startup routes')
 require(all('RUN_END' not in x['next'] for x in registry['screens']),'natural end must not be an ordinary navigation route')
+# First playable evidence selection reuses existing cases and pages; it is not execution.
+focus=qa.get('firstPlayableEvidenceFocus',{})
+require(focus.get('status')=='TEST_ONLY_REVIEW_FOCUS_NOT_NEW_APPROVAL','first playable focus approval scope drift')
+fg=focus.get('groups',[])
+require([g['goal'] for g in fg]==['PERSON_DIFFERENCE','AUTONOMOUS_LIFE','PLAYER_INTERVENTION','SOCIAL_CAUSALITY','FAMILY_RETURN'],'first playable focus coverage/order drift')
+require(all(g.get('cases') and set(g['cases'])<=set(case_ids) and len(g['cases'])==len(set(g['cases'])) and g.get('screens') and set(g['screens'])<=ids and g.get('proof') for g in fg),'unknown or incomplete first playable evidence reference')
+require({'growth_first_grant','growth_retry','growth_repeat_qualification','family_run_snapshot_isolation'}<=set(fg[-1]['cases']) if fg else False,'family feedback evidence missing')
+require(focus.get('executionRules')=={'existingCaseIdsOnly':True,'sharedEngineOnly':True,'actualRuntimeEvidenceRequiredForExperience':True,'approvedTestPolicyAuthority':'V3-TEST-LIFECYCLE-COOP-01','unapprovedParametersBlocked':True,'noNewProductionTasks':True,'publicRankingDisabled':True},'first playable execution boundary drift')
 if errors:
  print('FAIL:',len(errors));print('\n'.join(' - '+s for s in errors));sys.exit(1)
 print(f'PASS: {len(ids)} screen classes, {len(entry["routes"])} guarded transitions, {len(matrix["rows"])} acceptance scenarios')
 print(f'PASS: {len(cases)} proposed gameplay case definitions; NOT EXECUTED; no runtime approval')
 print('PASS: 25 lifecycle route candidate cases; no runtime execution or product approval')
+print('PASS: five first-playable evidence groups mapped to existing cases; no gameplay execution')
