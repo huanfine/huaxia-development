@@ -397,8 +397,8 @@
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
-      "sizeBytes": 21773,
-      "sha256": "0146ae1b935508d1072e752cc8e1ab4626cb2398d9766ce6e129774c22b60adb"
+      "sizeBytes": 21833,
+      "sha256": "a56c179dc7b682854a30e02ed1ffcf3d54898df6badcf827c6725666dd98ba9b"
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
@@ -827,13 +827,13 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/VALIDATE_COMMAND.py",
-      "sizeBytes": 9451,
-      "sha256": "3aecce3bf387399fa5c7dba3e55ac61d4f3ec3ebee329084bf960deb13ccafe4"
+      "sizeBytes": 9471,
+      "sha256": "9c898da8c1536c7094875dbdbd3244684513a181eb6e424a5bef4bc3a50b68a5"
     },
     {
       "path": "10-AGENT-OPERATIONS/VALIDATE_DISPATCH_INTEGRATION.py",
-      "sizeBytes": 2178,
-      "sha256": "a7b9cd0eac4c4a73196c30d1b500d370495d147d1f9874b42b900d0398f41747"
+      "sizeBytes": 2038,
+      "sha256": "06c548449c013f96500d2ca8b15be8e5211a78544ea48e34cc3c451ee3ed3298"
     },
     {
       "path": "10-AGENT-OPERATIONS/VALIDATE_OPS_PREFLIGHT.py",
@@ -842,8 +842,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/VALIDATE_PROPOSALS.py",
-      "sizeBytes": 2139,
-      "sha256": "fb89e3ef482aa91ac9949b2e8b338eb4e10e5f004942bc9232c783b6348c4b09"
+      "sizeBytes": 2200,
+      "sha256": "c6814bfae98c7db85d7e3701fefc812b8921fdc66248e1a55e31808c82ce9103"
     },
     {
       "path": "10-AGENT-OPERATIONS/VERIFY_EXTERNAL_TASK_EVENTS.py",

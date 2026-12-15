@@ -5,7 +5,8 @@ queue=json.loads((root/'10-AGENT-OPERATIONS/TASK_QUEUE.json').read_text())
 proposal=json.loads((root/'10-AGENT-OPERATIONS/PROPOSED_WORK_ORDERS.json').read_text())
 current={t['taskId'] for t in queue['tasks']}
 rows=proposal['proposals']; keys={x['proposalKey'] for x in rows}
-assert len(rows)==15 and len(keys)==15 and len(queue['tasks'])==17
+assert len(keys)==len(rows), 'duplicate proposal key'
+assert len(current)==len(queue['tasks']), 'duplicate task ID'
 assert proposal['purpose']=='REVIEW_ONLY_NOT_DISPATCHABLE'
 for r in rows:
  assert r['status']=='PROPOSED_NOT_APPROVED' and r['authority']=='PROPOSAL_ONLY_NOT_A_TASK_ID'
@@ -34,4 +35,4 @@ qa=by['PLATFORM-QA-P']
 assert qa['phase']=='PRODUCTION_READY' and qa['completionGate']=='RUNTIME_ACCEPTED'
 assert qa['startRequiresBuildFromProposalKeys']==['INTEGRATION-EXEC-P']
 assert proposal['dispatchSemantics']['neverAutoPromote'] is True
-print('PASS: 15 review-only proposals; 17 formal tasks preserved; valid references, acyclic dependencies, separate start/completion gates')
+print(f'PASS: {len(rows)} review-only proposals; {len(current)} formal tasks; valid references, acyclic dependencies, separate start/completion gates')

@@ -75,7 +75,7 @@ for t in tasks:
 check((O/'FULL_GAME_WORKSTREAMS.md').is_file(),'full-game workstream instructions missing')
 # READY task definition is itself the only scoped work order. No duplicate snapshots.
 ready=[t for t in tasks if t['status']=='READY']
-check(len(ready)==7,'expected seven READY task definitions')
+# READY population is derived from the current queue, not a historical snapshot.
 for t in ready:
  check(not t['dependsOn'] and bool(t['objective']) and bool(t['references']) and bool(t['deliverables']) and bool(t['acceptance']), 'incomplete READY work order '+t['taskId'])
 check((O/'AGENT_WORK_ORDERS.md').is_file(),'missing execution guidance')
