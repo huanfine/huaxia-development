@@ -70,3 +70,6 @@
 隔离候选中，局内返回宗族只是导航，不提交暂停、放弃、结算或释放占用命令，不因页面离开自动推进；恢复入口复用首页主操作的候选分支，当前 Run 可恢复时进入原场景，有未结算终章时回原终章，确认无占用后才进入 RUN_ENTRY_CHOICE。仍须按现行事务核验新入局。实际控件和正式优先序待 D-ENTRY-01 / D-VISUAL-01，不在本轮开放新按钮。主动放弃未批准时保持 BLOCKED_DECISION；已存在 abandoned 的返回路径不授权新增放弃命令。自然终章只能从 active 经合法事实提交发生；paused 不自动转终章。历史覆盖不足不构成终章。已提交行动结果可按事实回看，不以历史缓存恢复新命令。
 
 验收以候选 caseId 对照实际授权快照、事务状态、目标页面、恢复的原 runId/decisionId/receipt 与前后状态差异。候选结构/合成测试不替代 Cocos、微信恢复及结算实测。
+
+## P0-INTERACTION-TEST-01 隔离路由覆盖（APPROVED_TEST_ONLY，未执行）
+仅对绑定新隔离配置的 Run 使用 PAGE_REGISTRY.json.p0InteractionTest，复用单当前 Run 候选。SITUATION_2D 的 ADVANCE、回 FAMILY_HOME 导航及 FAMILY_HOME 的明确放弃入口是隔离覆盖，不改变正式 actions、next、navigationTargets。观察态提供推进入口，实际几何待实机验证；推进中防重复提交，恢复不自动推进。首页按权威状态恢复原 Run/终章，释放确认后才新入局。放弃仅接受 active/paused；自然终章后仍按原结算恢复。覆盖与规则缺口分别显示原因，保留事实，不伪造终章；确认措辞待试玩，不设长按时长，不新增页面。

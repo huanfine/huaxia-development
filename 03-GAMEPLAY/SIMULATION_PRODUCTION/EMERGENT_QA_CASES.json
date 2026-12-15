@@ -390,6 +390,36 @@
       "id": "scene_layout_swap_and_reopen",
       "inputVariation": "固定同一快照、种子、历史/规则/配置和业务命令，在A/B合成布局切换并重新打开；对照实际人物脚点、遮挡、缩放命中、陈旧热点、同源对话与退出恢复；将实际空间输入用于候选资产替换。",
       "expectedInvariant": "完整业务状态、事件流和合法行动一致；授权槽位与身份分离，观察不写业务；重新打开不黑屏、不残留旧投影；空间交接可由真实配置和引擎截图核对；未测项明确NOT_TESTED，不以Chromium替代Creator构建或真机。"
+    },
+    {
+      "id": "p0_explicit_advance_boundary",
+      "inputVariation": "同一合法隔离 Run 观察/退出恢复、显式推进、关键抉择及中间到期节点；重复或陈旧推进；分段与连续执行",
+      "expectedInvariant": "观察无写入；共享调度不跳过期限或抉择，内部节点不必弹窗；恢复不自动推进；重放等价，不用步数造终章"
+    },
+    {
+      "id": "p0_navigation_resume",
+      "inputVariation": "待决、暂停、终章待结算及释放未知，回宗族再进入",
+      "expectedInvariant": "导航无业务副作用；恢复原 Run/decision/receipt；未确认释放不得新入局"
+    },
+    {
+      "id": "p0_abandon_atomic_release",
+      "inputVariation": "active/paused 确认放弃，提交前中断、写后响应丢失、重复、同键异内容、陈旧、自然终章后请求及第二 Run",
+      "expectedInvariant": "只合法放弃一次，保留事实，无奖惩退款或结算收据；确认释放后才新入局；旧重试不影响第二局"
+    },
+    {
+      "id": "p0_abandon_no_free_reroll",
+      "inputVariation": "相同候选上下文随机入局后放弃再申请；真实资格变化反例",
+      "expectedInvariant": "放弃不隐式重抽或换名单；真实变化重新核验，缺批准策略则阻断"
+    },
+    {
+      "id": "p0_blocked_progress_exit",
+      "inputVariation": "历史覆盖不足及无未来合法节点，回宗族明确放弃",
+      "expectedInvariant": "区分原因，保留事实，不造死亡或结算；确认释放才允许新入局"
+    },
+    {
+      "id": "p0_entry_settlement_preflight",
+      "inputVariation": "适用策略齐备、缺失、未批、版本不匹配、旧已提交请求重试及旧待结算恢复",
+      "expectedInvariant": "新请求先核验再创建/消费，缺批准无副作用；旧结果恢复，不追改旧 Run；不伪造零收益"
     }
   ],
   "firstPlayableEvidenceFocus": {
@@ -495,5 +525,21 @@
       "full_catalog_population",
       "new_ui_screens"
     ]
+  },
+  "p0InteractionEvidence": {
+    "policy": "P0-INTERACTION-TEST-01",
+    "status": "APPROVED_TEST_ONLY_NOT_EXECUTED",
+    "caseIds": [
+      "p0_explicit_advance_boundary",
+      "p0_navigation_resume",
+      "p0_abandon_atomic_release",
+      "p0_abandon_no_free_reroll",
+      "p0_blocked_progress_exit",
+      "p0_entry_settlement_preflight"
+    ],
+    "existingFocusUnchanged": true,
+    "sharedEngineOnly": true,
+    "actualRuntimeEvidenceRequired": true,
+    "productionEnabled": false
   }
 }
