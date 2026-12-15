@@ -302,8 +302,8 @@
     },
     {
       "path": "05-ART-ASSETS/RESOURCE_SYNC_README.md",
-      "sizeBytes": 1275,
-      "sha256": "7f9ca272600333abcb1ff92801eff51fc2328bb4e5dc1b300a4c676b9b076613"
+      "sizeBytes": 3145,
+      "sha256": "586e133b38c52fd6ff956ee290a7532660517e5ae5fc1cca45938ba555ac515f"
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
@@ -417,8 +417,8 @@
     },
     {
       "path": "08-QA/VALIDATE_ASSET_INDEXES.py",
-      "sizeBytes": 2573,
-      "sha256": "551a5afa32429ae56e300aca151b9616a5d75bb77289493164c71c042916c222"
+      "sizeBytes": 2450,
+      "sha256": "ae7bac6cac12f82ea9a3ce7e8e0e73a1acaa333bdd7b54e752ccf428ba4f4692"
     },
     {
       "path": "08-QA/VALIDATE_CURRENT_MAP_ASSETS.py",
@@ -452,8 +452,8 @@
     },
     {
       "path": "08-QA/VERIFY_RESOURCE_SYNC.py",
-      "sizeBytes": 2506,
-      "sha256": "d94747eeaa72b1e9b52948307b2b6cf8414d35f72d0d9b0622bbf7601d9ad10f"
+      "sizeBytes": 7853,
+      "sha256": "9be500cf20631440e9c29f4292b0437bcc3e5b1049a37685783024de5e5d16df"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_CONTENT_GATE.md",
@@ -882,8 +882,8 @@
     },
     {
       "path": "13-RUNTIME-ASSETS/RUNTIME_ASSET_MANIFEST.json",
-      "sizeBytes": 151,
-      "sha256": "7ea8efc1d9d436ebc4c0961d1f58d6b17f89377c6b1d680af6ea5079e72817b7"
+      "sizeBytes": 258,
+      "sha256": "9d4c792b2ee27583ce2fd85e34f02e034d5b61a926f950ac501c6a108c0d6f95"
     },
     {
       "path": "AGENTS.md",

@@ -1,5 +1,10 @@
 {
   "status": "BLOCKED_NO_APPROVED_ASSETS",
   "assets": [],
-  "note": "No production asset has been approved. This is not a playable runtime bundle."
+  "note": "No production asset has been approved. This is not a playable runtime bundle.",
+  "admissionPolicy": {
+    "version": 1,
+    "status": "PROPOSED_NOT_APPROVED",
+    "approval": null
+  }
 }
