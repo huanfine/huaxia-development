@@ -2,7 +2,7 @@
 
 ## 两种数据，禁止混淆
 - `TASK_QUEUE.json`：静态工作定义，仅允许 `READY` 或 `BLOCKED`；不是执行事实。
-- 外部任务跟踪系统：按 `TASK_EVENT_SCHEMA.json` 记录每次签发、成果提交、测试、审批和返工。**指挥包不预置任何完成记录。**
+- 经授权的工作区（可复用现有 GitHub Issue/PR）：按 `TASK_EVENT_SCHEMA.json` 记录实际签发、成果提交、测试、审批和返工。事件状态保留；日常仅使用待开发、开发中、待验收、已验收四类展示视图，BLOCKED、AT_RISK 和返工原因显式保留。展示不替代真实事件或改变依赖解锁。**指挥包不预置任何完成记录。**
 
 ## 状态流转
 `READY → ASSIGNED → IN_PROGRESS → SUBMITTED → IN_REVIEW → ACCEPTED`

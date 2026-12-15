@@ -302,8 +302,8 @@
     },
     {
       "path": "05-ART-ASSETS/RESOURCE_SYNC_README.md",
-      "sizeBytes": 3145,
-      "sha256": "586e133b38c52fd6ff956ee290a7532660517e5ae5fc1cca45938ba555ac515f"
+      "sizeBytes": 3252,
+      "sha256": "381bf33ea7f9652c15f000bfd0e4d354d32469b94aac07935d1aabdd3cdeb7e7"
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
@@ -707,8 +707,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/DELIVERY_PROTOCOL.md",
-      "sizeBytes": 10518,
-      "sha256": "0b0a40405e6287916d128bc50eaef8c0b6e5e98b58bca60932cb118f360283bc"
+      "sizeBytes": 10850,
+      "sha256": "7b1ac5813a88c5437c0c46a800f2e5fb2d9002fbfb226fdf1dbba47fada73893"
     },
     {
       "path": "10-AGENT-OPERATIONS/DISPATCH_DECISION_PLAYBOOK.md",
@@ -732,8 +732,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/EXTERNAL_EVENT_GATE.md",
-      "sizeBytes": 4335,
-      "sha256": "59094bd6c4211b2492fa5244ac0ac7e24f17cef6a740d89904191b21c8f06c33"
+      "sizeBytes": 4591,
+      "sha256": "d2ce729810e05c8cb0e67c66f0d22908283c91650c3fed70e5ad3dff51db26e0"
     },
     {
       "path": "10-AGENT-OPERATIONS/FOUR_DOMAIN_STAGE_VIEW.md",
@@ -747,13 +747,13 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/OPERATING_RULES.md",
-      "sizeBytes": 3900,
-      "sha256": "35437523b1ddc1a50051d2967c499ef32f92d1c4d88361c2b89aeb822b3a45fc"
+      "sizeBytes": 4080,
+      "sha256": "0e891316efc83fea4208ec364c22f29ef4dc9a38fb20116ac385d7b5a1cec994"
     },
     {
       "path": "10-AGENT-OPERATIONS/OPS_FIRST_WAVE_LAUNCH.md",
-      "sizeBytes": 5689,
-      "sha256": "51d761940278b1a8b10acb0297db78493b817286da657d9daeb0b3a3297f5927"
+      "sizeBytes": 5844,
+      "sha256": "ee0f46093bbaa6df80be91092042a8d1e5ecd0aeecc96d3926b570fa0deef727"
     },
     {
       "path": "10-AGENT-OPERATIONS/OPS_READINESS_TEMPLATE.json",
@@ -817,8 +817,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_STATE_MACHINE.md",
-      "sizeBytes": 3136,
-      "sha256": "386d0c913d173610ea18f8556d446f09a9dd966dbbe9fd36a5015238064fdd4d"
+      "sizeBytes": 3371,
+      "sha256": "b0c42b6f599fe63143556f1af0db377a6e7c0dc2be0c3c02ce15f92f5c573a12"
     },
     {
       "path": "10-AGENT-OPERATIONS/TASK_TEMPLATE.md",
