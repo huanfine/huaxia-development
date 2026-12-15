@@ -482,8 +482,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_CATALOGUE_COMPLETENESS.md",
-      "sizeBytes": 931,
-      "sha256": "1b09719557f8c5ffc88692495f058cc84861f22336b0a941d230adcbf3f09045"
+      "sizeBytes": 2023,
+      "sha256": "dcffba6354d2c7eb3383801cc5ffc8b4e40f31c1b00ca81db9a4df340b54b4ea"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_FOUR_REGIONS_JUNGUO_INDEX.json",
@@ -497,8 +497,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_QING_JING_YANG_YI_JUNGUO_INDEX.json",
-      "sizeBytes": 24822,
-      "sha256": "633fafa17927b3cde4ae096d7658c616456ce7968113c814586cf0a3db6f2dc4"
+      "sizeBytes": 24804,
+      "sha256": "4cd38853f1fedb69f6772404d2a36696b282c073cdac646fbbd24edd48c92e53"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/EASTERN_HAN_TOP_LEVEL_INDEX.json",
@@ -572,13 +572,13 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/NAME_EVENTS.json",
-      "sizeBytes": 3524,
-      "sha256": "98bf06532602ebb895874fbfa73059dd7c74f8e3e1954076e8d4a464e1e247d5"
+      "sizeBytes": 5022,
+      "sha256": "724ecb65a5dc1c6d2465ff40cb106ae46b787ba2e44698658316ec3144bea116"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/SOURCES.json",
-      "sizeBytes": 46480,
-      "sha256": "b71a73f8f009c8037e594c541ee28a624fe5c513872eacc6f1c5fc9a1e6c61e9"
+      "sizeBytes": 48266,
+      "sha256": "a6a898771e5e6d6be430902e9de00b5418c1f01833ab690937588ad8d78953c3"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_FIVE_CITY_CONNECTIVITY.py",
@@ -612,13 +612,13 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_QING_JING_YANG_YI_INDEX.py",
-      "sizeBytes": 1591,
-      "sha256": "83ac8929564828ea1312cfadefd15797447dcba29d7e1fbee3c58ddd38ad31d5"
+      "sizeBytes": 1734,
+      "sha256": "a6aad279d456c9b602c1de175f91fedf9b963fa71f41717350113b3f6c2d2225"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_SEATS_AND_CHRONOLOGY.py",
-      "sizeBytes": 1116,
-      "sha256": "73f6715def80d88d5e6ed7ef2392598f6d38ce95c6f3a41a0edc19fd749e062a"
+      "sizeBytes": 1930,
+      "sha256": "367fd75f13e6c2700252cdcdc7a976c5bf102b112a9fbe239523705ef9bd0637"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/VALIDATE_TOP_LEVEL_INDEX.py",
