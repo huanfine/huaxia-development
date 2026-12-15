@@ -50,3 +50,23 @@
 5. `ENTRY_CONFIRM` 不被 UI 生成 Agent 当作新增屏幕。
 
 注册表的 next/navigationTargets 为合法目标而非每次必经路径。SITUATION_2D 是主要生活场景；LOCATION_OVERVIEW_2D 为可选浏览；ACTION_RESULT 仅反馈已提交事实，普通自主行为和普通交谈不强制逐次进入结果页。观察、对话、结果及返回复用合法场景上下文并重验当前状态；导航本身不提交命令或直接推进 RunClock，实际调度遵从 SIMULATION_PIPELINE.md。不新增路由或跳过业务核验。
+
+## 单当前 Run 生命周期路由候选（TEST_ONLY，待产品批准）
+
+统一机器可读候选见 PAGE_REGISTRY.json 的 lifecycleRouteCandidate。仅复用已有页面和已批准隔离生命周期，不改正式 next、按钮或多在途策略。首次启动前核对身份、存档、原事务及冻结版本；未确认没有家族时不得进入建族。已提交的合法 Run 不重新检查新入局资格。只在授权与必要投影可读时按下表恢复；失败保留记录并停在 SPLASH，不伪造无家族。单当前 Run 不一致或多 Run 不选择任意一个。此候选不决定正式自动恢复优先序。
+
+| 权威状态 | 建议目标 | 无副作用恢复语义 |
+|---|---|---|
+| 已确认无家族 | ERA_INTRO | 仅首次建族 |
+| 已有家族且无当前 Run | FAMILY_HOME | 读取当前 FamilyState |
+| active 或 paused | SITUATION_2D | 原 Run、原冻结版本；暂停仍暂停，需合法恢复命令才继续 |
+| 有待决抉择 | SITUATION_2D | 恢复同一仍有效 decisionId 与可知上下文；失效重验，不自动确认 |
+| natural-ended 或 settlement-pending | RUN_END | 原终章事实与原结算身份；不自动发放 |
+| settled 且确认释放占用 | FAMILY_HOME | 读取当前家族；原收据保留 |
+| settled 但释放未知 | RUN_END | 恢复原事务，禁止新入局 |
+| abandoned 已存在 | FAMILY_HOME | 保留记录；释放未确认时禁止新入局；不恢复模拟或进终章 |
+| 入局事务结果未知、身份/版本/授权失败或状态冲突 | SPLASH | 恢复原事务或显示具体阻断，不隐式重建 |
+
+隔离候选中，局内返回宗族只是导航，不提交暂停、放弃、结算或释放占用命令，不因页面离开自动推进；恢复入口复用首页主操作的候选分支，当前 Run 可恢复时进入原场景，有未结算终章时回原终章，确认无占用后才进入 RUN_ENTRY_CHOICE。仍须按现行事务核验新入局。实际控件和正式优先序待 D-ENTRY-01 / D-VISUAL-01，不在本轮开放新按钮。主动放弃未批准时保持 BLOCKED_DECISION；已存在 abandoned 的返回路径不授权新增放弃命令。自然终章只能从 active 经合法事实提交发生；paused 不自动转终章。历史覆盖不足不构成终章。已提交行动结果可按事实回看，不以历史缓存恢复新命令。
+
+验收以候选 caseId 对照实际授权快照、事务状态、目标页面、恢复的原 runId/decisionId/receipt 与前后状态差异。候选结构/合成测试不替代 Cocos、微信恢复及结算实测。

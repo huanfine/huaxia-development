@@ -122,8 +122,8 @@
     },
     {
       "path": "04-UI-UX/PAGE_REGISTRY.json",
-      "sizeBytes": 14099,
-      "sha256": "102c83ed92b77601a5e37c96d7e1162bae8395ec30c1ea91c866621be6402bbb"
+      "sizeBytes": 17954,
+      "sha256": "9e32e27e8d1a41f657b90b2f5c3f7872efef321e54fb6f2dcf8467b7013904a5"
     },
     {
       "path": "04-UI-UX/PAGE_REGISTRY.md",
@@ -137,8 +137,8 @@
     },
     {
       "path": "04-UI-UX/ROUTE_AND_STATE_CONTRACT.md",
-      "sizeBytes": 7361,
-      "sha256": "cbd4f8ec6cb8cc74e19db56cb6c71524604eaefad9cd04bf8caaa0512a6634ba"
+      "sizeBytes": 9946,
+      "sha256": "818b4ea5fa60d29802b3231d7fd370812df4b98f8ef6e56144ba3ccd0b603fe8"
     },
     {
       "path": "04-UI-UX/SCREENS/ACTION_RESULT.md",
@@ -177,8 +177,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_HOME.md",
-      "sizeBytes": 2918,
-      "sha256": "aff8234028e8f895bf1074868381b41672cf1023dc87b84e0fe43ce3823b3a29"
+      "sizeBytes": 3281,
+      "sha256": "cfdccd7bd6df1f9ac5417ec190c2baf53f143ec8de0ebd4949700ab928a7e77e"
     },
     {
       "path": "04-UI-UX/SCREENS/FAMILY_NAMING.md",
@@ -222,8 +222,8 @@
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_END.md",
-      "sizeBytes": 3557,
-      "sha256": "1cf7bbd242b4970a2144de8f44cdd69988de00e243606ab73b3982abdb2a72f2"
+      "sizeBytes": 3863,
+      "sha256": "3cb22392edcfbd3600d38101b392b8ca489263bffecbd02ca61755d4d2a569ba"
     },
     {
       "path": "04-UI-UX/SCREENS/RUN_ENTRY_CHOICE.md",
@@ -237,13 +237,13 @@
     },
     {
       "path": "04-UI-UX/SCREENS/SITUATION_2D.md",
-      "sizeBytes": 1858,
-      "sha256": "d832623a025f5a086387d87b554a179459e7a0dde50698baf9f019d9a280431f"
+      "sizeBytes": 2175,
+      "sha256": "32ecf3a30b086cea5a52c81dc448183d6e82ea027db00b0600cc74ca1c1aaad4"
     },
     {
       "path": "04-UI-UX/SCREENS/SPLASH.md",
-      "sizeBytes": 1083,
-      "sha256": "30769b084869c365352b6da2b359e089a4b5efa11a23c6776bb6145e54b95d7e"
+      "sizeBytes": 1324,
+      "sha256": "98f57a41a0ff0dbc970e808f951097cc66ada00ffa0b1c000b48affd3069894f"
     },
     {
       "path": "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
@@ -447,8 +447,8 @@
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",
-      "sizeBytes": 8979,
-      "sha256": "f64c6af5bae374c901bb0cfd730327ce9a759fee0430af56536a1e957e181f04"
+      "sizeBytes": 11978,
+      "sha256": "a460ddb3201ee67e1c2c6b09ca45d5905ead832ea84658fb69bc34839be3eb55"
     },
     {
       "path": "08-QA/VERIFY_RESOURCE_SYNC.py",
