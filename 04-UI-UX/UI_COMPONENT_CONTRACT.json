@@ -1422,7 +1422,9 @@
       "formalProductionInputUnchanged": true,
       "fullMasterExtractionApprovalUnchanged": true,
       "runtimeAdmissionAllowed": false,
-      "missingInput": "BLOCKED_INPUT_OR_NOT_TESTED; stop dependent candidate work"
+      "missingInput": "BLOCKED_INPUT_OR_NOT_TESTED; stop dependent candidate work",
+      "candidateStageSource": "SCENE_RUNTIME_BINDING.json#/controlledSceneRequirements/v4ProductionPathCandidate",
+      "componentSourcePolicy": "INDEPENDENT_EDITABLE_CANDIDATES_ALLOWED_ONLY_IN_V4; whole page visual target is not mandatory pixel extraction source; exact reuse requires real common source"
     },
     "stageInputPolicy": {
       "status": "PROPOSED_NOT_APPROVED",
