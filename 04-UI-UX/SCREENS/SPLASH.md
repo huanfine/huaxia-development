@@ -18,3 +18,6 @@ ENTER 的首次建族主流程为 ERA_INTRO；已有合法宗族或已授权 Run
 
 ## 公共执行与验收
 通用导航、运行状态及恢复按 ROUTE_AND_STATE_CONTRACT.md；组件、尺寸、安全区与布局按 UI_COMPONENT_CONTRACT.json；美术与资产按 VISUAL_SYSTEM.md；共性验收按 08-QA/ACCEPTANCE.md。
+
+## 启动恢复候选（TEST_ONLY）
+按 ROUTE_AND_STATE_CONTRACT 的单当前 Run 候选判定，不将恢复失败当成首次建族；保留原事务、待决抉择或自然终章。仅测试，不新增正式控件或生产优先序。

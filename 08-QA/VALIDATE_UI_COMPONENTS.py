@@ -66,6 +66,18 @@ assert iso['status']=='TEST_ONLY_NOT_APPROVED' and iso['scope']=='V4_ISOLATED_CA
 assert iso['formalProductionInputUnchanged'] is True and iso['fullMasterExtractionApprovalUnchanged'] is True and iso['runtimeAdmissionAllowed'] is False
 assert len(iso['requires'])==4 and iso['authority']=='05-ART-ASSETS/SCENE_RUNTIME_BINDING.json#/controlledSceneRequirements/testOnlyHandoff'
 assert load('05-ART-ASSETS/SCENE_RUNTIME_BINDING.json')['controlledSceneRequirements']['testOnlyHandoff']['status']=='TEST_ONLY_NOT_APPROVED'
+# V4 candidate only: validate stage references and preserved formal gates.
+v4=load('05-ART-ASSETS/SCENE_RUNTIME_BINDING.json')['controlledSceneRequirements']['v4ProductionPathCandidate']
+assert v4['status']=='TEST_ONLY_PROPOSED_NOT_APPROVED' and v4['scope']=='V4_EXISTING_SLICE_ONLY'
+assert [x['stage'] for x in v4['stages']]==['SPACE_VERIFICATION','INDEPENDENT_ASSET_CANDIDATES','CONTROLLED_ENGINE_COMPOSITION','WHOLE_PAGE_VISUAL_REVIEW','PRODUCTION_CHANGE_REVIEW']
+assert all(x['inputs'] and x['outputs'] and x['failure'] for x in v4['stages'])
+assert {'V1_ACTUAL_CREATOR_PREVIEW','A_B_REOPEN','FOOT_CONTACT_OCCLUSION','SAME_SOURCE_DIALOGUE_CROP'}<=set(v4['stages'][0]['inputs'])
+assert {'CLEAN_BACKGROUND','REQUIRED_OCCLUSION_OR_STATE_LAYERS','IDENTITY_BOUND_ACTORS','SHARED_UI_COMPONENTS'}<=set(v4['stages'][1]['outputs'])
+assert {'ACTUAL_CREATOR_CAPTURE','A_B_REUSE_COMPARISON','EDITABLE_COMPOSITION'}<=set(v4['stages'][2]['outputs'])
+assert v4['wholePageIsVisualAcceptanceTarget'] and not v4['wholePageBitmapIsMandatoryAssetSource']
+assert v4['actualEngineEvidenceRequired'] and v4['formalProductionOrderUnchanged'] and v4['referenceInspectionRequired']
+assert not any(v4[k] for k in ('runtimeAdmissionAllowed','freeBuildingAssemblyAllowed','newBusinessActionsAllowed'))
+assert iso['candidateStageSource']=='SCENE_RUNTIME_BINDING.json#/controlledSceneRequirements/v4ProductionPathCandidate'
 classes=load('05-ART-ASSETS/SCENE_RUNTIME_BINDING.json')['screenClasses']
 class_by_id={sid:k for k,ids in classes.items() for sid in ids}
 assert sum(map(len,classes.values()))==len(m)==len(class_by_id)

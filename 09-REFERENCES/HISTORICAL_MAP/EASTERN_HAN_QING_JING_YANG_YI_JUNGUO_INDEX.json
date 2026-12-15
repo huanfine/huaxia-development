@@ -596,7 +596,7 @@
       "historicalId": "EH_YI_J10",
       "displayName": "广汉属国",
       "sourceHeading": "广汉属国",
-      "entityType": "commandery_or_kingdom_textual",
+      "entityType": "dependent_state_textual",
       "parentHistoricalId": "EH_YIZHOU",
       "sourceIds": [
         "HHS_JUNGUO_YIZHOU"
@@ -616,7 +616,7 @@
       "historicalId": "EH_YI_J11",
       "displayName": "蜀郡属国",
       "sourceHeading": "蜀郡属国",
-      "entityType": "commandery_or_kingdom_textual",
+      "entityType": "dependent_state_textual",
       "parentHistoricalId": "EH_YIZHOU",
       "sourceIds": [
         "HHS_JUNGUO_YIZHOU"
@@ -636,7 +636,7 @@
       "historicalId": "EH_YI_J12",
       "displayName": "犍为属国",
       "sourceHeading": "犍为属国",
-      "entityType": "commandery_or_kingdom_textual",
+      "entityType": "dependent_state_textual",
       "parentHistoricalId": "EH_YIZHOU",
       "sourceIds": [
         "HHS_JUNGUO_YIZHOU"

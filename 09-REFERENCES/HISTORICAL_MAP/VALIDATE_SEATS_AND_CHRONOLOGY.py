@@ -18,4 +18,17 @@ for id,year in [("HAN_COURT_MOVES_TO_XU_196",196),("WEI_COMMANDERY_SPLIT_221",22
  x=next(e for e in events if e["eventId"]==id)
  assert x["yearCE"]==year and x["requiresFurtherReview"] is True
  assert set(x["sourceIds"])<=sources
-print("PASS: 3 research-only seat cards; 4 checked chronological events; no historical geometry approval")
+for e in events:
+ assert e['sourceIds'] and set(e['sourceIds'])<=sources
+ assert e['requiresFurtherReview'] is True
+by={e['eventId']:e for e in events}
+reform=by['JIANAN_18_NINE_PROVINCES_REORGANIZATION_RECORDED']
+assert reform['yearCE']==213 and reform['fromSystem']=='FOURTEEN_PROVINCES_RECORDED' and reform['toSystem']=='NINE_PROVINCES_RECORDED'
+assert 'ZZTJ_66_JIANAN18' in reform['sourceIds']
+assert 'HHS_XIANDI_JI_PRIMARY' in by['HAN_COURT_MOVES_TO_XU_196']['sourceIds']
+for key,year in [('XINGPING_1_YONGZHOU_ESTABLISHMENT_RECORDED',194),('JIANAN_8_JIAOZHOU_ESTABLISHMENT_ACCOUNT',203)]:
+ e=by[key]
+ assert e['yearCE']==year and e['worldMapEffect']=='NO_AUTOMATIC_MAP_MUTATION'
+ assert e['evidenceStatus']=='TEXT_RECORDED_IMPLEMENTATION_UNVERIFIED'
+assert 'XU_YANG_2023_JUNGUO_REFERENCE_YEAR' in sources
+print("PASS: 3 research-only seat cards; chronology and source consistency; no historical geometry approval")

@@ -35,15 +35,16 @@
       "eventId": "JIANAN_18_NINE_PROVINCES_REORGANIZATION_RECORDED",
       "yearCE": 213,
       "eventType": "ADMINISTRATIVE_REORGANIZATION_RECORDED",
-      "fromSystem": "SILI_AND_TWELVE_INSPECTORATES",
+      "fromSystem": "FOURTEEN_PROVINCES_RECORDED",
       "toSystem": "NINE_PROVINCES_RECORDED",
       "sourceIds": [
-        "HHS_BAIGUAN_JIANAN18"
+        "HHS_BAIGUAN_JIANAN18",
+        "ZZTJ_66_JIANAN18"
       ],
       "evidenceStatus": "TEXT_RECORDED_IMPLEMENTATION_UNVERIFIED",
       "requiresFurtherReview": true,
       "worldMapEffect": "NO_AUTOMATIC_MAP_MUTATION",
-      "reviewNotes": "史书有九州改革记载，但不可据此断言各州实际控制及地方建置同步发生变化；先做多源、各年与实际执行检验。"
+      "reviewNotes": "《资治通鉴》卷六十六建安十八年记十四州合并复九州；百官志注另载省州并郡。不可将较早的司隶加十二刺史部制度统计直接代入213年，亦不可据此断言实际控制范围或自动生成版图。"
     },
     {
       "eventId": "HAN_COURT_MOVES_TO_XU_196",
@@ -51,13 +52,14 @@
       "yearCE": 196,
       "eventType": "COURT_RELOCATION",
       "sourceIds": [
-        "XUCHANG_MUNICIPAL_HISTORY"
+        "XUCHANG_MUNICIPAL_HISTORY",
+        "HHS_XIANDI_JI_PRIMARY"
       ],
-      "evidenceStatus": "SOURCE_CHECKED_SECONDARY",
+      "evidenceStatus": "PRIMARY_TEXT_RECORDED_GEOGRAPHY_UNVERIFIED",
       "requiresFurtherReview": true,
       "administrativeEffect": "COURT_LOCATION_EVENT_NOT_COUNTY_RENAME",
       "worldMapEffect": "NO_GEOMETRY_INFERRED",
-      "reviewNotes": "建安元年迁都许县；政治中心变化不等于县名改为许昌，具体迁都日月待正史交叉校勘。"
+      "reviewNotes": "《后汉书·献帝纪》建安元年载迁都许。政治中心变化不等于县名改为许昌；精确公历日及地理位置不由本记录确定。"
     },
     {
       "eventId": "WEI_COMMANDERY_SPLIT_221",
@@ -89,6 +91,34 @@
       "requiresFurtherReview": true,
       "worldMapEffect": "NO_GEOMETRY_INFERRED",
       "reviewNotes": "文帝纪黄初元年以颍阴之繁阳亭为繁昌县；不可与颍川县或许昌县混淆。"
+    },
+    {
+      "eventId": "XINGPING_1_YONGZHOU_ESTABLISHMENT_RECORDED",
+      "yearCE": 194,
+      "eventType": "ADMINISTRATIVE_REORGANIZATION_RECORDED",
+      "fromSystem": "LIANGZHOU_FOUR_COMMANDERIES_RECORDED",
+      "toSystem": "YONGZHOU_ESTABLISHMENT_RECORDED",
+      "sourceIds": [
+        "HHS_XIANDI_JI_PRIMARY"
+      ],
+      "evidenceStatus": "TEXT_RECORDED_IMPLEMENTATION_UNVERIFIED",
+      "requiresFurtherReview": true,
+      "worldMapEffect": "NO_AUTOMATIC_MAP_MUTATION",
+      "reviewNotes": "兴平元年献帝纪载分凉州河西四郡为雍州；具体郡辖、后续变迁与实际控制尚待校勘。"
+    },
+    {
+      "eventId": "JIANAN_8_JIAOZHOU_ESTABLISHMENT_ACCOUNT",
+      "yearCE": 203,
+      "eventType": "ADMINISTRATIVE_REORGANIZATION_RECORDED",
+      "fromSystem": "JIAOZHI_INSPECTORATE_ACCOUNT",
+      "toSystem": "JIAOZHOU_GOVERNOR_ACCOUNT",
+      "sourceIds": [
+        "JINSHU_DILIZHI_JIAOZHOU_PRIMARY"
+      ],
+      "evidenceStatus": "TEXT_RECORDED_IMPLEMENTATION_UNVERIFIED",
+      "requiresFurtherReview": true,
+      "worldMapEffect": "NO_AUTOMATIC_MAP_MUTATION",
+      "reviewNotes": "晋书地理志交州条载张津士燮表立为州及交州牧；不等于此前无刺史部，首次置州的不同史源记法与有效地域待校勘。"
     }
   ]
 }

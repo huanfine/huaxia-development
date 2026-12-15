@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": "1.1",
   "description": "外部跟踪系统事件格式；仅定义协议，不代表实际已发生事件",
   "required": [
     "eventId",
@@ -31,7 +31,7 @@
     "evidenceRefs": "已存储的真实证据 ID 列表；DISPATCHED 必须非空并引用有效签发记录证据，签发附件不计入交付成果",
     "commandPackageSha256": "指挥包发布件 SHA256，关联当前规则基线",
     "appendOnly": true,
-    "acceptance": "只有协调 Agent 在所需专业/QA 审批均具备可验事实后记录 ACCEPTED"
+    "acceptance": "一般任务由协调 Agent 签收；协调 Agent 自身负责的任务由 product-owner 签发、独立 QA 签收；ART-001 与 VISUAL-BASELINE-001 的 APPROVAL_RECORDED 须由 product-owner 引用同任务 product_owner_approval 真实证据"
   },
   "eventDetails": {
     "QA_RECORDED": {

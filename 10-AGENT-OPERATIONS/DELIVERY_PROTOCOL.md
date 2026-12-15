@@ -1,7 +1,7 @@
 # Agent 任务签发、交接与签收协议
 
 ## 任务源与工作跟踪
-`TASK_QUEUE.json` 是**待办任务定义**，不是实际任务完成记录。指挥包中不得以静态 `READY` 误称任务已派发，亦不得因为文档生成而自动写 `ACCEPTED`。实际签发、执行、返工和签收应在项目管理员指定的外部任务跟踪工作区记录；其具体位置由 `OPS-001` 提交确定。
+`TASK_QUEUE.json` 是**待办任务定义**，不是实际任务完成记录。指挥包中不得以静态 `READY` 误称任务已派发，亦不得因为文档生成而自动写 `ACCEPTED`。实际签发、执行、返工和签收应在项目负责人授权的工作区记录。可使用现有 GitHub Issue/PR 及不可变提交、CI 制品作为记录与证据载体；OPS-001 核验真实访问权限和留存能力，不以新建系统为目标。
 
 ## 开工门禁
 协调 Agent 每次发单必须执行：
@@ -24,7 +24,7 @@
 - 执行 Agent：提交交付报告与证据，申请 `REVIEW`，不得自批。
 - QA Agent：核对场景/功能门禁，记录 `PASS/FAIL/NOT_TESTED`，不得用缺失测试的 PASS 代替验证。
 - 对应专业审核角色：如史料、策划、美术等，审核本领域事实或美术批准条件。
-- 协调 Agent：核对以上记录，对合格交付更新外部跟踪状态为 `ACCEPTED`，并解锁直接依赖任务。
+- 有权签收者：按 TASK_STATE_MACHINE 核对以上记录，对合格交付记录 `ACCEPTED`；协调 Agent 另行检查直接依赖的签发条件。
 
 ## 退回与重试
 - 任一必要证据缺失：`CHANGES_REQUESTED`，列出明确缺项，不允许假定通过。
@@ -37,7 +37,7 @@
 ## 统一的机器可读记录
 - 签发：依据 `DISPATCH_RECORD_TEMPLATE.json` 在外部工作区创建真实签发记录。
 - 提交：依据 `DELIVERY_EVIDENCE_TEMPLATE.json` 按制品逐项登记校验值与测试证据。
-- 签收：依据 `ACCEPTANCE_RECORD_TEMPLATE.json` 记录每项 `PASS/FAIL/NOT_TESTED`，并由协调 Agent 留下签收事件。
+- 签收：依据 `ACCEPTANCE_RECORD_TEMPLATE.json` 记录每项 `PASS/FAIL/NOT_TESTED`，并由有权签收者留下签收事件。
 - 所有状态流转必须符合 `TASK_STATE_MACHINE.md` 和 `TASK_EVENT_SCHEMA.json`；`TASK_QUEUE.json` 的 READY/BLOCKED 只表达静态任务定义，不能用于证明派单和验收。
 
 ## 强制质量签收判据（任务类型适用）
@@ -60,7 +60,7 @@
 ## 证据文件真实性与结果边界（强制）
 每个任务在 `TASK_QUEUE.json.requiredEvidenceKinds` 中明确签收所需证据类别。`evidenceAcceptanceScope=DESIGN_REVIEW_ONLY` 表示只验收设计/契约工作，**绝不因此解锁已实现或已运行的功能结论**；`RUNTIME_VERIFICATION_REQUIRED` 则要求目标工程的实际构建、目标环境截图/录屏、操作与设备测量等类型齐全。
 
-外部跟踪系统导出事件时，必须同时导出 `evidence-register.json` 与对应的**可访问证据文件**。使用 `VERIFY_EXTERNAL_TASK_EVENTS.py --records ... --evidence-index ... --evidence-root ... --package-sha256 ...` 执行本地完整性门禁。每份证据需绑定 taskId、kind、文件路径、SHA256 和独立审核角色；仅含自述的 URL、空文件或散列不匹配的记录不得作为 ACCEPTED 证据。
+工作区可在同一 Issue/PR 中保存实际签发、提交、审查、产品授权（适用时）和签收记录，并引用原始制品；不要求逐事件另发消息或复制任务全文。导出正式签收事件时，必须同时导出 `evidence-register.json` 与对应的**可访问证据文件**。使用 `VERIFY_EXTERNAL_TASK_EVENTS.py --records ... --evidence-index ... --evidence-root ... --package-sha256 ...` 执行本地完整性门禁。每份证据需绑定 taskId、kind、文件路径、SHA256 和独立审核角色；仅含自述的 URL、空文件或散列不匹配的记录不得作为 ACCEPTED 证据。
 
 **边界：** 文件哈希与记录结构通过仍不足以证明录屏来自真机、审核人真实或功能符合视觉要求。对应 QA/美术/技术审核必须查看源文件、运行环境与可复现过程并记录实际结论。缺少任何适用类型或任一验收项 FAIL/NOT_TESTED 时拒绝签收。已签收依赖后续被 `DEFECT_REOPENED` 时，全部依赖链下游自动视为 `AT_RISK`，需重新核验依赖，不得继续签发更下游任务。
 

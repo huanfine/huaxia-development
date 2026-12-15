@@ -22,4 +22,5 @@ for e in x['entities']:
  assert e['commercialGeometryClearance']=='PENDING' and e['reviewerApproval']=='PENDING'
 assert next(e for e in x['entities'] if e['historicalId']=='EH_YI_J08')['displayName']=='益州郡'
 assert 'EH_YIZHOU'!= 'EH_YI_J08'
+assert {e['displayName'] for e in x['entities'] if e['entityType']=='dependent_state_textual'}=={'广汉属国','蜀郡属国','犍为属国'}
 print('PASS: 4 regions, 31 named source cards; no unauthorized geography or production admission')

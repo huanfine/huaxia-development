@@ -690,6 +690,39 @@
       "evidenceScope": "公开摘要定性为东汉基层聚落，记有石质房址、院落、围墙等；浮选农作物包括粟、小麦、大麦、大豆、黍，组合存在地方差异；不推断单户食谱、种植比例、库存、收益、固定播种月份或其他地区种植结构。",
       "licenseState": "RESEARCH_REFERENCE_ONLY_PERMISSION_PENDING",
       "notes": "2026-12-10 核读期刊公开摘要及书目信息，未核读全文、样本表或图版。与2019年报道是同一遗址的不同研究用途，不作为两个独立考古遗址。"
+    },
+    {
+      "sourceId": "XU_YANG_2023_JUNGUO_REFERENCE_YEAR",
+      "title": "徐成、杨计国：分合与演进：魏晋南北朝地理文献的形成与体系",
+      "sourceType": "SCHOLARLY_RESEARCH",
+      "url": "https://www.nopss.gov.cn/n1/2023/0209/c448883-32620748.html",
+      "evidenceScope": "河南尹永和五年户口自注及王鸣盛据此推测郡国建置年代；区分户籍参考年与全部条目精确同期",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED"
+    },
+    {
+      "sourceId": "ZZTJ_66_JIANAN18",
+      "title": "《资治通鉴》卷六十六（胡三省注）建安十八年",
+      "sourceType": "PRIMARY_TEXT_WITH_COMMENTARY",
+      "url": "https://ctext.org/wiki.pl?chapter=466002&if=en&remap=gb",
+      "evidenceScope": "诏并十四州复九州的文字记载；不代表实际控制或地理几何",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED"
+    },
+    {
+      "sourceId": "HHS_XIANDI_JI_PRIMARY",
+      "title": "《后汉书》卷九·孝献帝纪",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+      "evidenceScope": "兴平元年分凉州四郡为雍州及建安元年迁都许；仅制度与政治中心记载",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED"
+    },
+    {
+      "sourceId": "JINSHU_DILIZHI_JIAOZHOU_PRIMARY",
+      "title": "《晋书》卷十五·地理志下·交州",
+      "sourceType": "PRIMARY_TEXT_TRANSCRIPTION",
+      "url": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7015",
+      "evidenceScope": "建安八年张津、士燮表立为州及交州牧记载，须与其他史源校勘，不确定为首次刺史设置",
+      "licenseState": "TEXT_USE_REVIEW_REQUIRED",
+      "notes": "原文交州条载建安八年张津、士燮表立为州；与其他史源的年代及建制沿革差异仍待校勘。"
     }
   ]
 }

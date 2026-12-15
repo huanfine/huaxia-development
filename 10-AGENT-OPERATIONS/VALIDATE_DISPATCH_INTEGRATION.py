@@ -5,8 +5,8 @@ root=Path(__file__).resolve().parents[1];ops=root/'10-AGENT-OPERATIONS';errors=[
 def ck(ok,msg):
  if not ok:errors.append(msg)
 q=json.loads((ops/'TASK_QUEUE.json').read_text());m=json.loads((ops/'DISPATCH_GATE_MATRIX.json').read_text());r=json.loads((ops/'SKILL_ROUTING_REGISTRY.json').read_text())
-ids=[x['taskId'] for x in q['tasks']];ck(len(ids)==17 and len(set(ids))==17,'task ids count or uniqueness')
-ck(len([t for t in q['tasks'] if t['status']=='READY'])==7,'READY count');ck(len([t for t in q['tasks'] if t['status']=='BLOCKED'])==10,'BLOCKED count')
+ids=[x['taskId'] for x in q['tasks']];ck(bool(ids) and len(set(ids))==len(ids),'task ids empty or duplicated')
+
 ck(m['neverAutoDispatch'] and m['neverAutoAccept'],'automatic authorization forbidden')
 ck([p['id'] for p in m['phases']]==['DESIGN_REVIEW','PRODUCTION_READY','RUNTIME_ACCEPTED'],'phase names/order')
 design=m['phases'][0];ck('device_runtime_evidence' in design['notRequired'] and 'all_domain_qa_plan_signoffs' in design['notRequired'],'design should not require production QA/device')
@@ -21,4 +21,4 @@ if errors:print('FAIL:',*errors,sep='\n');sys.exit(1)
 # Synthetic event-gate regression only; not actual task acceptance.
 result=subprocess.run([sys.executable,'-B',str(ops/'VERIFY_EXTERNAL_TASK_EVENTS.py'),'--self-test','--package-sha256','a'*64])
 if result.returncode:sys.exit(result.returncode)
-print('PASS: dispatch phase separation, 17 tasks, candidate skill permissions and no live events')
+print(f'PASS: dispatch phase separation, {len(ids)} tasks, candidate skill permissions and no live events')

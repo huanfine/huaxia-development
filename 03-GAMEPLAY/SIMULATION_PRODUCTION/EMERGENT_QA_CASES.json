@@ -391,5 +391,109 @@
       "inputVariation": "固定同一快照、种子、历史/规则/配置和业务命令，在A/B合成布局切换并重新打开；对照实际人物脚点、遮挡、缩放命中、陈旧热点、同源对话与退出恢复；将实际空间输入用于候选资产替换。",
       "expectedInvariant": "完整业务状态、事件流和合法行动一致；授权槽位与身份分离，观察不写业务；重新打开不黑屏、不残留旧投影；空间交接可由真实配置和引擎截图核对；未测项明确NOT_TESTED，不以Chromium替代Creator构建或真机。"
     }
-  ]
+  ],
+  "firstPlayableEvidenceFocus": {
+    "status": "TEST_ONLY_REVIEW_FOCUS_NOT_NEW_APPROVAL",
+    "scope": "ISSUE_17_V1_V2_V3_EXISTING_SLICE",
+    "groups": [
+      {
+        "goal": "PERSON_DIFFERENCE",
+        "cases": [
+          "different_person_same_region",
+          "life_experience_changes_later_eligibility",
+          "personality_hard_gate",
+          "test_regional_context_action_difference",
+          "historical_admission_gate"
+        ],
+        "screens": [
+          "SITUATION_2D",
+          "DIALOGUE_2D"
+        ],
+        "proof": "same scene, one changed fact or applicable constraint, actual legal action difference; name/art swap negative"
+      },
+      {
+        "goal": "AUTONOMOUS_LIFE",
+        "cases": [
+          "autonomous_progress",
+          "autonomous_intervention_continuity",
+          "decision_single_legal_action",
+          "parallel_deadline_boundary_and_replan"
+        ],
+        "screens": [
+          "SITUATION_2D",
+          "RUN_JOURNAL"
+        ],
+        "proof": "same clock, actual NPC intentions and deadlines, zero player input trace until a legal key decision; no forced outcome"
+      },
+      {
+        "goal": "PLAYER_INTERVENTION",
+        "cases": [
+          "prepared_vs_unprepared",
+          "ui_observation_vs_preparation",
+          "decision_preview_no_commit",
+          "decision_stale_or_duplicate",
+          "npc_refusal"
+        ],
+        "screens": [
+          "SITUATION_2D",
+          "DIALOGUE_2D",
+          "ACTION_RESULT"
+        ],
+        "proof": "same snapshot and seed, preparation vs observation vs key decision; actual cost, changed eligibility and independent refusal; no hidden information"
+      },
+      {
+        "goal": "SOCIAL_CAUSALITY",
+        "cases": [
+          "commitment_delivery_lifecycle",
+          "request_refusal_vs_invalid_command",
+          "commitment_capacity",
+          "life_cross_role_reciprocity",
+          "same_seed_replay",
+          "resume_integrity"
+        ],
+        "screens": [
+          "SITUATION_2D",
+          "DIALOGUE_2D",
+          "RUN_JOURNAL"
+        ],
+        "proof": "same shared reducer, actual water/roof/grain causal references, separate agreement and performance; both parties fulfill same agreement for test cooperation; conservation and replay"
+      },
+      {
+        "goal": "FAMILY_RETURN",
+        "cases": [
+          "settlement_block",
+          "growth_first_grant",
+          "growth_retry",
+          "growth_repeat_qualification",
+          "family_run_snapshot_isolation",
+          "ui_end_feedback_vs_credit"
+        ],
+        "screens": [
+          "RUN_END",
+          "FAMILY_HOME",
+          "RUN_ENTRY_CHOICE"
+        ],
+        "proof": "legal natural test ending, real durable receipt/release, current family delta and next legitimate entry; duplicate reward zero; no cross-domain writes"
+      }
+    ],
+    "executionRules": {
+      "existingCaseIdsOnly": true,
+      "sharedEngineOnly": true,
+      "actualRuntimeEvidenceRequiredForExperience": true,
+      "approvedTestPolicyAuthority": "V3-TEST-LIFECYCLE-COOP-01",
+      "unapprovedParametersBlocked": true,
+      "noNewProductionTasks": true,
+      "publicRankingDisabled": true
+    },
+    "deferredUnlessNeededForExistingGate": [
+      "additional_regions",
+      "new_action_families",
+      "production_economy",
+      "production_season_parameters",
+      "family_support_consumption_without_approved_policy",
+      "commercialization",
+      "full_catalog_population",
+      "new_ui_screens"
+    ]
+  }
 }

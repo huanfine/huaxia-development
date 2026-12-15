@@ -194,6 +194,87 @@
       "missingInput": "BLOCKED_INPUT_OR_NOT_TESTED; do not infer actual values from reference or candidate art",
       "scope": "V1/V4 isolated validation only; not new production schema; existing formal master, asset admission and renderer approval unchanged",
       "caseId": "scene_layout_swap_and_reopen"
+    },
+    "v4ProductionPathCandidate": {
+      "status": "TEST_ONLY_PROPOSED_NOT_APPROVED",
+      "scope": "V4_EXISTING_SLICE_ONLY",
+      "stages": [
+        {
+          "stage": "SPACE_VERIFICATION",
+          "inputs": [
+            "V1_ACTUAL_CREATOR_PREVIEW",
+            "A_B_REOPEN",
+            "FOOT_CONTACT_OCCLUSION",
+            "SAME_SOURCE_DIALOGUE_CROP"
+          ],
+          "outputs": [
+            "VERIFIED_SPACE_HANDOFF"
+          ],
+          "failure": "BLOCKED_INPUT"
+        },
+        {
+          "stage": "INDEPENDENT_ASSET_CANDIDATES",
+          "inputs": [
+            "VERIFIED_SPACE_HANDOFF",
+            "ACTUAL_SCOPED_REFERENCES",
+            "LEGAL_BINDINGS"
+          ],
+          "outputs": [
+            "CLEAN_BACKGROUND",
+            "REQUIRED_OCCLUSION_OR_STATE_LAYERS",
+            "IDENTITY_BOUND_ACTORS",
+            "SHARED_UI_COMPONENTS"
+          ],
+          "failure": "REVISE_RESPONSIBLE_ASSET"
+        },
+        {
+          "stage": "CONTROLLED_ENGINE_COMPOSITION",
+          "inputs": [
+            "ACTUAL_CANDIDATE_ASSET_FILES",
+            "SOURCE_HASHES",
+            "VERIFIED_SPACE_HANDOFF"
+          ],
+          "outputs": [
+            "EDITABLE_COMPOSITION",
+            "ACTUAL_CREATOR_CAPTURE",
+            "A_B_REUSE_COMPARISON"
+          ],
+          "failure": "REVISE_RESPONSIBLE_BINDING_OR_SPACE"
+        },
+        {
+          "stage": "WHOLE_PAGE_VISUAL_REVIEW",
+          "inputs": [
+            "EDITABLE_COMPOSITION",
+            "ACTUAL_CREATOR_CAPTURE",
+            "ACTUAL_SCOPED_REFERENCES"
+          ],
+          "outputs": [
+            "FULL_PAGE_VISUAL_TARGET",
+            "REVIEW_DECISION_AND_DIFFERENCES"
+          ],
+          "failure": "REVISE_RESPONSIBLE_LAYER"
+        },
+        {
+          "stage": "PRODUCTION_CHANGE_REVIEW",
+          "inputs": [
+            "V4_ACTUAL_EVIDENCE",
+            "PRODUCT_OWNER_DECISION",
+            "INDEPENDENT_ART_TECH_QA_REVIEW"
+          ],
+          "outputs": [
+            "CHANGE_CONTROL_REVIEW_ONLY"
+          ],
+          "failure": "KEEP_EXISTING_FORMAL_PATH"
+        }
+      ],
+      "wholePageIsVisualAcceptanceTarget": true,
+      "wholePageBitmapIsMandatoryAssetSource": false,
+      "actualEngineEvidenceRequired": true,
+      "formalProductionOrderUnchanged": true,
+      "runtimeAdmissionAllowed": false,
+      "freeBuildingAssemblyAllowed": false,
+      "referenceInspectionRequired": true,
+      "newBusinessActionsAllowed": false
     }
   }
 }

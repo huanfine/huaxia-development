@@ -505,5 +505,145 @@
   "screenCount": 24,
   "flowNodeCount": 1,
   "policy": "Every screen is a renderable view; processing gates are flowNodes, not automatically new screens. Names and states are runtime-bound, not baked into images.",
-  "navigationPolicy": "next is the main flow; navigationTargets is contextual navigation and is subject to authorized caller and permissions. No route entry may create a new Run or change world state. ENTRY_CONFIRM is a process gate only."
+  "navigationPolicy": "next is the main flow; navigationTargets is contextual navigation and is subject to authorized caller and permissions. No route entry may create a new Run or change world state. ENTRY_CONFIRM is a process gate only.",
+  "lifecycleRouteCandidate": {
+    "status": "TEST_ONLY_PROPOSED_NOT_APPROVED",
+    "scope": "SINGLE_CURRENT_RUN",
+    "authority": "D-ENTRY-01 / D-SIM-01 / D-VISUAL-01",
+    "rules": {
+      "navigationMutatesBusinessState": false,
+      "manualNaturalEndAllowed": false,
+      "abandonCommandEnabled": false,
+      "entryRequiresAuthoritativeRelease": true,
+      "restoreUsesOriginalIdentity": true,
+      "automaticAdvanceOnRestore": false
+    },
+    "cases": [
+      {
+        "caseId": "BOOT_UNRESOLVED",
+        "target": "SPLASH",
+        "effect": "BLOCK_RECOVERY"
+      },
+      {
+        "caseId": "BOOT_NO_FAMILY_CONFIRMED",
+        "target": "ERA_INTRO",
+        "effect": "FIRST_FOUNDING_ONLY"
+      },
+      {
+        "caseId": "BOOT_FAMILY_NO_CURRENT_RUN",
+        "target": "FAMILY_HOME",
+        "effect": "READ_FAMILY"
+      },
+      {
+        "caseId": "BOOT_ENTRY_COMMIT_UNKNOWN",
+        "target": "SPLASH",
+        "effect": "RECOVER_ORIGINAL_ENTRY"
+      },
+      {
+        "caseId": "BOOT_ACTIVE",
+        "target": "SITUATION_2D",
+        "effect": "RESTORE_ORIGINAL_RUN"
+      },
+      {
+        "caseId": "BOOT_PAUSED",
+        "target": "SITUATION_2D",
+        "effect": "RESTORE_WITHOUT_RESUME_COMMAND"
+      },
+      {
+        "caseId": "BOOT_PENDING_DECISION",
+        "target": "SITUATION_2D",
+        "effect": "RESTORE_SAME_DECISION"
+      },
+      {
+        "caseId": "BOOT_NATURAL_ENDED",
+        "target": "RUN_END",
+        "effect": "READ_END_FACTS"
+      },
+      {
+        "caseId": "BOOT_SETTLEMENT_PENDING",
+        "target": "RUN_END",
+        "effect": "RECOVER_ORIGINAL_SETTLEMENT"
+      },
+      {
+        "caseId": "BOOT_SETTLED_RELEASE_CONFIRMED",
+        "target": "FAMILY_HOME",
+        "effect": "READ_CURRENT_FAMILY"
+      },
+      {
+        "caseId": "BOOT_SETTLED_RELEASE_UNKNOWN",
+        "target": "RUN_END",
+        "effect": "RECOVER_ORIGINAL_SETTLEMENT"
+      },
+      {
+        "caseId": "BOOT_ABANDONED_RELEASE_CONFIRMED",
+        "target": "FAMILY_HOME",
+        "effect": "READ_CURRENT_FAMILY"
+      },
+      {
+        "caseId": "BOOT_ABANDONED_RELEASE_UNKNOWN",
+        "target": "FAMILY_HOME",
+        "effect": "BLOCK_NEW_ENTRY"
+      },
+      {
+        "caseId": "BOOT_MULTIPLE_OR_INCONSISTENT_RUNS",
+        "target": "SPLASH",
+        "effect": "BLOCK_RECOVERY"
+      },
+      {
+        "caseId": "RUN_BACK_TO_FAMILY",
+        "target": "FAMILY_HOME",
+        "effect": "NAVIGATION_ONLY_KEEP_RUN"
+      },
+      {
+        "caseId": "FAMILY_RESUME_ACTIVE",
+        "target": "SITUATION_2D",
+        "effect": "RESTORE_ORIGINAL_RUN"
+      },
+      {
+        "caseId": "FAMILY_RESUME_PAUSED",
+        "target": "SITUATION_2D",
+        "effect": "RESTORE_WITHOUT_RESUME_COMMAND"
+      },
+      {
+        "caseId": "FAMILY_RESUME_PENDING_DECISION",
+        "target": "SITUATION_2D",
+        "effect": "RESTORE_SAME_DECISION"
+      },
+      {
+        "caseId": "FAMILY_REVIEW_UNSETTLED_END",
+        "target": "RUN_END",
+        "effect": "RECOVER_ORIGINAL_SETTLEMENT"
+      },
+      {
+        "caseId": "RUN_NATURAL_END_COMMITTED",
+        "target": "RUN_END",
+        "effect": "READ_END_FACTS"
+      },
+      {
+        "caseId": "RUN_END_RETURN",
+        "target": "FAMILY_HOME",
+        "effect": "NAVIGATION_ONLY_KEEP_RUN"
+      },
+      {
+        "caseId": "ENTRY_CURRENT_RUN_OCCUPIED",
+        "target": "FAMILY_HOME",
+        "effect": "BLOCK_NEW_ENTRY"
+      },
+      {
+        "caseId": "ENTRY_RELEASE_CONFIRMED",
+        "target": "RUN_ENTRY_CHOICE",
+        "effect": "REVALIDATE_NEW_ENTRY"
+      },
+      {
+        "caseId": "ABANDON_REQUEST_UNAPPROVED",
+        "target": "SITUATION_2D",
+        "effect": "BLOCK_DECISION"
+      },
+      {
+        "caseId": "RECOVERY_AUTH_OR_VERSION_FAILURE",
+        "target": "SPLASH",
+        "effect": "BLOCK_RECOVERY"
+      }
+    ]
+  }
 }

@@ -75,7 +75,54 @@ h=c.get('testOnlyHandoff',{})
 require(h.get('status')=='TEST_ONLY_NOT_APPROVED','scene handoff candidate scope drift')
 require({'sourceArtifactAndSha256','coordinateOriginAxesAndUnit','actorFootContactAndReferenceHeight','occlusionGeometryAndLayerOrder','sameSourceDialogueTransform','actualEngineCaptureAndReopenResult'}<=set(h.get('requiredSemanticInputs',[])),'missing scene handoff inputs')
 require(h.get('caseId')=='scene_layout_swap_and_reopen' and h.get('caseId') in case_ids,'missing scene layout test case')
+# Lifecycle route candidate: validate exact case coverage and non-mutating projections.
+lr=registry.get('lifecycleRouteCandidate',{})
+require(lr.get('status')=='TEST_ONLY_PROPOSED_NOT_APPROVED' and lr.get('scope')=='SINGLE_CURRENT_RUN','lifecycle candidate scope drift')
+require(lr.get('rules')=={'navigationMutatesBusinessState':False,'manualNaturalEndAllowed':False,'abandonCommandEnabled':False,'entryRequiresAuthoritativeRelease':True,'restoreUsesOriginalIdentity':True,'automaticAdvanceOnRestore':False},'lifecycle authority or side-effect boundary drift')
+expected_lifecycle={
+ 'BOOT_UNRESOLVED':('SPLASH','BLOCK_RECOVERY'),
+ 'BOOT_NO_FAMILY_CONFIRMED':('ERA_INTRO','FIRST_FOUNDING_ONLY'),
+ 'BOOT_FAMILY_NO_CURRENT_RUN':('FAMILY_HOME','READ_FAMILY'),
+ 'BOOT_ENTRY_COMMIT_UNKNOWN':('SPLASH','RECOVER_ORIGINAL_ENTRY'),
+ 'BOOT_ACTIVE':('SITUATION_2D','RESTORE_ORIGINAL_RUN'),
+ 'BOOT_PAUSED':('SITUATION_2D','RESTORE_WITHOUT_RESUME_COMMAND'),
+ 'BOOT_PENDING_DECISION':('SITUATION_2D','RESTORE_SAME_DECISION'),
+ 'BOOT_NATURAL_ENDED':('RUN_END','READ_END_FACTS'),
+ 'BOOT_SETTLEMENT_PENDING':('RUN_END','RECOVER_ORIGINAL_SETTLEMENT'),
+ 'BOOT_SETTLED_RELEASE_CONFIRMED':('FAMILY_HOME','READ_CURRENT_FAMILY'),
+ 'BOOT_SETTLED_RELEASE_UNKNOWN':('RUN_END','RECOVER_ORIGINAL_SETTLEMENT'),
+ 'BOOT_ABANDONED_RELEASE_CONFIRMED':('FAMILY_HOME','READ_CURRENT_FAMILY'),
+ 'BOOT_ABANDONED_RELEASE_UNKNOWN':('FAMILY_HOME','BLOCK_NEW_ENTRY'),
+ 'BOOT_MULTIPLE_OR_INCONSISTENT_RUNS':('SPLASH','BLOCK_RECOVERY'),
+ 'RUN_BACK_TO_FAMILY':('FAMILY_HOME','NAVIGATION_ONLY_KEEP_RUN'),
+ 'FAMILY_RESUME_ACTIVE':('SITUATION_2D','RESTORE_ORIGINAL_RUN'),
+ 'FAMILY_RESUME_PAUSED':('SITUATION_2D','RESTORE_WITHOUT_RESUME_COMMAND'),
+ 'FAMILY_RESUME_PENDING_DECISION':('SITUATION_2D','RESTORE_SAME_DECISION'),
+ 'FAMILY_REVIEW_UNSETTLED_END':('RUN_END','RECOVER_ORIGINAL_SETTLEMENT'),
+ 'RUN_NATURAL_END_COMMITTED':('RUN_END','READ_END_FACTS'),
+ 'RUN_END_RETURN':('FAMILY_HOME','NAVIGATION_ONLY_KEEP_RUN'),
+ 'ENTRY_CURRENT_RUN_OCCUPIED':('FAMILY_HOME','BLOCK_NEW_ENTRY'),
+ 'ENTRY_RELEASE_CONFIRMED':('RUN_ENTRY_CHOICE','REVALIDATE_NEW_ENTRY'),
+ 'ABANDON_REQUEST_UNAPPROVED':('SITUATION_2D','BLOCK_DECISION'),
+ 'RECOVERY_AUTH_OR_VERSION_FAILURE':('SPLASH','BLOCK_RECOVERY'),
+}
+route_cases=lr.get('cases',[])
+require(len(route_cases)==len(expected_lifecycle) and len({x['caseId'] for x in route_cases})==len(route_cases),'duplicate or missing lifecycle cases')
+require({x['caseId']:(x['target'],x['effect']) for x in route_cases}==expected_lifecycle,'lifecycle route projection drift')
+require(all(x['target'] in ids for x in route_cases),'lifecycle target not registered')
+require(next(x for x in registry['screens'] if x['screenId']=='SPLASH')['next']==['ERA_INTRO'],'candidate must not replace formal startup routes')
+require(all('RUN_END' not in x['next'] for x in registry['screens']),'natural end must not be an ordinary navigation route')
+# First playable evidence selection reuses existing cases and pages; it is not execution.
+focus=qa.get('firstPlayableEvidenceFocus',{})
+require(focus.get('status')=='TEST_ONLY_REVIEW_FOCUS_NOT_NEW_APPROVAL','first playable focus approval scope drift')
+fg=focus.get('groups',[])
+require([g['goal'] for g in fg]==['PERSON_DIFFERENCE','AUTONOMOUS_LIFE','PLAYER_INTERVENTION','SOCIAL_CAUSALITY','FAMILY_RETURN'],'first playable focus coverage/order drift')
+require(all(g.get('cases') and set(g['cases'])<=set(case_ids) and len(g['cases'])==len(set(g['cases'])) and g.get('screens') and set(g['screens'])<=ids and g.get('proof') for g in fg),'unknown or incomplete first playable evidence reference')
+require({'growth_first_grant','growth_retry','growth_repeat_qualification','family_run_snapshot_isolation'}<=set(fg[-1]['cases']) if fg else False,'family feedback evidence missing')
+require(focus.get('executionRules')=={'existingCaseIdsOnly':True,'sharedEngineOnly':True,'actualRuntimeEvidenceRequiredForExperience':True,'approvedTestPolicyAuthority':'V3-TEST-LIFECYCLE-COOP-01','unapprovedParametersBlocked':True,'noNewProductionTasks':True,'publicRankingDisabled':True},'first playable execution boundary drift')
 if errors:
  print('FAIL:',len(errors));print('\n'.join(' - '+s for s in errors));sys.exit(1)
 print(f'PASS: {len(ids)} screen classes, {len(entry["routes"])} guarded transitions, {len(matrix["rows"])} acceptance scenarios')
 print(f'PASS: {len(cases)} proposed gameplay case definitions; NOT EXECUTED; no runtime approval')
+print('PASS: 25 lifecycle route candidate cases; no runtime execution or product approval')
+print('PASS: five first-playable evidence groups mapped to existing cases; no gameplay execution')
