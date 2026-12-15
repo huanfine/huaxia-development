@@ -847,8 +847,8 @@
     },
     {
       "path": "10-AGENT-OPERATIONS/VERIFY_EXTERNAL_TASK_EVENTS.py",
-      "sizeBytes": 23688,
-      "sha256": "a206e0f05f6af05477e60f5297b67678a9962555836e415221f868d3a9705527"
+      "sizeBytes": 23704,
+      "sha256": "e16d7bf5ceac8a974095e64a0fddd0fddd04c1f466d2b23acb7389b35f836de0"
     },
     {
       "path": "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",

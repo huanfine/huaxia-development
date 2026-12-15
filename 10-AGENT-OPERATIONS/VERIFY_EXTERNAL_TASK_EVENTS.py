@@ -259,10 +259,10 @@ def examples(sha):
    append_chain('APPROVAL_RECORDED','product-owner' if tid in PRODUCT_APPROVAL_TASKS else reviewer,approvalId='approval-'+tid)
    append_chain('ACCEPTED',acceptance_role(tid),acceptanceRecordId='acceptance-'+tid)
   # Exercise OPS itself, independent of the visual-baseline dependency chain.
-  tid='OPS-001';task=TASKS[tid]
-  ops_refs=[chain_ref(tid,k,n) for n,k in enumerate(task['requiredEvidenceKinds'])]
+  ops_tid='OPS-001';task=TASKS[ops_tid]
+  ops_refs=[chain_ref(ops_tid,k,n) for n,k in enumerate(task['requiredEvidenceKinds'])]
   def ops_event(i,kind,role,**kw):
-   return dict(event(i,tid,kind,role,**kw),evidenceRefs=ops_refs)
+   return dict(event(i,ops_tid,kind,role,**kw),evidenceRefs=ops_refs)
   ops_chain=[
    ops_event(0,'DISPATCHED','product-owner',dispatchRecordId='dispatch-ops'),
    ops_event(1,'STARTED','coordinator'),
