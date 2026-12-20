@@ -22,13 +22,13 @@
     },
     {
       "path": "01-GAME-DESIGN/CORE_GAME.md",
-      "sizeBytes": 1546,
-      "sha256": "98a575d66b0d34605d0ab27c0a0d452e9f6aa2e603f3777ab33adffb916d671b"
+      "sizeBytes": 1525,
+      "sha256": "be1f1c7e4941c4b1a7e150e224efd9ef90f275e81023428be736e08330b349c4"
     },
     {
       "path": "01-GAME-DESIGN/CORE_LOOP_AND_EXPERIENCE.md",
-      "sizeBytes": 3945,
-      "sha256": "e0f05c91c05262ff69b3c530a71af0c2c0ef00469daf203bc1bd58026675b99c"
+      "sizeBytes": 4144,
+      "sha256": "ce74b2f8111224156bb0484141e6e7164fecc9b7e63e6d1584a29cbc229b7c4d"
     },
     {
       "path": "02-GAME-WORLD/WORLD_AND_FAMILY.md",
@@ -547,8 +547,8 @@
     },
     {
       "path": "README.md",
-      "sizeBytes": 4544,
-      "sha256": "ef45717344edda2e8816a95445596f6f8b4f3e263cb920e79bc62e355188c3e0"
+      "sizeBytes": 4436,
+      "sha256": "2f53f9dab5bce0da9ea298d018d9a54b3b805b2a92085a01101d305b54c0f1f1"
     }
   ]
 }
