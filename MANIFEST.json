@@ -2,43 +2,23 @@
   "files": [
     {
       "path": ".github/workflows/package-integrity.yml",
-      "sha256": "32c8644c6e4d5f7a93d4066c3f5bd62dd21b04384d88dd7592e884cc71fd5a14",
-      "sizeBytes": 3048
-    },
-    {
-      "path": "00-START-HERE/CODEX_KICKOFF.md",
-      "sizeBytes": 7552,
-      "sha256": "541bad7ff32abc1f8e5de5c2387da06ed98347799f0dfbd78e77394a537ae00e"
+      "sizeBytes": 3228,
+      "sha256": "b9a9d1135677d5aa5a92d6badac99200bf4df4f302bd86bb06cccf599f065bd4"
     },
     {
       "path": "00-START-HERE/CONTENT_AND_ART_DELIVERY_GUIDE.md",
-      "sizeBytes": 19572,
-      "sha256": "ff7790fe86ff3c7e1ad5061caf9137cc69df2778383b41fbfa2492ed5d3678ed"
+      "sizeBytes": 18529,
+      "sha256": "660ba5f4dadff83e52a91a5808635496f39a0cd1212db381d9418b053f6bf370"
     },
     {
       "path": "00-START-HERE/CURRENT_PRODUCTION_BASELINE.md",
-      "sizeBytes": 8781,
-      "sha256": "f8c9012b145aa8de31d0afca9f28b0a1d7c8f04de839c6840982a6be5edebb6b"
+      "sizeBytes": 1920,
+      "sha256": "4f8ecabc643582339b27e63beff076c21ed6aeee9663c3acd3eb1392530c2f9e"
     },
     {
       "path": "00-START-HERE/DECISIONS_PENDING.md",
-      "sizeBytes": 20427,
-      "sha256": "8fbcc5b6b1f32ace6befbd31ea5223efc40b63623858c660a6dea9d2607f0fe1"
-    },
-    {
-      "path": "00-START-HERE/GAME_PRODUCTION_BRIEF.md",
-      "sizeBytes": 3253,
-      "sha256": "33ff77ab412d2c8c08ca43eae4aad393ce2a428d351efdef9d33bf9cf56664da"
-    },
-    {
-      "path": "00-START-HERE/PRODUCTION_GAP_REGISTER.md",
-      "sizeBytes": 11455,
-      "sha256": "3d814409ebf67fbb1ca002e12fb807db578362b8813cd7db065fc78322119522"
-    },
-    {
-      "path": "00-START-HERE/START.md",
-      "sizeBytes": 8004,
-      "sha256": "000ccf89d176f094f34f4911a2ea9d0f074c569ad0a229b6ef0e3849953e8327"
+      "sizeBytes": 20283,
+      "sha256": "b70b8b5504e46a3bc38d79ad2183a282cd9606b931761affcc6b47cbc88c0c7f"
     },
     {
       "path": "01-GAME-DESIGN/CORE_GAME.md",
@@ -87,8 +67,8 @@
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/AGENT_IMPLEMENTATION_HANDOFF.md",
-      "sizeBytes": 14938,
-      "sha256": "8d105fee04207b37028668dd7ee80f5bdfc386c93d25fd20fa6dd313a3749b6e"
+      "sizeBytes": 14703,
+      "sha256": "1afa1a5f767b093982708be0a934fdb3f2260b39e51e17c7a4817675a3a71c38"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json",
@@ -103,7 +83,7 @@
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/SIMULATION_PIPELINE.md",
       "sizeBytes": 20473,
-      "sha256": "9758da3e3683895c89768766f662931181c4179ac470b2909519dcc653e8e50f"
+      "sha256": "8ccd2cf971db8c14481a4f70067d29a21e319967cd7e9655058d1dc15fd774ec"
     },
     {
       "path": "03-GAMEPLAY/SIMULATION_PRODUCTION/STATE_AND_KNOWLEDGE_CONTRACT.json",
@@ -116,19 +96,9 @@
       "sha256": "b04210ae21e542ab82f279c9514f34aeeedb4376c99fff166d8b1e38c6a2e87d"
     },
     {
-      "path": "04-UI-UX/PAGE_CARDS.md",
-      "sizeBytes": 1787,
-      "sha256": "21b357fbda9cf7bb7e09b66f8373b25bf9360f52898614e36d44df6b42028553"
-    },
-    {
       "path": "04-UI-UX/PAGE_REGISTRY.json",
-      "sizeBytes": 19860,
-      "sha256": "5cdc11dd17806de4e06dc9ec3bb3045fc0e013a4d5a6304be80901c4c2b21bf6"
-    },
-    {
-      "path": "04-UI-UX/PAGE_REGISTRY.md",
-      "sizeBytes": 658,
-      "sha256": "798e869007bded553f69b448a46f62d075e850955ade6415311f3ea633269829"
+      "sizeBytes": 49436,
+      "sha256": "4560dd64ba9b4c0051a8a31177cd748cdef66365fa28410d9f14f94f26f29137"
     },
     {
       "path": "04-UI-UX/PERSON_SELECTION_AND_SNAPSHOT.md",
@@ -141,129 +111,9 @@
       "sha256": "dad935e78735089650361d519e92e9c0c7129be6a31178659584e1457075feb0"
     },
     {
-      "path": "04-UI-UX/SCREENS/ACTION_RESULT.md",
-      "sizeBytes": 1687,
-      "sha256": "f6896526dc7a5507becf1df50b9e47286758aefc1e6b0fc2dc5a1e17a87663c6"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/BRANCHES.md",
-      "sizeBytes": 1017,
-      "sha256": "dba8dc1f41eebf8afab8b088ccc7d2136cd36fbfdec0e16d30773576678d16d5"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/CHRONICLE.md",
-      "sizeBytes": 1020,
-      "sha256": "3139d509670e8e3e2588d504fff1ab976f787de5c4eeb45e852b80951dee09aa"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/CLAN_CANDIDATES.md",
-      "sizeBytes": 896,
-      "sha256": "0e80ac4a5d8bf60024b570b6e4aa1fa3c7ca7a80cfa81eb1a033f27065b65ba0"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/CLAN_LIBRARY.md",
-      "sizeBytes": 884,
-      "sha256": "5d452259aec8bf929334cba33cccff8656b1b71b0eb7673dc4f2d74c4ebdce34"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/DIALOGUE_2D.md",
-      "sizeBytes": 2584,
-      "sha256": "a0cd046c1cb16954a009e6fb1f2ee77b23e0bd883f3a359d63c77e2a1f38d041"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/ERA_INTRO.md",
-      "sizeBytes": 810,
-      "sha256": "b10d1333f20115a206056a4f2647139ee80ae85ff5dc9952d3da1ae09854b77d"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/FAMILY_HOME.md",
-      "sizeBytes": 3281,
-      "sha256": "cfdccd7bd6df1f9ac5417ec190c2baf53f143ec8de0ebd4949700ab928a7e77e"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/FAMILY_NAMING.md",
-      "sizeBytes": 1211,
-      "sha256": "855c4a1d491572a02ab344d26de6463678974b3c59ac8a486e3fb04b0dea64e7"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/FAMILY_PREVIEW.md",
-      "sizeBytes": 1324,
-      "sha256": "b7cf1108b8ae96f72638051a67daa704675717fdf8f448d6438ce1bc7e458ee0"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/GENEALOGY.md",
-      "sizeBytes": 1021,
-      "sha256": "b5a2fe2bae1b3411f409f103cdb9cc5ba960a6e26382bb551e115f804906387f"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/LOCATION_OVERVIEW_2D.md",
-      "sizeBytes": 1495,
-      "sha256": "88ceabbd9065ef90f6f1fe552b5729a7067f013372a15082df15471e88a6bcba"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/MODERN_CLUES.md",
-      "sizeBytes": 968,
-      "sha256": "adf961a3a53034195270c483dd7786dc369176461db732beffb10670872d75eb"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/PERSON_PROFILE.md",
-      "sizeBytes": 1059,
-      "sha256": "2b88d52ea58de81d6d423a5eca5a2a378e05a35ea57e397284a70dd59d9a0fef"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/RANDOM_PERSON_PREVIEW.md",
-      "sizeBytes": 1410,
-      "sha256": "ee2df2eeb53bc009e29d4135acd928e85c855fe90c5f2ed9cb2294681fafbbec"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/RESIDENCES.md",
-      "sizeBytes": 1036,
-      "sha256": "073f1f6aef9c120e57d3fe7e06d79d3fa54850ad8305db5223d9a8a105ab18fc"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/RUN_END.md",
-      "sizeBytes": 3863,
-      "sha256": "3cb22392edcfbd3600d38101b392b8ca489263bffecbd02ca61755d4d2a569ba"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/RUN_ENTRY_CHOICE.md",
-      "sizeBytes": 1101,
-      "sha256": "51a215d839e8e73c8efa8ebff0003555e67dc0943a0da293f205205b03a90269"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/RUN_JOURNAL.md",
-      "sizeBytes": 2138,
-      "sha256": "98ef031d82b1739655a78dfac39cbe644edeba0f137e5a1852ec856c2fdbee90"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/SITUATION_2D.md",
-      "sizeBytes": 2175,
-      "sha256": "32ecf3a30b086cea5a52c81dc448183d6e82ea027db00b0600cc74ca1c1aaad4"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/SPLASH.md",
-      "sizeBytes": 1324,
-      "sha256": "98f57a41a0ff0dbc970e808f951097cc66ada00ffa0b1c000b48affd3069894f"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
-      "sizeBytes": 1202,
-      "sha256": "b519d08401a35229815825424ba0a245a344bacb368befbab785de71fcd73332"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/TARGET_PERSON_SELECTION.md",
-      "sizeBytes": 1118,
-      "sha256": "c08bcc19f0032b2ea710508fc8dcfca8c037758e2db055c8663545d23d29079c"
-    },
-    {
-      "path": "04-UI-UX/SCREENS/WORLD_MAP.md",
-      "sizeBytes": 2011,
-      "sha256": "494ac87a8834b845fafdf3f3231b54605d201bbb5449c3718f014bca3f5914c1"
-    },
-    {
       "path": "04-UI-UX/UI_COMPONENT_CONTRACT.json",
-      "sizeBytes": 102811,
-      "sha256": "d687fa2ad0c6734c8cb04931bdac5e20eb36abc909d3340c460c4e26900a6427"
+      "sizeBytes": 102508,
+      "sha256": "0ca420992bdd7fe66022e4754be2e48c363612462d1105fde347610fad25789b"
     },
     {
       "path": "05-ART-ASSETS/ASSET_CATALOG.json",
@@ -302,8 +152,8 @@
     },
     {
       "path": "05-ART-ASSETS/RESOURCE_SYNC_README.md",
-      "sizeBytes": 3252,
-      "sha256": "381bf33ea7f9652c15f000bfd0e4d354d32469b94aac07935d1aabdd3cdeb7e7"
+      "sizeBytes": 3233,
+      "sha256": "30e3e8945d84fc2255403293029a256d637b63afdc89c594604fd211811b006f"
     },
     {
       "path": "05-ART-ASSETS/SCENE_ASSEMBLY_CONTRACT.md",
@@ -322,18 +172,18 @@
     },
     {
       "path": "05-ART-ASSETS/VISUAL_SYSTEM.md",
-      "sizeBytes": 5641,
-      "sha256": "20782d897cb207f31945be6525b65a79ad96e221da3bebe87d3d4016ffc0bbc1"
+      "sizeBytes": 5462,
+      "sha256": "b56223bfdc25e5d394e566a4c32f61209fa6397ecea7588d450b41eacffe8307"
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_ART_HANDOFF.md",
-      "sizeBytes": 2190,
-      "sha256": "292d26f9dc5d0690c5443a9b411de6fcf6498bf995a891f0ede4478d9796b373"
+      "sizeBytes": 2169,
+      "sha256": "026e9afeaf5e16d81e2320e62a467ebef6a5e164df9d462577c7a61b995731b5"
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_GEOMETRY_LOCK_BRIEF.md",
-      "sizeBytes": 1415,
-      "sha256": "181b4c7e35a7790d4dea003f41aa6b6bd7a46638d09772087c6946cfc6cca394"
+      "sizeBytes": 1345,
+      "sha256": "2ecbe65cd2c208862c6b5aacc9575396128b149931366192e656ec2bb16824cb"
     },
     {
       "path": "05-ART-ASSETS/WORLD_MAP_GEOMETRY_LOCK_MODERN_REFERENCE_ONLY.json",
@@ -371,34 +221,19 @@
       "sha256": "599f18b1165f5bef6f1d9383a204e3953e9ba783d6a8c271f18112596edbdaa5"
     },
     {
-      "path": "07-ENGINEERING/DELIVERY_ACCEPTANCE.md",
-      "sizeBytes": 2255,
-      "sha256": "6f9493b4d438081dc2eaea7097090b2da0f6d856f08c3d51292d1e8798d86853"
-    },
-    {
-      "path": "07-ENGINEERING/HANDOFF.md",
-      "sizeBytes": 1864,
-      "sha256": "a6d376d462326c759669faba38834277c45ea3a0ed5beb3e33279f44ef080d43"
-    },
-    {
       "path": "07-ENGINEERING/TECHNICAL_ARCHITECTURE.md",
-      "sizeBytes": 10207,
-      "sha256": "5eeb98d9e45ebc47a1548233ede3f7e36e92f8588c9b338c060c865301e01952"
-    },
-    {
-      "path": "07-ENGINEERING/VALIDATION_AND_MILESTONES.md",
-      "sizeBytes": 2977,
-      "sha256": "fb2033e6a3bbf56ab4cc455a71261908941fb9d3b2697a880012375d1c1bd5a5"
+      "sizeBytes": 10190,
+      "sha256": "373eab3ed29a64c61e4eeda82fdcc22bd19f03339d18e063b534736f94466036"
     },
     {
       "path": "07-ENGINEERING/VERTICAL_SLICE_EXECUTION.md",
-      "sizeBytes": 6327,
-      "sha256": "aaed4c164a020a85290d3ff2d555da5a5005a3d436b36c45fae334434667b4d6"
+      "sizeBytes": 5914,
+      "sha256": "fc1d3bce7821c42ac0cf407032992a044fc25169bc2f1d6768073d060609a317"
     },
     {
       "path": "08-QA/ACCEPTANCE.md",
-      "sizeBytes": 21833,
-      "sha256": "a56c179dc7b682854a30e02ed1ffcf3d54898df6badcf827c6725666dd98ba9b"
+      "sizeBytes": 19156,
+      "sha256": "96703dcdd149fae5d008a6632c0ee0d441972556f52512cb1477a734913fb911"
     },
     {
       "path": "08-QA/ENTRY_STATE_ACCEPTANCE_MATRIX.json",
@@ -407,8 +242,8 @@
     },
     {
       "path": "08-QA/PACKAGE_INTEGRITY.md",
-      "sizeBytes": 4059,
-      "sha256": "fa50e26dab2aa48d801c7c6f02d317690f5470a22edd823e068f06a7999654ab"
+      "sizeBytes": 1713,
+      "sha256": "1f520ba2da0ef383aefe1f5ab88273739a1d3a8e6dcc153aa369945c01b05e78"
     },
     {
       "path": "08-QA/REBUILD_MANIFEST.py",
@@ -437,13 +272,13 @@
     },
     {
       "path": "08-QA/VALIDATE_PACKAGE.py",
-      "sizeBytes": 11107,
-      "sha256": "9abc52eceaf41b5d747fd79d44a6154ba9cbf4b3c77f223d46e9b3a81c050f8a"
+      "sizeBytes": 8388,
+      "sha256": "b2d6969d005ac527389f6da69d322e05cc04ba3c29ddd67d9c575523b11b1f0d"
     },
     {
       "path": "08-QA/VALIDATE_UI_COMPONENTS.py",
-      "sizeBytes": 14601,
-      "sha256": "25d4fc81d8bdd3e65aa2cd3a126f94f86b33ff39a4d80d6168983a32b49a966e"
+      "sizeBytes": 14429,
+      "sha256": "22c76037b1b2ed638818b9c82e31f5ba89ac4fddbcc794ca9d4e6677b7daa117"
     },
     {
       "path": "08-QA/VALIDATE_VERTICAL_SLICE.py",
@@ -467,8 +302,8 @@
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/ADMISSION_RULES.md",
-      "sizeBytes": 13554,
-      "sha256": "34656f68a6a5d344fc49471e77362f7e99ed4d74c0618a0cc2ccb8a6904a9043"
+      "sizeBytes": 13431,
+      "sha256": "14ba8918f4f2dd62bd513afb82c47d4e6b63e5632c2be40a3395d95907f6b649"
     },
     {
       "path": "09-REFERENCES/HISTORICAL_MAP/CORE_SEATS_RESEARCH_CANDIDATES.json",
@@ -676,186 +511,6 @@
       "sha256": "4d64aed06549193c0c5963bcc545fb76486aa7e6326d4ee69a5e56e87b4f4b5f"
     },
     {
-      "path": "10-AGENT-OPERATIONS/ACCEPTANCE_RECORD_TEMPLATE.json",
-      "sizeBytes": 726,
-      "sha256": "4099aba79db292d975ba602f77628f9dd66c0c4a2ecba002500c85a9c6d9d8f7"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/AGENT_WORK_ORDERS.md",
-      "sizeBytes": 2591,
-      "sha256": "568a3d0e98f46f341c5fec08cc5b195431e948a945e0a69a42ff4e06d99d9155"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/ART_COMMISSION_AND_ACCEPTANCE.md",
-      "sizeBytes": 6756,
-      "sha256": "25681320834041dc79040a0ba80e1b9fd20e7d004df62b845a0046693ae66152"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/CHANGE_CONTROL.md",
-      "sizeBytes": 3059,
-      "sha256": "e57ddf38a7b6b43128a3949c9835cde58e13d4e5ab962e1f64f726e501696170"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/COMMAND_INTEGRATION_CHECKLIST.md",
-      "sizeBytes": 1390,
-      "sha256": "4746f7fe4705033ff08be7451104cb5bc8c7581d140786657f6b17b384a02a0b"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/DELIVERY_EVIDENCE_TEMPLATE.json",
-      "sizeBytes": 719,
-      "sha256": "e16af22c0d3bc9c8762816dff33b6570d13174951a3cb438bdffd85ccb0d2201"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/DELIVERY_PROTOCOL.md",
-      "sizeBytes": 10850,
-      "sha256": "7b1ac5813a88c5437c0c46a800f2e5fb2d9002fbfb226fdf1dbba47fada73893"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/DISPATCH_DECISION_PLAYBOOK.md",
-      "sizeBytes": 3760,
-      "sha256": "23e95e0824c0d27bf7fe0f795c1b435c422861aee00d3b0ecd89f2a367e625d3"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/DISPATCH_GATE_MATRIX.json",
-      "sizeBytes": 2382,
-      "sha256": "2f4cdcd7fac22e5896e45055a16134602fb814dcee1028f83026587e3bde8235"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/DISPATCH_RECORD_TEMPLATE.json",
-      "sizeBytes": 585,
-      "sha256": "7675873aff3c084f6b1b9b7a8488f1b3d06e2bf03ae8bf0e78d8f1baa87e5263"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/DOMAIN_QA_HANDOFF.md",
-      "sizeBytes": 2651,
-      "sha256": "f57ee83d84f789af11c24cfc8e29ffedc860fa9123d71e0a4c7c324d664292e5"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/EXTERNAL_EVENT_GATE.md",
-      "sizeBytes": 4591,
-      "sha256": "d2ce729810e05c8cb0e67c66f0d22908283c91650c3fed70e5ad3dff51db26e0"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/FOUR_DOMAIN_STAGE_VIEW.md",
-      "sizeBytes": 2973,
-      "sha256": "e138320d6185089468fbe8e4af7230b7d4cde5ce31b1187d3f8e94b7ddc6d40e"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/FULL_GAME_WORKSTREAMS.md",
-      "sizeBytes": 14360,
-      "sha256": "49c237f14a1c5a307c7b92387b0c6965fb0b441ec5a60796ad94cc049d89a166"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/OPERATING_RULES.md",
-      "sizeBytes": 4080,
-      "sha256": "0e891316efc83fea4208ec364c22f29ef4dc9a38fb20116ac385d7b5a1cec994"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/OPS_FIRST_WAVE_LAUNCH.md",
-      "sizeBytes": 5844,
-      "sha256": "ee0f46093bbaa6df80be91092042a8d1e5ecd0aeecc96d3926b570fa0deef727"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/OPS_READINESS_TEMPLATE.json",
-      "sizeBytes": 2293,
-      "sha256": "fdd6c26114f415d901aa9f46a6dfde502ed0a13356c4745f58978115493954c6"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/PAGE_TO_TASK_COVERAGE.json",
-      "sizeBytes": 4890,
-      "sha256": "df4505093b812097932bf43d994357ebe589e5d8c33cd8e49767fac6e90a2bf0"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/PRODUCTION_READINESS_MATRIX.json",
-      "sizeBytes": 9188,
-      "sha256": "96e585043615292cef3ee8c14fa33553c76180f3bb1e1185081bd06b5fb32b4a"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/PRODUCTION_RELEASE_RULES.md",
-      "sizeBytes": 4494,
-      "sha256": "057c93091e44766077db9a7e14a883899ebecd360638b419de4fbaf2698124d7"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/PROPOSED_WORK_ORDERS.json",
-      "sizeBytes": 33453,
-      "sha256": "4781581ff9b8d9a20f8554dde5281f6de25852215c21c6f020021a81dcb71a9a"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/REVIEW_CHECKLIST.md",
-      "sizeBytes": 2105,
-      "sha256": "5f24c49adb907793314d5d3be9da4943e54908e4ed1ade2a8e6742695c8c2244"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/ROLE_CHARTER.md",
-      "sizeBytes": 2034,
-      "sha256": "031553e4cb7ca5e90e45fdc7bd7bcd4937132d95dbdc50a851ceccc1087386e0"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/SKILL_ROUTING_POLICY.md",
-      "sizeBytes": 2213,
-      "sha256": "0f3e9f3641035e15dfc421bd23319ef64b23e04270373e357b67d6ff9b2ee2ae"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/SKILL_ROUTING_REGISTRY.json",
-      "sizeBytes": 1875,
-      "sha256": "4e89d4dc91df9437b4add512c0bdbbe185407405212e585072f78e500f62dfdf"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/TASK_EVENT_SCHEMA.json",
-      "sizeBytes": 1804,
-      "sha256": "36a64352864655389c44aabc615dcb64cbf3a5233a535d719e8ea76d73a566a0"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/TASK_HANDOFF_MATRIX.md",
-      "sizeBytes": 3357,
-      "sha256": "1e51cefca858d127b739b07899c7d59b0afdbe46c2f81184a23e2db4bf94b686"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/TASK_QUEUE.json",
-      "sizeBytes": 30188,
-      "sha256": "40d3a6503fd1153238176ef88080903f9315b71a2d46de3bdc84f0615a56fa66"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/TASK_STATE_MACHINE.md",
-      "sizeBytes": 3371,
-      "sha256": "b0c42b6f599fe63143556f1af0db377a6e7c0dc2be0c3c02ce15f92f5c573a12"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/TASK_TEMPLATE.md",
-      "sizeBytes": 1584,
-      "sha256": "754b16b18d7e8fa3add033b53e527b611ffc1d23402b53c3e3746632a592ffdf"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/VALIDATE_COMMAND.py",
-      "sizeBytes": 9471,
-      "sha256": "9c898da8c1536c7094875dbdbd3244684513a181eb6e424a5bef4bc3a50b68a5"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/VALIDATE_DISPATCH_INTEGRATION.py",
-      "sizeBytes": 2038,
-      "sha256": "06c548449c013f96500d2ca8b15be8e5211a78544ea48e34cc3c451ee3ed3298"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/VALIDATE_OPS_PREFLIGHT.py",
-      "sizeBytes": 892,
-      "sha256": "a4acd1b9a5f0e271c0d04bb0ac06313fd8f956edf75889647e0df78c0582088a"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/VALIDATE_PROPOSALS.py",
-      "sizeBytes": 2200,
-      "sha256": "c6814bfae98c7db85d7e3701fefc812b8921fdc66248e1a55e31808c82ce9103"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/VERIFY_EXTERNAL_TASK_EVENTS.py",
-      "sizeBytes": 23704,
-      "sha256": "e16d7bf5ceac8a974095e64a0fddd0fddd04c1f466d2b23acb7389b35f836de0"
-    },
-    {
-      "path": "10-AGENT-OPERATIONS/VISUAL_BASELINE_GATE.md",
-      "sizeBytes": 9636,
-      "sha256": "962f73dd301c359429398dd12069afa13dd25ff3df34e730e243fb1a996a7793"
-    },
-    {
       "path": "11-REVIEW-ASSETS/05-ART-ASSETS/REFERENCES/CAMERA_USER_REFERENCE.png",
       "sizeBytes": 3473763,
       "sha256": "bbd2eb4120023573bb83f2560d5559442322f204ffb3108c07946fc6b8a483b8"
@@ -887,13 +542,13 @@
     },
     {
       "path": "AGENTS.md",
-      "sizeBytes": 827,
-      "sha256": "dcddbdedec872069fa01585f72ce6255653e140d5cb2777359361f9f4e6dc392"
+      "sizeBytes": 510,
+      "sha256": "63a3da7859a875abf39c55b657029b24329c80570662171f4da6f808e65cc8fd"
     },
     {
       "path": "README.md",
-      "sizeBytes": 1664,
-      "sha256": "f6a5c234c636742c556ad032b59270f5fe76ed8f039ebb0cef04cf65206a6005"
+      "sizeBytes": 4544,
+      "sha256": "ef45717344edda2e8816a95445596f6f8b4f3e263cb920e79bc62e355188c3e0"
     }
   ]
 }

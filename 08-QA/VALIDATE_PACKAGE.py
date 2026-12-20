@@ -14,7 +14,9 @@ require(len(ids)==len(set(ids)),'duplicate screenId')
 require(len(ids)==24,'expected 24 renderable screens')
 require(flows==['ENTRY_CONFIRM'],'ENTRY_CONFIRM must be only nonrenderable processing gate')
 for s in reg['screens']:
- sid=s['screenId'];require((ROOT/f'04-UI-UX/SCREENS/{sid}.md').exists(),f'missing card {sid}')
+ sid=s['screenId']
+ require(bool(s.get('entry')) and bool(s.get('behavior',{}).get('页面职责与绑定')),f'missing behavior {sid}')
+ require(any(k.startswith('异常') for k in s.get('behavior',{})),f'missing failure state {sid}')
  for target in s.get('next',[]):require(target in ids+flows or target=='CALLER',f'bad main route {sid}->{target}')
  for target in s.get('navigationTargets',[]):require(target in ids,f'bad contextual route {sid}->{target}')
 require(by_id(reg,'FAMILY_HOME').get('navigationTargets')==['GENEALOGY','BRANCHES','RESIDENCES','CHRONICLE'],'missing family home navigation')
@@ -75,52 +77,10 @@ for p in ROOT.rglob('*.md'):
   if '://' not in target and not target.startswith('#'):
    require((p.parent/target).exists() or (p.parent/target).resolve().relative_to(ROOT).as_posix() in external_by_path,f'broken markdown link {p.relative_to(ROOT)} -> {target}')
 for sid in ['GENEALOGY','BRANCHES','CHRONICLE','RUN_JOURNAL','RUN_END','LOCATION_OVERVIEW_2D','PERSON_PROFILE']:
- card=(ROOT/f'04-UI-UX/SCREENS/{sid}.md').read_text(encoding='utf8')
+ card=by_id(reg,sid)['entry']
  require('游戏启动入口或由合法模块导航进入' not in card, f'generic entry must be resolved: {sid}')
 require(not any('_INTERNAL-ARCHIVE' in x for x in actual),'archive should not ship with current delivery')
 require(not any('/entry-prototype/' in '/'+x or '/cocos-ui-slice/' in '/'+x for x in actual),'implementation/demo folders must not ship with command package')
-queue=json.loads((ROOT/'10-AGENT-OPERATIONS/TASK_QUEUE.json').read_text(encoding='utf8'))
-require(queue.get('purpose')=='AGENT_COMMAND_PACKAGE','command package purpose missing')
-tasks=queue['tasks']; taskids=[t['taskId'] for t in tasks]
-require(len(taskids)==len(set(taskids)),'duplicate taskId')
-for t in tasks:
- require(t['ownerRole'] in ['coordinator','ux-agent','art-agent','backend-agent','client-agent','qa-agent','planning-agent','research-agent'],'unknown task owner: '+t['taskId'])
- require(t['status'] in ['READY','BLOCKED'],'shipping tasks must not claim execution success: '+t['taskId'])
- require(bool(t['deliverables']) and bool(t['acceptance']),'task missing deliverables or acceptance: '+t['taskId'])
- for dep in t['dependsOn']:require(dep in taskids,'unknown task dependency: '+t['taskId']+' -> '+dep)
- for r in t['references']:require((ROOT/r).is_file(),'task missing reference: '+t['taskId']+' -> '+r)
- for sid in t['screenIds']:require(sid in ids,'task invalid screen: '+t['taskId']+' -> '+sid)
-# Agent orchestration contracts: task DAG, gates and no phantom completion.
-mandatory_ops = ['DELIVERY_PROTOCOL.md','CHANGE_CONTROL.md','AGENT_WORK_ORDERS.md','REVIEW_CHECKLIST.md']
-for n in mandatory_ops:
- require((ROOT/'10-AGENT-OPERATIONS'/n).is_file(),'missing agent operating contract '+n)
-bytask={t['taskId']:t for t in tasks}
-visited=set();active=set()
-def visit_task(tid):
- if tid in active:
-  errors.append('task dependency cycle: '+tid);return
- if tid in visited or tid not in bytask:return
- active.add(tid)
- for dep in bytask[tid]['dependsOn']:
-  if dep in bytask:visit_task(dep)
- active.remove(tid);visited.add(tid)
-for tid in taskids:visit_task(tid)
-for t in tasks:
- require(t.get('approvalRequired') is True,'task must require signoff: '+t['taskId'])
- require(bool(t.get('releaseEvidence')),'task lacks evidence contract: '+t['taskId'])
- if t['status']=='BLOCKED':require(bool(t['dependsOn']),'BLOCKED task lacks dependency: '+t['taskId'])
-require('QA-PLAN-001' in taskids,'QA plan task missing')
-require('HISTORY-001' in taskids,'historical gate task missing')
-require('QA-PLAN-001' in bytask.get('QA-001',{}).get('dependsOn',[]),'QA acceptance needs prior plan')
-release_path=ROOT/'10-AGENT-OPERATIONS/PRODUCTION_READINESS_MATRIX.json'
-require(release_path.is_file(),'missing production readiness matrix')
-if release_path.is_file():
- release=json.loads(release_path.read_text(encoding='utf8'))
- require(release.get('semantics',{}).get('neverAutoUnlock') is True,'production release must not auto unlock')
- for w in release.get('workstreams',[]):
-  for task in w.get('designTasks',[]):require(task in taskids,'production readiness has invalid task '+task)
- for g in release.get('screenGates',[]):
-  for sid in g.get('screenIds',[]):require(sid in ids,'production gate missing screen '+sid)
 # P0 isolated overlay: structural checks only, not runtime acceptance.
 p0=reg.get('p0InteractionTest',{})
 qa=json.loads((ROOT/'03-GAMEPLAY/SIMULATION_PRODUCTION/EMERGENT_QA_CASES.json').read_text(encoding='utf8'))

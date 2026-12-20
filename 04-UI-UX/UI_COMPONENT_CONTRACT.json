@@ -497,7 +497,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "ILLUSTRATION_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/SPLASH.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/0",
         "layoutRef": "#/layoutCandidates/layouts/SPLASH",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -523,7 +523,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "ILLUSTRATION_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/ERA_INTRO.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/1",
         "layoutRef": "#/layoutCandidates/layouts/ERA_INTRO",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -552,7 +552,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/MODERN_CLUES.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/2",
         "layoutRef": "#/layoutCandidates/layouts/MODERN_CLUES",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -582,7 +582,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/CLAN_CANDIDATES.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/3",
         "layoutRef": "#/layoutCandidates/layouts/CLAN_CANDIDATES",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -613,7 +613,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/CLAN_LIBRARY.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/4",
         "layoutRef": "#/layoutCandidates/layouts/CLAN_LIBRARY",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -643,7 +643,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/FAMILY_PREVIEW.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/5",
         "layoutRef": "#/layoutCandidates/layouts/FAMILY_PREVIEW",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -672,7 +672,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/FAMILY_NAMING.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/6",
         "layoutRef": "#/layoutCandidates/layouts/FAMILY_NAMING",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -703,7 +703,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "WORLD_SCENE_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/FAMILY_HOME.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/7",
         "layoutRef": "#/layoutCandidates/layouts/FAMILY_HOME",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -730,7 +730,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/GENEALOGY.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/8",
         "layoutRef": "#/layoutCandidates/layouts/GENEALOGY",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -756,7 +756,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/BRANCHES.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/9",
         "layoutRef": "#/layoutCandidates/layouts/BRANCHES",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -783,7 +783,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/RESIDENCES.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/10",
         "layoutRef": "#/layoutCandidates/layouts/RESIDENCES",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -809,7 +809,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/CHRONICLE.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/11",
         "layoutRef": "#/layoutCandidates/layouts/CHRONICLE",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -836,7 +836,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/WORLD_MAP.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/12",
         "layoutRef": "#/layoutCandidates/layouts/WORLD_MAP",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -862,7 +862,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/RUN_ENTRY_CHOICE.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/13",
         "layoutRef": "#/layoutCandidates/layouts/RUN_ENTRY_CHOICE",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -890,7 +890,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/RANDOM_PERSON_PREVIEW.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/14",
         "layoutRef": "#/layoutCandidates/layouts/RANDOM_PERSON_PREVIEW",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -917,7 +917,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/TARGET_PERSON_SELECTION.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/15",
         "layoutRef": "#/layoutCandidates/layouts/TARGET_PERSON_SELECTION",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -944,7 +944,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/TARGET_PERSON_PREVIEW.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/16",
         "layoutRef": "#/layoutCandidates/layouts/TARGET_PERSON_PREVIEW",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -971,7 +971,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/PERSON_PROFILE.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/17",
         "layoutRef": "#/layoutCandidates/layouts/PERSON_PROFILE",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -997,7 +997,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "WORLD_SCENE_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/LOCATION_OVERVIEW_2D.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/18",
         "layoutRef": "#/layoutCandidates/layouts/LOCATION_OVERVIEW_2D",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -1026,7 +1026,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "WORLD_SCENE_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/SITUATION_2D.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/19",
         "layoutRef": "#/layoutCandidates/layouts/SITUATION_2D",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -1055,7 +1055,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "WORLD_SCENE_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/DIALOGUE_2D.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/20",
         "layoutRef": "#/layoutCandidates/layouts/DIALOGUE_2D",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -1108,7 +1108,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/ACTION_RESULT.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/21",
         "layoutRef": "#/layoutCandidates/layouts/ACTION_RESULT",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -1134,7 +1134,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/RUN_JOURNAL.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/22",
         "layoutRef": "#/layoutCandidates/layouts/RUN_JOURNAL",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -1162,7 +1162,7 @@
       "productionInput": {
         "status": "BLOCKED_INPUT",
         "screenClass": "DATA_UI_SCREEN",
-        "pageContractRef": "04-UI-UX/SCREENS/RUN_END.md",
+        "pageContractRef": "04-UI-UX/PAGE_REGISTRY.json#/screens/23",
         "layoutRef": "#/layoutCandidates/layouts/RUN_END",
         "componentSourceBindings": [],
         "requiredStateIds": [
@@ -1229,7 +1229,7 @@
       "动态文字、时间、身份与数值运行时绑定；不继承参考图的旧规则或功能。",
       "局部生活空间先明确空间语义与构图关系，首轮代表页面依 VISUAL_SYSTEM.md 的顺序确认后，按 MAP_AND_SCENE_CANVAS_POLICY.md 受控提取或同源补绘完整清洁场景母版；已有获批场景直接同源复用。采用预绘制2D、高机位斜俯视；具体镜头参数须经母版确认，实时3D不属于当前生产范围。",
       "正式工程与发布审批保持独立，不凭候选源绑定或静态检查自动准入。",
-      "productionOrder 仅是逐页设计与资产交接顺序；下一页不等待正式工程实现。正式 CLIENT-001 仍须依任务队列取得 VISUAL-BASELINE-001 与 DATA-001 签收及合法签发；隔离技术验证不等于正式实现或运行准入。"
+      "本地试装可以与设计并行。正式资源另核来源与许可。"
     ],
     "sourceBindings": [],
     "nextProductionScreen": "FAMILY_HOME",
@@ -1259,7 +1259,7 @@
       "layoutAndCameraAcceptancePending": true,
       "requireNewCompleteMaster": true
     },
-    "nextProductionScreenScope": "首张完整宗族首页母版；确认后拆图。并行设计契约不受阻塞；不等于签发或审批。"
+    "nextProductionScreenScope": "宗族首页整体构图和动态字段。"
   },
   "typographyAcceptance": {
     "status": "TEST_ONLY_NOT_VISUAL_APPROVED",
@@ -1367,12 +1367,6 @@
       "requireActualImageInspection": true,
       "forbidRejectedReferences": true,
       "requireFullPageApprovalBeforeNewExtraction": true
-    },
-    "retryPolicy": {
-      "maxAttemptsWithUnchangedInputs": 1,
-      "maxRepeatedFailureBeforeStop": 2,
-      "requireChangedControlMethod": true,
-      "stopOnMissingSource": true
     },
     "proof": {
       "required": [

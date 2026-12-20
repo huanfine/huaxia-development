@@ -22,14 +22,14 @@
 
 ## 研发依赖/审批
 
-现有 `TASK_QUEUE.json` 才是正式派单依据；本指南只是为相关合法任务定义技术验收目标，不新增任务状态。规则阈值、人物能力与经济数值未定，不得从示例数字反推生产默认值。历史资料和生活常识可用于约束行为与物件，不是剧情卡库。
+规则阈值、人物能力与经济数值未定，不得从示例数字反推生产默认值。历史资料和生活常识可用于约束行为与物件，不是剧情卡库。
 
 ## 首轮可玩性验证输入
 
-以 `SIMULATION_PIPELINE.md` 第9节的纯虚构样板为输入，在独立 TEST_ONLY 环境中构建规则骨架；不得将样板转化为固定剧情事件。宗族成长候选见 `02-GAME-WORLD/WORLD_AND_FAMILY.md`，结算候选见 `03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md`。输出事实日志、各角色可见投影、命令重放结果及拒绝原因；测试与生产配置物理隔离。当前不宣称已有运行引擎或已签发研发任务。
+以 `SIMULATION_PIPELINE.md` 第9节的纯虚构样板为输入，在独立 TEST_ONLY 环境中构建规则骨架；不得将样板转化为固定剧情事件。宗族成长候选见 `02-GAME-WORLD/WORLD_AND_FAMILY.md`，结算候选见 `03-GAMEPLAY/RUN_STATE_AND_SETTLEMENT.md`。输出事实日志、各角色可见投影、命令重放结果及拒绝原因；测试与生产配置物理隔离。
 
 ## 专项消费与交接（TEST_ONLY）
-历史行为线索统一读取 `09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/README.md`，按已有 SOC 语义验证，不增加平行知识或规则系统。人物差异、生命周期和跨局成长分别按 `RUN_ENTRY_AND_LIFECYCLE.md`、`RUN_STATE_AND_SETTLEMENT.md`、`02-GAME-WORLD/WORLD_AND_FAMILY.md` 执行。交付以同条件对照的合法动作、NPC 意愿与拒绝、可见信息、因果轨迹、资源守恒、版本及跨域事务证据为主；连续两局应提交实际体验及首页反馈记录。既有合成测试只作回归，新增专项尚待真实实现，禁止伪造签收。人物及 UI 同源复用，现有任务队列及审批不变。
+历史行为线索统一读取 `09-REFERENCES/SIMULATION_KNOWLEDGE_CONSTRAINTS/README.md`，按已有 SOC 语义验证，不增加平行知识或规则系统。人物差异、生命周期和跨局成长分别按 `RUN_ENTRY_AND_LIFECYCLE.md`、`RUN_STATE_AND_SETTLEMENT.md`、`02-GAME-WORLD/WORLD_AND_FAMILY.md` 执行。交付以同条件对照的合法动作、NPC 意愿与拒绝、可见信息、因果轨迹、资源守恒、版本及跨域事务证据为主；连续两局应提交实际体验及首页反馈记录。既有合成测试只作回归，新增专项尚待真实实现，禁止伪造签收。人物及 UI 同源复用。
 
 ## 连续因果证据（TEST_ONLY，尚未联测）
 沿 SIMULATION_PIPELINE.md 与 STATE_AND_KNOWLEDGE_CONTRACT.json.decisionStages，在同一合成 Run 中记录一次真实行动提交及后续共同处境：实际学习或协作、仅获承诺、请求被拒三路，固定无关条件。每路报告初始事实与冻结版本、合法行动及实际代价、独立 NPC 回应、承诺与履约分别对应的事实、原子状态变化、合法知情范围、后续行动集合及其前因引用；对照无余量、资格失效与阶段边界保存恢复。复用 EMERGENT_QA_CASES.json 中 life_experience_changes_later_eligibility、life_stage_resume_and_open_obligation、life_cross_role_reciprocity、life_eligibility_loss_and_recovery、ui_journal_scope_and_causality；不要求单独开发这些机制或新增场景。自然终章及跨域结算按既有独立合同验证，显式测试终章不得代替自然终章证据。各项分别记录 PASS/FAIL/NOT_TESTED；孤立功能测试或静态定义覆盖不能宣称连续体验已通过。

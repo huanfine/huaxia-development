@@ -16,7 +16,15 @@
       "prohibitions": "仅品牌和进入动作",
       "status": "CURRENT_SPEC",
       "visualApproval": "NOT_VERIFIED",
-      "notes": ""
+      "notes": "",
+      "entry": "应用启动或合法重新进入游戏流程",
+      "behavior": {
+        "页面职责与绑定": "游戏品牌「华夏世家」、第一赛季名称「汉魏风骨」及进入操作。独立开篇画面，不以宗族首页或局内生活画面替代启动母版。",
+        "合法交互与出口": "ENTER 的首次建族主流程为 ERA_INTRO；已有合法宗族或已授权 Run 的恢复按 ROUTE_AND_STATE_CONTRACT.md 的启动与中断恢复规则执行，不重复触发建族。具体恢复入口与优先序仍待审批，不新增启动控件。",
+        "异常及未就绪状态": "等待/资源缺失时有清晰启动状态。",
+        "不可违反": "仅展示品牌与进入动作；无资源HUD、角色姓名或具体家族状态。",
+        "启动恢复候选（TEST_ONLY）": "按 ROUTE_AND_STATE_CONTRACT 的单当前 Run 候选判定，不将恢复失败当成首次建族；保留原事务、待决抉择或自然终章。仅测试，不新增正式控件或生产优先序。"
+      }
     },
     {
       "screenId": "ERA_INTRO",
@@ -32,7 +40,14 @@
       "prohibitions": "不固定赛季起止年，不默认家族",
       "status": "CURRENT_SPEC",
       "visualApproval": "NOT_VERIFIED",
-      "notes": ""
+      "notes": "",
+      "entry": "SPLASH",
+      "behavior": {
+        "页面职责与绑定": "展示已批准的汉魏时代叙事文案与开篇视觉；作用是交代历史背景，不预设玩家家族或人物身份。",
+        "合法交互与出口": "CONTINUE -> MODERN_CLUES。",
+        "异常及未就绪状态": "文案资产不可用给出恢复；不可创造年份。",
+        "不可违反": "不写入未批准赛季起止年，不增加职业选择、主角捏人或家族经营设置。"
+      }
     },
     {
       "screenId": "MODERN_CLUES",
@@ -50,7 +65,14 @@
       "prohibitions": "未填可自主选族，当代地域不能充作古代郡望",
       "status": "CURRENT_SPEC",
       "visualApproval": "NOT_VERIFIED",
-      "notes": ""
+      "notes": "",
+      "entry": "ERA_INTRO",
+      "behavior": {
+        "页面职责与绑定": "当前籍贯、现用姓氏（均选填），仅作为历史氏族检索线索；不是家族展示名称，也不是现实祖源证明。",
+        "合法交互与出口": "VIEW_CLUES 使用已填写线索进入 CLAN_CANDIDATES；SKIP 直接进入 CLAN_LIBRARY，自主选择历史氏族。填写线索不等于选择氏族或建立宗族。",
+        "异常及未就绪状态": "空值允许自选；输入校验失败提示。",
+        "不可违反": "不强制填写，不把当代地域当古代郡望，不作血缘鉴定或生成虚构匹配概率。"
+      }
     },
     {
       "screenId": "CLAN_CANDIDATES",
@@ -69,7 +91,14 @@
       "prohibitions": "无可靠候选仍可进氏族库；无血缘概率",
       "status": "CURRENT_SPEC",
       "visualApproval": "NOT_VERIFIED",
-      "notes": ""
+      "notes": "",
+      "entry": "MODERN_CLUES",
+      "behavior": {
+        "页面职责与绑定": "经审核氏族候选、证据路径、时序、争议。",
+        "合法交互与出口": "REVIEW_EVIDENCE 在本页查看来源及争议；CHOOSE 仅在所选氏族获可玩审核后进入 FAMILY_PREVIEW；BROWSE -> CLAN_LIBRARY。",
+        "异常及未就绪状态": "无可信候选仍可自选；争议须标明；审核失败不推荐。",
+        "不可违反": "不使用虚构匹配分、迁徙路径或血缘断言。无可靠候选仍可进氏族库；无血缘概率"
+      }
     },
     {
       "screenId": "CLAN_LIBRARY",
@@ -87,7 +116,14 @@
       "prohibitions": "无可玩审核不能确认",
       "status": "CURRENT_SPEC",
       "visualApproval": "NOT_VERIFIED",
-      "notes": ""
+      "notes": "",
+      "entry": "CLAN_CANDIDATES, FAMILY_PREVIEW, MODERN_CLUES",
+      "behavior": {
+        "页面职责与绑定": "historicalClanId、时代有效地理、证据审查及可玩资格。",
+        "合法交互与出口": "SEARCH 在本页搜索及筛选，READ 在本页查阅资料；仅 CHOOSE 已获可玩审核的氏族才进入 FAMILY_PREVIEW。",
+        "异常及未就绪状态": "搜索无结果可重试；未获可玩资格不得提交。",
+        "不可违反": "动态可滚动名录，不把静态图当数据。无可玩审核不能确认"
+      }
     },
     {
       "screenId": "FAMILY_PREVIEW",
@@ -105,7 +141,14 @@
       "prohibitions": "未完成生成不得提交；人数关系动态",
       "status": "CURRENT_SPEC",
       "visualApproval": "NOT_VERIFIED",
-      "notes": ""
+      "notes": "",
+      "entry": "CLAN_CANDIDATES, CLAN_LIBRARY, FAMILY_NAMING",
+      "behavior": {
+        "页面职责与绑定": "展示已选历史氏族及本次合法生成的初始家族草案：族人、关系与居地。预览数据不等于已持久化的真实宗族；返回命名页前后的同一草案必须保持身份与事实一致；草案生成及亲属、年龄、居地、经历一致性遵从 WORLD_AND_FAMILY.md，命名提交遵从立族事务，不因页面重新进入而再生成成员。",
+        "合法交互与出口": "CONFIRM_PREVIEW 确认当前有效草案后进入 FAMILY_NAMING，不执行立族事务；BACK -> CLAN_LIBRARY。更换历史氏族后不得继续使用不匹配的旧草案。",
+        "异常及未就绪状态": "生成中显示明确状态；失败阻止确认。",
+        "不可违反": "人数、年龄、关系和居地来自实际草案；不固定人物、财富或豪宅，不提供未批准的重抽或经营操作。未完成生成不得确认。"
+      }
     },
     {
       "screenId": "FAMILY_NAMING",
@@ -123,7 +166,14 @@
       "prohibitions": "正式建立幂等；规则未定不擅自规定字符限制",
       "status": "CURRENT_SPEC",
       "visualApproval": "NOT_VERIFIED",
-      "notes": ""
+      "notes": "",
+      "entry": "FAMILY_PREVIEW",
+      "behavior": {
+        "页面职责与绑定": "输入或确认家族展示名 familyDisplayName，绑定已选历史氏族配置及同一有效家族草案。命名对象是宗族，不是玩家昵称；不得借命名改变历史氏族身份。",
+        "合法交互与出口": "CONFIRM_CREATE 按 06-DATA-CONTRACTS/TRANSACTIONS_AND_VERIFIABILITY.md 执行幂等立族事务；仅收到已合法提交的 familyId 和真实家族状态后进入 FAMILY_HOME。BACK 返回 FAMILY_PREVIEW，不提交、不另行生成草案。",
+        "异常及未就绪状态": "非法名称依据正式策略提示；提交中禁重复；失败不显示成功。",
+        "不可违反": "名称长度、重名及具体命名规则按 D-FAMILY-01 待决；不得预填固定姓氏或以示例限制冒充正式规则。不增加独立建族完成页面。"
+      }
     },
     {
       "screenId": "FAMILY_HOME",
@@ -146,7 +196,16 @@
         "BRANCHES",
         "RESIDENCES",
         "CHRONICLE"
-      ]
+      ],
+      "entry": "BRANCHES, CHRONICLE, FAMILY_NAMING, GENEALOGY, RESIDENCES, RUN_END",
+      "behavior": {
+        "页面职责与绑定": "展示真实宗族身份、可信 WorldTime、宗族近事和共享聚落投影。数据来自 FamilyState 及合法世界时间源，使用 familyId 与 familyDisplayName；不得以固定示例填充。",
+        "画面与交互（必需）": "- 紧凑顶栏及身份区：宗族名称、世界时间、适用公共品牌元素；避让真实设备安全区。UI_FAMILY_SUMMARY 为成员、资源、名望分别保留清晰的动态概况位置；未批准或未知值不得填零或虚构数值。具体排布仍待母版审查。\n- 主画面：共享乡里生活空间，含真实绑定的本族成员及其他居民；地面与屋顶主导的高机位方向、空间装配按 SCENE_ASSEMBLY_CONTRACT.md。不画独占宗祠、姓氏横匾、固定合影或经营面板。\n- 近事：真实世界演化及已确认结算事实。无近事展示简短空态，收紧近事区域并优先将释放空间还给共享场景；不保留空列表占位或添加装饰填充。具体空态几何作为现有布局候选的待审状态，不另设固定尺寸。待结算不显示到账。\n- 四项只读导航：族谱、支系、居地、纪事；居地提供现行合法地图访问路径，入口含义须可辨识。首页新增直达地图的快捷路由仍待 D-ENTRY-01，不由美术稿自行增设。\n- 独立入局主操作 ENTER_LIFE -> RUN_ENTRY_CHOICE；不绕过随机名单或指定权益。",
+        "异常及未就绪状态": "世界时间不可用显示“同步中”；依赖可信时间的操作阻断。通用 loading/success/empty/invalid/failure 及恢复行为见 ROUTE_AND_STATE_CONTRACT.md。未知值不显示为零，不虚构居民、任务、年份、资源或收益。",
+        "已定展示方向与待定数据规则": "家族成员、资源与名望的概况展示属于既定产品方向；布局候选按身份区分别保留相应动态信息位置，不编造正式统计字段、数值或默认值。具体统计口径、资源类别、名望计算、公共排行/赛季入口、家族支持及额外恢复快捷入口按 D-FAMILY-01、D-SEASON-01、D-ENTRY-01 与现有待决登记；未经批准不得新增经营控件、快捷路由或奖励。回归信息与浏览游标仅隔离测试，不将模拟未来写入真实近事。",
+        "美术与验收": "使用 VISUAL_SYSTEM.md 及 UI_COMPONENT_CONTRACT.json 的共享组件与 FAMILY_HOME 布局候选。当前为首张代表页；已选视觉方向恢复、参考源和批准范围依 productionControls 检查。候选不等于母版批准。核对合法数据与导航、真实时间同步、近事空态、跨页组件和共享场景；不得把参考中的示例数据或旧功能写入正式玩法。",
+        "续玩入口候选（TEST_ONLY）": "沿 ROUTE_AND_STATE_CONTRACT 的单当前 Run 候选复用现有入局主操作：存在可恢复 Run 时回原场景，存在未结算自然终章时回原终章，权威确认无占用后才进入新入局选择。不能以页面返回或未知结算结果清除当前占用。正式控件、措辞及优先序待审批。"
+      }
     },
     {
       "screenId": "GENEALOGY",
@@ -166,7 +225,14 @@
       "navigationTargets": [
         "FAMILY_HOME",
         "PERSON_PROFILE"
-      ]
+      ],
+      "entry": "已建立真实宗族，且由 FAMILY_HOME 的合法导航进入",
+      "behavior": {
+        "页面职责与绑定": "只读投影当前已确认 FamilyState 的 personId、亲属关系事实及其世界时间；成员节点及连线来自真实宗族事件，不能用图形布局推断关系。",
+        "合法交互与出口": "VIEW 浏览族谱、聚焦真实成员；按注册表打开合法 PERSON_PROFILE 或返回 FAMILY_HOME，不创建人物或 Run。",
+        "异常及未就绪状态": "空族谱或关系未核实时不补造连线。",
+        "不可违反": "不固定世代、人数或亲属连线；不将 Run 的婚育、死亡等模拟事实并入族谱。"
+      }
     },
     {
       "screenId": "BRANCHES",
@@ -185,7 +251,14 @@
       "notes": "",
       "navigationTargets": [
         "FAMILY_HOME"
-      ]
+      ],
+      "entry": "已建立真实宗族，且由 FAMILY_HOME 的合法导航进入",
+      "behavior": {
+        "页面职责与绑定": "读取当前已确认 FamilyState 的真实支系ID、对应成员ID、形成时间及来源；支系分类由已批准的宗族规则决定，不由美术生成。",
+        "合法交互与出口": "VIEW 在本页只读浏览支系及成员，返回 FAMILY_HOME；不新增分家、任命或支系经营操作。",
+        "异常及未就绪状态": "无支系时明确空状态；数据版本失效应刷新。",
+        "不可违反": "不固定长房、次房、支系数量或成员分布；未形成支系则展示空态，不因版式补造。"
+      }
     },
     {
       "screenId": "RESIDENCES",
@@ -206,7 +279,14 @@
       "navigationTargets": [
         "FAMILY_HOME",
         "WORLD_MAP"
-      ]
+      ],
+      "entry": "已建立真实宗族，经 FAMILY_HOME 或 WORLD_MAP 的合法导航",
+      "behavior": {
+        "页面职责与绑定": "经核验真实居地、locationId、FamilyState投影。",
+        "合法交互与出口": "VIEW_LOCATION 查看真实居地；符合地图准入时打开 WORLD_MAP；返回 FAMILY_HOME。",
+        "异常及未就绪状态": "尚未获得地图准入但具有合法宗族居地事实的条目，只展示可知居地资料与受限原因，不生成地图定位或可进入场景。居地事实本身无效时明确提示，不以参考坐标补齐。",
+        "不可违反": "不是领地经营；不编造经纬度。非领地经营，地图共用locationId"
+      }
     },
     {
       "screenId": "CHRONICLE",
@@ -225,7 +305,14 @@
       "notes": "",
       "navigationTargets": [
         "FAMILY_HOME"
-      ]
+      ],
+      "entry": "已建立真实宗族，且由 FAMILY_HOME 的合法导航进入",
+      "behavior": {
+        "页面职责与绑定": "读取当前已确认 FamilyState 的宗族事件、来源及 WorldTime。区分真实宗族演化事件与已合法提交的结算增量及其来源，不将结算来源描述成真实人生历史。",
+        "合法交互与出口": "VIEW 在本页筛选、查看已确认宗族事实，返回 FAMILY_HOME；浏览不触发补发收益或改变宗族。",
+        "异常及未就绪状态": "无纪事显示空态；不同版本需刷新。",
+        "不可违反": "不混入任何 Run 的模拟未来、未结算成果或未提交的宗族预测。"
+      }
     },
     {
       "screenId": "WORLD_MAP",
@@ -244,7 +331,17 @@
       "notes": "",
       "navigationTargets": [
         "RESIDENCES"
-      ]
+      ],
+      "entry": "RESIDENCES",
+      "behavior": {
+        "页面职责与绑定": "可信 WorldTime、历史地点Id、时代有效几何、MAP_ANCHORED审批。",
+        "合法交互与出口": "VIEW_VERIFIED_LOCATION：只读查阅已准入地图点；返回 RESIDENCES。SCENE_ENTERABLE 是场景资源准入条件，不是从世界地图直接进入 Run 的路由授权。",
+        "异常及未就绪状态": "仅有证据卡不能作为定位点；地图缺失有降级。",
+        "不可违反": "不使用假坐标或未经许可底图。未准入历史地点阻塞正式绘制",
+        "正俯视地图与独立 UI（当前画面执行约束）": "世界地图与区域/县城级地图依合法 `locationId` 保持正俯视二维位置体系，采用地形/路网/水系/地块的分块与缩放层级。纯底图不得包含地名牌、世界时间、返回/设置、底部导航或虚构示例数值。地点图标及名称独立绑定史料准入状态；未获地图准入的地点不得出现在正式地图的定位标记或可点击热点中，`REFERENCE_ONLY` 仅限隔离审阅资料，不作为运行地图图层；相同 HUD 必须复用 `VISUAL_SYSTEM.md` 规定的源组件。",
+        "地理数据生产阻塞": "正式地图必须通过 `09-REFERENCES/HISTORICAL_MAP/ADMISSION_RULES.md`。当前可做来源卡及交互骨架，不可将豫州或颍川样本视为已审批的地图位置。",
+        "地理底座与逐级地图准入": "参照 `09-REFERENCES/HISTORICAL_MAP/WORLD_GEOGRAPHY_FOUNDATION_CONTRACT.md`。地图底图与 HUD 独立；坐标、瓦片和游戏场景坐标须明确转换；现代自然地理只作参考，禁止把未核历史河道与州郡边界画成事实。"
+      }
     },
     {
       "screenId": "RUN_ENTRY_CHOICE",
@@ -265,7 +362,14 @@
       "notes": "",
       "navigationTargets": [
         "FAMILY_HOME"
-      ]
+      ],
+      "entry": "FAMILY_HOME",
+      "behavior": {
+        "页面职责与绑定": "读取真实家族资格概况与已核验指定权益状态，展示随机和指定两种方式；具体资格、权益及名单规则按 RUN_ENTRY_AND_LIFECYCLE.md。",
+        "合法交互与出口": "RANDOM 为默认入局方式，生成或恢复合法绑定名单后进入 RANDOM_PERSON_PREVIEW；TARGET_CARD 核验指定权益后进入 TARGET_PERSON_SELECTION；返回 FAMILY_HOME 不消耗权益。",
+        "异常及未就绪状态": "无合格族人禁随机；卡权益未知/失效不放行。",
+        "不可违反": "不在本页直接选择族人，不跳过入局方式页或核验流程；未批准的卡库存、价格、免费次数不得展示为正式数据。"
+      }
     },
     {
       "screenId": "RANDOM_PERSON_PREVIEW",
@@ -286,7 +390,14 @@
       "navigationTargets": [
         "RUN_ENTRY_CHOICE",
         "PERSON_PROFILE"
-      ]
+      ],
+      "entry": "RUN_ENTRY_CHOICE 的随机路径，已有合法绑定名单",
+      "behavior": {
+        "页面职责与绑定": "显示绑定的多候选名单、当前选中项与共享 HUD_PERSON_SNAPSHOT；名单及所选快照的身份、版本和锚点按人物快照合同。",
+        "合法交互与出口": "VIEW_PERSON 包含绑定名单内单选及查看对应合法资料；CONTINUE 为明确提交入局并进入 ENTRY_CONFIRM 的操作，按钮语义及提交前条件按 PERSON_SELECTION_AND_SNAPSHOT.md，不以只读查看文案触发入局。可按注册表查看人物档案或返回入局方式。",
+        "异常及未就绪状态": "空名单、名单失效、快照未加载或资格变化时分别反馈，停止确认；不隐式重抽。",
+        "不可违反": "候选数量来自实际名单；不固定三人、不招募、不承诺奖励。候选区使用 UI_PERSON_ROW 同源变体，与指定预览共用快照布局；具体位置见布局候选，不视为正式视觉批准。"
+      }
     },
     {
       "screenId": "TARGET_PERSON_SELECTION",
@@ -307,7 +418,14 @@
         "RUN_ENTRY_CHOICE",
         "TARGET_PERSON_PREVIEW",
         "PERSON_PROFILE"
-      ]
+      ],
+      "entry": "RUN_ENTRY_CHOICE 的已核验指定权益路径",
+      "behavior": {
+        "页面职责与绑定": "展示权益覆盖的真实名册及合法资格状态；每行身份、头像、姓名/关系/居地与选中反馈按人物快照合同。",
+        "合法交互与出口": "CHOOSE_ELIGIBLE 单选，点击查看所选族人进入 TARGET_PERSON_PREVIEW；按注册表查看人物档案或返回入局方式。",
+        "异常及未就绪状态": "权益无效、空列表、加载失败、资格变化分别反馈；不可选者不得确认。",
+        "不可违反": "一行一人、高密度可滚动名册，尽量多显示候选，不固定人数或使用大幅人物卡。列表点击不创建 Run。"
+      }
     },
     {
       "screenId": "TARGET_PERSON_PREVIEW",
@@ -328,7 +446,14 @@
       "navigationTargets": [
         "TARGET_PERSON_SELECTION",
         "PERSON_PROFILE"
-      ]
+      ],
+      "entry": "TARGET_PERSON_SELECTION 已合法单选",
+      "behavior": {
+        "页面职责与绑定": "显示同一 personId/visualId 的真实快照和已核验权益状态；与随机预览共用 HUD_PERSON_SNAPSHOT。",
+        "合法交互与出口": "VIEW_PERSON 查看合法资料；CONTINUE 为明确提交入局并进入 ENTRY_CONFIRM 的操作，按钮语义及提交前条件按 PERSON_SELECTION_AND_SNAPSHOT.md，不以只读查看文案触发入局。按注册表查看人物档案或返回指定名册。",
+        "异常及未就绪状态": "快照或权益失效停止确认，依合法恢复方式返回；失败不显示已入局。",
+        "不可违反": "不得在预览页重新选择人物，不新增卡库存、价格或收益预测，不用无身份人像或虚构居地。"
+      }
     },
     {
       "screenId": "PERSON_PROFILE",
@@ -350,7 +475,14 @@
         "CANONICAL_FAMILY",
         "PRE_RUN",
         "RUN"
-      ]
+      ],
+      "entry": "当前授权数据域的合法注册调用方",
+      "behavior": {
+        "页面职责与绑定": "概览、能力、经历、关系四组只读信息；可见姓名、年龄、身份及已有事实按调用方裁剪。",
+        "合法交互与出口": "VIEW 浏览资料，关闭或返回仅回合法调用方 CALLER，不创建 Run。",
+        "异常及未就绪状态": "缺少可见资料展示空态或受限说明；调用方失效拒绝越权显示。",
+        "不可违反": "禁止从启动页直接进入，禁止混用真实家族、入局前和 Run 未来，禁止虚构属性评分、技能树及等级；档案不是免费指定入口。"
+      }
     },
     {
       "screenId": "LOCATION_OVERVIEW_2D",
@@ -371,7 +503,15 @@
       "notes": "",
       "navigationTargets": [
         "SITUATION_2D"
-      ]
+      ],
+      "entry": "有效 Run 经 SITUATION_2D 的合法导航，且当前地点符合场景准入",
+      "behavior": {
+        "页面职责与绑定": "合法locationId、场景模板、人物/物件投影。",
+        "合法交互与出口": "OBSERVE 查看当前合法地点及可见信息；INTERACT 进入合法 SITUATION_2D 或 DIALOGUE_2D。仅导航不提交行动。",
+        "异常及未就绪状态": "SCENE_ENTERABLE缺失不可伪装进入。",
+        "不可违反": "完整场景母版；地图与场景 locationId 一致；历史地点准入",
+        "场景与起点守卫": "- 页面仅能在有效 Run 上下文及合法 `locationId` 下进入，不得将“游戏启动入口”视为合法入口。\n- 与相同地点的 `SITUATION_2D`/`DIALOGUE_2D` 共享相同 SceneTemplate 与 cameraProfile。\n- 未取得 `SCENE_ENTERABLE` 时不得将通用乡里背景标成真实可进入地点。\n\n本页为 SITUATION_2D 的可选地点信息浏览，不是第二个生活主界面或入局必经步骤。复用同一授权 SceneInstance、场景源及可见状态，不另行初始化人物、事务或时钟；返回或进入合法对话按当前状态重验。"
+      }
     },
     {
       "screenId": "SITUATION_2D",
@@ -395,7 +535,16 @@
         "LOCATION_OVERVIEW_2D",
         "RUN_JOURNAL",
         "PERSON_PROFILE"
-      ]
+      ],
+      "entry": "ACTION_RESULT, DIALOGUE_2D, ENTRY_CONFIRM, LOCATION_OVERVIEW_2D, RUN_JOURNAL",
+      "behavior": {
+        "页面职责与绑定": "RunState中的当前场景、NPC、物件、可行行动。",
+        "合法交互与出口": "OBSERVE 查看可见处境；ACT 提交合法行动后进入 ACTION_RESULT；TALK 打开合法 DIALOGUE_2D。其他导航按 PAGE_REGISTRY.json。合法终章由 Run 状态触发，不由 UI 路由决定。",
+        "异常及未就绪状态": "无目标或动作不合法给可解释反馈。",
+        "不可违反": "完整场景母版、合法动态NPC、无强制任务。真实世界时间不等于Run时间。首轮乡里空间功能与必要图层按 SCENE_ASSEMBLY_CONTRACT.md；场景异常及人物热点只呈现当前角色可知、确有合法目标的处境，不能把所有背景物件变成任务入口。",
+        "动态叙事候选（TEST_ONLY）": "处境提示按事实语义去重；观察点击不提交抉择；仅合法且具有实质差异的关键选项开放滑牌。 以 SIMULATION_PIPELINE.md 为规则权威。\n\n本页为入局后主要生活场景；地点观察是可选浏览，普通自主行为不强制逐次打开结果页，普通交谈可在原对话反馈。可见对象与可提交行动分离：仅行动资格失效不删除仍可见的对象；承诺不提前表现资源交付或完成；已提交可知事实变化后重验热点及必要状态层。按 SCENE_ASSEMBLY_CONTRACT 和 SIMULATION_PIPELINE 执行，不新增路由、布局或任务图标。",
+        "中断恢复与返回候选（TEST_ONLY）": "按 ROUTE_AND_STATE_CONTRACT 恢复原 Run 及原待决上下文；暂停仍暂停。返回宗族仅导航，不等于放弃、结算、暂停命令或时钟推进。仅 active 中合法提交的自然终章事实触发 RUN_END；不新增正式返回或放弃控件。"
+      }
     },
     {
       "screenId": "DIALOGUE_2D",
@@ -416,7 +565,15 @@
       "navigationTargets": [
         "SITUATION_2D",
         "PERSON_PROFILE"
-      ]
+      ],
+      "entry": "LOCATION_OVERVIEW_2D, SITUATION_2D",
+      "behavior": {
+        "页面职责与绑定": "沿用进入前的 SceneInstance、场景源及 NPC visualId。NPC Belief 仅用于判断可知信息及合法回应，不直接展示私有底线。UI_STATUS 展示 RunClock；世界锚点如获准展示则明确区分，不使用实时世界时间代替局内时间。",
+        "两种交互状态": "普通交谈：同源场景局部放大、左侧独立人物立绘、说话者与可知对话正文、规则允许的交谈/询问/证据/承诺等动作。没有关键决定不出现滑牌，不强制凑选项。\n关键抉择：仅在既有规则判定需要玩家判断时显示横向决策牌；呈现行动、可知条件、实际代价及不确定性。横滑只预览，点按独立确认才提交并重验版本。无固定牌数、不强制卡面插画、不展示虚构成功率。具体触发阈值按 D-SIM-01 待审规则，不由美术决定。",
+        "异常及恢复": "拒绝、反提议、缺席、无合法动作、陈旧版本及断线分别显示真实原因与可用恢复。通用 loading/success/empty/invalid/failure 见 ROUTE_AND_STATE_CONTRACT.md。确认失败不假装成功，不重复消耗，不直接改写真实宗族。经已登记 PERSON_PROFILE 只读导航返回时，保留原 Run、SceneInstance、对话和待决 decisionId 的合法上下文；返回不是确认，若状态已失效则按当前版本重新核验而非重播旧行动。浏览期间的局内时间处理以 SIMULATION_PIPELINE 的已批准规则或隔离测试配置为准。",
+        "文案制作边界（TEST_ONLY）": "复用 CONTENT_AND_ART_DELIVERY_GUIDE.md 的动态叙事样板；普通交谈与关键抉择分别读取实际可知信息及当前合法动作。对话不能提前宣告待决行动成功；尚未表达的NPC意愿不能显示为已说出的话。确认按钮绑定实际选中的动作及决策版本，文案不决定行动资格；实际代价未知则明确不确定，不用虚构数值填充。",
+        "美术与验收": "第二张代表页为关键抉择状态，在 FAMILY_HOME 确认后制作。普通与关键布局候选统一引用 UI_COMPONENT_CONTRACT.json；相机与局部放大按 SCENE_ASSEMBLY_CONTRACT.md，公共组件及设备约束按 VISUAL_SYSTEM.md。不得换场景、换人物、加入任务大厅或未经批准的操作。验收同源身份、合法动作、预览与提交分离及局内时间；缺真实源或布局审批时不继续出图。"
+      }
     },
     {
       "screenId": "ACTION_RESULT",
@@ -436,7 +593,15 @@
       "navigationTargets": [
         "SITUATION_2D",
         "RUN_JOURNAL"
-      ]
+      ],
+      "entry": "DIALOGUE_2D, SITUATION_2D",
+      "behavior": {
+        "页面职责与绑定": "ActionResult、runEventId、公开可知后果。",
+        "合法交互与出口": "VIEW_RESULT 仅查看已提交行动反馈；返回 SITUATION_2D 或按注册表查看 RUN_JOURNAL。浏览、返回与重开结果不提交行动、不推进局内时间、不重复消费。后续业务推进由 SIMULATION_PIPELINE.md 的统一调度与合法命令决定；页面浏览不是推进前置条件，普通自主行为无需逐次确认。",
+        "异常及未就绪状态": "合法尝试被拒或未履约时，可显示已提交且角色可知的时间、资源或关系后果；不虚构奖励。未获准执行的非法或陈旧命令只显示校验原因及合法恢复操作，不伪造 ActionResult 事实。去重命令不得重播消费。",
+        "不可违反": "无未经授权的金币经验或固定事件。不可虚构奖励、数值",
+        "动态叙事候选（TEST_ONLY）": "结果仅渲染已提交的因果事实，引用 actionId/factId；隐藏原因不得泄露，重复提交不产生重复后果。承诺成立、实际履约、合法拒绝及非法命令校验反馈不得使用同一成功文案；只呈现实际可知的变化与期限。文案样板统一见 CONTENT_AND_ART_DELIVERY_GUIDE.md，以 SIMULATION_PIPELINE.md 为规则权威。"
+      }
     },
     {
       "screenId": "RUN_JOURNAL",
@@ -455,7 +620,16 @@
       "notes": "",
       "navigationTargets": [
         "SITUATION_2D"
-      ]
+      ],
+      "entry": "当前有效 Run 上下文，经局内合法导航进入",
+      "behavior": {
+        "页面职责与绑定": "只读当前授权 runId 内已提交的因果事件及人物可知经历，使用 RunTime；保留事实引用和可见范围，不读取其他 Run 或局外未来。",
+        "合法交互与出口": "VIEW 按 RunTime 查看已有记录，返回 SITUATION_2D。回看不提交行动、不推进 RunClock、不发放奖励；具体回看表现仍按模拟管线及待审批布局。",
+        "异常及未就绪状态": "暂无经历可空态；局外事件不可混入。",
+        "不可违反": "不作为真实宗族纪事，不把推测或人物私有未知信息当作已知事实。",
+        "动态叙事候选（TEST_ONLY）": "日常事实可按时段聚合；保留事实 ID 与因果引用，不将未发生的推测写为纪事。约定与兑现分别按实际事实记录，消息按人物合法知悉时间及来源投影；迟到消息不得使早期纪事表现为当时已经知情。重复打开或重试不重复追加事实。文案样板统一见 CONTENT_AND_ART_DELIVERY_GUIDE.md，以 SIMULATION_PIPELINE.md 为规则权威。",
+        "人物记忆反馈候选（TEST_ONLY）": "对已知关键经历可展示人物、当时处境、已发生行为及其可见后果，引用同一事实记录。无事实则保持空态；不预告未来、不把评价当事实。回顾不修改世界状态，不触发奖励。跨局档案入口未批准，保持现有路由与数据域。\n\n成长反馈复用行动结果及本局经历，只呈现可知的实际经历、变化及原因，区分获得机会、实际学习/履约及后续资格；不得展示未知 NPC 判断、未经确认能力增量或新增经验条、成长弹窗、专用页面。回看不改变状态或发放奖励。"
+      }
     },
     {
       "screenId": "RUN_END",
@@ -472,7 +646,17 @@
       "prohibitions": "至多一次结算；模拟未来不改真实历史",
       "status": "CURRENT_SPEC",
       "visualApproval": "NOT_VERIFIED",
-      "notes": "由合法终章状态触发或恢复已存在终章，不是普通导航，不新增结束人生操作；结算按权威事务契约。"
+      "notes": "由合法终章状态触发或恢复已存在终章，不是普通导航，不新增结束人生操作；结算按权威事务契约。",
+      "entry": "当前 Run 满足合法终章条件，或恢复至已存在的待查看终章状态",
+      "behavior": {
+        "页面职责与绑定": "显示合法自然终章及冻结 Run 事实回顾，结算状态独立展示。只显示已经核验的实际家族变化，未批准、待确认或未到账不得显示为收益。",
+        "合法交互与出口": "REVIEW 回看人生事实，展示独立结算状态；合法结算及恢复按 RUN_STATE_AND_SETTLEMENT 和 TRANSACTIONS_AND_VERIFIABILITY 执行。RETURN 返回 FAMILY_HOME。页面入口由已存在的合法自然终章状态触发，不新增主动结束人生或提前领奖操作。",
+        "异常及未就绪状态": "待确认不说奖励已到账；重复结算返回相同结果。返回家族不销毁尚待核验的终章记录；恢复原终章和结算身份按 ROUTE_AND_STATE_CONTRACT.md，不新增领取中心或快捷路由。家族收益确认与公共成绩核验分别呈现，不将公共提交故障视为需要再次发放收益。",
+        "不可违反": "不得将模拟婚育、死亡或局内财富覆盖真实宗族；回看不触发再次发放，结算唯一性按 RUN_STATE_AND_SETTLEMENT.md。",
+        "终章与成长反馈候选（TEST_ONLY）": "分别展示人生事实回顾、评价依据、结算状态及已确认家族变化。重复成果资格、规则待批准、网络待重试、核验拒绝与到账分别呈现；无获批数值不显示虚构增量。回看终章不触发再次发放，不改变当前路由或数据域。\n\n### 已批准 V3 隔离策略的反馈核验（TEST_ONLY）\n按 DECISIONS_PENDING 中 V3-TEST-LIFECYCLE-COOP-01 使用实际合法终章、结算结果和收据投影，不新增屏幕、操作或正式美术批准。以下为验收语义，文字为候选示例，不固定布局或增加业务状态：\n| 权威结果 | 终章反馈 | 返回宗族及后续入局 |\n|---|---|---|\n| 合法终章，结算未确认 | 结算待确认；不显示到账 | RETURN 仅导航；保留原终章及当前 Run 占用 |\n| 策略未批准或缺必要证据 | 说明对应阻断原因；无成功收据 | 保留事实及占用，不开放绕过 |\n| 提交响应丢失或故障 | 确认结果未知；按原事务身份恢复 | 不显示猜测余额或重复发起不同身份结算 |\n| 获准首次成果，已提交收据 | 展示实际收据所载增量及可核验依据 | 读取当前 FamilyState；按合法提交结果确认占用是否已释放 |\n| 合法零增量结算 | 区分无合格成果与已使用资格；按实际零增量收据展示 | 已结算后按现有资格和当前家族版本重新核验入局 |\n回看同一终章仅恢复真实已提交事实及结算身份，不重复发放；回顾中模拟死亡不得写入宗族成员死亡或真实近事。待确认返回与结算成功返回都沿现有 RETURN 路由，额外恢复入口仍待审，不由测试临时 UI 形成生产路由。",
+        "情感回顾候选（TEST_ONLY）": "以少量可追溯的人生转折、共同经历与未完成事项形成回顾；允许平凡、遗憾或未达志向的人生，不虚构荣誉、后代或已到账成果。叙事回顾与奖励资格独立，仍遵守自然终章及现行结算合同。",
+        "生命周期路由候选（TEST_ONLY）": "恢复原终章、原结算身份及实际收据；未知结果不允许创建新 Run。RETURN 仅导航，权威释放占用后才允许重新核验新入局。按 ROUTE_AND_STATE_CONTRACT 的单当前 Run 候选联测，不新增领奖或手动结束操作。"
+      }
     }
   ],
   "globalRules": [
